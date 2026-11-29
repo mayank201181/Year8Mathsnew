@@ -1,4 +1,4 @@
-// Equations & Inequalities — four 20-question MCQ papers.
+// Equations & Inequalities — six 20-question MCQ papers.
 // Every distractor is a specific misconception; explanations name it by value.
 import type { Paper } from "../../types.ts";
 
@@ -95,7 +95,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "equations-m1-q07",
-        question: "Which inequality is shown on the number line?",
+        question: "Which two-sided inequality is represented on the number line?",
         diagram: `<svg viewBox="0 0 360 70" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Number line from −4 to 5 with an open circle at −2, a filled circle at 3 and the segment between them shaded"><rect width="360" height="70" fill="#ffffff"/><line x1="10" y1="35" x2="350" y2="35" stroke="#334155" stroke-width="1.5"/><g stroke="#334155" stroke-width="1.5"><line x1="25" y1="29" x2="25" y2="41"/><line x1="60" y1="29" x2="60" y2="41"/><line x1="95" y1="29" x2="95" y2="41"/><line x1="130" y1="29" x2="130" y2="41"/><line x1="165" y1="29" x2="165" y2="41"/><line x1="200" y1="29" x2="200" y2="41"/><line x1="235" y1="29" x2="235" y2="41"/><line x1="270" y1="29" x2="270" y2="41"/><line x1="305" y1="29" x2="305" y2="41"/><line x1="340" y1="29" x2="340" y2="41"/></g><g font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2937"><text x="25" y="58">−4</text><text x="60" y="58">−3</text><text x="95" y="58">−2</text><text x="130" y="58">−1</text><text x="165" y="58">0</text><text x="200" y="58">1</text><text x="235" y="58">2</text><text x="270" y="58">3</text><text x="305" y="58">4</text><text x="340" y="58">5</text></g><line x1="95" y1="35" x2="270" y2="35" stroke="#4f46e5" stroke-width="5"/><circle cx="95" cy="35" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><circle cx="270" cy="35" r="6" fill="#1f2937"/></svg>`,
         options: ["{{-2 <= x < 3}}", "{{-2 < x < 3}}", "{{-2 <= x <= 3}}", "{{-2 < x <= 3}}"],
         answerIndex: 3,
@@ -154,17 +154,17 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "equations-m1-q10",
-        question: "Solve {{3(2x - 5) = 21}}.",
-        options: ["{{x = 13/3}}", "{{x = 6}}", "{{x = 1}}", "{{x = 12}}"],
+        question: "Solve {{4(2x - 3) = 28}}.",
+        options: ["{{x = 31/8}}", "{{x = 5}}", "{{x = 2}}", "{{x = 10}}"],
         answerIndex: 1,
         explanation:
-          "Divide both sides by 3: 2x − 5 = 7. Add 5: 2x = 12. Divide by 2: x = 6. Expanding first also works: 6x − 15 = 21, 6x = 36, x = 6. {{13/3}} comes from expanding as 6x − 5, but the 3 must multiply the 5 as well. x = 1 comes from subtracting 5 instead of adding it. 12 is 2x, not x.",
+          "Divide both sides by 4: 2x − 3 = 7. Add 3: 2x = 10. Divide by 2: x = 5. Expanding first also works: 8x − 12 = 28, 8x = 40, x = 5. {{31/8}} comes from expanding as 8x − 3, but the 4 must multiply the 3 as well. x = 2 comes from subtracting 3 instead of adding it. 10 is 2x, not x.",
         difficulty: "core",
         guideRef: "equations-with-brackets",
         hints: [
-          "Two routes: divide both sides by 3 first, or expand the bracket. Which gives smaller numbers?",
-          "Dividing by 3 gives {{2x - 5 = 7}}.",
-          "Now undo the − 5, then the × 2.",
+          "Two routes: divide both sides by 4 first, or expand the bracket. Which gives smaller numbers?",
+          "Dividing by 4 gives {{2x - 3 = 7}}.",
+          "Now undo the − 3, then the × 2.",
         ],
         strategy: "Make it simpler",
       },
@@ -188,17 +188,17 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "equations-m1-q12",
-        question: "Solve {{(2x - 1)/5 = 3}}.",
-        options: ["{{x = 7}}", "{{x = 16}}", "{{x = 1.6}}", "{{x = 8}}"],
+        question: "Solve {{(2x - 3)/5 = 3}}.",
+        options: ["{{x = 6}}", "{{x = 18}}", "{{x = 1.8}}", "{{x = 9}}"],
         answerIndex: 3,
         explanation:
-          "All of 2x − 1 is divided by 5, so multiply both sides by 5 first: 2x − 1 = 15. Then 2x = 16 and x = 8. Check: (16 − 1) ÷ 5 = 3 ✓. x = 7 comes from subtracting 1 instead of adding it. 16 stops before dividing by 2. 1.6 treats the equation as {{2x - 1/5 = 3}}, as if only the 1 were divided by 5.",
+          "All of 2x − 3 is divided by 5, so multiply both sides by 5 first: 2x − 3 = 15. Then 2x = 18 and x = 9. Check: (18 − 3) ÷ 5 = 3 ✓. x = 6 comes from subtracting 3 instead of adding it. 18 stops before dividing by 2. 1.8 treats the equation as {{2x - 3/5 = 3}}, as if only the 3 were divided by 5.",
         difficulty: "core",
         guideRef: "fractional-equations",
         hints: [
           "What was the last thing done to x? Undo that first.",
-          "Multiply both sides by 5: {{2x - 1 = 15}}.",
-          "Now add 1, then divide by 2.",
+          "Multiply both sides by 5: {{2x - 3 = 15}}.",
+          "Now add 3, then divide by 2.",
         ],
         strategy: "Work backwards",
       },
@@ -1393,6 +1393,696 @@ export const mcqPapers: Paper[] = [
           "Or think of a bar: she spent {{1/3 + 1/4 = 7/12}}, so {{5/12}} of her money is $25.",
         ],
         strategy: "Use a bar model",
+      },
+    ],
+  },
+
+  // ======================================================================
+  // MCQ PAPER 5
+  // ======================================================================
+  {
+    id: "equations-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "equations-m5-q01",
+        question: "Solve {{4x + 15 = 3}}.",
+        options: ["{{x = 4.5}}", "{{x = -3}}", "{{x = 3}}", "{{x = -48}}"],
+        answerIndex: 1,
+        explanation:
+          "Undo + 15 first by subtracting 15 from both sides: 4x = 3 − 15 = −12. Divide by 4: x = −3. Check: 4 × (−3) + 15 = −12 + 15 = 3 ✓. 4.5 comes from adding 15 instead of subtracting it (4x = 18). 3 drops the negative sign in −12 ÷ 4. −48 multiplies −12 by 4 instead of dividing.",
+        difficulty: "warmup",
+        guideRef: "solving-equations",
+        hints: ["Undo the + 15 before the × 4. Remember that 3 − 15 is negative."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q02",
+        question: "Which inequality means '*y* is no more than −4'?",
+        options: ["{{y < -4}}", "{{y >= -4}}", "{{y > -4}}", "{{y <= -4}}"],
+        answerIndex: 3,
+        explanation:
+          "'No more than −4' means −4 or less, so −4 itself is allowed: {{y <= -4}}. {{y < -4}} is tempting, but it wrongly excludes −4 itself. {{y >= -4}} means 'at least −4', and {{y > -4}} means 'more than −4' — both point the wrong way.",
+        difficulty: "warmup",
+        guideRef: "inequalities",
+        hints: ["Can y equal −4? Are the other allowed values smaller or larger than −4?"],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q03",
+        question: "Solve {{5(x + 6) = 20}}.",
+        options: ["{{x = -2}}", "{{x = 2.8}}", "{{x = 10}}", "{{x = 2}}"],
+        answerIndex: 0,
+        explanation:
+          "Divide both sides by 5 first: x + 6 = 4. Subtract 6: x = 4 − 6 = −2. (Or expand: 5x + 30 = 20, 5x = −10, x = −2.) Check: 5 × (−2 + 6) = 5 × 4 = 20 ✓. 2.8 comes from expanding as 5x + 6 = 20, forgetting to multiply the 6 by 5. 10 adds 6 to 4 instead of subtracting it. 2 drops the negative sign in 4 − 6.",
+        difficulty: "warmup",
+        guideRef: "equations-with-brackets",
+        hints: ["20 is a multiple of 5, so dividing both sides by 5 first keeps the numbers small."],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q04",
+        question: "Solve {{(x + 7)/3 = 5}}.",
+        options: ["{{x = 22}}", "{{x = -6}}", "{{x = 8}}", "{{x = 15}}"],
+        answerIndex: 2,
+        explanation:
+          "The fraction bar groups all of x + 7, so multiply both sides by 3 first: x + 7 = 15. Subtract 7: x = 8. Check: (8 + 7) ÷ 3 = 15 ÷ 3 = 5 ✓. −6 treats the equation as {{x/3 + 7 = 5}}, subtracting 7 before multiplying by 3. 22 adds 7 to 15 instead of subtracting it. 15 stops at x + 7 = 15 without subtracting 7.",
+        difficulty: "warmup",
+        guideRef: "fractional-equations",
+        hints: ["All of (x + 7) is divided by 3. Multiply both sides by 3 first to clear the fraction."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q05",
+        question: "Solve {{23 = 3 - 5x}}.",
+        options: ["{{x = -4}}", "{{x = 4}}", "{{x = -5.2}}", "{{x = -100}}"],
+        answerIndex: 0,
+        explanation:
+          "Subtract 3 from both sides: 20 = −5x. Divide by −5: x = −4. (Or add 5x to both sides: 23 + 5x = 3, 5x = −20, x = −4.) Check: 3 − 5 × (−4) = 3 + 20 = 23 ✓. 4 loses the minus sign attached to 5x. −5.2 adds 3 to 23 instead of subtracting it (−5x = 26). −100 multiplies 20 by −5 instead of dividing.",
+        difficulty: "warmup",
+        guideRef: "solving-equations",
+        hints: ["Subtract 3 from both sides, keeping the minus sign on 5x (or add 5x to both sides first)."],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q06",
+        question: "Solve {{6x - 13 = 2x - 27}}.",
+        options: ["{{x = -10}}", "{{x = -7/4}}", "{{x = 7/2}}", "{{x = -7/2}}"],
+        answerIndex: 3,
+        explanation:
+          "Subtract 2x from both sides: 4x − 13 = −27. Add 13: 4x = −14, so {{x = -14/4 = -7/2}} (or −3.5). Check: 6 × (−3.5) − 13 = −34 and 2 × (−3.5) − 27 = −34 ✓. −10 subtracts 13 from −27 instead of adding it (4x = −40). {{-7/4}} adds 2x instead of subtracting it (8x = −14). {{7/2}} drops the negative sign.",
+        difficulty: "core",
+        guideRef: "unknowns-both-sides",
+        hints: [
+          "Collect the x-terms on the side with the larger coefficient by subtracting 2x from both sides.",
+          "{{4x - 13 = -27}}. Undo − 13 by adding 13 to both sides.",
+          "{{4x = -14}}. Write the fraction in its simplest form.",
+        ],
+        strategy: "Collect like terms",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q07",
+        question: "The number line represents an inequality for an integer n. How many integer values of n satisfy it?",
+        diagram: `<svg viewBox="0 0 360 70" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Number line from −5 to 4 with a filled circle at −3, an open circle at 2, and the segment between them shaded"><rect width="360" height="70" fill="#ffffff"/><line x1="10" y1="35" x2="350" y2="35" stroke="#334155" stroke-width="1.5"/><g stroke="#334155" stroke-width="1.5"><line x1="25" y1="29" x2="25" y2="41"/><line x1="60" y1="29" x2="60" y2="41"/><line x1="95" y1="29" x2="95" y2="41"/><line x1="130" y1="29" x2="130" y2="41"/><line x1="165" y1="29" x2="165" y2="41"/><line x1="200" y1="29" x2="200" y2="41"/><line x1="235" y1="29" x2="235" y2="41"/><line x1="270" y1="29" x2="270" y2="41"/><line x1="305" y1="29" x2="305" y2="41"/><line x1="340" y1="29" x2="340" y2="41"/></g><g font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2937"><text x="25" y="58">−5</text><text x="60" y="58">−4</text><text x="95" y="58">−3</text><text x="130" y="58">−2</text><text x="165" y="58">−1</text><text x="200" y="58">0</text><text x="235" y="58">1</text><text x="270" y="58">2</text><text x="305" y="58">3</text><text x="340" y="58">4</text></g><line x1="95" y1="35" x2="270" y2="35" stroke="#4f46e5" stroke-width="5"/><circle cx="95" cy="35" r="6" fill="#1f2937"/><circle cx="270" cy="35" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/></svg>`,
+        options: ["4", "5", "6", "2"],
+        answerIndex: 1,
+        explanation:
+          "The filled circle at −3 includes −3, and the open circle at 2 excludes 2, so the inequality is {{-3 <= n < 2}}. The integers are −3, −2, −1, 0 and 1 — that is 5 integers. 6 wrongly includes 2, which has an open circle. 4 forgets to count 0 (or wrongly leaves out −3). 2 counts only the non-negative integers 0 and 1, forgetting that negative whole numbers are integers too.",
+        difficulty: "core",
+        guideRef: "inequalities",
+        hints: [
+          "Check each endpoint: a filled circle includes the number, while an open circle leaves it out.",
+          "The diagram shows {{-3 <= n < 2}}. List every integer that satisfies it.",
+          "Remember that 0 and negative whole numbers all count as integers.",
+        ],
+        strategy: "Check each end separately",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q08",
+        question: "Solve {{4(2x - 3) - 2(x + 3) = 24}}.",
+        options: ["{{x = 5}}", "{{x = 1}}", "{{x = 7}}", "{{x = 5.5}}"],
+        answerIndex: 2,
+        explanation:
+          "Expand both brackets carefully: 8x − 12 − 2x − 6 = 24 (note −2 × 3 = −6). Collect like terms: 6x − 18 = 24. Add 18: 6x = 42, so x = 7. Check: 4 × 11 − 2 × 10 = 44 − 20 = 24 ✓. x = 5 comes from expanding −2(x + 3) as −2x + 6 (sign error on the second term), giving 6x − 6 = 24. x = 1 subtracts 18 from 24 instead of adding it (6x = 6). 5.5 forgets to multiply −3 by 4 (8x − 3 − 2x − 6 = 24).",
+        difficulty: "core",
+        guideRef: "equations-with-brackets",
+        hints: [
+          "Expand both brackets first. Watch the minus sign in front of the 2.",
+          "{{-2(x + 3) = -2x - 6}}, so {{8x - 12 - 2x - 6 = 24}}.",
+          "Collect like terms to get {{6x - 18 = 24}}, then solve.",
+        ],
+        strategy: "Expand and simplify",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q09",
+        question:
+          "Marcus solves {{x/5 + 4 = 7}} like this:\n\n    x + 4 = 35\n    x = 31\n\nWhat went wrong, and what is the correct solution?",
+        options: [
+          "He forgot to multiply the 4 by 5; the correct solution is {{x = 15}}",
+          "He should have divided 7 by 5 instead of multiplying; the correct solution is {{x = -2.6}}",
+          "He should have added 4 to 35 instead of subtracting; the correct solution is {{x = 39}}",
+          "He made no mistake; {{x = 31}} is the correct solution",
+        ],
+        answerIndex: 0,
+        explanation:
+          "When clearing a fraction by multiplying by 5, *every* term must be multiplied: x + 20 = 35, so x = 15. (Or subtract 4 first: {{x/5 = 3}}, so x = 15.) Check: {{15/5 + 4 = 3 + 4 = 7}} ✓. Testing Marcus's 31 gives {{31/5 + 4 = 10.2}}, not 7, so it cannot be right. Dividing 7 by 5 fails to undo ÷ 5, and adding 4 to 35 makes a second mistake on top of the first.",
+        difficulty: "core",
+        guideRef: "fractional-equations",
+        hints: [
+          "Test x = 31 in the original equation {{x/5 + 4 = 7}}. Does it balance?",
+          "Look at Marcus's first step: he multiplied {{x/5}} and 7 by 5, but what happened to the 4?",
+          "Multiply *every* term by 5 ({{x + 20 = 35}}), or subtract 4 from both sides first.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q10",
+        question: "Four angles meet at a point, as shown in the diagram. What is the size of the angle marked {{(3x - 20)}}°?",
+        diagram: `<svg viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four angles meeting at a point, marked x degrees, (2x + 10) degrees, (3x − 20) degrees and 130 degrees"><rect width="360" height="180" fill="#ffffff"/><line x1="180" y1="90" x2="258" y2="90" stroke="#1f2937" stroke-width="2"/><line x1="180" y1="90" x2="239.8" y2="39.9" stroke="#1f2937" stroke-width="2"/><line x1="180" y1="90" x2="129.9" y2="30.2" stroke="#1f2937" stroke-width="2"/><line x1="180" y1="90" x2="129.9" y2="149.8" stroke="#1f2937" stroke-width="2"/><circle cx="180" cy="90" r="3" fill="#1f2937"/><g font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937"><text x="230" y="76">x°</text><text x="184" y="42">(2x + 10)°</text><text x="114" y="94">(3x − 20)°</text><text x="202" y="134">130°</text></g></svg>`,
+        options: ["40°", "10°", "140°", "100°"],
+        answerIndex: 3,
+        explanation:
+          "Angles around a point add up to 360°: x + (2x + 10) + (3x − 20) + 130 = 360, which simplifies to 6x + 120 = 360, so 6x = 240 and x = 40. The question asks for (3x − 20)°, which is 3 × 40 − 20 = 100°. Check: 40° + 90° + 100° + 130° = 360° ✓. 40° stops at x instead of finding the angle. 10° sets the sum equal to 180° instead of 360° (giving x = 10 and 3 × 10 − 20 = 10°). 140° adds 20 instead of subtracting it (3 × 40 + 20).",
+        difficulty: "core",
+        guideRef: "forming-equations",
+        hints: [
+          "What do angles around a point (a full turn) add up to?",
+          "Add all four angles and set them equal to 360°: {{6x + 120 = 360}}.",
+          "Solve for x, then substitute x into {{3x - 20}}.",
+        ],
+        strategy: "Collect like terms",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q11",
+        question: "Solve the inequality {{2x + 17 <= 7x + 2}}.",
+        options: ["{{x <= 3}}", "{{x >= 3}}", "{{x > 3}}", "{{x >= 19/5}}"],
+        answerIndex: 1,
+        explanation:
+          "Subtract 2x from both sides to keep the x-coefficient positive: 17 ≤ 5x + 2. Subtract 2: 15 ≤ 5x. Divide by 5: 3 ≤ x, which says the same thing as {{x >= 3}}. Test x = 4: 25 ≤ 30 ✓, and at x = 3 both sides equal 23 ✓. {{x <= 3}} comes from reading 3 ≤ x backwards (or dividing −5x ≤ −15 by −5 without flipping the sign). {{x > 3}} wrongly drops the equals bar, excluding x = 3. {{x >= 19/5}} adds 2 to 17 instead of subtracting it.",
+        difficulty: "core",
+        guideRef: "solving-inequalities",
+        hints: [
+          "Collect the x-terms on the side with the larger coefficient (7x) so x stays positive.",
+          "Subtract 2x and 2 from both sides: {{15 <= 5x}}, so {{3 <= x}}.",
+          "Remember the pointed end faces the smaller number: how do you write {{3 <= x}} with x first?",
+        ],
+        strategy: "Collect like terms",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q12",
+        question: "Solve {{2/5 x - 3 = 7}}.",
+        options: ["{{x = 4}}", "{{x = 10}}", "{{x = 25}}", "{{x = 50}}"],
+        answerIndex: 2,
+        explanation:
+          "Undo − 3 first by adding 3 to both sides: {{2/5 x = 10}}. Multiply by 5: 2x = 50. Divide by 2: x = 25. (Or multiply 10 by the reciprocal {{5/2}}.) Check: {{2/5}} × 25 − 3 = 10 − 3 = 7 ✓. x = 4 multiplies 10 by {{2/5}} instead of dividing by {{2/5}}. x = 10 subtracts 3 from 7 instead of adding it ({{2/5 x = 4}}). 50 stops at 2x = 50 without dividing by 2.",
+        difficulty: "core",
+        guideRef: "fractional-equations",
+        hints: [
+          "Undo the − 3 first by adding 3 to both sides.",
+          "{{2/5 x = 10}}. Multiply both sides by 5 to clear the denominator.",
+          "From {{2x = 50}}, divide both sides by 2.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q13",
+        question:
+          "In a 26-question maths competition, each correct answer scores 4 marks and each wrong answer loses 1 mark. Priya answers every question and finishes with 44 marks. How many questions did she answer correctly?",
+        options: ["11", "12", "6", "14"],
+        answerIndex: 3,
+        explanation:
+          "Let c be the number of correct answers, so she got 26 − c wrong. Her score is 4c − (26 − c) = 44. Expanding gives 4c − 26 + c = 44, so 5c − 26 = 44, 5c = 70 and c = 14. Check: 14 correct (+56) and 12 wrong (−12) give 56 − 12 = 44 ✓. 11 ignores the −1 penalty (44 ÷ 4 = 11). 12 is the number of *wrong* answers, not correct ones. 6 comes from adding the wrong answers instead of subtracting them (4c + 26 − c = 44).",
+        difficulty: "core",
+        guideRef: "forming-equations",
+        hints: [
+          "Let c be the number of correct answers. Since Priya answered all 26 questions, how many did she get wrong?",
+          "She got {{26 - c}} wrong, so her total score is {{4c - (26 - c) = 44}}.",
+          "Expand carefully: {{-(26 - c) = -26 + c}}, giving {{5c - 26 = 44}}.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q14",
+        question: "Solve {{7(x - 2) = 3(x + 6)}}.",
+        options: ["{{x = 8}}", "{{x = 2}}", "{{x = 1}}", "{{x = 3.2}}"],
+        answerIndex: 0,
+        explanation:
+          "Expand both brackets: 7x − 14 = 3x + 18. Subtract 3x: 4x − 14 = 18. Add 14: 4x = 32, so x = 8. Check: 7 × (8 − 2) = 42 and 3 × (8 + 6) = 42 ✓. x = 2 comes from forgetting to multiply the second term in each bracket (7x − 2 = 3x + 6, giving 4x = 8). x = 1 subtracts 14 from 18 instead of adding it (4x = 4). 3.2 adds 3x to 7x instead of subtracting it (10x = 32).",
+        difficulty: "core",
+        guideRef: "unknowns-both-sides",
+        hints: [
+          "Expand the bracket on each side first, multiplying both terms inside.",
+          "{{7x - 14 = 3x + 18}}.",
+          "Subtract 3x from both sides, then add 14 to both sides.",
+        ],
+        strategy: "Expand and simplify",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q15",
+        question: "Solve the simultaneous equations {{3x + 2y = 19}} and {{4x - 2y = 16}}.",
+        options: [
+          "{{x = 3}}, {{y = 5}}",
+          "{{x = 5}}, {{y = 2}}",
+          "{{x = 5}}, {{y = 4}}",
+          "{{x = 2}}, {{y = 5}}",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The y-terms (+2y and −2y) have the same size with opposite signs, so *add* the equations: (3x + 2y) + (4x − 2y) = 19 + 16 gives 7x = 35 and x = 5. Substitute into 3x + 2y = 19: 15 + 2y = 19, 2y = 4, so y = 2. Check in both: 3(5) + 2(2) = 19 ✓ and 4(5) − 2(2) = 16 ✓. x = 5, y = 4 stops at 2y = 4 without dividing by 2. x = 2, y = 5 swaps x and y. x = 3, y = 5 comes from subtracting instead of adding — it satisfies the first equation (9 + 10 = 19) but fails the second (12 − 10 = 2 ≠ 16).",
+        difficulty: "core",
+        guideRef: "simultaneous-equations",
+        hints: [
+          "The y-terms are +2y and −2y (opposite signs). Should you add or subtract the equations to eliminate y?",
+          "Adding gives {{7x = 35}}, so {{x = 5}}.",
+          "Substitute {{x = 5}} into {{3x + 2y = 19}} to find y, then check in both equations.",
+        ],
+        strategy: "Eliminate a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q16",
+        question:
+          "A ferry company uses small boats that hold at most 18 passengers each, plus one large boat that holds 40 passengers. If 250 pupils are travelling to Pulau Ubin, what is the least number of small boats needed alongside the one large boat?",
+        options: ["11", "14", "12", "17"],
+        answerIndex: 2,
+        explanation:
+          "Let b be the number of small boats: 40 + 18b ≥ 250. Subtract 40: 18b ≥ 210, so b ≥ 11.67… You cannot hire a fraction of a boat, and 11 small boats give only 40 + 18 × 11 = 238 spaces (leaving 12 pupils behind), so you must round *up* to 12. Check: 40 + 18 × 12 = 256 ≥ 250 ✓. 11 rounds down instead of up. 14 ignores the 40-seat large boat (250 ÷ 18 ≈ 13.9). 17 adds 40 to 250 instead of subtracting it (290 ÷ 18 ≈ 16.1).",
+        difficulty: "core",
+        guideRef: "solving-inequalities",
+        hints: [
+          "Write an inequality for the total seats with b small boats plus the 40-seat large boat.",
+          "{{40 + 18b >= 250}}, so {{18b >= 210}} and {{b >= 11.67}}…",
+          "Can 11 small boats carry all 250 pupils? Decide whether to round up or down.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q17",
+        question:
+          "For what value of k does the equation {{3(2x + 4) - 2x = 4x + k}} have infinitely many solutions (an identity)?",
+        options: ["{{k = 12}}", "{{k = 4}}", "{{k = 0}}", "{{k = 10}}"],
+        answerIndex: 0,
+        explanation:
+          "Simplify the left-hand side: 3(2x + 4) − 2x = 6x + 12 − 2x = 4x + 12. So the equation is 4x + 12 = 4x + k. Subtracting 4x leaves 12 = k. Only when k = 12 are the two sides identical (4x + 12 = 4x + 12), true for every value of x. k = 4 comes from expanding 3(2x + 4) as 6x + 4 (forgetting to multiply the 4 by 3). k = 10 wrongly subtracts 2 from 12, mixing unlike terms (−2x and +12). k = 0 gives 12 = 0, which has no solution.",
+        difficulty: "challenge",
+        guideRef: "unknowns-both-sides",
+        hints: [
+          "Expand the bracket and collect like terms on the left-hand side first.",
+          "The left-hand side becomes {{4x + 12}}, giving {{4x + 12 = 4x + k}}.",
+          "For an equation to be an identity (true for every x), both sides must match completely.",
+        ],
+        strategy: "Expand and simplify",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q18",
+        question: "Solve {{7 - 2(x + 3) >= 9}}.",
+        options: ["{{x >= -4}}", "{{x <= -4}}", "{{x <= 2}}", "{{x <= -5}}"],
+        answerIndex: 1,
+        explanation:
+          "Expand carefully: 7 − 2x − 6 ≥ 9, which simplifies to 1 − 2x ≥ 9. Subtract 1: −2x ≥ 8. Divide by −2 and *flip* the inequality sign: {{x <= -4}}. (Or add 2x and subtract 9 to avoid dividing by a negative: −8 ≥ 2x, so −4 ≥ x.) Test x = −5: 7 − 2(−2) = 11 ≥ 9 ✓, and at x = −4 it equals 9 ✓. {{x >= -4}} forgets to flip the sign when dividing by −2. {{x <= 2}} expands −2(x + 3) as −2x + 6, giving 13 − 2x ≥ 9. {{x <= -5}} adds 1 to 9 instead of subtracting it (−2x ≥ 10).",
+        difficulty: "challenge",
+        guideRef: "solving-inequalities",
+        hints: [
+          "Expand the bracket first — remember you are multiplying both x and +3 by −2.",
+          "{{7 - 2x - 6 >= 9}} simplifies to {{1 - 2x >= 9}}.",
+          "Add 2x to both sides to keep x positive (or divide by −2 and reverse the sign). Test x = −5 to verify.",
+        ],
+        strategy: "Test a value",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q19",
+        question:
+          "On a coordinate grid, the straight line {{2x + y = 14}} crosses the straight line {{3x - 2y = 7}} at the point P. What are the coordinates of P?",
+        options: ["(3, 8)", "(4, 5)", "(6, 2)", "(5, 4)"],
+        answerIndex: 3,
+        explanation:
+          "The crossing point solves both equations at once. Multiply every term of 2x + y = 14 by 2: 4x + 2y = 28. Add this to 3x − 2y = 7 to eliminate y: 7x = 35, so x = 5. Substitute into 2x + y = 14: 10 + y = 14, so y = 4, giving P = (5, 4). Check in both: 2(5) + 4 = 14 ✓ and 3(5) − 2(4) = 7 ✓. (3, 8) comes from doubling the left side of 2x + y = 14 without doubling the 14 (4x + 2y = 14). (4, 5) swaps x and y. (6, 2) lies on 2x + y = 14 only — it fails 3(6) − 2(2) = 14 ≠ 7.",
+        difficulty: "challenge",
+        guideRef: "simultaneous-equations",
+        hints: [
+          "Where two lines cross, the coordinates (x, y) satisfy both equations simultaneously.",
+          "Multiply every term of {{2x + y = 14}} by 2 to match the 2y in the other equation: {{4x + 2y = 28}}.",
+          "Add {{4x + 2y = 28}} and {{3x - 2y = 7}} to find x, then find y and check in both equations.",
+        ],
+        strategy: "Eliminate a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m5-q20",
+        question: "Solve {{(x + 3)/2 + (x - 1)/3 = 7}}.",
+        options: ["{{x = 0}}", "{{x = 8}}", "{{x = 7}}", "{{x = 16.5}}"],
+        answerIndex: 2,
+        explanation:
+          "The LCM of 2 and 3 is 6, so multiply *every* term on both sides by 6: 3(x + 3) + 2(x − 1) = 42. Expand: 3x + 9 + 2x − 2 = 42, so 5x + 7 = 42, 5x = 35 and x = 7. Check: {{(7 + 3)/2 + (7 - 1)/3 = 5 + 2 = 7}} ✓. x = 0 forgets to multiply the 7 on the right by 6 (5x + 7 = 7). x = 8 forgets to multiply +3 by 3 and −1 by 2 (3x + 3 + 2x − 1 = 42, giving 5x = 40). 16.5 comes from wrongly adding tops and bottoms together: {{(2x + 2)/5 = 7}}.",
+        difficulty: "challenge",
+        guideRef: "fractional-equations",
+        hints: [
+          "Find the LCM of the denominators 2 and 3, and multiply *every* term on both sides by it.",
+          "Multiplying by 6 gives {{3(x + 3) + 2(x - 1) = 42}}.",
+          "Expand both brackets and simplify to {{5x + 7 = 42}}.",
+        ],
+        strategy: "Clear the fractions",
+      },
+    ],
+  },
+
+  // ======================================================================
+  // MCQ PAPER 6
+  // ======================================================================
+  {
+    id: "equations-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "equations-m6-q01",
+        question: "Solve {{2x - 3.5 = 9.5}}.",
+        options: ["{{x = 3}}", "{{x = 13}}", "{{x = 6.5}}", "{{x = 26}}"],
+        answerIndex: 2,
+        explanation:
+          "Add 3.5 to both sides: 2x = 13. Divide by 2: x = 6.5. Check: 2 × 6.5 − 3.5 = 13 − 3.5 = 9.5 ✓. x = 3 subtracts 3.5 instead of adding it (2x = 6). 13 stops at 2x = 13 without dividing by 2. 26 multiplies 13 by 2 instead of dividing.",
+        difficulty: "warmup",
+        guideRef: "solving-equations",
+        hints: ["Undo the − 3.5 first by adding 3.5 to both sides, then divide by 2."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q02",
+        question: "Which inequality means the exact same thing as {{7 >= x}}?",
+        options: ["{{x <= 7}}", "{{x >= 7}}", "{{x < 7}}", "{{x > 7}}"],
+        answerIndex: 0,
+        explanation:
+          "The pointed end of an inequality symbol always faces the smaller number. In {{7 >= x}}, the point faces x (so x is less than or equal to 7), which is written with x first as {{x <= 7}}. {{x >= 7}} swaps the two sides without turning the sign round. {{x < 7}} drops the equals bar, wrongly excluding 7 itself.",
+        difficulty: "warmup",
+        guideRef: "inequalities",
+        hints: ["The pointed end always faces the smaller quantity. Which side is it pointing at in {{7 >= x}}?"],
+        strategy: "Test a value",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q03",
+        question: "Solve {{-4(x - 3) = 20}}.",
+        options: ["{{x = 8}}", "{{x = -8}}", "{{x = 2}}", "{{x = -2}}"],
+        answerIndex: 3,
+        explanation:
+          "Divide both sides by −4: x − 3 = −5. Add 3: x = −2. (Or expand carefully: −4x + 12 = 20, −4x = 8, x = −2.) Check: −4 × (−2 − 3) = −4 × (−5) = 20 ✓. x = −8 comes from expanding −4(x − 3) as −4x − 12 instead of −4x + 12 (−4x = 32). x = 8 divides 20 by +4 instead of −4 (x − 3 = 5). x = 2 drops the negative sign when dividing 8 by −4.",
+        difficulty: "warmup",
+        guideRef: "equations-with-brackets",
+        hints: ["Divide both sides by −4 first, or expand carefully using −4 × (−3) = +12."],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q04",
+        question: "Solve {{x/4 - 5 = -2}}.",
+        options: ["{{x = -28}}", "{{x = 12}}", "{{x = 3/4}}", "{{x = -3}}"],
+        answerIndex: 1,
+        explanation:
+          "Undo − 5 first by adding 5 to both sides: {{x/4 = -2 + 5 = 3}}. Multiply by 4: x = 12. Check: {{12/4 - 5 = 3 - 5 = -2}} ✓. −28 subtracts 5 from −2 instead of adding it ({{x/4 = -7}}). {{3/4}} divides 3 by 4 instead of multiplying. −3 multiplies {{x/4}} and −2 by 4 while forgetting to multiply −5 by 4 (x − 5 = −8).",
+        difficulty: "warmup",
+        guideRef: "fractional-equations",
+        hints: ["Deal with the − 5 first by adding 5 to both sides, then undo the ÷ 4."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q05",
+        question: "Twice the sum of a number n and 5 is equal to 24. Which equation represents this?",
+        options: ["{{2n + 5 = 24}}", "{{n + 10 = 24}}", "{{2(n - 5) = 24}}", "{{2(n + 5) = 24}}"],
+        answerIndex: 3,
+        explanation:
+          "First form 'the sum of a number n and 5', which is n + 5. Taking twice that whole sum puts brackets around it: {{2(n + 5) = 24}}. {{2n + 5 = 24}} doubles n first and adds 5 afterwards ('5 more than twice a number'). {{n + 10 = 24}} doubles only the 5. {{2(n - 5) = 24}} uses difference instead of sum.",
+        difficulty: "warmup",
+        guideRef: "forming-equations",
+        hints: ["Write 'the sum of n and 5' first, then double the whole expression using brackets."],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q06",
+        question: "The balance scales are level. Every bag marked m has the same mass, in kg. What is the mass of one bag?",
+        diagram: `<svg viewBox="0 0 360 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Level balance scales with four bags marked m and a 3 kg weight on the left pan, balancing two bags marked m and a 15 kg weight on the right pan"><rect width="360" height="140" fill="#ffffff"/><polygon points="164,132 196,132 180,96" fill="#64748b"/><line x1="20" y1="96" x2="340" y2="96" stroke="#1f2937" stroke-width="4"/><line x1="20" y1="92" x2="162" y2="92" stroke="#334155" stroke-width="2"/><line x1="202" y1="92" x2="340" y2="92" stroke="#334155" stroke-width="2"/><g fill="#c7d2fe" stroke="#1f2937" stroke-width="1.5"><rect x="22" y="66" width="22" height="24" rx="3"/><rect x="48" y="66" width="22" height="24" rx="3"/><rect x="74" y="66" width="22" height="24" rx="3"/><rect x="100" y="66" width="22" height="24" rx="3"/><rect x="216" y="66" width="22" height="24" rx="3"/><rect x="244" y="66" width="22" height="24" rx="3"/></g><g fill="#fde68a" stroke="#1f2937" stroke-width="1.5"><rect x="128" y="68" width="32" height="22" rx="3"/><rect x="276" y="62" width="46" height="28" rx="3"/></g><g font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2937"><text x="33" y="82">m</text><text x="59" y="82">m</text><text x="85" y="82">m</text><text x="111" y="82">m</text><text x="144" y="83">3 kg</text><text x="227" y="82">m</text><text x="255" y="82">m</text><text x="299" y="80">15 kg</text></g></svg>`,
+        options: ["6 kg", "9 kg", "2 kg", "12 kg"],
+        answerIndex: 0,
+        explanation:
+          "The scales give 4m + 3 = 2m + 15. Take 2 bags off each pan (subtract 2m): 2m + 3 = 15. Subtract 3 kg from each pan: 2m = 12, so m = 6 kg. Check: left 4 × 6 + 3 = 27 kg and right 2 × 6 + 15 = 27 kg ✓. 9 kg adds 3 to 15 instead of subtracting it (2m = 18). 2 kg adds 4m and 2m instead of subtracting 2m (6m = 12). 12 kg is the mass of *two* bags (2m), not one.",
+        difficulty: "core",
+        guideRef: "unknowns-both-sides",
+        hints: [
+          "Write an equation matching the total mass on the left pan to the right pan.",
+          "{{4m + 3 = 2m + 15}}. Remove 2 bags from both pans so the scales stay level.",
+          "You are left with {{2m + 3 = 15}}.",
+        ],
+        strategy: "Collect like terms",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q07",
+        question: "Which equation has the **same solution** as {{3x + 11 = 2}}?",
+        options: ["{{2x - 1 = 5}}", "{{3x = 13}}", "{{5 - 2x = 11}}", "{{x + 5 = -4}}"],
+        answerIndex: 2,
+        explanation:
+          "Solve 3x + 11 = 2: subtract 11 to get 3x = −9, then divide by 3 to get x = −3. Substituting x = −3 into 5 − 2x gives 5 − 2 × (−3) = 5 + 6 = 11 ✓, so {{5 - 2x = 11}} has the exact same solution. {{2x - 1 = 5}} has solution x = 3 (losing the minus sign). {{3x = 13}} comes from adding 11 to 2 instead of subtracting. {{x + 5 = -4}} has solution x = −9 (stopping at 3x = −9 without dividing by 3).",
+        difficulty: "core",
+        guideRef: "solving-equations",
+        hints: [
+          "Solve {{3x + 11 = 2}} first to find x.",
+          "Subtract 11 from both sides: {{3x = -9}}, so {{x = -3}}.",
+          "Substitute {{x = -3}} into each equation to see which one holds true.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q08",
+        question: "x is an integer and {{-2.5 < x <= 1.5}}. Which list shows all possible values of x?",
+        options: ["−3, −2, −1, 0, 1", "−2, −1, 0, 1", "−2, −1, 0, 1, 2", "−2, −1, 1"],
+        answerIndex: 1,
+        explanation:
+          "On a number line, −2.5 lies between −3 and −2, so the smallest integer greater than −2.5 is −2 (not −3, because −3 is to the left of −2.5). At the upper end, 1.5 lies between 1 and 2, so the largest integer at most 1.5 is 1. Including 0 gives −2, −1, 0, 1. Including −3 confuses the order of negative numbers. Including 2 goes past 1.5. Leaving out 0 forgets that 0 is an integer.",
+        difficulty: "core",
+        guideRef: "inequalities",
+        hints: [
+          "Picture a number line from −3 to 2 and mark −2.5 and 1.5.",
+          "Is −3 greater than or less than −2.5? Numbers grow larger as you move right.",
+          "List every whole number between −2.5 and 1.5, including 0.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q09",
+        question: "Solve {{4(2x + 3) = 15}}.",
+        options: ["{{x = 3/2}}", "{{x = 27/8}}", "{{x = 8/3}}", "{{x = 3/8}}"],
+        answerIndex: 3,
+        explanation:
+          "Because 15 is not a multiple of 4, expanding first is cleanest: 8x + 12 = 15. Subtract 12: 8x = 3. Divide by 8: {{x = 3/8}}. Check: 4 × (2 × {{3/8}} + 3) = 4 × ({{3/4}} + 3) = 3 + 12 = 15 ✓. {{3/2}} comes from expanding as 8x + 3 = 15, forgetting to multiply 3 by 4 (8x = 12). {{27/8}} adds 12 to 15 instead of subtracting it. {{8/3}} divides 8 by 3 instead of 3 by 8.",
+        difficulty: "core",
+        guideRef: "equations-with-brackets",
+        hints: [
+          "15 is not divisible by 4, so expand the bracket first.",
+          "Multiply both terms inside the bracket by 4: {{8x + 12 = 15}}.",
+          "Subtract 12 from both sides, then divide by 8. Leave the answer as a fraction.",
+        ],
+        strategy: "Expand and simplify",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q10",
+        question:
+          "The parallelogram has adjacent sides of length {{(3x - 1)}} cm and {{(x + 5)}} cm. Its perimeter is 56 cm. What is the length of its longer side?",
+        diagram: `<svg viewBox="0 0 320 135" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A parallelogram with top side labelled (3x − 1) cm and left slanted side labelled (x + 5) cm"><rect width="320" height="135" fill="#ffffff"/><polygon points="75,105 235,105 265,35 105,35" fill="#c7d2fe" stroke="#1f2937" stroke-width="2"/><text x="185" y="25" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">(3x − 1) cm</text><text x="78" y="74" font-size="13" font-family="sans-serif" text-anchor="end" fill="#1f2937">(x + 5) cm</text></svg>`,
+        options: ["17 cm", "6 cm", "11 cm", "38 cm"],
+        answerIndex: 0,
+        explanation:
+          "Opposite sides of a parallelogram are equal, so perimeter = 2(3x − 1) + 2(x + 5) = 6x − 2 + 2x + 10 = 8x + 8. Setting 8x + 8 = 56 gives 8x = 48 and x = 6. The two side lengths are 3(6) − 1 = 17 cm and 6 + 5 = 11 cm, so the longer side is 17 cm. Check: 17 + 11 + 17 + 11 = 56 ✓. 6 cm stops at x. 11 cm gives the shorter side. 38 cm adds only two sides (4x + 4 = 56 gives x = 13 and 3 × 13 − 1 = 38 cm).",
+        difficulty: "core",
+        guideRef: "forming-equations",
+        hints: [
+          "Opposite sides of a parallelogram are equal, so there are two sides of each length.",
+          "Perimeter = {{2(3x - 1) + 2(x + 5) = 56}}, which simplifies to {{8x + 8 = 56}}.",
+          "Solve for x, then substitute x into {{3x - 1}} to get the longer side.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q11",
+        question: "Solve {{(2x + 3)/5 = (x - 1)/2}}.",
+        options: ["{{x = 4}}", "{{x = 1}}", "{{x = 11}}", "{{x = -11}}"],
+        answerIndex: 2,
+        explanation:
+          "Multiply both sides by 10 (the LCM of 5 and 2): 2(2x + 3) = 5(x − 1). Expand: 4x + 6 = 5x − 5. Subtract 4x: 6 = x − 5. Add 5: x = 11. Check: {{(22 + 3)/5 = 5}} and {{(11 - 1)/2 = 5}} ✓. x = 4 forgets to multiply +3 by 2 and −1 by 5 (4x + 3 = 5x − 1). x = 1 subtracts 5 from 6 instead of adding it. −11 drops a negative sign when solving −x = −11.",
+        difficulty: "core",
+        guideRef: "fractional-equations",
+        hints: [
+          "Clear both fractions at once by multiplying both sides by 10 (the LCM of 5 and 2).",
+          "Treat each numerator as if it were in brackets: {{2(2x + 3) = 5(x - 1)}}.",
+          "Expand to {{4x + 6 = 5x - 5}}, then collect the x-terms on the right.",
+        ],
+        strategy: "Clear the fractions",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q12",
+        question: "Solve the inequality {{3(x + 4) > 5x - 2}}.",
+        options: ["{{x > 7}}", "{{x < 3}}", "{{x < 5}}", "{{x < 7}}"],
+        answerIndex: 3,
+        explanation:
+          "Expand the bracket: 3x + 12 > 5x − 2. Subtract 3x to keep the x-coefficient positive: 12 > 2x − 2. Add 2: 14 > 2x. Divide by 2: 7 > x, which means {{x < 7}}. Test x = 6: 3(10) = 30 > 28 ✓, while x = 7 gives 33 on both sides (not strictly greater). {{x > 7}} reads 7 > x backwards (or divides −2x > −14 by −2 without flipping the sign). {{x < 3}} forgets to multiply the 4 by 3 (3x + 4 > 5x − 2). {{x < 5}} subtracts 2 from 12 instead of adding it (10 > 2x).",
+        difficulty: "core",
+        guideRef: "solving-inequalities",
+        hints: [
+          "Expand the bracket on the left first: {{3(x + 4) = 3x + 12}}.",
+          "Subtract 3x from both sides so the x-term stays positive: {{12 > 2x - 2}}.",
+          "Add 2 and divide by 2 to get {{7 > x}}, then rewrite it with x on the left.",
+        ],
+        strategy: "Collect like terms",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q13",
+        question:
+          "Mr Lim is 34 years older than his daughter Kai. Four years ago, Mr Lim was three times as old as Kai. How old is Kai now?",
+        options: ["17", "21", "23", "9"],
+        answerIndex: 1,
+        explanation:
+          "Let Kai's age now be k, so Mr Lim is k + 34. Four years ago, *both* were 4 years younger: Kai was k − 4 and Mr Lim was k + 30. So k + 30 = 3(k − 4) = 3k − 12, giving 42 = 2k and k = 21. Check: now 21 and 55; four years ago 17 and 51, and 51 = 3 × 17 ✓. 17 is Kai's age four years ago, not now (and also comes from expanding 3(k − 4) as 3k − 4). 23 forgets to subtract 4 from Mr Lim's age too (k + 34 = 3k − 12). 9 subtracts 12 from 30 instead of adding it (2k = 18).",
+        difficulty: "core",
+        guideRef: "forming-equations",
+        hints: [
+          "Let k be Kai's age now, so Mr Lim is {{k + 34}}. Remember 4 years ago, *both* people were 4 years younger.",
+          "Four years ago, Kai was {{k - 4}} and Mr Lim was {{k + 30}}.",
+          "Form and solve {{k + 30 = 3(k - 4)}}.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q14",
+        question:
+          "At a school funfair, one family buys 3 adult tickets and 2 child tickets for $34. Another family buys 5 adult tickets and 2 child tickets for $50. How much does one child ticket cost?",
+        options: ["$8", "$10", "$5", "$16"],
+        answerIndex: 2,
+        explanation:
+          "Write 3a + 2c = 34 and 5a + 2c = 50. Both have +2c, so subtract the first equation from the second: 2a = 16, so one adult ticket costs a = $8. Substitute a = 8 into 3a + 2c = 34: 24 + 2c = 34, so 2c = 10 and one child ticket costs c = $5. Check: 3(8) + 2(5) = $34 ✓ and 5(8) + 2(5) = $50 ✓. $8 is the price of an *adult* ticket, not a child ticket. $10 stops at 2c = 10 (two child tickets). $16 takes the difference $50 − $34 without dividing by 2.",
+        difficulty: "core",
+        guideRef: "simultaneous-equations",
+        hints: [
+          "Both families bought 2 child tickets, so the difference in total cost comes purely from the extra adult tickets.",
+          "Subtract: {{2a = 50 - 34 = 16}}, so one adult ticket costs $8.",
+          "Substitute {{a = 8}} into {{3a + 2c = 34}} to find the cost of one child ticket.",
+        ],
+        strategy: "Eliminate a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q15",
+        question:
+          "Siti solves {{14 - 3x = 2x - 6}} like this:\n\n    14 = −x − 6\n    20 = −x\n    x = −20\n\nWhat was her mistake, and what is the correct solution?",
+        options: [
+          "She subtracted 3x from the right side instead of adding 3x; the correct solution is {{x = 4}}",
+          "She added 6 to 14 instead of subtracting 6; the correct solution is {{x = -8}}",
+          "She kept a minus sign at the end; the correct solution is {{x = 20}}",
+          "She made no mistake; {{x = -20}} is the correct solution",
+        ],
+        answerIndex: 0,
+        explanation:
+          "To remove −3x from the left side, you must *add* 3x to both sides: 14 = 5x − 6. Adding 6 gives 20 = 5x, so x = 4. Check: 14 − 3(4) = 2 and 2(4) − 6 = 2 ✓. Siti subtracted 3x on the right (2x − 3x = −x) while adding it on the left, which breaks the balance. Testing her x = −20 gives 74 on the left and −46 on the right, so it cannot be right. Adding 6 to undo −6 in line 2 was actually valid; the error happened on line 1.",
+        difficulty: "core",
+        guideRef: "unknowns-both-sides",
+        hints: [
+          "Substitute {{x = -20}} into both sides of {{14 - 3x = 2x - 6}} to see that it does not balance.",
+          "Look closely at Siti's first step: what operation removes −3x from the left-hand side?",
+          "Add 3x to both sides: {{14 = 5x - 6}}.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q16",
+        question:
+          "A bouldering gym offers two payment options:\n\n| Option | Monthly pass | Per visit |\n|---|---|---|\n| Pay-as-you-go | $0 | $14 |\n| Member | $35 | $8 |\n\nWhat is the smallest whole number of visits in a month for which the Member option is **cheaper** than Pay-as-you-go?",
+        options: ["5", "3", "2", "6"],
+        answerIndex: 3,
+        explanation:
+          "For v visits, Pay-as-you-go costs 14v and Member costs 35 + 8v. Member is cheaper when 35 + 8v < 14v. Subtract 8v: 35 < 6v, so v > 5.83… The smallest whole number of visits is 6. Check: at 5 visits, Pay-as-you-go is $70 while Member is $75 (dearer); at 6 visits, Pay-as-you-go is $84 while Member is $83 (cheaper ✓). 5 rounds down instead of up. 3 divides 35 by 14, forgetting the $8 member fee per visit. 2 adds the per-visit fees (35 ÷ 22 ≈ 1.6).",
+        difficulty: "core",
+        guideRef: "solving-inequalities",
+        hints: [
+          "Write expressions for each option's cost for v visits: {{14v}} and {{35 + 8v}}.",
+          "Member is cheaper when {{35 + 8v < 14v}}.",
+          "Subtract 8v to get {{35 < 6v}}, then find the smallest whole number v that works.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q17",
+        question: "Suppose {{a < b}}. Which inequality MUST be true for every pair of numbers a and b?",
+        options: ["{{-2a < -2b}}", "{{-2a > -2b}}", "{{a^2 < b^2}}", "{{2a < b}}"],
+        answerIndex: 1,
+        explanation:
+          "Multiplying both sides of an inequality by a negative number reverses the order of numbers, so a < b always implies {{-2a > -2b}}. For example, 1 < 3 gives −2 > −6 ✓, and −5 < 2 gives 10 > −4 ✓. {{-2a < -2b}} forgets to flip the sign when multiplying by −2 (it is actually always false). {{a^2 < b^2}} fails when a is a larger negative number, such as a = −4, b = 2 (16 is not less than 4). {{2a < b}} fails for positive numbers close together, such as a = 4, b = 5 (8 is not less than 5).",
+        difficulty: "challenge",
+        guideRef: "solving-inequalities",
+        hints: [
+          "Try testing positive, negative and mixed pairs with a < b (such as a = −4, b = 2 and a = 4, b = 5) to find counterexamples.",
+          "What happens to an inequality sign when you multiply both sides by a negative number like −2?",
+          "Only one statement holds for *all* pairs where {{a < b}}, with no counterexamples.",
+        ],
+        strategy: "Find a counterexample",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q18",
+        question:
+          "Rectangle A is 6 cm wide and {{(x + 4)}} cm long. Rectangle B is 4 cm wide and {{(2x - 1)}} cm long. The area of Rectangle A is 12 cm² greater than the area of Rectangle B. What is the area of Rectangle A?",
+        options: ["72 cm²", "60 cm²", "108 cm²", "144 cm²"],
+        answerIndex: 0,
+        explanation:
+          "Area A = 6(x + 4) = 6x + 24 and Area B = 4(2x − 1) = 8x − 4. Since Area A is 12 cm² larger, 6x + 24 = (8x − 4) + 12, which is 6x + 24 = 8x + 8. Subtract 6x and 8: 16 = 2x, so x = 8. Area A = 6 × (8 + 4) = 72 cm². Check: Area B = 4 × 15 = 60 cm², and 72 − 60 = 12 cm² ✓. 60 cm² is the area of Rectangle B, not A. 108 cm² ignores the 12 cm² difference and sets the areas equal (x = 14, Area A = 6 × 18 = 108). 144 cm² adds 12 to the *larger* area by mistake (6x + 36 = 8x − 4, giving x = 20 and Area A = 144).",
+        difficulty: "challenge",
+        guideRef: "forming-equations",
+        hints: [
+          "Write expressions for both areas: Area A = {{6(x + 4)}} and Area B = {{4(2x - 1)}}.",
+          "Because A is 12 cm² larger than B, add 12 to the smaller area to balance them: {{6(x + 4) = 4(2x - 1) + 12}}.",
+          "Solve to get {{x = 8}}, then substitute into {{6(x + 4)}} to find Area A.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q19",
+        question: "The numbers x and y satisfy {{x + 3y = 20}} and {{2x + y = 10}}. What is the value of {{x + y}}?",
+        options: ["6", "16", "8", "10"],
+        answerIndex: 2,
+        explanation:
+          "Multiply every term of x + 3y = 20 by 2 to match the 2x: 2x + 6y = 40. Subtract 2x + y = 10: 5y = 30, so y = 6. Substitute into x + 3y = 20: x + 18 = 20, so x = 2. Check in both: 2 + 3(6) = 20 ✓ and 2(2) + 6 = 10 ✓. Therefore x + y = 2 + 6 = 8. 6 stops at y without finding x and adding. 16 comes from doubling the left side of x + 3y = 20 without doubling the 20 (giving 5y = 10, y = 2, x = 14). 10 comes from adding both equations (3x + 4y = 30) and wrongly dividing by 3 as if it were 3(x + y) = 30.",
+        difficulty: "challenge",
+        guideRef: "simultaneous-equations",
+        hints: [
+          "Neither letter has the same coefficient yet. Multiply every term of {{x + 3y = 20}} by 2.",
+          "Subtract {{2x + y = 10}} from {{2x + 6y = 40}} to eliminate x: {{5y = 30}}.",
+          "Find y, substitute back to find x, check in both equations, and finally work out {{x + y}}.",
+        ],
+        strategy: "Eliminate a variable",
+      },
+      {
+        kind: "mcq",
+        id: "equations-m6-q20",
+        question: "Solve {{2x - (x - 5)/3 = 15}}.",
+        options: ["{{x = 10}}", "{{x = 8}}", "{{x = 2}}", "{{x = 40}}"],
+        answerIndex: 1,
+        explanation:
+          "Multiply *every* term by 3 and treat the numerator x − 5 as bracketed: 6x − (x − 5) = 45. Expanding the minus sign gives 6x − x + 5 = 45, so 5x + 5 = 45, 5x = 40 and x = 8. Check: 2(8) − {{(8 - 5)/3}} = 16 − 1 = 15 ✓. x = 10 drops the invisible brackets after the minus sign, writing 6x − x − 5 = 45 (5x = 50). x = 2 forgets to multiply the 15 by 3 (5x + 5 = 15). x = 40 forgets to multiply the 2x by 3 (2x − x + 5 = 45).",
+        difficulty: "challenge",
+        guideRef: "fractional-equations",
+        hints: [
+          "Multiply *every* term on both sides by 3 to clear the fraction, keeping brackets around {{(x - 5)}}.",
+          "{{6x - (x - 5) = 45}}. Take care when subtracting a bracket: {{-(x - 5) = -x + 5}}.",
+          "Simplify to {{5x + 5 = 45}}, solve for x, and check by substituting back.",
+        ],
+        strategy: "Clear the fractions",
       },
     ],
   },

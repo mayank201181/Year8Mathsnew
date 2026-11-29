@@ -22,6 +22,20 @@ const twoSpinners = `<svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/sv
 
 const rfGraph = `<svg viewBox="0 0 380 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line graph of the relative frequency of red against number of spins. After 10 spins 0.6, 20 spins 0.45, 30 spins about 0.37, 40 spins 0.35, 50 spins 0.28, 60 spins about 0.32, 70 spins about 0.31, 80 spins about 0.29, 90 spins 0.3, 100 spins 0.3"><rect x="0" y="0" width="380" height="260" fill="#ffffff"/><g stroke="#e2e8f0" stroke-width="1"><line x1="50" y1="185" x2="350" y2="185"/><line x1="50" y1="160" x2="350" y2="160"/><line x1="50" y1="135" x2="350" y2="135"/><line x1="50" y1="110" x2="350" y2="110"/><line x1="50" y1="85" x2="350" y2="85"/><line x1="50" y1="60" x2="350" y2="60"/><line x1="50" y1="35" x2="350" y2="35"/><line x1="110" y1="35" x2="110" y2="210"/><line x1="170" y1="35" x2="170" y2="210"/><line x1="230" y1="35" x2="230" y2="210"/><line x1="290" y1="35" x2="290" y2="210"/><line x1="350" y1="35" x2="350" y2="210"/></g><line x1="50" y1="210" x2="355" y2="210" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="30" x2="50" y2="210" stroke="#1f2937" stroke-width="1.5"/><polyline points="80,60 110,97.5 140,118.3 170,122.5 200,140 230,130.8 260,131.4 290,138.1 320,135 350,135" fill="none" stroke="#1e40af" stroke-width="2"/><g fill="#1e40af"><circle cx="80" cy="60" r="3"/><circle cx="110" cy="97.5" r="3"/><circle cx="140" cy="118.3" r="3"/><circle cx="170" cy="122.5" r="3"/><circle cx="200" cy="140" r="3"/><circle cx="230" cy="130.8" r="3"/><circle cx="260" cy="131.4" r="3"/><circle cx="290" cy="138.1" r="3"/><circle cx="320" cy="135" r="3"/><circle cx="350" cy="135" r="3"/></g><g font-size="11" font-family="sans-serif" fill="#1f2937" text-anchor="end"><text x="44" y="214">0</text><text x="44" y="189">0.1</text><text x="44" y="164">0.2</text><text x="44" y="139">0.3</text><text x="44" y="114">0.4</text><text x="44" y="89">0.5</text><text x="44" y="64">0.6</text><text x="44" y="39">0.7</text></g><g font-size="11" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="50" y="226">0</text><text x="110" y="226">20</text><text x="170" y="226">40</text><text x="230" y="226">60</text><text x="290" y="226">80</text><text x="350" y="226">100</text></g><g font-size="12" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="200" y="250">Number of spins</text><text x="14" y="122" transform="rotate(-90 14 122)">Relative frequency of red</text></g></svg>`;
 
+const probScaleLine = `<svg viewBox="0 0 380 110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Probability scale from 0 to 1 with tick marks at 0, 0.25, 0.5, 0.75 and 1. Point P is at 0, Point Q is at 0.25, Point R is at 0.5, and Point S is at 0.75"><rect x="0" y="0" width="380" height="110" fill="#ffffff"/><line x1="40" y1="64" x2="340" y2="64" stroke="#1f2937" stroke-width="2"/><g stroke="#1f2937" stroke-width="1.5"><line x1="40" y1="56" x2="40" y2="72"/><line x1="115" y1="58" x2="115" y2="70"/><line x1="190" y1="56" x2="190" y2="72"/><line x1="265" y1="58" x2="265" y2="70"/><line x1="340" y1="56" x2="340" y2="72"/></g><g fill="#1e40af"><circle cx="40" cy="64" r="4.5"/><circle cx="115" cy="64" r="4.5"/><circle cx="190" cy="64" r="4.5"/><circle cx="265" cy="64" r="4.5"/></g><g font-size="14" font-family="sans-serif" font-weight="bold" fill="#1e40af" text-anchor="middle"><text x="40" y="42">P</text><text x="115" y="42">Q</text><text x="190" y="42">R</text><text x="265" y="42">S</text></g><g font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="40" y="92">0</text><text x="190" y="92">0.5</text><text x="340" y="92">1</text></g></svg>`;
+
+const spinnerAnglesM5 = `<svg viewBox="0 0 320 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circular spinner divided into four unequal sectors: Red 144 degrees, Blue 108 degrees, Green 72 degrees, and Yellow 36 degrees"><rect x="0" y="0" width="320" height="250" fill="#ffffff"/><g stroke="#1f2937" stroke-width="1.5"><path d="M160,125 L160,39 A86,86 0 0,1 210.55,194.58 Z" fill="#fecaca"/><path d="M160,125 L210.55,194.58 A86,86 0 0,1 78.21,151.58 Z" fill="#bae6fd"/><path d="M160,125 L78.21,151.58 A86,86 0 0,1 109.45,55.42 Z" fill="#bbf7d0"/><path d="M160,125 L109.45,55.42 A86,86 0 0,1 160,39 Z" fill="#fde68a"/></g><circle cx="160" cy="125" r="3.5" fill="#1f2937"/><g font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="215" y="111">144°</text><text x="142" y="184">108°</text><text x="105" y="111">72°</text><text x="142" y="74">36°</text><text x="266" y="96" font-weight="bold">Red</text><text x="127" y="232" font-weight="bold">Blue</text><text x="52" y="96" font-weight="bold">Green</text><text x="127" y="26" font-weight="bold">Yellow</text></g></svg>`;
+
+const vennArtMusic = `<svg viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Venn diagram of 36 students: Art only 10, both Art and Music 6, Music only 8, neither 12"><rect x="0" y="0" width="360" height="220" fill="#ffffff"/><rect x="10" y="10" width="340" height="200" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="140" cy="118" r="72" fill="#fecaca" fill-opacity="0.6" stroke="#1f2937" stroke-width="1.5"/><circle cx="220" cy="118" r="72" fill="#c7d2fe" fill-opacity="0.6" stroke="#1f2937" stroke-width="1.5"/><text x="98" y="36" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">Art</text><text x="262" y="36" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">Music</text><text x="105" y="123" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937">10</text><text x="180" y="123" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937">6</text><text x="255" y="123" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937">8</text><text x="36" y="196" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937">12</text></svg>`;
+
+const treeArcheryM5 = `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tree diagram for two independent archery shots. Large target: Hit 0.8, Miss 0.2. Small target from each branch: Hit 0.6, Miss 0.4. Outcomes: HH, HM, MH, MM"><rect x="0" y="0" width="400" height="240" fill="#ffffff"/><g stroke="#1f2937" stroke-width="1.5"><line x1="30" y1="120" x2="128" y2="65"/><line x1="30" y1="120" x2="128" y2="175"/><line x1="164" y1="65" x2="262" y2="35"/><line x1="164" y1="65" x2="262" y2="95"/><line x1="164" y1="175" x2="262" y2="145"/><line x1="164" y1="175" x2="262" y2="205"/></g><circle cx="30" cy="120" r="3" fill="#1f2937"/><g font-size="12" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="146" y="18">Large target</text><text x="280" y="18">Small target</text><text x="352" y="18">Outcome</text><text x="146" y="70">Hit</text><text x="146" y="180">Miss</text><text x="280" y="40">Hit</text><text x="280" y="100">Miss</text><text x="280" y="150">Hit</text><text x="280" y="210">Miss</text><text x="352" y="40">Hit, Hit</text><text x="352" y="100">Hit, Miss</text><text x="352" y="150">Miss, Hit</text><text x="352" y="210">Miss, Miss</text></g><g font-size="12" font-family="sans-serif" fill="#1e40af" text-anchor="middle"><text x="72" y="84">0.8</text><text x="72" y="166">0.2</text><text x="208" y="42">0.6</text><text x="208" y="98">0.4</text><text x="208" y="152">0.6</text><text x="208" y="208">0.4</text></g></svg>`;
+
+const vennProbDecimals = `<svg viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Probability Venn diagram: Bicycle only 0.34, both Bicycle and Skateboard 0.12, Skateboard only 0.19, neither marked with a question mark"><rect x="0" y="0" width="360" height="220" fill="#ffffff"/><rect x="10" y="10" width="340" height="200" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="140" cy="118" r="72" fill="#bbf7d0" fill-opacity="0.6" stroke="#1f2937" stroke-width="1.5"/><circle cx="220" cy="118" r="72" fill="#fde68a" fill-opacity="0.6" stroke="#1f2937" stroke-width="1.5"/><text x="98" y="36" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">Bicycle</text><text x="262" y="36" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">Skateboard</text><text x="105" y="123" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937">0.34</text><text x="180" y="123" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937">0.12</text><text x="255" y="123" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937">0.19</text><text x="36" y="196" font-size="15" font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#1e40af">?</text></svg>`;
+
+const spinnerSectorM6 = `<svg viewBox="0 0 320 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circular spinner with three sectors: Gold 54 degrees, Silver 126 degrees, and Bronze 180 degrees"><rect x="0" y="0" width="320" height="250" fill="#ffffff"/><g stroke="#1f2937" stroke-width="1.5"><path d="M160,125 L160,39 A86,86 0 0,1 229.58,74.45 Z" fill="#fde68a"/><path d="M160,125 L229.58,74.45 A86,86 0 0,1 160,211 Z" fill="#e2e8f0"/><path d="M160,125 L160,211 A86,86 0 0,1 160,39 Z" fill="#fed7aa"/></g><circle cx="160" cy="125" r="3.5" fill="#1f2937"/><g font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="186" y="77">54°</text><text x="212" y="155">126°</text><text x="102" y="129">180°</text><text x="209" y="33" font-weight="bold">Gold</text><text x="262" y="178" font-weight="bold">Silver</text><text x="46" y="129" font-weight="bold">Bronze</text></g></svg>`;
+
+const rfGraphM6 = `<svg viewBox="0 0 380 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line graph of the cumulative relative frequency of landing on a star against number of spins. After 20 spins 0.6, 40 spins 0.5, 60 spins 0.45, 80 spins 0.4, 100 spins 0.38, 120 spins 0.4"><rect x="0" y="0" width="380" height="260" fill="#ffffff"/><g stroke="#e2e8f0" stroke-width="1"><line x1="50" y1="185" x2="350" y2="185"/><line x1="50" y1="160" x2="350" y2="160"/><line x1="50" y1="135" x2="350" y2="135"/><line x1="50" y1="110" x2="350" y2="110"/><line x1="50" y1="85" x2="350" y2="85"/><line x1="50" y1="60" x2="350" y2="60"/><line x1="50" y1="35" x2="350" y2="35"/><line x1="100" y1="35" x2="100" y2="210"/><line x1="150" y1="35" x2="150" y2="210"/><line x1="200" y1="35" x2="200" y2="210"/><line x1="250" y1="35" x2="250" y2="210"/><line x1="300" y1="35" x2="300" y2="210"/><line x1="350" y1="35" x2="350" y2="210"/></g><line x1="50" y1="210" x2="355" y2="210" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="30" x2="50" y2="210" stroke="#1f2937" stroke-width="1.5"/><polyline points="100,60 150,85 200,97.5 250,110 300,115 350,110" fill="none" stroke="#1e40af" stroke-width="2"/><g fill="#1e40af"><circle cx="100" cy="60" r="3.5"/><circle cx="150" cy="85" r="3.5"/><circle cx="200" cy="97.5" r="3.5"/><circle cx="250" cy="110" r="3.5"/><circle cx="300" cy="115" r="3.5"/><circle cx="350" cy="110" r="3.5"/></g><g font-size="11" font-family="sans-serif" fill="#1f2937" text-anchor="end"><text x="44" y="214">0</text><text x="44" y="189">0.1</text><text x="44" y="164">0.2</text><text x="44" y="139">0.3</text><text x="44" y="114">0.4</text><text x="44" y="89">0.5</text><text x="44" y="64">0.6</text><text x="44" y="39">0.7</text></g><g font-size="11" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="50" y="226">0</text><text x="100" y="226">20</text><text x="150" y="226">40</text><text x="200" y="226">60</text><text x="250" y="226">80</text><text x="300" y="226">100</text><text x="350" y="226">120</text></g><g font-size="12" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="200" y="250">Number of spins</text><text x="14" y="122" transform="rotate(-90 14 122)">Relative frequency of star</text></g></svg>`;
+
 // ---------------------------------------------------------------------------
 // MCQ papers
 // ---------------------------------------------------------------------------
@@ -1495,6 +1509,702 @@ export const mcqPapers: Paper[] = [
           "The difference between the red and blue parts is 6 counters.",
         ],
         strategy: "Work backwards",
+      },
+    ],
+  },
+
+  // ======================================================================
+  // MCQ Paper 5
+  // ======================================================================
+  {
+    id: "probability-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "probability-m5-q01",
+        question:
+          "Cards numbered 1 to 12 are shuffled and one card is picked at random. Which point on the probability scale marks the probability of picking a **multiple of 4**?",
+        diagram: probScaleLine,
+        options: ["Point P", "Point Q", "Point R", "Point S"],
+        answerIndex: 1,
+        explanation:
+          "The multiples of 4 from 1 to 12 are 4, 8 and 12 — that is 3 out of 12 equally likely cards, so P(multiple of 4) = {{3/12 = 1/4 = 0.25}}, which sits halfway between 0 and 0.5 at **Point Q**. Point R (0.5) counts all 6 even numbers instead of multiples of 4. Point S (0.75) is the complement, P(not a multiple of 4) = {{9/12}}, and Point P (0) means impossible.",
+        difficulty: "warmup",
+        guideRef: "probability-scale",
+        hints: ["List the multiples of 4 between 1 and 12, then write the probability as a fraction of 12."],
+        strategy: "Count equally likely outcomes",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q02",
+        question:
+          "At a school bookshop, every pen sold has blue, black or red ink. For a pen chosen at random, P(blue) = 42% and P(black) = 35%. What is P(red)?",
+        options: ["77%", "33%", "58%", "23%"],
+        answerIndex: 3,
+        explanation:
+          "All three ink colours are mutually exclusive and cover every pen, so their probabilities add to 100%: P(red) = 100% − (42% + 35%) = 100% − 77% = 23%. 77% stops after adding blue and black without subtracting from 100%. 33% is a subtraction slip (77 + 33 = 110, not 100), and 58% subtracts only blue (42%) and forgets black.",
+        difficulty: "warmup",
+        guideRef: "complementary-events",
+        hints: ["When probabilities are written as percentages, what must all the possible outcomes add up to?"],
+        strategy: "Use the complement",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q03",
+        question:
+          "A fair coin is flipped, a fair four-sided spinner (numbered 1 to 4) is spun, and a fair six-sided dice is rolled. How many outcomes are in the complete sample space?",
+        options: ["48", "12", "24", "16"],
+        answerIndex: 0,
+        explanation:
+          "By the product rule for counting, multiply the number of choices at each stage: 2 × 4 × 6 = 48 outcomes. 12 comes from adding 2 + 4 + 6 instead of multiplying. 24 = 4 × 6 forgets the 2 outcomes of the coin, and 16 miscounts the stages (for instance doing 4 × 4).",
+        difficulty: "warmup",
+        guideRef: "sample-spaces",
+        hints: ["Use the product rule: multiply the number of results for the coin, the spinner and the dice."],
+        strategy: "Use the product rule",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q04",
+        question:
+          "In football training, Marcus took 40 penalty kicks and scored 26 of them. What is his relative frequency of **missing** a penalty, as a decimal?",
+        options: ["0.65", "0.14", "0.35", "0.26"],
+        answerIndex: 2,
+        explanation:
+          "Marcus missed 40 − 26 = 14 penalties out of 40, so the relative frequency of missing is {{14/40 = 7/20 = 0.35}}. 0.65 = {{26/40}} is the relative frequency of *scoring*, not missing. 0.14 and 0.26 wrongly divide by 100 instead of the 40 trials.",
+        difficulty: "warmup",
+        guideRef: "relative-frequency",
+        hints: ["First find how many penalties Marcus missed, then divide by the total number of kicks (40)."],
+        strategy: "Read the question carefully",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q05",
+        question:
+          "A fair eight-sided dice is numbered 1 to 8. It is rolled 200 times. How many times would you expect to roll a number **less than 3**?",
+        options: ["50", "75", "25", "100"],
+        answerIndex: 0,
+        explanation:
+          "Only 1 and 2 are strictly less than 3, so P(less than 3) = {{2/8 = 1/4}}. Over 200 rolls, expected number = {{1/4}} × 200 = 50. 75 = {{3/8}} × 200 wrongly includes 3 itself (confusing \"less than 3\" with \"3 or less\"). 25 = {{1/8}} × 200 is the expected number of 3s alone, and 100 assumes a probability of {{1/2}}.",
+        difficulty: "warmup",
+        guideRef: "expected-outcomes",
+        hints: ["Which numbers on an eight-sided dice are strictly less than 3? Multiply that probability by 200."],
+        strategy: "Probability × trials",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q06",
+        question:
+          "The pointer on this spinner is equally likely to stop anywhere around the circle. What is the probability that it lands on **blue**?",
+        diagram: spinnerAnglesM5,
+        options: ["{{1/4}}", "{{2/5}}", "{{3/10}}", "{{3/5}}"],
+        answerIndex: 2,
+        explanation:
+          "A full turn is 360° and the blue sector has an angle of 108°, so P(blue) = {{108/360 = 3/10}}. {{1/4}} wrongly treats the four coloured sectors as equally likely even though their angles are different. {{2/5}} = {{144/360}} is P(red) instead of blue, and {{3/5}} = {{108/180}} divides by 180° instead of a full circle of 360°.",
+        difficulty: "core",
+        guideRef: "probability-scale",
+        hints: [
+          "The sectors are not equal, so use their angles instead of counting colours.",
+          "A full circle measures 360°. Write the blue angle as a fraction of 360° and simplify.",
+        ],
+        strategy: "Compare angles to 360°",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q07",
+        question:
+          "A card is picked at random from a set numbered 1 to 12. Which pair of events is **not** mutually exclusive (they can happen at the same time)?",
+        options: [
+          "\"Picking a square number\" and \"picking a prime number\"",
+          "\"Picking an even number\" and \"picking a prime number\"",
+          "\"Picking a multiple of 5\" and \"picking a factor of 12\"",
+          "\"Picking a number less than 4\" and \"picking a multiple of 4\"",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The number 2 is both even and prime, so \"picking an even number\" and \"picking a prime number\" overlap and are **not** mutually exclusive. Square numbers (1, 4, 9) and primes (2, 3, 5, 7, 11) never overlap — a common trap is thinking 1 is prime, when 1 has only one factor. Multiples of 5 (5, 10) and factors of 12 (1, 2, 3, 4, 6, 12) share no cards, and numbers less than 4 (1, 2, 3) cannot be multiples of 4 (4, 8, 12).",
+        difficulty: "core",
+        guideRef: "complementary-events",
+        hints: [
+          "Two events are NOT mutually exclusive if at least one card from 1 to 12 belongs to both.",
+          "List the prime numbers from 1 to 12 carefully — remember that 1 is not prime, and check 2.",
+        ],
+        strategy: "List the outcomes for each event",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q08",
+        question:
+          "Six friends enter a table-tennis tournament in which every player plays every other player **exactly once**. How many matches are played altogether?",
+        options: ["30", "36", "12", "15"],
+        answerIndex: 3,
+        explanation:
+          "Each of the 6 players plays 5 opponents, giving 6 × 5 = 30 ordered pairings. Because \"Player 1 vs Player 2\" is the same match as \"Player 2 vs Player 1\", divide by 2: 30 ÷ 2 = 15 matches (or list systematically: 5 + 4 + 3 + 2 + 1 = 15). 30 forgets to halve and counts every match twice; 36 = 6 × 6 also lets players play themselves; 12 = 6 × 2 undercounts the pairings.",
+        difficulty: "core",
+        guideRef: "sample-spaces",
+        hints: [
+          "Start systematically: Player 1 plays 5 others, then Player 2 plays 4 new opponents, and so on.",
+          "Alternatively, 6 × 5 counts every match twice (once from each player's side) — what should you divide by?",
+        ],
+        strategy: "Make a systematic list",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q09",
+        question:
+          "Three fair coins are flipped together. What is the probability of getting **at least two** heads?",
+        options: ["{{1/2}}", "{{3/8}}", "{{2/3}}", "{{1/4}}"],
+        answerIndex: 0,
+        explanation:
+          "There are 2 × 2 × 2 = 8 equally likely outcomes: HHH, HHT, HTH, THH, HTT, THT, TTH, TTT. \"At least two heads\" means 2 heads or 3 heads — that is 4 outcomes (HHH, HHT, HTH, THH), so P = {{4/8 = 1/2}}. {{3/8}} counts *exactly* two heads and forgets HHH. {{2/3}} wrongly divides 2 heads by 3 coins, and {{1/4}} confuses three coins with two coins (where HH is {{1/4}}).",
+        difficulty: "core",
+        guideRef: "combined-events",
+        hints: [
+          "List all 8 equally likely outcomes of flipping three coins (order matters).",
+          "\"At least two heads\" includes both 2 heads and 3 heads.",
+        ],
+        strategy: "List the full sample space",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q10",
+        question:
+          "The two-way table shows the books borrowed from a school library on Monday.\n\n| | Print book | E-book | Total |\n|---|---|---|---|\n| Fiction | 27 | 18 | 45 |\n| Non-fiction | 15 | 20 | 35 |\n| Total | 42 | 38 | 80 |\n\nOne of the **print books** borrowed is chosen at random. What is the probability that it is **non-fiction**?",
+        options: ["{{3/16}}", "{{3/7}}", "{{5/14}}", "{{9/14}}"],
+        answerIndex: 2,
+        explanation:
+          "We are picking only from the 42 **print books**, and 15 of them are non-fiction, so P = {{15/42 = 5/14}}. {{3/16}} = {{15/80}} wrongly divides by the grand total of all 80 books. {{3/7}} = {{15/35}} reverses the group and divides by the 35 non-fiction books instead of the 42 print books. {{9/14}} = {{27/42}} finds P(fiction) among print books.",
+        difficulty: "core",
+        guideRef: "two-way-tables-venn",
+        hints: [
+          "Read carefully which group you are choosing from: it is only the print books, not all 80 books.",
+          "Divide the non-fiction print books by the total number of print books, then simplify.",
+        ],
+        strategy: "Pick the right denominator",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q11",
+        question:
+          "Four games at a school carnival give these probabilities of winning a prize:\n\n- Ring toss: {{3/8}}\n- Duck hook: 0.42\n- Beanbag throw: 35%\n- Lucky wheel: {{2/5}}\n\nWhich game gives the **greatest** chance of winning?",
+        options: ["Ring toss", "Duck hook", "Beanbag throw", "Lucky wheel"],
+        answerIndex: 1,
+        explanation:
+          "Convert all four probabilities to decimals (or percentages) to compare fairly: Ring toss = {{3/8}} = 0.375 (37.5%), Duck hook = 0.42 (42%), Beanbag throw = 0.35 (35%), and Lucky wheel = {{2/5}} = 0.40 (40%). The largest is 0.42, so **Duck hook** gives the greatest chance. Picking Beanbag throw is a place-value trap from seeing \"35\" look bigger than \"0.42\", while Lucky wheel comes from misconverting {{2/5}} or thinking 0.4 > 0.42.",
+        difficulty: "core",
+        guideRef: "probability-scale",
+        hints: [
+          "Rewrite all four probabilities in the same form — for example, as decimals or percentages.",
+          "Remember that {{3/8 = 0.375}} and {{2/5 = 0.40}}.",
+        ],
+        strategy: "Convert to one form",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q12",
+        question:
+          "Two friends test the same biased spinner. Arjun gets green 10 times in 20 spins, and Mei gets green 24 times in 80 spins. Using **all** of their results together, what is the best estimate of P(green)?",
+        options: ["0.4", "0.3", "0.5", "0.34"],
+        answerIndex: 3,
+        explanation:
+          "To combine experiments of different sizes, pool all the successes and all the trials: (10 + 24) ÷ (20 + 80) = {{34/100}} = 0.34. 0.4 comes from averaging Arjun's 0.5 and Mei's 0.3 as (0.5 + 0.3) ÷ 2 — that wrongly gives Arjun's 20 spins the same weight as Mei's 80 spins. 0.3 uses only Mei's data and ignores Arjun's, while 0.5 uses only Arjun's smaller set.",
+        difficulty: "core",
+        guideRef: "relative-frequency",
+        hints: [
+          "Do not average the two separate relative frequencies when the experiments have different numbers of spins.",
+          "Add up the total number of greens and the total number of spins across both friends, then divide.",
+        ],
+        strategy: "Pool the totals",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q13",
+        question:
+          "In a quality check at a bakery, 9 out of 150 packs of buns were past their best. Based on this sample, how many packs out of the next 500 would you expect to be **still fresh** (not past their best)?",
+        options: ["30", "491", "470", "455"],
+        answerIndex: 2,
+        explanation:
+          "The relative frequency of being past their best is {{9/150 = 3/50 = 0.06}}, so in 500 packs you expect 0.06 × 500 = 30 past their best, leaving 500 − 30 = 470 still fresh (or directly: 0.94 × 500 = 470). 30 is the expected number *past their best*, not still fresh. 491 subtracts the sample count 9 directly from 500 without scaling up, and 455 wrongly reads 9 out of 150 as 9% (0.09 × 500 = 45, 500 − 45 = 455).",
+        difficulty: "core",
+        guideRef: "expected-outcomes",
+        hints: [
+          "First find the relative frequency of a pack being past its best: {{9/150}}.",
+          "Multiply by 500 to find how many are expected to be past their best, then subtract from 500 (or use the complement first).",
+        ],
+        strategy: "Use the complement",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q14",
+        question:
+          "Two fair six-sided dice are rolled and the two scores are added. What is the probability that the total is a **square number**?",
+        options: ["{{7/36}}", "{{2/11}}", "{{1/9}}", "{{1/6}}"],
+        answerIndex: 0,
+        explanation:
+          "Totals run from 2 to 12, so the only possible square totals are 4 and 9 (1 is impossible and 16 is too large). In the 36 equally likely ordered pairs, total 4 happens in 3 ways — (1, 3), (2, 2), (3, 1) — and total 9 happens in 4 ways — (3, 6), (4, 5), (5, 4), (6, 3). Together that is 3 + 4 = 7 outcomes, so P = {{7/36}}. {{2/11}} wrongly treats the 11 totals (2 to 12) as equally likely. {{1/9}} = {{4/36}} forgets reversed pairs such as (3, 1) and (6, 3), and {{1/6}} = {{6/36}} misses one cell such as (2, 2).",
+        difficulty: "core",
+        guideRef: "combined-events",
+        hints: [
+          "Which square numbers lie between 2 and 12 (the smallest and largest possible dice totals)?",
+          "Count how many of the 36 ordered pairs give each square total, remembering that (1, 3) and (3, 1) are different outcomes.",
+        ],
+        strategy: "Use a sample space grid",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q15",
+        question:
+          "The Venn diagram shows whether each of 36 Year 8 students takes Art or Music. One of the students who takes **Art** is chosen at random. What is the probability that this student also takes **Music**?",
+        diagram: vennArtMusic,
+        options: ["{{1/6}}", "{{3/5}}", "{{3/7}}", "{{3/8}}"],
+        answerIndex: 3,
+        explanation:
+          "Count everyone inside the Art circle: 10 (Art only) + 6 (both) = 16 students take Art. Of those 16, 6 also take Music, so P = {{6/16 = 3/8}}. {{1/6}} = {{6/36}} wrongly divides by all 36 students instead of only the Art students. {{3/5}} = {{6/10}} divides by the 10 Art-only students, forgetting to include the 6 in the overlap, and {{3/7}} = {{6/14}} divides by the 14 Music students instead of the Art students.",
+        difficulty: "core",
+        guideRef: "two-way-tables-venn",
+        hints: [
+          "How many students are inside the entire Art circle (including the overlap)?",
+          "How many of those Art students are also inside the Music circle?",
+          "Write the fraction and simplify.",
+        ],
+        strategy: "Read the diagram",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q16",
+        question:
+          "In an archery game, Chen shoots once at a large target and once at a small target. The two shots are independent, and the tree diagram shows the probabilities. What is the probability that Chen hits **exactly one** target?",
+        diagram: treeArcheryM5,
+        options: ["0.32", "0.44", "0.48", "0.92"],
+        answerIndex: 1,
+        explanation:
+          "Two paths give exactly one hit: (Hit, Miss) = 0.8 × 0.4 = 0.32 and (Miss, Hit) = 0.2 × 0.6 = 0.12. Because different paths are mutually exclusive, add them: 0.32 + 0.12 = 0.44. 0.32 calculates only the (Hit, Miss) path and forgets (Miss, Hit). 0.48 = 0.8 × 0.6 is P(hits both targets), and 0.92 = 1 − (0.2 × 0.4) is P(hits *at least* one target), which wrongly includes hitting both.",
+        difficulty: "core",
+        guideRef: "tree-diagrams",
+        hints: [
+          "Which two paths on the tree diagram result in exactly one hit?",
+          "Multiply along each path, then add the two path probabilities together.",
+        ],
+        strategy: "Multiply along, add across",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q17",
+        question:
+          "A biased four-sided spinner lands on 1, 2, 3 or 4. P(1) = {{1/4}}, P(2) = {{3/20}}, and landing on 4 is **twice** as likely as landing on 3. What is P(even number)?",
+        options: ["{{11/20}}", "{{2/5}}", "{{7/20}}", "{{1/2}}"],
+        answerIndex: 0,
+        explanation:
+          "Let P(3) = {{x}}, so P(4) = {{2x}}. All four outcomes sum to 1: {{1/4 + 3/20 + x + 2x = 1}}. Converting to twentieths, {{5/20 + 3/20 + 3x = 1}}, so {{8/20 + 3x = 1}}, giving {{3x = 12/20 = 3/5}} and {{x = 1/5}} (= {{4/20}}). Thus P(4) = {{2/5 = 8/20}}, and P(even) = P(2) + P(4) = {{3/20 + 8/20 = 11/20}}. {{2/5}} stops after finding P(4) and forgets to add P(2). {{7/20}} = {{3/20 + 4/20}} adds P(2) and P(3) instead of P(4), and {{1/2}} wrongly assumes even and odd are equally likely on a biased spinner.",
+        difficulty: "challenge",
+        guideRef: "complementary-events",
+        hints: [
+          "Call P(3) = {{x}}, so P(4) = {{2x}}. All four probabilities add up to 1.",
+          "Convert {{1/4}} to twentieths, solve for {{x}}, and then find P(4).",
+          "Which scores on the spinner are even? Remember to add both of their probabilities.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q18",
+        question:
+          "How many **even** three-digit numbers can be made using three **different** digits chosen from 1, 2, 3, 4 and 5?",
+        options: ["60", "50", "24", "30"],
+        answerIndex: 2,
+        explanation:
+          "Deal with the restriction first: to be even, the units digit must be 2 or 4 (2 choices). Then there are 4 remaining digits for the hundreds place and 3 remaining digits for the tens place, giving 2 × 4 × 3 = 24 numbers. 60 = 5 × 4 × 3 counts *all* three-digit numbers with different digits, odd and even. 50 = 5 × 5 × 2 allows repeated digits, and 30 wrongly assumes half of the 60 numbers are even (when only 2 of the 5 digits are even, not half).",
+        difficulty: "challenge",
+        guideRef: "sample-spaces",
+        hints: [
+          "Start with the position that has a rule: which digits can go in the units place so the number is even?",
+          "Once you place the units digit, how many digits are left for the hundreds place, and then for the tens place?",
+          "Multiply the number of choices for all three places.",
+        ],
+        strategy: "Handle restrictions first",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q19",
+        question:
+          "In a survey of 60 students, P(plays chess) = 0.45, P(plays scrabble) = 0.35, and P(plays **neither**) = 0.3. How many of the 60 students play **both** chess and scrabble?",
+        options: ["12", "18", "42", "6"],
+        answerIndex: 3,
+        explanation:
+          "Since P(neither) = 0.3, P(chess or scrabble) = 1 − 0.3 = 0.7. Using P(chess or scrabble) = P(chess) + P(scrabble) − P(both), we get 0.7 = 0.45 + 0.35 − P(both), so P(both) = 0.80 − 0.70 = 0.10. Out of 60 students, 0.10 × 60 = 6 students play both (check in counts: 27 chess + 21 scrabble − 42 in at least one = 6). 12 does 60 − (27 + 21) and ignores the 18 students who play neither; 18 is the number who play neither; 42 is the number who play at least one game.",
+        difficulty: "challenge",
+        guideRef: "two-way-tables-venn",
+        hints: [
+          "First convert the decimals into counts out of 60 (or stay in decimals and find P(chess or scrabble) = 1 − 0.3).",
+          "Use P(chess or scrabble) = P(chess) + P(scrabble) − P(both) to find the overlap.",
+          "Multiply P(both) by 60 to get the number of students.",
+        ],
+        strategy: "Draw a Venn diagram",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m5-q20",
+        question:
+          "A fruit bowl holds 5 apples and 3 pears. Priya picks two pieces of fruit at random, one after the other, **without** putting the first one back. What is the probability that she picks **one apple and one pear** (in either order)?",
+        options: ["{{15/56}}", "{{15/28}}", "{{15/32}}", "{{13/28}}"],
+        answerIndex: 1,
+        explanation:
+          "There are two valid paths without replacement: Apple then Pear has probability {{5/8 * 3/7 = 15/56}}, and Pear then Apple has probability {{3/8 * 5/7 = 15/56}}. Adding both paths gives {{30/56 = 15/28}}. {{15/56}} forgets the second order (Pear then Apple). {{15/32}} = {{30/64}} mistakenly solves *with* replacement (keeping denominator 8 on the second pick), and {{13/28}} = {{26/56}} is P(both the same fruit), the complement.",
+        difficulty: "challenge",
+        guideRef: "tree-diagrams",
+        hints: [
+          "Without replacement, only 7 pieces of fruit remain for the second pick.",
+          "There are two ways to get one of each: Apple then Pear, or Pear then Apple.",
+          "Multiply along each path and add the two fractions together.",
+        ],
+        strategy: "Draw a tree diagram",
+      },
+    ],
+  },
+
+  // ======================================================================
+  // MCQ Paper 6
+  // ======================================================================
+  {
+    id: "probability-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "probability-m6-q01",
+        question:
+          "A bag holds 3 red marbles and 7 blue marbles. One marble is taken at random. Which of these is a **correct** way to write P(red) in an exam?",
+        options: ["3 : 10", "3 : 7", "30%", "{{3/7}}"],
+        answerIndex: 2,
+        explanation:
+          "There are 3 + 7 = 10 marbles in total, so P(red) = {{3/10}} = 0.3 = 30%. Probabilities must be written as fractions, decimals or percentages — never as ratios. 3 : 10 is a ratio rather than a probability. 3 : 7 is the ratio of red to blue, and {{3/7}} wrongly divides red by blue instead of red by the total of 10 marbles.",
+        difficulty: "warmup",
+        guideRef: "probability-scale",
+        hints: ["Remember: a probability is favourable outcomes divided by total outcomes, written as a fraction, decimal or percentage — never a ratio."],
+        strategy: "Check notation and denominator",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q02",
+        question:
+          "A bag contains red, blue, green and yellow tokens. One token is picked at random. P(red) = {{1/5}} and P(blue) = {{3/10}}. What is P(red **or** blue)?",
+        options: ["{{1/2}}", "{{4/15}}", "{{3/50}}", "{{2/5}}"],
+        answerIndex: 0,
+        explanation:
+          "One token cannot be both red and blue, so the events are mutually exclusive and their probabilities add: {{1/5 + 3/10 = 2/10 + 3/10 = 5/10 = 1/2}}. {{4/15}} wrongly adds numerators and denominators separately. {{3/50}} multiplies {{1/5 * 3/10}} instead of adding, and {{2/5}} = {{4/10}} forgets to double the numerator when changing {{1/5}} to tenths.",
+        difficulty: "warmup",
+        guideRef: "complementary-events",
+        hints: ["Red and blue are mutually exclusive, so add their probabilities using a common denominator of 10."],
+        strategy: "Add mutually exclusive probabilities",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q03",
+        question:
+          "A fair five-sided spinner (numbered 1 to 5) is spun twice, and both scores are recorded in order (so 2 then 4 is different from 4 then 2). How many outcomes are in the sample space?",
+        options: ["10", "20", "15", "25"],
+        answerIndex: 3,
+        explanation:
+          "Each spin has 5 possible results, and repeats such as (3, 3) are allowed, so the sample space grid has 5 × 5 = 25 ordered outcomes. 10 comes from adding 5 + 5 instead of multiplying. 20 = 5 × 4 wrongly assumes the second score cannot match the first, and 15 treats pairs like (2, 4) and (4, 2) as the same outcome.",
+        difficulty: "warmup",
+        guideRef: "sample-spaces",
+        hints: ["Picture a 5-by-5 sample space grid: can the spinner land on the same number twice?"],
+        strategy: "Use the product rule",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q04",
+        question:
+          "A bottle cap is flicked 200 times and lands open-side up 134 times. What is the experimental probability that it lands open-side up?",
+        options: ["0.33", "0.67", "0.5", "1.34"],
+        answerIndex: 1,
+        explanation:
+          "Experimental probability (relative frequency) = successes ÷ trials = {{134/200 = 67/100 = 0.67}}. 0.33 = {{66/200}} is the relative frequency of landing open-side *down*. 0.5 wrongly assumes the two landing sides are equally likely even though a bottle cap is not symmetric, and 1.34 divides by 100 instead of 200 — a probability can never exceed 1.",
+        difficulty: "warmup",
+        guideRef: "relative-frequency",
+        hints: ["Divide the number of times it landed open-side up by the total number of flicks (200)."],
+        strategy: "Successes ÷ trials",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q05",
+        question:
+          "The probability that a commuter arrives at a pedestrian crossing when the green man is showing is 0.35. Over 40 crossings, how many times would you expect the green man to be showing?",
+        options: ["26", "12", "35", "14"],
+        answerIndex: 3,
+        explanation:
+          "Expected number = probability × trials = 0.35 × 40 = 14 (check: 0.3 × 40 = 12 and 0.05 × 40 = 2, total 14). 26 = 0.65 × 40 is the expected number of *red* signals instead of green. 12 = 0.3 × 40 drops the 0.05 part, and 35 confuses 35% of 100 with 35% of 40.",
+        difficulty: "warmup",
+        guideRef: "expected-outcomes",
+        hints: ["Multiply the probability (0.35) by the number of crossings (40)."],
+        strategy: "Probability × trials",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q06",
+        question:
+          "Cards numbered 1 to 25 are shuffled and one card is picked at random. What is the probability that the number is a **square number**?",
+        options: ["{{1/5}}", "{{4/25}}", "{{6/25}}", "{{1/4}}"],
+        answerIndex: 0,
+        explanation:
+          "The square numbers from 1 to 25 are 1, 4, 9, 16 and 25 — that is 5 cards out of 25, so P(square) = {{5/25 = 1/5}}. {{4/25}} misses either 1 (= {{1^2}}) or 25 (= {{5^2}}). {{6/25}} miscounts and includes a non-square, and {{1/4}} uses the wrong denominator (such as 5 out of 20).",
+        difficulty: "core",
+        guideRef: "probability-scale",
+        hints: [
+          "List the square numbers starting from {{1^2}}, {{2^2}}, {{3^2}} … up to 25.",
+          "Don't forget that 1 is a square number and 25 itself is included.",
+        ],
+        strategy: "Count equally likely outcomes",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q07",
+        question:
+          "In a school chess match, Ethan either wins, draws or loses. The probability that he loses is 0.2, and he is **three times** as likely to win as to draw. What is the probability that Ethan **wins**?",
+        options: ["0.2", "0.75", "0.6", "0.4"],
+        answerIndex: 2,
+        explanation:
+          "Let P(draw) = {{x}}, so P(win) = {{3x}}. Since win, draw and lose cover all possibilities, {{3x + x + 0.2 = 1}}, giving {{4x = 0.8}} and {{x = 0.2}}. Therefore P(win) = 3 × 0.2 = 0.6 (check: 0.6 + 0.2 + 0.2 = 1). 0.2 gives P(draw) instead of P(win). 0.75 splits 1 into 3 : 1 without subtracting P(lose) = 0.2 first, and 0.4 splits the remaining 0.8 equally instead of in a 3 : 1 ratio.",
+        difficulty: "core",
+        guideRef: "complementary-events",
+        hints: [
+          "First subtract P(lose) = 0.2 from 1 to find P(win) + P(draw).",
+          "If P(draw) = {{x}}, then P(win) = {{3x}}, so together they make {{4x}}.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q08",
+        question:
+          "Five books — Maths, Science, History, English and Geography — are placed side by side on a shelf. If the **Maths** book must go at the far left end, in how many different orders can the five books be arranged?",
+        options: ["120", "24", "16", "20"],
+        answerIndex: 1,
+        explanation:
+          "The first position is fixed as Maths (1 choice). The other 4 books can fill the remaining four spots in 4 × 3 × 2 × 1 = 24 ways. 120 = 5 × 4 × 3 × 2 × 1 arranges all 5 books freely and ignores the rule that Maths must be on the far left. 16 = 4 × 4 and 20 = 5 × 4 misapply the shrinking-choices product rule.",
+        difficulty: "core",
+        guideRef: "sample-spaces",
+        hints: [
+          "Maths is already placed at the far left, so only 4 books are left to arrange.",
+          "As each of the remaining 4 books is placed, the number of choices shrinks: 4, then 3, then 2, then 1.",
+        ],
+        strategy: "Handle restrictions first",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q09",
+        question:
+          "Pack A has four cards numbered 1, 3, 5 and 7. Pack B has four cards numbered 2, 4, 6 and 8. One card is picked at random from each pack and the two numbers are added. What is the probability that the sum is **greater than 10**?",
+        options: ["{{3/7}}", "{{1/2}}", "{{5/16}}", "{{3/8}}"],
+        answerIndex: 3,
+        explanation:
+          "There are 4 × 4 = 16 equally likely pairs in the sample space grid. Listing those with sum > 10: (3, 8) gives 11; (5, 6) and (5, 8) give 11 and 13; (7, 4), (7, 6) and (7, 8) give 11, 13 and 15. That is 6 favourable cells out of 16, so P = {{6/16 = 3/8}}. {{3/7}} counts 3 distinct totals (11, 13, 15) out of 7 possible totals (3, 5, 7, 9, 11, 13, 15), wrongly treating those totals as equally likely. {{5/16}} misses one pair such as (3, 8), and {{1/2}} assumes half of all sums exceed 10.",
+        difficulty: "core",
+        guideRef: "combined-events",
+        hints: [
+          "Draw a 4-by-4 addition grid with 1, 3, 5, 7 down the side and 2, 4, 6, 8 across the top.",
+          "Count how many of the 16 cells contain a total greater than 10, then simplify the fraction.",
+        ],
+        strategy: "Use a sample space grid",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q10",
+        question:
+          "The Venn diagram shows the probabilities that a randomly chosen student owns a bicycle, a skateboard, or both. What is the probability that a randomly chosen student owns **neither**?",
+        diagram: vennProbDecimals,
+        options: ["0.35", "0.65", "0.23", "0.47"],
+        answerIndex: 0,
+        explanation:
+          "Every region in a Venn diagram is separate and all four regions must add up to 1. The three regions inside the circles total 0.34 + 0.12 + 0.19 = 0.65, so P(neither) = 1 − 0.65 = 0.35. 0.65 is P(bicycle or skateboard) and forgets to subtract from 1. 0.23 counts the overlap 0.12 twice (1 − 0.77), and 0.47 leaves out the overlap 0.12 altogether (1 − 0.53).",
+        difficulty: "core",
+        guideRef: "two-way-tables-venn",
+        hints: [
+          "The four non-overlapping regions of a probability Venn diagram must add up to 1.",
+          "Add the three numbers already inside the circles (each region once), then subtract from 1.",
+        ],
+        strategy: "Read the diagram",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q11",
+        question:
+          "A biased spinner lands on yellow with a relative frequency of 0.4. In an experiment, it landed on yellow **60 times**. How many times was the spinner spun altogether?",
+        options: ["100", "240", "150", "84"],
+        answerIndex: 2,
+        explanation:
+          "Since relative frequency = successes ÷ trials, 0.4 = 60 ÷ trials, so trials = 60 ÷ 0.4 = 600 ÷ 4 = 150 (check: {{60/150 = 2/5 = 0.4}}). 100 comes from dividing 60 by 0.6 (using 1 − 0.4) or assuming relative frequency is out of 100. 240 multiplies 60 × 4 (a place-value error for ÷ 0.4), and 84 adds 40% of 60 onto 60 instead of working backwards.",
+        difficulty: "core",
+        guideRef: "relative-frequency",
+        hints: [
+          "Write the formula: relative frequency = number of yellows ÷ total spins.",
+          "Rearrange 0.4 = 60 ÷ total spins to find total spins by dividing 60 by 0.4.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q12",
+        question:
+          "In a box of biscuits, every biscuit is chocolate, oat, ginger or vanilla. When one biscuit is picked at random, P(chocolate) = 0.32, P(oat) = 0.28 and P(ginger) = 0.15. What is P(chocolate **or** vanilla)?",
+        options: ["0.25", "0.57", "0.43", "0.08"],
+        answerIndex: 1,
+        explanation:
+          "First find the missing probability: P(vanilla) = 1 − (0.32 + 0.28 + 0.15) = 1 − 0.75 = 0.25. Because chocolate and vanilla are mutually exclusive, P(chocolate or vanilla) = 0.32 + 0.25 = 0.57 (or use the complement: 1 − (0.28 + 0.15) = 0.57). 0.25 stops after finding P(vanilla). 0.43 is P(oat or ginger), the complement, and 0.08 = 0.32 × 0.25 wrongly multiplies instead of adding.",
+        difficulty: "core",
+        guideRef: "complementary-events",
+        hints: [
+          "First find P(vanilla) using the fact that all four flavours add up to 1.",
+          "Then add P(chocolate) and P(vanilla) — or even faster, subtract P(oat) + P(ginger) from 1.",
+        ],
+        strategy: "Use the complement",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q13",
+        question:
+          "The pointer on this spinner is equally likely to stop anywhere around the circle. The spinner is spun 200 times. How many times would you expect it to land on **gold**?",
+        diagram: spinnerSectorM6,
+        options: ["30", "60", "54", "70"],
+        answerIndex: 0,
+        explanation:
+          "The gold sector is 54° out of a full circle of 360°, so P(gold) = {{54/360 = 3/20 = 0.15}}. Over 200 spins, expected gold = 0.15 × 200 = 30. 60 = {{54/180}} × 200 divides by 180° instead of 360°. 54 uses the degree angle itself as the expected count, and 70 = {{126/360}} × 200 is the expected number of *silver* spins.",
+        difficulty: "core",
+        guideRef: "expected-outcomes",
+        hints: [
+          "Find P(gold) by writing the gold sector's angle (54°) as a fraction of 360°.",
+          "Multiply P(gold) by 200 spins.",
+        ],
+        strategy: "Break it into steps",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q14",
+        question:
+          "Two fair six-sided dice are rolled and the two scores are **multiplied**. What is the probability that the product is **greater than 20**?",
+        options: ["{{2/9}}", "{{1/9}}", "{{5/36}}", "{{1/6}}"],
+        answerIndex: 3,
+        explanation:
+          "Check ordered pairs in the 6 × 6 grid whose product is strictly greater than 20: (4, 6) = 24, (5, 5) = 25, (5, 6) = 30, (6, 4) = 24, (6, 5) = 30 and (6, 6) = 36. That is 6 outcomes out of 36, so P = {{6/36 = 1/6}}. {{2/9}} = {{8/36}} wrongly includes (4, 5) and (5, 4), whose product is *equal* to 20, not greater than 20. {{1/9}} = {{4/36}} forgets reversed pairs like (6, 4) and (6, 5), and {{5/36}} misses one of the 6 pairs.",
+        difficulty: "core",
+        guideRef: "combined-events",
+        hints: [
+          "List every ordered pair (first dice, second dice) whose product is strictly greater than 20 — do NOT include 20 itself.",
+          "Remember that (4, 6) and (6, 4) are two different outcomes in the 36-cell grid.",
+        ],
+        strategy: "Use a sample space grid",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q15",
+        question:
+          "The two-way table shows the meal choices of 90 students in a school canteen. Some entries are missing.\n\n| | Noodles | Rice | Total |\n|---|---|---|---|\n| Spicy | ? | 24 | 54 |\n| Mild | 18 | ? | ? |\n| Total | ? | ? | 90 |\n\nOne of the students who chose **noodles** is picked at random. What is the probability that their meal is **spicy**?",
+        options: ["{{1/3}}", "{{5/8}}", "{{5/9}}", "{{3/8}}"],
+        answerIndex: 1,
+        explanation:
+          "Fill in the Noodles column first: Spicy Noodles = 54 − 24 = 30, so Total Noodles = 30 + 18 = 48. Picking from the 48 noodle-choosers, P(spicy) = {{30/48 = 5/8}}. {{1/3}} = {{30/90}} wrongly divides by the grand total of 90 students. {{5/9}} = {{30/54}} divides by the 54 spicy meals instead of the 48 noodle meals, and {{3/8}} = {{18/48}} gives P(mild) among noodle-choosers.",
+        difficulty: "core",
+        guideRef: "two-way-tables-venn",
+        hints: [
+          "Use the Spicy row total (54) to find how many students chose Spicy Noodles.",
+          "Add Spicy Noodles and Mild Noodles to find the total number of noodle-choosers.",
+          "Divide Spicy Noodles by Total Noodles and simplify.",
+        ],
+        strategy: "Complete the table first",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q16",
+        question: "Which pair of events is **independent**?",
+        options: [
+          "Picking a sweet from a jar, eating it, and then picking a second sweet from the same jar",
+          "Dealing two cards from a shuffled pack without putting the first card back",
+          "Picking a counter from a bag, putting it back, and then picking a counter again",
+          "Choosing two captains from a class of 30 students (the same student cannot be chosen twice)",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Events are independent when the first outcome does not change the probabilities for the second. Putting the counter **back** restores the bag to its exact starting state, so the second pick has the same probabilities as the first. Eating a sweet, dealing cards without replacement, and choosing two different captains all remove an option from the pool and change the second-stage probabilities, making those pairs **dependent**.",
+        difficulty: "core",
+        guideRef: "tree-diagrams",
+        hints: [
+          "Independent means the first result does NOT change the probabilities of what happens next.",
+          "Ask yourself in each situation: does the pool of items shrink after the first pick?",
+        ],
+        strategy: "Check if probabilities change",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q17",
+        question:
+          "A bicycle tag code has one **vowel** (A, E, I, O or U) followed by two **different** digits chosen from 1, 2, 3, 4, 5 and 6 (for example, E25). How many different codes are possible?",
+        options: ["180", "75", "16", "150"],
+        answerIndex: 3,
+        explanation:
+          "Multiply the choices for each position: 5 choices for the vowel, 6 choices for the first digit, and 5 remaining choices for the second digit (since it must differ from the first), giving 5 × 6 × 5 = 150 codes. 180 = 5 × 6 × 6 allows repeated digits such as E22. 75 divides by 2, forgetting that order matters in a code (E25 and E52 are different), and 16 adds 5 + 6 + 5 instead of multiplying.",
+        difficulty: "challenge",
+        guideRef: "sample-spaces",
+        hints: [
+          "Count the number of choices for each of the three positions separately.",
+          "There are 5 vowels, 6 choices for the first digit, and how many for the second digit if it cannot repeat the first?",
+          "Multiply the three numbers together — order matters in a code, so do not divide by 2.",
+        ],
+        strategy: "Use the product rule",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q18",
+        question:
+          "Bag 1 holds 3 red and 2 yellow counters. Bag 2 holds 1 red and 3 yellow counters. Siti picks one counter at random from each bag. What is the probability that the two counters are **different** colours?",
+        options: ["{{11/20}}", "{{9/20}}", "{{1/2}}", "{{4/9}}"],
+        answerIndex: 0,
+        explanation:
+          "The 5 × 4 = 20 equally likely pairs (or a two-stage tree) give two \"different colours\" paths: Red from Bag 1 and Yellow from Bag 2 has probability {{3/5 * 3/4 = 9/20}}, and Yellow from Bag 1 and Red from Bag 2 has probability {{2/5 * 1/4 = 2/20}}. Adding gives {{9/20 + 2/20 = 11/20}}. {{9/20}} either stops after the first path (Red then Yellow) or finds P(same colour) = {{3/20 + 6/20}}. {{1/2}} wrongly treats \"same\" and \"different\" as equally likely, and {{4/9}} merges the bags into 9 counters and takes P(red).",
+        difficulty: "challenge",
+        guideRef: "combined-events",
+        hints: [
+          "There are two ways to get different colours: (Red from Bag 1, Yellow from Bag 2) or (Yellow from Bag 1, Red from Bag 2).",
+          "Find the probability of each pair using a 5 × 4 grid or by multiplying the two bag probabilities.",
+          "Add the two probabilities together.",
+        ],
+        strategy: "Draw a tree diagram",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q19",
+        question:
+          "Jun spins a biased spinner 120 times and plots the cumulative relative frequency of landing on a star after every 20 spins. How many times did the spinner land on a star during the **last 80 spins** (from spin 41 to spin 120)?",
+        diagram: rfGraphM6,
+        options: ["32", "28", "48", "20"],
+        answerIndex: 1,
+        explanation:
+          "Read the cumulative counts from the graph: after 40 spins the relative frequency is 0.5, so Jun had 0.5 × 40 = 20 stars; after 120 spins the relative frequency is 0.4, so he had 0.4 × 120 = 48 stars in total. Therefore, during spins 41 to 120 he got 48 − 20 = 28 stars. 32 multiplies the final relative frequency 0.4 by 80 spins, forgetting that the first 40 spins were above 0.4. 48 is the total over all 120 spins, and 20 is the count from the first 40 spins only.",
+        difficulty: "challenge",
+        guideRef: "relative-frequency",
+        hints: [
+          "Read the relative frequency at 40 spins and multiply by 40 to find how many stars Jun got in the first 40 spins.",
+          "Read the relative frequency at 120 spins and multiply by 120 to find the total number of stars in all 120 spins.",
+          "Subtract the first count from the total to find the stars in spins 41 to 120.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "probability-m6-q20",
+        question:
+          "In a basketball shooting contest, Hana scores each free throw with probability 0.7, independently of her other shots. She takes **three** free throws. What is the probability that she scores **at least once**?",
+        options: ["0.343", "0.657", "0.973", "0.9"],
+        answerIndex: 2,
+        explanation:
+          "Use the complement: the opposite of \"scores at least once\" is \"misses all three\". On each shot, P(miss) = 1 − 0.7 = 0.3, so P(misses all three) = 0.3 × 0.3 × 0.3 = 0.027. Hence P(scores at least once) = 1 − 0.027 = 0.973. 0.343 = {{0.7^3}} is P(scores *all* three shots). 0.657 = 1 − {{0.7^3}} swaps score and miss (it is P(misses at least once)), and 0.9 adds 0.3 + 0.3 + 0.3 instead of multiplying along independent branches.",
+        difficulty: "challenge",
+        guideRef: "tree-diagrams",
+        hints: [
+          "What is the only way Hana fails to score at least once in three shots?",
+          "Find P(miss) = 1 − 0.7, then multiply along three independent \"miss\" branches.",
+          "Subtract P(misses all three) from 1.",
+        ],
+        strategy: "Use the complement",
       },
     ],
   },

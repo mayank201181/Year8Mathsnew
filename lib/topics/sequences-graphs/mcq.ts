@@ -53,11 +53,11 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "sequences-graphs-m1-q03",
-        question: "Which of these sequences is geometric?",
-        options: ["3, 6, 9, 12, …", "3, 6, 12, 24, …", "1, 4, 9, 16, …", "1, 1, 2, 3, 5, …"],
+        question: "Only one of these four sequences is geometric. Which one is it?",
+        options: ["2, 6, 10, 14, …", "2, 6, 18, 54, …", "1, 4, 9, 16, …", "2, 4, 6, 10, …"],
         answerIndex: 1,
         explanation:
-          "In a geometric sequence each term is the one before multiplied by the same number. 3, 6, 12, 24 multiplies by 2 every time (6 ÷ 3 = 12 ÷ 6 = 24 ÷ 12 = 2). 3, 6, 9, 12 is the 3 times table — it *adds* 3 each time, so it is arithmetic, not geometric. 1, 4, 9, 16 are the square numbers (4 ÷ 1 = 4 but 9 ÷ 4 = 2.25), and 1, 1, 2, 3, 5 is the Fibonacci sequence.",
+          "In a geometric sequence each term is the one before multiplied by the same number. 2, 6, 18, 54 multiplies by 3 every time (6 ÷ 2 = 18 ÷ 6 = 54 ÷ 18 = 3). 2, 6, 10, 14 *adds* 4 each time, so it is arithmetic, not geometric. 1, 4, 9, 16 are the square numbers (4 ÷ 1 = 4 but 9 ÷ 4 = 2.25), and 2, 4, 6, 10 is Fibonacci-type (each term is the sum of the two before it).",
         difficulty: "warmup",
         guideRef: "special-sequences",
         hints: ["Geometric means each term is the one before multiplied by the same number."],
@@ -141,14 +141,14 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "sequences-graphs-m1-q09",
-        question: "A function machine does 'divide by 3, then add 5'. The output is 9. What was the input?",
-        options: ["8", "22", "12", "{{4/3}}"],
+        question: "A two-step function machine divides the input by 4 and then adds 7. When the output is 10, what was the input?",
+        options: ["9.5", "33", "12", "{{3/4}}"],
         answerIndex: 2,
         explanation:
-          "Work backwards, undoing the last operation first: 9 − 5 = 4, then 4 × 3 = 12. Check: 12 ÷ 3 + 5 = 9 ✓. 8 runs the machine forwards on the output (9 ÷ 3 + 5). 22 uses the inverse operations but in the wrong order (9 × 3 − 5). {{4/3}} undoes the '+ 5' but then divides by 3 again instead of multiplying.",
+          "Work backwards, undoing the last operation first: 10 − 7 = 3, then 3 × 4 = 12. Check: 12 ÷ 4 + 7 = 10 ✓. 9.5 runs the machine forwards on the output (10 ÷ 4 + 7). 33 uses the inverse operations but in the wrong order (10 × 4 − 7). {{3/4}} undoes the '+ 7' but then divides by 4 again instead of multiplying.",
         difficulty: "core",
         guideRef: "functions",
-        hints: ["Work backwards from the output.", "Undo the last operation first: undo '+ 5'.", "9 − 5 = 4. What undoes 'divide by 3'?"],
+        hints: ["Work backwards from the output.", "Undo the last operation first: undo '+ 7'.", "10 − 7 = 3. What undoes 'divide by 4'?"],
         strategy: "Work backwards",
       },
       {
@@ -1353,6 +1353,687 @@ export const mcqPapers: Paper[] = [
           "Expand 3(x + 4) and compare it with 3x + 4.",
         ],
         strategy: "Introduce a variable",
+      },
+    ],
+  },
+
+  // ======================================================================
+  // MCQ PAPER 5
+  // ======================================================================
+  {
+    id: "sequences-graphs-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q01",
+        question: "What is the term-to-term rule for the sequence 1.4, 2.15, 2.9, 3.65, …?",
+        options: ["Add 0.65", "Subtract 0.75", "Add 0.75", "Add 1.15"],
+        answerIndex: 2,
+        explanation:
+          "Check every gap: 2.15 − 1.40 = 0.75, 2.90 − 2.15 = 0.75 and 3.65 − 2.90 = 0.75, so the rule is 'Add 0.75'. 'Add 0.65' comes from a borrowing slip when subtracting 1.40 from 2.15 (1.40 + 0.65 = 2.05, not 2.15). 'Subtract 0.75' goes the wrong way because the terms are increasing. 'Add 1.15' ignores the 0.4 in 1.4, working out 2.15 − 1 instead.",
+        difficulty: "warmup",
+        guideRef: "term-to-term",
+        hints: ["Write 1.4 as 1.40 and subtract it from 2.15, then check the same gap works on the next pair."],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q02",
+        question: "The nth term of a sequence is 7n − 4. What is the 5th term?",
+        options: ["31", "71", "8", "39"],
+        answerIndex: 0,
+        explanation:
+          "7n means 7 × n, so substitute n = 5 and multiply before subtracting: 7 × 5 − 4 = 35 − 4 = 31. 71 comes from sticking 7 and 5 together to make 75 and then subtracting 4, instead of multiplying 7 by 5. 8 adds 7 and 5 (7 + 5 − 4) instead of multiplying. 39 adds 4 instead of subtracting it (35 + 4).",
+        difficulty: "warmup",
+        guideRef: "using-nth-term",
+        hints: ["Remember that 7n means 7 × n. Substitute n = 5 and multiply first."],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q03",
+        question: "The sequence of powers of 2 has nth term {{2^n}} (2, 4, 8, 16, …). What is the 7th term?",
+        options: ["14", "49", "64", "128"],
+        answerIndex: 3,
+        explanation:
+          "Each term doubles from the one before, so {{2^7 = 2 * 2 * 2 * 2 * 2 * 2 * 2 = 128}} (listing them: 2, 4, 8, 16, 32, 64, 128). 14 multiplies 2 by 7 instead of raising 2 to the power 7. 49 works out {{7^2}}, swapping the base and the power. 64 is {{2^6}}, the 6th term rather than the 7th.",
+        difficulty: "warmup",
+        guideRef: "special-sequences",
+        hints: ["Start from 2, 4, 8, 16 and keep doubling until you reach the 7th term."],
+        strategy: "Recall the special sequences",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q04",
+        question: "The input −4 goes into this function machine. What is the output?",
+        diagram:
+          '<svg viewBox="0 0 396 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Function machine: input -4, subtract 6, then divide by 2, output unknown"><rect x="0" y="0" width="396" height="90" fill="#ffffff"/><text x="24" y="20" font-size="12" font-family="sans-serif" fill="#334155" text-anchor="middle">Input</text><text x="24" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">−4</text><line x1="40" y1="47" x2="77" y2="47" stroke="#334155" stroke-width="2"/><polygon points="76,42 86,47 76,52" fill="#334155"/><rect x="86" y="25" width="84" height="44" rx="6" fill="#c7d2fe" stroke="#1f2937" stroke-width="2"/><text x="128" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">− 6</text><line x1="170" y1="47" x2="207" y2="47" stroke="#334155" stroke-width="2"/><polygon points="206,42 216,47 206,52" fill="#334155"/><rect x="216" y="25" width="84" height="44" rx="6" fill="#fde68a" stroke="#1f2937" stroke-width="2"/><text x="258" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">÷ 2</text><line x1="300" y1="47" x2="337" y2="47" stroke="#334155" stroke-width="2"/><polygon points="336,42 346,47 336,52" fill="#334155"/><text x="360" y="20" font-size="12" font-family="sans-serif" fill="#334155" text-anchor="middle">Output</text><text x="360" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text></svg>',
+        options: ["−8", "−5", "1", "−2"],
+        answerIndex: 1,
+        explanation:
+          "Follow the boxes in order: −4 − 6 = −10, then −10 ÷ 2 = −5. −8 divides first (−4 ÷ 2 − 6 = −8), ignoring the order of the boxes. 1 comes from working out (−4 + 6) ÷ 2 or (6 − 4) ÷ 2, mishandling the negative sign. −2 runs the machine backwards (−4 × 2 + 6 = −2), which finds an input rather than an output.",
+        difficulty: "warmup",
+        guideRef: "functions",
+        hints: ["Start at −4 on a number line and go 6 steps further down before dividing by 2."],
+        strategy: "Work forwards step by step",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q05",
+        question: "Which nth-term rule gives the sequence 4, 11, 18, 25, …?",
+        options: ["7n + 4", "n + 7", "7n − 3", "4n + 7"],
+        answerIndex: 2,
+        explanation:
+          "The common difference is 7, so the rule starts 7n. The zero term is 4 − 7 = −3, giving 7n − 3 (check: 7 × 1 − 3 = 4, 7 × 2 − 3 = 11, 7 × 3 − 3 = 18 ✓). 7n + 4 uses the 1st term instead of the zero term (it starts at 11). n + 7 writes the term-to-term rule 'add 7' instead of multiplying n by 7. 4n + 7 swaps the first term and the common difference.",
+        difficulty: "warmup",
+        guideRef: "finding-nth-term",
+        hints: ["Find the common difference, then step back one place before 4 to get the zero term."],
+        strategy: "Compare with a times table",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q06",
+        question: "A sequence has the term-to-term rule 'multiply by {{3/5}}'. Its 3rd term is 27. What is its 1st term?",
+        options: ["45", "75", "125", "9.72"],
+        answerIndex: 1,
+        explanation:
+          "To step backwards, undo '× {{3/5}}' with '÷ {{3/5}}', which is '× {{5/3}}'. From the 3rd term to the 1st term is two steps back: 27 × {{5/3}} = 45 (2nd term), then 45 × {{5/3}} = 75 (1st term). Check forwards: 75 × {{3/5}} = 45, 45 × {{3/5}} = 27 ✓. 45 steps back only once, giving the 2nd term. 125 steps back three times instead of two. 9.72 multiplies forwards by {{3/5}} twice, finding the 5th term instead.",
+        difficulty: "core",
+        guideRef: "term-to-term",
+        hints: [
+          "What is the inverse of multiplying by {{3/5}}?",
+          "To undo × {{3/5}}, multiply by {{5/3}}.",
+          "How many steps backwards take you from the 3rd term to the 1st term?",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q07",
+        question: "Find the nth term of the decreasing sequence −4, −9, −14, −19, …",
+        options: ["−5n − 4", "−5n − 9", "5n − 9", "1 − 5n"],
+        answerIndex: 3,
+        explanation:
+          "Each term goes down by 5, so d = −5. The zero term is one step before −4: −4 − (−5) = −4 + 5 = 1, giving −5n + 1, written 1 − 5n (check: n = 1 gives −4, n = 2 gives −9, n = 3 gives −14 ✓). 5n − 9 gives −4 when n = 1, but then rises to +1 for n = 2 because the sign of d is wrong. −5n − 4 uses the first term instead of the zero term. −5n − 9 steps forwards from −4 to −9 instead of backwards to 1.",
+        difficulty: "core",
+        guideRef: "finding-nth-term",
+        hints: [
+          "The sequence is decreasing, so the common difference d is negative.",
+          "Here d = −5. Find the zero term by calculating first term − d = −4 − (−5).",
+          "Check your expression on BOTH n = 1 and n = 2.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q08",
+        question: "A sequence has nth term 8n − 15. How much bigger is its 50th term than its 35th term?",
+        options: ["120", "105", "15", "128"],
+        answerIndex: 0,
+        explanation:
+          "Each step adds 8 (the coefficient of n), and from the 35th term to the 50th term is 50 − 35 = 15 steps, so the increase is 15 × 8 = 120. Check by working out both terms: (8 × 50 − 15) − (8 × 35 − 15) = 385 − 265 = 120 ✓. 105 works out 15 × 8 − 15, mistakenly subtracting the −15 even though it cancels out when taking the difference. 15 is the gap in positions rather than terms. 128 counts 16 steps instead of 15.",
+        difficulty: "core",
+        guideRef: "using-nth-term",
+        hints: [
+          "How much does 8n − 15 increase every time n goes up by 1?",
+          "How many steps is it from position 35 to position 50?",
+          "Multiply the number of steps by the common difference (or work out both terms and subtract).",
+        ],
+        strategy: "Look for an invariant",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q09",
+        question:
+          "The nth term of a sequence is 5n + 7, so its terms are 12, 17, 22, 27, … Every term leaves remainder 2 when divided by 5. Is 2 a term of this sequence?",
+        options: [
+          "Yes — because 2 leaves remainder 2 when divided by 5",
+          "Yes — it is the −1st term",
+          "No — solving 5n + 7 = 2 gives n = −1, and positions must be positive whole numbers",
+          "No — because 2 is smaller than 5, so it cannot leave remainder 2 when divided by 5",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Set 5n + 7 = 2: 5n = −5, so n = −1. Positions can only be positive whole numbers (1st, 2nd, 3rd, …), so 2 is not in the sequence — the smallest term is 12. Having the right remainder is not enough on its own, because the number must also have n ≥ 1. Accepting n = −1 treats a negative number as a position. Saying 2 cannot leave remainder 2 is also false: 2 = 5 × 0 + 2 does leave remainder 2.",
+        difficulty: "core",
+        guideRef: "is-it-a-term",
+        hints: [
+          "Set 5n + 7 equal to 2 and solve for n.",
+          "What kind of number must the position n be for a value to be a term of a sequence?",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q10",
+        question: "What is the common ratio of the geometric sequence 162, −54, 18, −6, …?",
+        options: ["{{-1/3}}", "−3", "{{1/3}}", "−216"],
+        answerIndex: 0,
+        explanation:
+          "Find the common ratio by dividing any term by the term before it: −54 ÷ 162 = {{-1/3}}, 18 ÷ (−54) = {{-1/3}} and −6 ÷ 18 = {{-1/3}}. −3 divides the earlier term by the later term (162 ÷ −54), getting the reciprocal. {{1/3}} ignores the alternating signs. −216 works out the difference −54 − 162 as if the sequence were arithmetic.",
+        difficulty: "core",
+        guideRef: "special-sequences",
+        hints: [
+          "To find a common ratio, divide a term by the term immediately before it.",
+          "Check the sign: positive → negative → positive → negative means the ratio must be negative.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q11",
+        question: "A function is defined by f(x) = 5x − 8. Which expression gives the inverse function {{f^(-1)(x)}}?",
+        options: ["{{x/5 + 8}}", "{{(x - 8)/5}}", "5x + 8", "{{(x + 8)/5}}"],
+        answerIndex: 3,
+        explanation:
+          "f does 'multiply by 5, then subtract 8'. To undo it, reverse the order and use inverse operations: 'add 8, then divide by 5', which gives {{(x + 8)/5}} (check: f(3) = 7 and {{(7 + 8)/5 = 3}} ✓). {{x/5 + 8}} undoes the steps in the forward order (÷ 5 then + 8). {{(x - 8)/5}} forgets to invert '− 8' into '+ 8'. 5x + 8 only undoes the '− 8' and leaves '× 5' unchanged.",
+        difficulty: "core",
+        guideRef: "functions",
+        hints: [
+          "Write f(x) = 5x − 8 as a two-step function machine.",
+          "Undo the last operation first, using the inverse of each step.",
+          "Test your formula with a number: f(3) = 7, so {{f^(-1)(7)}} must give 3.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q12",
+        question:
+          "Pentagons are joined side by side in a row using matchsticks: 1 pentagon uses 5 sticks, 2 pentagons use 9 sticks, and 3 pentagons use 13 sticks. How many sticks are needed for 18 pentagons?",
+        options: ["90", "73", "77", "72"],
+        answerIndex: 1,
+        explanation:
+          "The first pentagon uses 5 sticks and each extra pentagon shares one side, so it adds 4 sticks: 5, 9, 13, … The rule is 4n + 1, so 18 pentagons need 4 × 18 + 1 = 73 sticks (equivalently 5 + 17 × 4 = 73). 90 works out 18 × 5, counting every shared side twice. 77 calculates 5 + 18 × 4, adding 18 steps instead of 17 (the fence-post error). 72 is 4 × 18, forgetting the extra stick at the start.",
+        difficulty: "core",
+        guideRef: "term-to-term",
+        hints: [
+          "How many extra sticks does each new pentagon add?",
+          "Write an nth-term rule for 5, 9, 13, … (or remember there are 17 steps from 1 pentagon to 18).",
+          "Substitute n = 18 into 4n + 1.",
+        ],
+        strategy: "Find a pattern",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q13",
+        question: "What is the largest term of the sequence 8, 17, 26, 35, … that is less than 250?",
+        options: ["27", "251", "242", "243"],
+        answerIndex: 2,
+        explanation:
+          "The common difference is 9 and the zero term is 8 − 9 = −1, so the nth term is 9n − 1. Solve 9n − 1 < 250: 9n < 251, so n < 27.88… The largest whole position is n = 27, giving 9 × 27 − 1 = 242 (check next term: 9 × 28 − 1 = 251, which is over 250 ✓). 27 is the position n, not the term itself. 251 rounds n up to 28, giving the first term *above* 250. 243 is the largest multiple of 9 below 250, forgetting the − 1.",
+        difficulty: "core",
+        guideRef: "is-it-a-term",
+        hints: [
+          "Find the nth term of 8, 17, 26, 35, … first.",
+          "Solve 9n − 1 < 250 for n, and pick the largest whole number that fits.",
+          "Substitute your value of n back into 9n − 1 — the question asks for the term, not its position.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q14",
+        question: "Sequence P has nth term 7n − 10 and Sequence Q has nth term 3n + 18. At which position n do both sequences have the exact same term?",
+        options: ["n = 7", "n = 2", "n = 39", "n = 2.8"],
+        answerIndex: 0,
+        explanation:
+          "Set the two rules equal: 7n − 10 = 3n + 18. Subtract 3n from both sides to get 4n − 10 = 18, then add 10 to get 4n = 28, so n = 7. Check: 7 × 7 − 10 = 39 and 3 × 7 + 18 = 39 ✓. n = 2 subtracts 10 from 18 instead of adding (4n = 8). n = 39 gives the value of the matching term instead of its position. n = 2.8 adds 7n and 3n to get 10n = 28 — and a position must be a positive whole number.",
+        difficulty: "core",
+        guideRef: "using-nth-term",
+        hints: [
+          "Write an equation showing that P's nth term equals Q's nth term: 7n − 10 = 3n + 18.",
+          "Collect the n terms on one side and the numbers on the other.",
+          "Remember to check your value of n in both rules.",
+        ],
+        strategy: "Set up an equation",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q15",
+        question: "Look at the sequence 0, 7, 26, 63, 124, … Which nth-term rule generates it?",
+        options: ["7n − 7", "{{n^2 - 1}}", "{{n^3 + 1}}", "{{n^3 - 1}}"],
+        answerIndex: 3,
+        explanation:
+          "Compare the sequence with the cube numbers 1, 8, 27, 64, 125 ({{n^3}}): every term is exactly 1 less, so the nth term is {{n^3 - 1}} (check: {{4^3 - 1 = 63}}, {{5^3 - 1 = 124}} ✓). 7n − 7 matches only the first two terms (0 and 7), then gives 14 instead of 26. {{n^2 - 1}} uses square numbers instead of cubes (0, 3, 8, 15, 24). {{n^3 + 1}} shifts the cubes the wrong way (2, 9, 28, 65, 126).",
+        difficulty: "core",
+        guideRef: "special-sequences",
+        hints: [
+          "Check the differences first: 7, 19, 37, 61 — not constant, so it is not linear.",
+          "Add 1 to every term: 1, 8, 27, 64, 125. Do you recognise that special sequence?",
+        ],
+        strategy: "Recall the special sequences",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q16",
+        question: "Find the nth term of the quadratic sequence 5, 20, 45, 80, 125, …",
+        options: ["{{10n^2}}", "{{5n^2}}", "{{n^2 + 4}}", "15n − 10"],
+        answerIndex: 1,
+        explanation:
+          "The first differences are 15, 25, 35, 45 and the second differences are 10, 10, 10. The coefficient of {{n^2}} is *half* the second difference, so 10 ÷ 2 = 5, giving {{5n^2}} (check: {{5 * 1^2 = 5}}, {{5 * 2^2 = 20}}, {{5 * 3^2 = 45}} ✓). {{10n^2}} forgets to halve the second difference. {{n^2 + 4}} assumes the coefficient is 1 and matches only the 1st term (it gives 8 for n = 2). 15n − 10 treats the first gap, 15, as a constant linear difference (matching 5 and 20, then giving 35).",
+        difficulty: "core",
+        guideRef: "quadratic-sequences",
+        hints: [
+          "Find the first differences, then the second differences.",
+          "The coefficient of {{n^2}} is half of the second difference.",
+          "Compare your {{n^2}} expression with 5, 20, 45, 80, 125.",
+        ],
+        strategy: "Find a pattern",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q17",
+        question: "An arithmetic sequence has 1st term 6, and the sum of its first three terms is 45. What is its nth term?",
+        options: ["9n − 3", "13n − 7", "9n + 6", "15n − 9"],
+        answerIndex: 0,
+        explanation:
+          "Call the common difference d, so the first three terms are 6, 6 + d and 6 + 2d. Their sum is 18 + 3d = 45, so 3d = 27 and d = 9 (shortcut: the middle term is the average 45 ÷ 3 = 15, so d = 15 − 6 = 9). The zero term is 6 − 9 = −3, giving 9n − 3 (check: 6 + 15 + 24 = 45 ✓). 13n − 7 calculates (45 − 6) ÷ 3 = 13 as the difference instead of finding the middle term. 9n + 6 uses the 1st term instead of the zero term. 15n − 9 uses the 2nd term, 15, as the common difference.",
+        difficulty: "challenge",
+        guideRef: "finding-nth-term",
+        hints: [
+          "In any three consecutive terms of an arithmetic sequence, the middle term is the average of all three.",
+          "So the 2nd term is 45 ÷ 3 = 15. Now find the common difference from 6 to 15.",
+          "Once you have d = 9, find the zero term 6 − 9.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q18",
+        question:
+          "A function is defined by f(x) = 10 − x. You put any number x into f, and then put that output straight back into f again. What is the final output, f(f(x))?",
+        options: ["20 − x", "−x", "x", "20 − 2x"],
+        answerIndex: 2,
+        explanation:
+          "First f turns x into 10 − x. Putting 10 − x back into f gives 10 − (10 − x) = 10 − 10 + x = x — every input returns to itself, because f is its own inverse (check with x = 3: f(3) = 7 and f(7) = 3 ✓). 20 − x adds the two 10s instead of subtracting. −x forgets that subtracting −x turns it into +x when expanding 10 − (10 − x). 20 − 2x doubles f(x) instead of feeding f(x) back into f.",
+        difficulty: "challenge",
+        guideRef: "functions",
+        hints: [
+          "Try a few specific numbers first, such as x = 3 and x = 8.",
+          "Now use algebra: substitute 10 − x in place of x in 10 − x.",
+          "Take care with the brackets in 10 − (10 − x).",
+        ],
+        strategy: "Try small cases",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q19",
+        question:
+          "The sequence 2, 9, 16, 23, 30, … has nth term 7n − 5. Its terms that are multiples of 3 form a new sequence starting 9, 30, … What is the 5th multiple of 3 that appears in 2, 9, 16, 23, 30, …?",
+        options: ["114", "30", "15", "93"],
+        answerIndex: 3,
+        explanation:
+          "The terms that are multiples of 3 appear every 3 steps (rising by 3 × 7 = 21 each time): 9, 30, 51, 72, 93. Check: 93 = 7 × 14 − 5 and 93 = 3 × 31 ✓. 114 adds five jumps of 21 to 9 (9 + 5 × 21), which is the 6th multiple of 3 (fence-post error). 30 is the 5th term of 7n − 5 itself, but it is only the 2nd multiple of 3. 15 is 5 × 3, the 5th multiple of 3 overall, which is not in the sequence (solving 7n − 5 = 15 gives n = {{20/7}}).",
+        difficulty: "challenge",
+        guideRef: "is-it-a-term",
+        hints: [
+          "Notice the first two multiples of 3 in the sequence are 9 and 30. How much do they go up by?",
+          "Every 3rd term adds 3 × 7 = 21, which is a multiple of 3, so the matching terms go up in 21s.",
+          "From the 1st matching term (9) to the 5th is four jumps of 21.",
+        ],
+        strategy: "Find a pattern",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m5-q20",
+        question: "Which of these numbers is a term of the quadratic sequence with nth term {{2n^2 - 1}}?",
+        options: ["63", "97", "73", "99"],
+        answerIndex: 1,
+        explanation:
+          "Set {{2n^2 - 1 = k}}, add 1 and divide by 2: {{n^2}} must be a whole square number. For 97, (97 + 1) ÷ 2 = 49 = {{7^2}}, so 97 is the 7th term ({{2 * 7^2 - 1 = 97}} ✓). 63 gives {{n^2 = 32}} (not a square — 63 comes from the BIDMAS error {{(2 * 4)^2 - 1 = 63}}, squaring the 2 as well as n). 73 gives {{n^2 = 37}} (it comes from {{2 * 6^2 + 1}}, adding 1 instead of subtracting). 99 gives {{n^2 = 50}}, which is not a square number.",
+        difficulty: "challenge",
+        guideRef: "quadratic-sequences",
+        hints: [
+          "To test a number k, undo '− 1' then '× 2' to find what {{n^2}} would have to be.",
+          "For k to be a term, {{(k + 1)/2}} must be a square number.",
+          "Remember that {{2n^2}} means 2 × ({{n^2}}), not {{(2n)^2}}.",
+        ],
+        strategy: "Work backwards",
+      },
+    ],
+  },
+
+  // ======================================================================
+  // MCQ PAPER 6
+  // ======================================================================
+  {
+    id: "sequences-graphs-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q01",
+        question: "To describe a sequence completely using a term-to-term rule, what two pieces of information do you need?",
+        options: [
+          "The common difference and the common ratio",
+          "The first term and the term-to-term rule",
+          "The first term and the last term",
+          "The term-to-term rule and the position n",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A term-to-term rule tells you how to get from each term to the next, and the first term tells you where to start — without both, the sequence is not fixed (for instance, 'add 3' could start at 1 or at 2). A sequence does not need both a common difference and a common ratio, and infinite sequences have no last term. Knowing the rule and a position n alone still leaves the starting value unknown.",
+        difficulty: "warmup",
+        guideRef: "term-to-term",
+        hints: ["If someone only tells you 'add 4', can you write down the exact sequence? What is missing?"],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q02",
+        question: "The nth term of a sequence is 3(2n − 5). What is the 4th term?",
+        options: ["19", "3", "39", "9"],
+        answerIndex: 3,
+        explanation:
+          "Substitute n = 4 and work inside the brackets first: 2 × 4 − 5 = 8 − 5 = 3, then 3 × 3 = 9. 19 expands the brackets wrongly as 6n − 5 (forgetting to multiply the −5 by 3: 6 × 4 − 5 = 19). 3 reads 2n as 2 + n, working out 3 × (2 + 4 − 5). 39 adds 5 instead of subtracting it: 3 × (8 + 5) = 39.",
+        difficulty: "warmup",
+        guideRef: "using-nth-term",
+        hints: ["Work out the value inside the brackets 2n − 5 when n = 4, then multiply your answer by 3."],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q03",
+        question: "What is the 9th triangular number?",
+        options: ["45", "36", "81", "90"],
+        answerIndex: 0,
+        explanation:
+          "The nth triangular number is {{(n(n + 1))/2}}, so the 9th is {{(9 * 10)/2 = 45}} (you can also add 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45). 36 is the 8th triangular number ({{(8 * 9)/2}}). 81 is {{9^2}}, the 9th square number rather than triangular. 90 works out 9 × 10 and forgets to divide by 2.",
+        difficulty: "warmup",
+        guideRef: "special-sequences",
+        hints: ["Use {{(n(n + 1))/2}} with n = 9, or continue 1, 3, 6, 10, 15, 21, … up to the 9th term."],
+        strategy: "Recall the special sequences",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q04",
+        question: "Which of these rules is NOT a function?",
+        options: [
+          "Multiply the input by 3, then subtract 1",
+          "Square the input",
+          "Give a number whose square is the input",
+          "Always output the number 5, whatever the input is",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A function must turn each input into exactly one output. 'Give a number whose square is the input' is not a function because an input like 9 has two possible outputs, 3 and −3. 'Square the input' *is* a function: −3 and 3 both produce 9, and two different inputs are allowed to share an output. 'Multiply by 3, then subtract 1' and 'always output 5' also give every input a single output.",
+        difficulty: "warmup",
+        guideRef: "functions",
+        hints: ["A rule is a function if every input has only one output. Test input 9 in each rule."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q05",
+        question:
+          "The sequence 12, 16, 20, 24, … is made by adding the same number to every multiple of 4 (4, 8, 12, 16, …). What is its nth term?",
+        options: ["4n + 8", "4n + 12", "8n + 4", "n + 4"],
+        answerIndex: 0,
+        explanation:
+          "Compare each term with the multiples of 4 (4n): 4 → 12, 8 → 16, 12 → 20, 16 → 24. Every term is 8 more than 4n, so the nth term is 4n + 8 (zero term 12 − 4 = 8). 4n + 12 adds the first term instead of the zero term (it starts at 16). 8n + 4 swaps the common difference and the zero term. n + 4 writes the term-to-term rule 'add 4' instead of the nth term.",
+        difficulty: "warmup",
+        guideRef: "finding-nth-term",
+        hints: ["How much bigger is each term of 12, 16, 20, 24, … than the matching multiple of 4 (4, 8, 12, 16, …)?"],
+        strategy: "Compare with a times table",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q06",
+        question: "A sequence has the term-to-term rule 'multiply by 2, then add 3'. Its 3rd term is 29. What is its 1st term?",
+        options: ["13", "125", "1", "5"],
+        answerIndex: 3,
+        explanation:
+          "To go backwards one step, undo the last operation first: 'subtract 3, then divide by 2'. From the 3rd term (29) to the 2nd term: (29 − 3) ÷ 2 = 13. From the 2nd term (13) to the 1st term: (13 − 3) ÷ 2 = 5. Check forwards: 5 → 13 → 29 ✓. 13 only goes back one step, giving the 2nd term. 125 runs the rule *forwards* twice (29 → 61 → 125). 1 goes back three steps instead of two.",
+        difficulty: "core",
+        guideRef: "term-to-term",
+        hints: [
+          "How do you reverse 'multiply by 2, then add 3'? Undo the '+ 3' first.",
+          "Work back from 29 to find the 2nd term: (29 − 3) ÷ 2.",
+          "Now repeat the reverse rule once more to reach the 1st term.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q07",
+        question: "A sequence has nth term {{(12 - 3n)/2}}. What is its term-to-term rule?",
+        options: ["Subtract 3", "Subtract 1.5", "Add 1.5", "Divide by 2"],
+        answerIndex: 1,
+        explanation:
+          "Split the fraction: {{(12 - 3n)/2 = 6 - 3/2 n = 6 - 1.5n}}, so the coefficient of n is −1.5 and the sequence goes down by 1.5 each step (check terms: 4.5, 3, 1.5, 0, … ✓). 'Subtract 3' takes −3 from the numerator and forgets it is divided by 2. 'Add 1.5' drops the minus sign in front of 3n. 'Divide by 2' mistakes the denominator 2 for a geometric rule.",
+        difficulty: "core",
+        guideRef: "using-nth-term",
+        hints: [
+          "Substitute n = 1, 2, 3 and 4 into {{(12 - 3n)/2}} to see the first few terms.",
+          "Find the gap between consecutive terms (or rewrite {{(12 - 3n)/2}} as 6 − 1.5n).",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q08",
+        question: "Find the nth term of the sequence {{5/3}}, {{7/3}}, 3, {{11/3}}, … written as a single fraction.",
+        options: ["{{(2n + 5)/3}}", "{{(2n + 1)/3}}", "{{(2n + 3)/3}}", "{{(5n + 2)/3}}"],
+        answerIndex: 2,
+        explanation:
+          "Write 3 as {{9/3}} so every term has denominator 3: {{5/3}}, {{7/3}}, {{9/3}}, {{11/3}}, … The common difference is {{2/3}} and the zero term is {{5/3 - 2/3 = 3/3 = 1}}. So the nth term is {{2/3 n + 1 = (2n + 3)/3}} (check n = 3: {{(6 + 3)/3 = 3}} ✓). {{(2n + 1)/3}} writes the + 1 straight into the numerator instead of converting 1 into {{3/3}}. {{(2n + 5)/3}} uses the first term's numerator 5 instead of the zero term's 3. {{(5n + 2)/3}} swaps the first term and the difference.",
+        difficulty: "core",
+        guideRef: "finding-nth-term",
+        hints: [
+          "Rewrite 3 as {{9/3}} so all four terms are thirds.",
+          "Find the common difference and the zero term (one step before {{5/3}}).",
+          "Remember that 1 = {{3/3}} when combining {{2/3 n + 1}} into a single fraction.",
+        ],
+        strategy: "Find a pattern",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q09",
+        question: "The nth term of a sequence is 40 − 7n. What is the first term of the sequence that is less than −50?",
+        options: ["−51", "−44", "13", "−58"],
+        answerIndex: 0,
+        explanation:
+          "Solve 40 − 7n < −50: add 7n and 50 to get 90 < 7n, so n > 90 ÷ 7 = 12.85… The first whole position is n = 13, giving 40 − 7 × 13 = 40 − 91 = −51 (check n = 12: 40 − 84 = −44, which is still *greater* than −50 ✓). −44 rounds n down to 12 instead of up to 13. 13 is the position n rather than the value of the term. −58 is the 14th term, one step too far.",
+        difficulty: "core",
+        guideRef: "is-it-a-term",
+        hints: [
+          "Solve 40 − 7n < −50 to find how large n needs to be.",
+          "n must be greater than 12.85…, so test n = 12 and n = 13.",
+          "Remember that −44 is higher than −50 on a number line, while −51 is lower.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q10",
+        question: "What is the difference between the 15th triangular number and the 14th triangular number?",
+        options: ["1", "14", "29", "15"],
+        answerIndex: 3,
+        explanation:
+          "Each triangular number is formed by adding the next whole number to the one before: the 15th triangular number adds a new bottom row of 15 dots to the 14th, so their difference is 15. Check with the formula: {{(15 * 16)/2 - (14 * 15)/2 = 120 - 105 = 15}} ✓. 1 subtracts the positions instead of the terms. 14 uses the previous position number instead of the new row of 15. 29 is {{15^2 - 14^2}}, the difference between the 15th and 14th *square* numbers.",
+        difficulty: "core",
+        guideRef: "special-sequences",
+        hints: [
+          "Think of how triangular numbers grow: 1, 3 (+2), 6 (+3), 10 (+4), 15 (+5), …",
+          "What number do you add to the 14th triangular number to get the 15th?",
+        ],
+        strategy: "Find a pattern",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q11",
+        question: "A function is defined by f(x) = 4x + 9. What is {{f^(-1)(21)}}?",
+        options: ["93", "3", "7.5", "−3.75"],
+        answerIndex: 1,
+        explanation:
+          "{{f^(-1)(21)}} asks for the input that produces output 21. Undo f in reverse order: 21 − 9 = 12, then 12 ÷ 4 = 3 (check: f(3) = 4 × 3 + 9 = 21 ✓). 93 works out f(21) = 4 × 21 + 9, running the function forwards instead of backwards. 7.5 adds 9 instead of subtracting ((21 + 9) ÷ 4). −3.75 undoes the operations in the wrong order (21 ÷ 4 − 9 = −3.75).",
+        difficulty: "core",
+        guideRef: "functions",
+        hints: [
+          "{{f^(-1)(21)}} means: which input x gives f(x) = 21?",
+          "Run the machine '× 4, then + 9' backwards from 21, undoing '+ 9' first.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q12",
+        question:
+          "A tablet battery drains at a steady rate while playing a video. After 2 hours the battery is at 76%, and after 5 hours it is at 52%. Which expression gives the battery percentage after n hours?",
+        options: ["84 − 8n", "76 − 8n", "92 − 8n", "8n + 60"],
+        answerIndex: 2,
+        explanation:
+          "Over 5 − 2 = 3 hours the battery drops by 76 − 52 = 24%, so it drops by 24 ÷ 3 = 8% per hour (d = −8). Step back 2 hours from 76% to find the start (zero term): 76 + 2 × 8 = 92%, giving 92 − 8n (check: n = 2 gives 76 and n = 5 gives 52 ✓). 84 − 8n steps back only 1 hour instead of 2, treating 76% as the 1st hour. 76 − 8n uses the 2-hour reading as the starting value. 8n + 60 has the wrong sign on 8n — it gives 76 at n = 2, but then rises to 100 at n = 5.",
+        difficulty: "core",
+        guideRef: "finding-nth-term",
+        hints: [
+          "How many hours pass from hour 2 to hour 5, and how much does the battery drop in that time?",
+          "Divide the drop by 3 to find the change per hour (negative because it is draining).",
+          "Step back 2 hours from 76% to find the percentage at n = 0.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q13",
+        question: "The nth term of a sequence is {{(3n - 1)/4}}. Which term of the sequence is equal to 11?",
+        options: ["The 15th term", "The 8th term", "The 4th term", "The 16th term"],
+        answerIndex: 0,
+        explanation:
+          "Set {{(3n - 1)/4 = 11}}. Multiply both sides by 4 to get 3n − 1 = 44, add 1 to get 3n = 45, and divide by 3 to get n = 15 (check: {{(3 * 15 - 1)/4 = 44/4 = 11}} ✓). 'The 8th term' substitutes n = 11 into the rule instead of solving for n ({{(3 * 11 - 1)/4 = 8}}). 'The 4th term' forgets to multiply 11 by 4, solving 3n − 1 = 11. 'The 16th term' multiplies the −1 by 4 as well, solving 3n − 4 = 44.",
+        difficulty: "core",
+        guideRef: "is-it-a-term",
+        hints: [
+          "Set {{(3n - 1)/4 = 11}} and solve for n.",
+          "Undo '÷ 4' first by multiplying both sides by 4.",
+          "Now solve 3n − 1 = 44.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q14",
+        question: "Which of these nth-term expressions does NOT produce the same sequence as 6n − 4?",
+        options: ["2(3n − 2)", "6(n − 1) + 2", "3(2n − 1) − 1", "2(3n − 4)"],
+        answerIndex: 3,
+        explanation:
+          "Expand each expression: 2(3n − 2) = 6n − 4, 6(n − 1) + 2 = 6n − 6 + 2 = 6n − 4, and 3(2n − 1) − 1 = 6n − 3 − 1 = 6n − 4 — all three give 2, 8, 14, 20, … But 2(3n − 4) expands to 6n − 8, which gives −2, 4, 10, 16, … It comes from pulling 2 out of 6n while forgetting to divide −4 by 2 as well.",
+        difficulty: "core",
+        guideRef: "using-nth-term",
+        hints: [
+          "Expand the brackets in each expression, or test n = 1 and n = 2 in all four.",
+          "Remember that every term inside brackets is multiplied by the number outside.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q15",
+        question: "The output of this function machine is −12. What was the input?",
+        diagram:
+          '<svg viewBox="0 0 406 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Function machine: unknown input, add 4, then multiply by three quarters, output -12"><rect x="0" y="0" width="406" height="90" fill="#ffffff"/><text x="24" y="20" font-size="12" font-family="sans-serif" fill="#334155" text-anchor="middle">Input</text><text x="24" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text><line x1="40" y1="47" x2="77" y2="47" stroke="#334155" stroke-width="2"/><polygon points="76,42 86,47 76,52" fill="#334155"/><rect x="86" y="25" width="84" height="44" rx="6" fill="#c7d2fe" stroke="#1f2937" stroke-width="2"/><text x="128" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">+ 4</text><line x1="170" y1="47" x2="207" y2="47" stroke="#334155" stroke-width="2"/><polygon points="206,42 216,47 206,52" fill="#334155"/><rect x="216" y="25" width="84" height="44" rx="6" fill="#fde68a" stroke="#1f2937" stroke-width="2"/><text x="244" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">×</text><text x="268" y="42" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">3</text><line x1="259" y1="46" x2="277" y2="46" stroke="#1f2937" stroke-width="1.5"/><text x="268" y="61" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">4</text><line x1="300" y1="47" x2="337" y2="47" stroke="#334155" stroke-width="2"/><polygon points="336,42 346,47 336,52" fill="#334155"/><text x="372" y="20" font-size="12" font-family="sans-serif" fill="#334155" text-anchor="middle">Output</text><text x="372" y="53" font-size="16" font-family="sans-serif" fill="#1f2937" text-anchor="middle">−12</text></svg>',
+        options: ["−12", "−20", "−13", "−6"],
+        answerIndex: 1,
+        explanation:
+          "Run the machine backwards, undoing the last box first. To undo '× {{3/4}}', multiply by {{4/3}}: −12 × {{4/3}} = −16. Then undo '+ 4' by subtracting 4: −16 − 4 = −20 (check forwards: (−20 + 4) × {{3/4}} = −16 × {{3/4}} = −12 ✓). −12 adds 4 to −16 instead of subtracting it. −13 multiplies by {{3/4}} instead of {{4/3}} (−12 × {{3/4}} − 4 = −13). −6 runs the machine *forwards* on −12 ((−12 + 4) × {{3/4}} = −6).",
+        difficulty: "core",
+        guideRef: "functions",
+        hints: [
+          "Undo the last box ('× {{3/4}}') before undoing '+ 4'.",
+          "The inverse of multiplying by {{3/4}} is multiplying by {{4/3}}.",
+          "Calculate −12 × {{4/3}}, then subtract 4 (watch the negative signs).",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q16",
+        question: "A quadratic sequence has nth term {{4n^2 - 7}}. What is its constant second difference?",
+        options: ["4", "2", "8", "−7"],
+        answerIndex: 2,
+        explanation:
+          "In a quadratic sequence, the coefficient of {{n^2}} is half the second difference, so the second difference is double the coefficient: 2 × 4 = 8. Check by listing the first four terms: −3, 9, 29, 57 → first differences 12, 20, 28 → second differences 8, 8 ✓. 4 forgets to double the coefficient of {{n^2}}. 2 halves 4 instead of doubling it (or assumes every quadratic sequence has second difference 2). −7 is the constant term, which shifts every term by the same amount and does not affect the differences.",
+        difficulty: "core",
+        guideRef: "quadratic-sequences",
+        hints: [
+          "List the first four terms by substituting n = 1, 2, 3 and 4.",
+          "Find the first differences, then the differences between those.",
+          "Compare your answer with the coefficient 4 in {{4n^2 - 7}}.",
+        ],
+        strategy: "Try small cases",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q17",
+        question:
+          "A sequence has the term-to-term rule 'multiply by 2, then add k', where k is a fixed number. The 1st term is 3 and the 3rd term is 27. What is the value of k?",
+        options: ["12", "7.5", "15", "5"],
+        answerIndex: 3,
+        explanation:
+          "Follow the rule twice using k: the 1st term is 3, the 2nd term is 2 × 3 + k = 6 + k, and the 3rd term is 2(6 + k) + k = 12 + 3k. Set 12 + 3k = 27: 3k = 15, so k = 5 (check: 3 → 11 → 27 ✓). 7.5 writes 12 + 2k = 27, forgetting that the first k gets doubled in the second step. 15 solves 12 + k = 27, forgetting that k is added at *every* step. 12 calculates (27 − 3) ÷ 2 as if the sequence were arithmetic.",
+        difficulty: "challenge",
+        guideRef: "term-to-term",
+        hints: [
+          "Write an expression in k for the 2nd term: 2 × 3 + k = 6 + k.",
+          "Now apply 'multiply by 2, then add k' to (6 + k) to get the 3rd term.",
+          "Set 2(6 + k) + k equal to 27 and solve for k.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q18",
+        question:
+          "In the Fibonacci sequence 1, 1, 2, 3, 5, 8, 13, 21, …, each term after the second is the sum of the two before it. How many of the first 30 terms are even?",
+        options: ["15", "10", "9", "20"],
+        answerIndex: 1,
+        explanation:
+          "Track whether each term is odd (O) or even (E): 1 (O), 1 (O), 2 (E), 3 (O), 5 (O), 8 (E), 13 (O), 21 (O), 34 (E), … Because O + O = E, O + E = O and E + O = O, the pattern (O, O, E) repeats every 3 terms forever. So every 3rd term is even, and among the first 30 terms there are 30 ÷ 3 = 10 even terms. 15 assumes half the terms are even. 9 forgets to include the 30th term itself. 20 counts the *odd* terms instead of the even ones.",
+        difficulty: "challenge",
+        guideRef: "special-sequences",
+        hints: [
+          "You do not need to calculate all 30 terms — just write O (odd) or E (even) for the first nine terms.",
+          "Spot the repeating block of Os and Es.",
+          "How many complete blocks of 3 fit into 30 terms?",
+        ],
+        strategy: "Find a pattern",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q19",
+        question:
+          "Two functions are f(x) = 2x − 1 and g(x) = x + 4. Working out f(g(x)) means putting x into g first and then putting that result into f; g(f(x)) does them in the opposite order. For any input x, how much bigger is f(g(x)) than g(f(x))?",
+        options: ["4", "0", "8", "It depends on the value of x"],
+        answerIndex: 0,
+        explanation:
+          "Work out both expressions: f(g(x)) = 2(x + 4) − 1 = 2x + 7, whereas g(f(x)) = (2x − 1) + 4 = 2x + 3. Subtracting gives (2x + 7) − (2x + 3) = 4, so the 2x cancels and f(g(x)) is *always* 4 bigger (check with x = 5: f(9) = 17 and g(9) = 13, difference 4 ✓). 0 assumes the order of two machines does not matter. 8 comes from 2 × 4 in f(g(x)), forgetting that g(f(x)) also adds 4. Saying it depends on x overlooks that both expressions have the same 2x term.",
+        difficulty: "challenge",
+        guideRef: "functions",
+        hints: [
+          "Test two different numbers like x = 0 and x = 5 in both orders, and compare the gap.",
+          "Write f(g(x)) = 2(x + 4) − 1 and g(f(x)) = (2x − 1) + 4.",
+          "Expand both expressions and subtract them.",
+        ],
+        strategy: "Look for an invariant",
+      },
+      {
+        kind: "mcq",
+        id: "sequences-graphs-m6-q20",
+        question: "Find the nth term of the quadratic sequence 3, 8, 15, 24, 35, …",
+        options: ["{{n^2 + 2}}", "{{2n^2 + 1}}", "{{n^2 + 2n}}", "5n − 2"],
+        answerIndex: 2,
+        explanation:
+          "The first differences are 5, 7, 9, 11 and the second differences are 2, 2, 2. Half of 2 is 1, so start with {{n^2}} (1, 4, 9, 16, 25). Subtract {{n^2}} from each term: 3 − 1 = 2, 8 − 4 = 4, 15 − 9 = 6, 24 − 16 = 8, 35 − 25 = 10 — a linear sequence with nth term 2n. Adding that on gives {{n^2 + 2n}} (check n = 4: {{4^2 + 2 * 4 = 24}} ✓). {{n^2 + 2}} checks only the first term (3 − 1 = 2) and assumes the leftover is constant. {{2n^2 + 1}} forgets to halve the second difference. 5n − 2 uses the first gap, 5, as if the sequence were linear.",
+        difficulty: "challenge",
+        guideRef: "quadratic-sequences",
+        hints: [
+          "Find the first differences (5, 7, 9, 11) and the second differences (2, 2, 2).",
+          "Half the second difference is 1, so subtract {{n^2}} (1, 4, 9, 16, 25) from each term.",
+          "What sequence is left behind? Find its nth term and add it to {{n^2}}.",
+        ],
+        strategy: "Find a pattern",
       },
     ],
   },

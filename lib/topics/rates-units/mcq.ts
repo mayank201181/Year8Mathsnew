@@ -20,6 +20,14 @@ const svgMiles = `<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" 
 
 const svgPetrol = `<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Graph of the cost of petrol: a straight line from the origin to 50 litres costing 150 dollars" font-family="sans-serif"><rect x="0" y="0" width="360" height="270" fill="#ffffff"/><g stroke="#e2e8f0" stroke-width="1"><line x1="114" y1="20" x2="114" y2="220"/><line x1="168" y1="20" x2="168" y2="220"/><line x1="222" y1="20" x2="222" y2="220"/><line x1="276" y1="20" x2="276" y2="220"/><line x1="330" y1="20" x2="330" y2="220"/><line x1="60" y1="180" x2="330" y2="180"/><line x1="60" y1="140" x2="330" y2="140"/><line x1="60" y1="100" x2="330" y2="100"/><line x1="60" y1="60" x2="330" y2="60"/><line x1="60" y1="20" x2="330" y2="20"/></g><line x1="60" y1="220" x2="330" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="20" x2="60" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="220" x2="330" y2="20" stroke="#1f2937" stroke-width="2.5"/><g font-size="11" fill="#1f2937" text-anchor="middle"><text x="60" y="236">0</text><text x="114" y="236">10</text><text x="168" y="236">20</text><text x="222" y="236">30</text><text x="276" y="236">40</text><text x="330" y="236">50</text></g><g font-size="11" fill="#1f2937" text-anchor="end"><text x="54" y="224">0</text><text x="54" y="184">30</text><text x="54" y="144">60</text><text x="54" y="104">90</text><text x="54" y="64">120</text><text x="54" y="24">150</text></g><text x="195" y="260" font-size="12" fill="#1f2937" text-anchor="middle">Petrol (litres)</text><text x="16" y="120" font-size="12" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 120)">Cost ($)</text></svg>`;
 
+const svgVanTrip = `<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distance-time graph of a delivery van: from 0 km at 0 hours to 30 km at 1 hour, staying flat at 30 km until 2 hours, then rising steadily to 80 km at 4 hours" font-family="sans-serif"><rect x="0" y="0" width="360" height="270" fill="#ffffff"/><g stroke="#e2e8f0" stroke-width="1"><line x1="130" y1="20" x2="130" y2="220"/><line x1="200" y1="20" x2="200" y2="220"/><line x1="270" y1="20" x2="270" y2="220"/><line x1="340" y1="20" x2="340" y2="220"/><line x1="60" y1="195" x2="340" y2="195"/><line x1="60" y1="170" x2="340" y2="170"/><line x1="60" y1="145" x2="340" y2="145"/><line x1="60" y1="120" x2="340" y2="120"/><line x1="60" y1="95" x2="340" y2="95"/><line x1="60" y1="70" x2="340" y2="70"/><line x1="60" y1="45" x2="340" y2="45"/><line x1="60" y1="20" x2="340" y2="20"/></g><line x1="60" y1="220" x2="340" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="20" x2="60" y2="220" stroke="#334155" stroke-width="1.5"/><polyline points="60,220 130,145 200,145 340,20" fill="none" stroke="#1f2937" stroke-width="2.5"/><g fill="#1f2937"><circle cx="130" cy="145" r="3.5"/><circle cx="200" cy="145" r="3.5"/><circle cx="340" cy="20" r="3.5"/></g><g font-size="11" fill="#1f2937" text-anchor="middle"><text x="60" y="236">0</text><text x="130" y="236">1</text><text x="200" y="236">2</text><text x="270" y="236">3</text><text x="340" y="236">4</text></g><g font-size="11" fill="#1f2937" text-anchor="end"><text x="54" y="224">0</text><text x="54" y="174">20</text><text x="54" y="124">40</text><text x="54" y="74">60</text><text x="54" y="24">80</text></g><text x="200" y="260" font-size="12" fill="#1f2937" text-anchor="middle">Time (hours)</text><text x="16" y="120" font-size="12" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 120)">Distance from depot (km)</text></svg>`;
+
+const svgEuros = `<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conversion graph from euros to Singapore dollars: a straight line from the origin to 80 euros equals 120 Singapore dollars" font-family="sans-serif"><rect x="0" y="0" width="360" height="270" fill="#ffffff"/><g stroke="#e2e8f0" stroke-width="1"><line x1="95" y1="20" x2="95" y2="220"/><line x1="130" y1="20" x2="130" y2="220"/><line x1="165" y1="20" x2="165" y2="220"/><line x1="200" y1="20" x2="200" y2="220"/><line x1="235" y1="20" x2="235" y2="220"/><line x1="270" y1="20" x2="270" y2="220"/><line x1="305" y1="20" x2="305" y2="220"/><line x1="340" y1="20" x2="340" y2="220"/><line x1="60" y1="195" x2="340" y2="195"/><line x1="60" y1="170" x2="340" y2="170"/><line x1="60" y1="145" x2="340" y2="145"/><line x1="60" y1="120" x2="340" y2="120"/><line x1="60" y1="95" x2="340" y2="95"/><line x1="60" y1="70" x2="340" y2="70"/><line x1="60" y1="45" x2="340" y2="45"/><line x1="60" y1="20" x2="340" y2="20"/></g><line x1="60" y1="220" x2="340" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="20" x2="60" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="220" x2="340" y2="20" stroke="#1f2937" stroke-width="2.5"/><g font-size="11" fill="#1f2937" text-anchor="middle"><text x="60" y="236">0</text><text x="130" y="236">20</text><text x="200" y="236">40</text><text x="270" y="236">60</text><text x="340" y="236">80</text></g><g font-size="11" fill="#1f2937" text-anchor="end"><text x="54" y="224">0</text><text x="54" y="174">30</text><text x="54" y="124">60</text><text x="54" y="74">90</text><text x="54" y="24">120</text></g><text x="200" y="260" font-size="12" fill="#1f2937" text-anchor="middle">Euros (€)</text><text x="16" y="120" font-size="12" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 120)">Singapore dollars (S$)</text></svg>`;
+
+const svgTemp = `<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Temperature conversion graph from degrees Celsius to degrees Fahrenheit: a straight line starting at 0 degrees Celsius equals 32 degrees Fahrenheit, passing through 10 degrees Celsius equals 50 degrees Fahrenheit and 20 degrees Celsius equals 68 degrees Fahrenheit, up to 50 degrees Celsius equals 122 degrees Fahrenheit" font-family="sans-serif"><rect x="0" y="0" width="360" height="270" fill="#ffffff"/><g stroke="#e2e8f0" stroke-width="1"><line x1="110" y1="24" x2="110" y2="220"/><line x1="160" y1="24" x2="160" y2="220"/><line x1="210" y1="24" x2="210" y2="220"/><line x1="260" y1="24" x2="260" y2="220"/><line x1="310" y1="24" x2="310" y2="220"/><line x1="60" y1="192" x2="310" y2="192"/><line x1="60" y1="164" x2="310" y2="164"/><line x1="60" y1="136" x2="310" y2="136"/><line x1="60" y1="108" x2="310" y2="108"/><line x1="60" y1="80" x2="310" y2="80"/><line x1="60" y1="52" x2="310" y2="52"/><line x1="60" y1="24" x2="310" y2="24"/></g><line x1="60" y1="220" x2="310" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="24" x2="60" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="175.2" x2="310" y2="49.2" stroke="#1f2937" stroke-width="2.5"/><g fill="#1f2937"><circle cx="60" cy="175.2" r="3.5"/><circle cx="110" cy="150" r="3.5"/><circle cx="160" cy="124.8" r="3.5"/></g><g font-size="11" fill="#1f2937" text-anchor="middle"><text x="60" y="236">0</text><text x="110" y="236">10</text><text x="160" y="236">20</text><text x="210" y="236">30</text><text x="260" y="236">40</text><text x="310" y="236">50</text></g><g font-size="11" fill="#1f2937" text-anchor="end"><text x="54" y="224">0</text><text x="54" y="196">20</text><text x="54" y="168">40</text><text x="54" y="140">60</text><text x="54" y="112">80</text><text x="54" y="84">100</text><text x="54" y="56">120</text><text x="54" y="28">140</text></g><text x="185" y="260" font-size="12" fill="#1f2937" text-anchor="middle">Temperature (°C)</text><text x="16" y="122" font-size="12" fill="#1f2937" text-anchor="middle" transform="rotate(-90 16 122)">Temperature (°F)</text></svg>`;
+
+const svgBaht = `<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conversion graph comparing two banks from Singapore dollars to Thai baht: solid line P goes from the origin to 50 Singapore dollars equals 1400 baht, and dashed line Q goes from the origin to 50 Singapore dollars equals 1200 baht" font-family="sans-serif"><rect x="0" y="0" width="360" height="270" fill="#ffffff"/><g stroke="#e2e8f0" stroke-width="1"><line x1="110" y1="24" x2="110" y2="220"/><line x1="160" y1="24" x2="160" y2="220"/><line x1="210" y1="24" x2="210" y2="220"/><line x1="260" y1="24" x2="260" y2="220"/><line x1="310" y1="24" x2="310" y2="220"/><line x1="60" y1="192" x2="310" y2="192"/><line x1="60" y1="164" x2="310" y2="164"/><line x1="60" y1="136" x2="310" y2="136"/><line x1="60" y1="108" x2="310" y2="108"/><line x1="60" y1="80" x2="310" y2="80"/><line x1="60" y1="52" x2="310" y2="52"/><line x1="60" y1="24" x2="310" y2="24"/></g><line x1="60" y1="220" x2="310" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="24" x2="60" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="60" y1="220" x2="310" y2="24" stroke="#1f2937" stroke-width="2.5"/><line x1="60" y1="220" x2="310" y2="52" stroke="#334155" stroke-width="2.5" stroke-dasharray="7 5"/><circle cx="310" cy="24" r="3.5" fill="#1f2937"/><circle cx="310" cy="52" r="3.5" fill="#334155"/><text x="318" y="28" font-size="13" font-weight="bold" fill="#1f2937">P</text><text x="318" y="56" font-size="13" font-weight="bold" fill="#334155">Q</text><g font-size="11" fill="#1f2937" text-anchor="middle"><text x="60" y="236">0</text><text x="110" y="236">10</text><text x="160" y="236">20</text><text x="210" y="236">30</text><text x="260" y="236">40</text><text x="310" y="236">50</text></g><g font-size="11" fill="#1f2937" text-anchor="end"><text x="54" y="224">0</text><text x="54" y="196">200</text><text x="54" y="168">400</text><text x="54" y="140">600</text><text x="54" y="112">800</text><text x="54" y="84">1000</text><text x="54" y="56">1200</text><text x="54" y="28">1400</text></g><text x="185" y="260" font-size="12" fill="#1f2937" text-anchor="middle">Singapore dollars (S$)</text><text x="14" y="122" font-size="12" fill="#1f2937" text-anchor="middle" transform="rotate(-90 14 122)">Thai baht (THB)</text></svg>`;
+
 // -------------------------------- papers -----------------------------------
 
 export const mcqPapers: Paper[] = [
@@ -1451,6 +1459,729 @@ export const mcqPapers: Paper[] = [
           "Total mass ÷ total volume.",
         ],
         strategy: "Work with totals",
+      },
+    ],
+  },
+  // ======================================================================
+  // MCQ PAPER 5
+  // ======================================================================
+  {
+    id: "rates-units-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q01",
+        question: "A delivery van carries a load of 1.8 tonnes. What is this mass in kilograms?",
+        options: ["180 kg", "18,000 kg", "1800 kg", "0.0018 kg"],
+        answerIndex: 2,
+        explanation:
+          "1 tonne = 1000 kg, and kilograms are smaller than tonnes so you need more of them: 1.8 × 1000 = 1800 kg. 180 kg multiplies by 100 instead of 1000. 0.0018 kg divides by 1000, going the wrong way and making a heavy van load weigh less than a coin.",
+        difficulty: "warmup",
+        guideRef: "metric-units",
+        hints: ["How many kilograms make 1 tonne, and should the number get bigger or smaller?"],
+        strategy: "Use the conversion factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q02",
+        question:
+          "A flight tracker displays a departure time of 00:40 on the 24-hour clock. What is this time on the 12-hour clock?",
+        options: ["12:40 am", "12:40 pm", "10:40 pm", "1:40 am"],
+        answerIndex: 0,
+        explanation:
+          "On the 24-hour clock, hours starting with 00 are between midnight and 1 am, so 00:40 is 40 minutes after midnight: 12:40 am. 12:40 pm is 40 minutes after midday (12:40 on the 24-hour clock) — confusing midnight with noon is a very common slip. 1:40 am would be 01:40.",
+        difficulty: "warmup",
+        guideRef: "time",
+        hints: ["On the 24-hour clock, 00:00 is midnight. Is 40 minutes after midnight am or pm?"],
+        strategy: "Count on from midnight",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q03",
+        question:
+          "Use 1 UK gallon ≈ 4.5 litres. A car's petrol tank holds 12 UK gallons. About how many litres of petrol does it hold?",
+        options: ["16.5 litres", "2.7 litres", "45 litres", "54 litres"],
+        answerIndex: 3,
+        explanation:
+          "Each gallon is about 4.5 litres, so 12 gallons ≈ 12 × 4.5 = 54 litres (12 × 4 = 48, plus half of 12 is 6). 16.5 litres adds 12 + 4.5, but unit conversions multiply rather than add. 2.7 litres divides 12 by 4.5, going the wrong way — a litre is smaller than a gallon, so the number of litres must be bigger.",
+        difficulty: "warmup",
+        guideRef: "imperial-units",
+        hints: ["A litre is smaller than a gallon, so should the number of litres be bigger or smaller than 12?"],
+        strategy: "Estimate first",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q04",
+        question:
+          "A rectangular park has an area of 35,000 m². Using 1 hectare = 10,000 m², what is its area in hectares?",
+        options: ["350 hectares", "3.5 hectares", "35 hectares", "0.35 hectares"],
+        answerIndex: 1,
+        explanation:
+          "A hectare is a bigger unit than a square metre (100 m × 100 m = 10,000 m²), so divide by 10,000: 35,000 ÷ 10,000 = 3.5 hectares. 35 hectares divides by 1000 instead of 10,000 — sliding the digits three places instead of four. 350 hectares divides by 100, using only one side length of the 100 m square.",
+        difficulty: "warmup",
+        guideRef: "area-volume-units",
+        hints: ["How many lots of 10,000 m² fit into 35,000 m²?"],
+        strategy: "Use the conversion factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q05",
+        question: "A student earns $100 for working an 8-hour shift at a bookshop. What is her hourly rate of pay?",
+        options: ["$800 per hour", "$92 per hour", "$12.50 per hour", "$0.08 per hour"],
+        answerIndex: 2,
+        explanation:
+          "'Per hour' means divide by the number of hours: $100 ÷ 8 = $12.50 per hour. $800 per hour multiplies instead of dividing. $0.08 per hour is 8 ÷ 100, dividing upside down (that gives hours worked per dollar, not dollars per hour).",
+        difficulty: "warmup",
+        guideRef: "density-and-rates",
+        hints: ["'Per hour' means 'for each 1 hour'. What should you divide $100 by?"],
+        strategy: "Find one unit first",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q06",
+        question:
+          "A glass bottle holds 65 cl (centilitres) of sparkling water. What is this capacity in millilitres and in litres?",
+        options: [
+          "650 ml and 0.65 litres",
+          "6500 ml and 6.5 litres",
+          "65 ml and 0.065 litres",
+          "650 ml and 6.5 litres",
+        ],
+        answerIndex: 0,
+        explanation:
+          "1 cl = 10 ml, so 65 cl = 65 × 10 = 650 ml. And 100 cl = 1 litre (centi- means one hundredth), so 65 cl = 65 ÷ 100 = 0.65 litres. 650 ml and 6.5 litres gets the millilitres right but divides by 10 instead of 100 for litres — 6.5 litres would be 6500 ml. 65 ml treats centilitres as if they were millilitres.",
+        difficulty: "core",
+        guideRef: "metric-units",
+        hints: [
+          "Recall that 10 ml = 1 cl and 100 cl = 1 litre.",
+          "To change cl to ml, multiply by 10. To change cl to litres, divide by 100.",
+        ],
+        strategy: "Use the conversion factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q07",
+        question: "A high-speed ferry cruises at 90 km/h. What is its speed in metres per second (m/s)?",
+        options: ["324 m/s", "1.5 m/s", "15 m/s", "25 m/s"],
+        answerIndex: 3,
+        explanation:
+          "90 km/h = 90,000 m in 3600 s, so 90,000 ÷ 3600 = 25 m/s (equivalently, 90 ÷ 3.6 = 25). 324 m/s multiplies by 3.6 instead of dividing — that is faster than the speed of sound! 1.5 m/s is 90 ÷ 60, which is actually 1.5 km per minute, not metres per second.",
+        difficulty: "core",
+        guideRef: "speed",
+        hints: [
+          "To change km/h into m/s, do you multiply or divide by 3.6?",
+          "Or write 90 km as 90,000 m and 1 hour as 3600 seconds, then divide.",
+        ],
+        strategy: "Make the units match",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q08",
+        question: "A square microchip has an area of 4.5 cm². What is its area in mm²?",
+        options: ["45 mm²", "450 mm²", "4500 mm²", "0.045 mm²"],
+        answerIndex: 1,
+        explanation:
+          "1 cm = 10 mm, so 1 cm² = 10 × 10 = 100 mm². Therefore 4.5 cm² = 4.5 × 100 = 450 mm². 45 mm² is the classic area trap: multiplying by 10 uses the *length* factor instead of squaring it. 4500 mm² cubes the factor (× 1000), which is for *volume* (cm³ to mm³), not area.",
+        difficulty: "core",
+        guideRef: "area-volume-units",
+        hints: [
+          "For area, you must square the length conversion factor.",
+          "1 cm = 10 mm, so 1 cm² = 10 × 10 = ? mm².",
+        ],
+        strategy: "Square the length factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q09",
+        question:
+          "A British road sign says the next town is 40 miles away. A car drives at a steady 80 km/h. Using 5 miles ≈ 8 km, about how many minutes will the drive take?",
+        options: ["30 minutes", "80 minutes", "48 minutes", "18.75 minutes"],
+        answerIndex: 2,
+        explanation:
+          "First convert miles to km: 40 miles is 8 lots of 5 miles, so 40 miles ≈ 8 × 8 = 64 km. Then time = distance ÷ speed = 64 ÷ 80 = 0.8 hours. Change decimal hours to minutes: 0.8 × 60 = 48 minutes. 30 minutes forgets to convert miles and divides 40 by 80 (0.5 h). 80 minutes reads 0.8 hours as 80 minutes instead of multiplying 0.8 by 60. 18.75 minutes converts miles the wrong way (40 ÷ 1.6 = 25 km).",
+        difficulty: "core",
+        guideRef: "imperial-units",
+        hints: [
+          "The distance is in miles, but the speed is in km/h. Convert 40 miles into kilometres first.",
+          "Find the time in hours using time = distance ÷ speed.",
+          "Multiply the decimal hours by 60 to turn them into minutes.",
+        ],
+        strategy: "Convert first, then calculate",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q10",
+        question:
+          "A night ferry arrives at its destination at 01:20 after a voyage of 3 hours 45 minutes. At what time did the ferry depart? Give your answer using the 24-hour clock.",
+        options: ["22:35", "21:35", "21:75", "22:25"],
+        answerIndex: 1,
+        explanation:
+          "Count backwards through midnight in steps: 01:20 back 1 h 20 min reaches 00:00 (midnight). That leaves 3 h 45 min − 1 h 20 min = 2 h 25 min still to go back. Counting back 2 h from midnight gives 22:00, and back another 25 min gives 21:35. (Check forwards: 21:35 + 3 h = 00:35, + 45 min = 01:20.) 22:35 forgets to drop from 22 to 21 when stepping back across 22:00. 21:75 comes from decimal subtraction (25.20 − 3.45), borrowing 100 instead of 60.",
+        difficulty: "core",
+        guideRef: "time",
+        hints: [
+          "Work backwards from 01:20 to midnight (00:00) first.",
+          "01:20 to 00:00 uses up 1 h 20 min of the 3 h 45 min voyage. How much time is left?",
+          "Count back the remaining 2 h 25 min from 24:00 (midnight).",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q11",
+        question:
+          "The distance–time graph shows a delivery van's 4-hour journey from its depot. What is the van's average speed for the whole journey, including the stop?",
+        diagram: svgVanTrip,
+        options: ["20 km/h", "26.7 km/h", "27.5 km/h", "25 km/h"],
+        answerIndex: 0,
+        explanation:
+          "Average speed = total distance ÷ total time, with stops included. The van travels 80 km altogether in 4 hours, so 80 ÷ 4 = 20 km/h. 26.7 km/h leaves out the 1-hour flat resting section (80 ÷ 3). 27.5 km/h takes the mean of the two moving speeds (30 km/h and 25 km/h), ignoring both the stop and the unequal times. 25 km/h is the speed of only the final 2-hour leg (50 ÷ 2).",
+        difficulty: "core",
+        guideRef: "speed",
+        hints: [
+          "What does the flat horizontal section between 1 hour and 2 hours mean?",
+          "Average speed = total distance ÷ total time — remember to include the stop.",
+          "Read the total distance at 4 hours and divide by 4.",
+        ],
+        strategy: "Work with totals",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q12",
+        question:
+          "The conversion graph changes euros (€) into Singapore dollars (S$). Use the graph to find how many euros you get for S$75.",
+        diagram: svgEuros,
+        options: ["€112.50", "€60", "€45", "€50"],
+        answerIndex: 3,
+        explanation:
+          "Check both scales first: on the vertical axis, two small squares equal S$30, so each small square is S$15, placing S$75 on the gridline halfway between S$60 and S$90. On the horizontal axis, two small squares equal €20, so each small square is €10. Moving across from S$75 to the line and straight down lands halfway between €40 and €60, which is €50. €112.50 multiplies 75 by 1.5, converting €75 into dollars instead of S$75 into euros. €45 misreads each small horizontal square as €5 instead of €10.",
+        difficulty: "core",
+        guideRef: "conversion-graphs",
+        hints: [
+          "Work out what one small grid square is worth on each axis before reading.",
+          "Start at S$75 on the vertical axis (halfway between 60 and 90) and go horizontally to the line.",
+          "Drop straight down to the euros axis — what number lies halfway between 40 and 60?",
+        ],
+        strategy: "Read the scale carefully",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q13",
+        question:
+          "A solid iron cube has a density of 7.9 g/cm³. It is cut cleanly into two identical halves. What is the density of each half?",
+        options: [
+          "3.95 g/cm³ — each half has half the mass",
+          "15.8 g/cm³ — the same material is packed into half the volume",
+          "7.9 g/cm³ — both mass and volume halve, so the density stays the same",
+          "It cannot be found without knowing the edge length of the cube",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Density = mass ÷ volume, and it is a property of the *material*, not the size of the piece. Cutting the iron cube in half halves both its mass and its volume, so {{(mass/2)/(volume/2) = mass/volume}} = 7.9 g/cm³. 3.95 g/cm³ halves the mass while forgetting that the volume also halved. 15.8 g/cm³ halves the volume while forgetting that the mass also halved.",
+        difficulty: "core",
+        guideRef: "density-and-rates",
+        hints: [
+          "When you cut the cube in half, what happens to its mass AND what happens to its volume?",
+          "Try a concrete example: suppose the whole cube has volume 10 cm³ and mass 79 g. Find mass ÷ volume for one half.",
+        ],
+        strategy: "Try small cases",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q14",
+        question:
+          "Dish soap is sold in two bottles:\n\n- Medium bottle: 750 ml for $3.60\n- Large bottle: 1.2 litres for $5.40\n\nWhich bottle is better value for money?",
+        options: [
+          "The large bottle — it costs $4.50 per litre, compared with $4.80 per litre",
+          "The medium bottle — it costs $3.60, which is cheaper than $5.40",
+          "The medium bottle — 750 ÷ 3.60 gives a much bigger number than 1.2 ÷ 5.40",
+          "The medium bottle — 3.60 × 0.75 gives $2.70 per litre, against $4.50 per litre",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Put both sizes into litres before comparing: 750 ml = 0.75 litres. Medium: $3.60 ÷ 0.75 = $4.80 per litre. Large: $5.40 ÷ 1.2 = $4.50 per litre. The lower price per litre wins, so the large bottle is better value. Comparing 750 ÷ 3.60 with 1.2 ÷ 5.40 mixes millilitres and litres without converting them to the same unit. Multiplying 3.60 × 0.75 goes the wrong way — 1 litre is *more* than 0.75 litres, so 1 litre must cost *more* than $3.60, not less.",
+        difficulty: "core",
+        guideRef: "density-and-rates",
+        hints: [
+          "One bottle is given in ml and the other in litres — convert both to litres first.",
+          "Find the price per litre for each bottle by dividing cost by litres.",
+          "Medium: 3.60 ÷ 0.75. Large: 5.40 ÷ 1.2.",
+        ],
+        strategy: "Compare unit rates",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q15",
+        question:
+          "The graph converts temperatures between degrees Celsius (°C) and degrees Fahrenheit (°F), using {{F = 1.8C + 32}}. At 10 °C the temperature is 50 °F. Why is 20 °C **not** equal to 100 °F?",
+        diagram: svgTemp,
+        options: [
+          "Because the graph is curved, so the step up gets smaller each time",
+          "Because the straight line does not pass through the origin (0 °C is 32 °F), so °C and °F are not in direct proportion",
+          "Because 20 °C is actually 132 °F — you have to double 50 °F and add 32 °F",
+          "Because °F increases by 10 for every 10 °C, so 20 °C is 60 °F",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Two quantities are in direct proportion only when their graph is a straight line **through the origin (0, 0)**. Because 0 °C = 32 °F, the + 32 lifts the straight line off the origin, so doubling °C does not double °F: 20 °C = 1.8 × 20 + 32 = 68 °F (not 100 °F). Thinking any straight-line graph allows doubling is a classic misconception. The line is completely straight, not curved, and every +10 °C adds +18 °F, not +10 °F.",
+        difficulty: "core",
+        guideRef: "conversion-graphs",
+        hints: [
+          "Look at where the line meets the vertical axis when the temperature is 0 °C.",
+          "Work out 1.8 × 20 + 32, and recall what a graph must pass through for direct proportion.",
+        ],
+        strategy: "Check the origin",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q16",
+        question:
+          "A wooden crate weighs 960 N. A warehouse floor can safely support a pressure of at most 800 N/m². Using pressure = force ÷ area, what is the smallest base area the crate can have?",
+        options: ["0.83 m²", "160 m²", "768,000 m²", "1.2 m²"],
+        answerIndex: 3,
+        explanation:
+          "Rearranging pressure = force ÷ area gives area = force ÷ pressure = 960 ÷ 800 = 1.2 m². (Check: 960 N ÷ 1.2 m² = 800 N/m².) 0.83 m² divides 800 by 960 — upside down; on 0.83 m² the pressure would exceed 1150 N/m² and damage the floor. 768,000 m² multiplies force by pressure instead of dividing.",
+        difficulty: "core",
+        guideRef: "pressure",
+        hints: [
+          "You know the force (960 N) and the maximum pressure (800 N/m²). Rearrange {{P = F/A}} to make area the subject.",
+          "Area = force ÷ pressure = 960 ÷ 800.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q17",
+        question:
+          "A closed packet of 500 sheets of printing paper is 5.5 cm thick. What is the thickness of one sheet of paper, in millimetres?",
+        options: ["0.11 mm", "0.011 mm", "1.1 mm", "9.1 mm"],
+        answerIndex: 0,
+        explanation:
+          "First convert the stack's height into millimetres: 5.5 cm = 5.5 × 10 = 55 mm. Then divide by 500 sheets: 55 ÷ 500 = 0.11 mm. 0.011 mm forgets to convert 5.5 cm into mm first (5.5 ÷ 500 = 0.011 *cm*). 1.1 mm uses 1 cm = 100 mm instead of 10 mm — a single sheet of paper is nowhere near a millimetre thick! 9.1 mm divides 500 by 55 upside down (sheets per mm).",
+        difficulty: "core",
+        guideRef: "metric-units",
+        hints: [
+          "Change 5.5 cm into millimetres first: 1 cm = 10 mm.",
+          "Share the total thickness in mm equally among all 500 sheets.",
+          "55 ÷ 500 is the same as 11 ÷ 100.",
+        ],
+        strategy: "Convert first, then calculate",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q18",
+        question:
+          "A rectangular aquarium has a base measuring 50 cm by 40 cm and contains water to a depth of 30 cm. All of this water is poured into an empty rectangular tank with a base measuring 1 m by 60 cm. How deep is the water in the second tank?",
+        options: ["1000 cm", "15 cm", "10 cm", "100 cm"],
+        answerIndex: 2,
+        explanation:
+          "The volume of water stays the same: 50 × 40 × 30 = 60,000 cm³. Convert the second tank's base into centimetres: 1 m = 100 cm, so base area = 100 × 60 = 6000 cm². New depth = volume ÷ base area = 60,000 ÷ 6000 = 10 cm. 1000 cm forgets to convert 1 m into 100 cm (60,000 ÷ 60). 15 cm halves 30 cm because 100 cm is double 50 cm, forgetting that the width also grew from 40 cm to 60 cm. 100 cm uses 1 m = 10 cm.",
+        difficulty: "challenge",
+        guideRef: "area-volume-units",
+        hints: [
+          "When water is poured from one tank to another, what quantity stays unchanged?",
+          "Find the volume of water in cm³, and convert 1 m into cm for the second tank's base.",
+          "New depth = volume of water ÷ new base area = 60,000 ÷ (100 × 60).",
+        ],
+        strategy: "Keep units consistent",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q19",
+        question:
+          "A coach must cover a 240 km route in exactly 4 hours, including a 30-minute rest stop halfway. It travels the first 120 km at a steady 60 km/h. What steady speed must it average for the remaining 120 km to arrive on time?",
+        options: ["60 km/h", "90 km/h", "70.6 km/h", "80 km/h"],
+        answerIndex: 3,
+        explanation:
+          "First leg time = 120 ÷ 60 = 2 hours. Add the 30-minute (0.5-hour) rest stop: 2.5 hours have already been used. Time remaining = 4 − 2.5 = 1.5 hours. Required speed = 120 ÷ 1.5 = 80 km/h. 60 km/h forgets to subtract the 30-minute stop (leaving 2 hours instead of 1.5 hours). 70.6 km/h writes 30 minutes as 0.3 hours, giving 1.7 hours left (120 ÷ 1.7 ≈ 70.6).",
+        difficulty: "challenge",
+        guideRef: "speed",
+        hints: [
+          "How long did the first 120 km take at 60 km/h?",
+          "Subtract both the driving time AND the 30-minute rest stop (0.5 hours) from the 4-hour total.",
+          "You have 120 km left to cover in 1.5 hours: speed = distance ÷ time.",
+        ],
+        strategy: "Split into stages",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m5-q20",
+        question:
+          "A solid stone statue rests on a flat floor and exerts a pressure of 1200 Pa. A larger statue has twice the weight and sits on a rectangular base whose length and width are both doubled. What pressure does the larger statue exert?",
+        options: ["1200 Pa", "600 Pa", "2400 Pa", "300 Pa"],
+        answerIndex: 1,
+        explanation:
+          "Doubling both the length and the width makes the base area 2 × 2 = 4 times as big, while the weight (force) only doubles. Since pressure = force ÷ area, the new pressure is {{(2F)/(4A) = 1/2 * F/A}} = 1200 ÷ 2 = 600 Pa. 1200 Pa assumes doubling the weight and doubling the edge lengths cancel each other out, forgetting that area scales by the *square* of the length factor. 300 Pa divides by 4 for the larger area but forgets that the weight also doubled.",
+        difficulty: "challenge",
+        guideRef: "pressure",
+        hints: [
+          "If both the length and width of a rectangle double, how many times bigger does its area become?",
+          "Try simple numbers: suppose the first statue weighs 1200 N on a 1 m × 1 m base (1 m²).",
+          "Now double the weight to 2400 N and double each base edge to 2 m × 2 m (4 m²). Find force ÷ area.",
+        ],
+        strategy: "Try small cases",
+      },
+    ],
+  },
+  // ======================================================================
+  // MCQ PAPER 6
+  // ======================================================================
+  {
+    id: "rates-units-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q01",
+        question: "Which unit is the most sensible for measuring the thickness of a smartphone?",
+        options: ["Kilometres (km)", "Millimetres (mm)", "Metres (m)", "Grams (g)"],
+        answerIndex: 1,
+        explanation:
+          "A smartphone is typically about 8 mm thick, so millimetres give a clear, manageable number. In metres it would be a tiny decimal (0.008 m), and kilometres are for long road distances. Grams measure *mass*, not length or thickness.",
+        difficulty: "warmup",
+        guideRef: "metric-units",
+        hints: ["First rule out any unit that does not measure length, then picture how thick a phone is next to a ruler."],
+        strategy: "Estimate first",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q02",
+        question: "A rainwater harvesting tank holds 4500 litres of water. What is this volume in cubic metres (m³)?",
+        options: ["4,500,000 m³", "45 m³", "0.45 m³", "4.5 m³"],
+        answerIndex: 3,
+        explanation:
+          "1 m³ = 1000 litres, and m³ is the bigger unit so divide by 1000: 4500 ÷ 1000 = 4.5 m³. 4,500,000 m³ multiplies by 1000 instead of dividing — that would be enough water to fill nearly two thousand Olympic swimming pools. 45 m³ divides by 100 instead of 1000.",
+        difficulty: "warmup",
+        guideRef: "area-volume-units",
+        hints: ["How many litres make 1 cubic metre (1 m³)?"],
+        strategy: "Use the conversion factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q03",
+        question:
+          "Use 1 kg ≈ 2.2 lb (pounds). A checked suitcase has a mass of 15 kg. About how many pounds does it weigh?",
+        options: ["33 lb", "6.8 lb", "17.2 lb", "330 lb"],
+        answerIndex: 0,
+        explanation:
+          "Each kilogram is about 2.2 lb, so 15 kg ≈ 15 × 2.2 = 33 lb (15 × 2 = 30, plus 15 × 0.2 = 3). 6.8 lb divides 15 by 2.2, converting the wrong way — a pound is lighter than a kilogram, so the number of pounds must be bigger. 17.2 lb adds 2.2 instead of multiplying.",
+        difficulty: "warmup",
+        guideRef: "imperial-units",
+        hints: ["Is a pound lighter or heavier than a kilogram? So should the number of pounds be more or less than 15?"],
+        strategy: "Estimate first",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q04",
+        question: "A bus ride lasts 36 minutes. What is this time in hours, as a decimal?",
+        options: ["0.36 hours", "1.67 hours", "0.6 hours", "3.6 hours"],
+        answerIndex: 2,
+        explanation:
+          "There are 60 minutes in an hour, so divide by 60: 36 ÷ 60 = {{36/60}} = {{6/10}} = 0.6 hours. 0.36 hours divides by 100 as if an hour had 100 minutes — the classic decimal-time trap. 1.67 hours is 60 ÷ 36, dividing upside down.",
+        difficulty: "warmup",
+        guideRef: "time",
+        hints: ["To turn minutes into hours, divide by 60 (not 100)."],
+        strategy: "Use the conversion factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q05",
+        question: "A scooter moves at a steady 15 m/s. What is this speed in km/h?",
+        options: ["4.2 km/h", "54 km/h", "900 km/h", "150 km/h"],
+        answerIndex: 1,
+        explanation:
+          "To change m/s into km/h, multiply by 3.6: 15 × 3.6 = 54 km/h. (Check: 15 m/s × 3600 s = 54,000 m in 1 hour = 54 km/h.) 4.2 km/h divides by 3.6, going the wrong way. 900 km/h multiplies 15 by 60 — that gives 900 metres per *minute*, not km/h.",
+        difficulty: "warmup",
+        guideRef: "speed",
+        hints: ["Remember: m/s × 3.6 = km/h (or find how many metres it travels in 3600 seconds, then change to km)."],
+        strategy: "Use the conversion factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q06",
+        question:
+          "Each vitamin C tablet contains 500 mg of vitamin C. A bottle holds 80 tablets. What is the total mass of vitamin C in the bottle, in grams?",
+        options: ["40,000 g", "400 g", "4 g", "40 g"],
+        answerIndex: 3,
+        explanation:
+          "Total mass = 80 × 500 mg = 40,000 mg. Since 1000 mg = 1 g, divide by 1000: 40,000 ÷ 1000 = 40 g. (Or convert first: 500 mg = 0.5 g, and 80 × 0.5 g = 40 g.) 40,000 g forgets to convert milligrams into grams — that would weigh 40 kg! 400 g divides by 100 instead of 1000.",
+        difficulty: "core",
+        guideRef: "metric-units",
+        hints: [
+          "You can either convert 500 mg into grams first, or find the total in mg and convert at the end.",
+          "1000 mg = 1 g, so 500 mg = 0.5 g.",
+        ],
+        strategy: "Convert first, then calculate",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q07",
+        question:
+          "A solid metal cube with edges of 4 cm has a mass of 172.8 g. Using the table, which material could the cube be made of?\n\n| Material | Density (g/cm³) |\n|---|---|\n| Ice | 0.92 |\n| Aluminium | 2.7 |\n| Iron | 7.9 |\n| Gold | 19.3 |",
+        options: [
+          "Aluminium — its density is 2.7 g/cm³",
+          "Iron — 172.8 ÷ 16 gives 10.8 g/cm³, closest to iron",
+          "Gold — 172.8 ÷ 12 gives 14.4 g/cm³, closest to gold",
+          "Ice — 64 ÷ 172.8 gives 0.37 g/cm³, less than 1 g/cm³",
+        ],
+        answerIndex: 0,
+        explanation:
+          "First find the volume of the cube: 4 × 4 × 4 = 64 cm³. Then density = mass ÷ volume = 172.8 ÷ 64 = 2.7 g/cm³, which matches aluminium exactly. Dividing by 16 uses the *area* of one face (4 × 4) instead of the volume. Dividing by 12 multiplies 4 by 3 instead of cubing 4. Dividing 64 by 172.8 puts volume over mass — upside down.",
+        difficulty: "core",
+        guideRef: "density-and-rates",
+        hints: [
+          "Find the volume of a cube with edges of 4 cm first: length × width × height.",
+          "Volume = 4 × 4 × 4 = 64 cm³. Now use density = mass ÷ volume.",
+        ],
+        strategy: "Calculate, then compare",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q08",
+        question: "A nature reserve has an area of 0.35 km². What is this area in square metres (m²)?",
+        options: ["350 m²", "3500 m²", "350,000 m²", "35,000 m²"],
+        answerIndex: 2,
+        explanation:
+          "1 km = 1000 m, so 1 km² = 1000 × 1000 = 1,000,000 m². Therefore 0.35 km² = 0.35 × 1,000,000 = 350,000 m². 350 m² multiplies by 1000 — using the *length* factor instead of squaring it. 3500 m² multiplies by 10,000, confusing km² → m² with the m² → cm² factor.",
+        difficulty: "core",
+        guideRef: "area-volume-units",
+        hints: [
+          "1 km = 1000 m. For area, square the length conversion factor.",
+          "1 km² = 1000 × 1000 = 1,000,000 m². Multiply 0.35 by 1,000,000.",
+        ],
+        strategy: "Square the length factor",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q09",
+        question:
+          "Leo converts 56 km into miles using 5 miles ≈ 8 km. He writes:\n\n    56 ÷ 5 × 8 = 89.6 miles\n\nWhat was his mistake?",
+        options: [
+          "Nothing — 89.6 miles is correct",
+          "He converted the wrong way — he should do 56 ÷ 8 × 5 = 35 miles",
+          "He should have subtracted 3 from 56 — it should be 53 miles",
+          "He should have divided 56 by 8 only — it should be 7 miles",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A mile is longer than a kilometre, so for the same distance the number of miles must be *smaller* than 56. Each 8 km is about 5 miles, so 56 km is 56 ÷ 8 = 7 lots of 8 km, which is 7 × 5 = 35 miles. Leo used the miles → km rule (÷ 5 × 8) backwards. Subtracting 3 treats a proportional conversion as addition/subtraction. Stopping at 56 ÷ 8 = 7 counts the *groups* of 5 miles and forgets to multiply by 5.",
+        difficulty: "core",
+        guideRef: "imperial-units",
+        hints: [
+          "Should 56 km be *more* or *fewer* than 56 miles?",
+          "How many lots of 8 km fit into 56 km? Each lot is worth 5 miles.",
+        ],
+        strategy: "Spot the error",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q10",
+        question:
+          "A flight departs Singapore at 22:45 Singapore time and takes 6 hours 50 minutes to reach Tokyo. Tokyo time is 1 hour **ahead** of Singapore time. What is the local time in Tokyo when the plane lands?",
+        options: ["04:35", "05:35", "05:95", "06:35"],
+        answerIndex: 3,
+        explanation:
+          "First find the landing time in Singapore time: 22:45 + 6 hours = 04:45 (next morning); 04:45 + 15 min = 05:00; + 35 min = 05:35 Singapore time. Since Tokyo is 1 hour *ahead*, add 1 hour: 05:35 + 1 h = 06:35 Tokyo time. 05:35 forgets the time-zone change. 04:35 subtracts 1 hour instead of adding it. 05:95 adds 45 + 50 = 95 minutes without carrying 60 minutes into the next hour.",
+        difficulty: "core",
+        guideRef: "time",
+        hints: [
+          "First add 6 hours 50 minutes to 22:45 to get the landing time in Singapore time.",
+          "Count on: 22:45 + 6 h = 04:45, then add 50 minutes past 05:00.",
+          "Tokyo is 1 hour *ahead* of Singapore — do you add or subtract 1 hour?",
+        ],
+        strategy: "Count on using a time line",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q11",
+        question:
+          "A delivery cyclist rides for 45 minutes at 20 km/h, then for 15 minutes at 12 km/h. What is his average speed for the whole hour?",
+        options: ["16 km/h", "15 km/h", "18 km/h", "32 km/h"],
+        answerIndex: 2,
+        explanation:
+          "Find the distance covered in each part: 45 min = {{3/4}} h, so 20 × {{3/4}} = 15 km; 15 min = {{1/4}} h, so 12 × {{1/4}} = 3 km. Total distance = 15 + 3 = 18 km in 1 hour, giving 18 ÷ 1 = 18 km/h. 16 km/h is the mean of 20 and 12 — but he spent three times as long at 20 km/h, so the average speed is pulled closer to 20. 32 km/h simply adds the two speeds.",
+        difficulty: "core",
+        guideRef: "speed",
+        hints: [
+          "Did he spend equal amounts of time at 20 km/h and 12 km/h?",
+          "Convert 45 minutes ({{3/4}} h) and 15 minutes ({{1/4}} h) into hours, then find the distance for each part.",
+          "Average speed = total distance ÷ total time.",
+        ],
+        strategy: "Split into stages",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q12",
+        question:
+          "The conversion graph compares the exchange rates of Bank P (solid line) and Bank Q (dashed line) for changing Singapore dollars (S$) into Thai baht. Which bank gives more baht per dollar, and by how much?",
+        diagram: svgBaht,
+        options: [
+          "Bank P — by 4 baht per dollar",
+          "Bank P — by 200 baht per dollar",
+          "Bank Q — by 4 baht per dollar",
+          "Bank P — by 28 baht per dollar",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The gradient (steepness) of each line is the rate in baht per dollar, so the steeper line (Bank P) gives more baht per dollar. At S$50, Bank P gives 1400 baht → 1400 ÷ 50 = 28 baht per dollar, while Bank Q gives 1200 baht → 1200 ÷ 50 = 24 baht per dollar. Bank P gives 28 − 24 = 4 baht more per dollar. 200 baht is the total difference for S$50, not per *one* dollar. 28 baht per dollar is Bank P's full rate rather than the difference between the two banks.",
+        difficulty: "core",
+        guideRef: "conversion-graphs",
+        hints: [
+          "When two lines share the same axes, the steeper line has the bigger rate.",
+          "Read the baht given for S$50 by each bank, then divide by 50 to get the rate per dollar.",
+          "Bank P: 1400 ÷ 50. Bank Q: 1200 ÷ 50. Find the difference.",
+        ],
+        strategy: "Read the gradient",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q13",
+        question:
+          "A water tank starts empty. A tap pours water in at 12 litres per minute, while a small leak lets water out at 4 litres per minute. How long does it take to fill the tank with 200 litres of water?",
+        options: ["12.5 minutes", "16.7 minutes", "50 minutes", "25 minutes"],
+        answerIndex: 3,
+        explanation:
+          "Every minute, 12 litres enter and 4 litres leak away, so the net filling rate is 12 − 4 = 8 litres per minute. Time = 200 ÷ 8 = 25 minutes. 12.5 minutes adds the two rates (12 + 4 = 16 l/min) as if the leak were helping to fill the tank instead of draining it. 16.7 minutes ignores the leak completely (200 ÷ 12).",
+        difficulty: "core",
+        guideRef: "density-and-rates",
+        hints: [
+          "In one minute, 12 litres go in and 4 litres escape. How many litres actually stay in the tank each minute?",
+          "Divide 200 litres by the net filling rate per minute.",
+        ],
+        strategy: "Find the net rate",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q14",
+        question: "Which of these four durations is the **longest**?",
+        options: ["1.4 hours", "5400 seconds", "85 minutes", "1 hour 20 minutes"],
+        answerIndex: 1,
+        explanation:
+          "Convert all four durations into minutes so they can be compared fairly: 1.4 hours = 1.4 × 60 = 84 minutes; 5400 seconds = 5400 ÷ 60 = 90 minutes; 85 minutes = 85 minutes; 1 hour 20 minutes = 80 minutes. So 5400 seconds (1 h 30 min) is the longest. 1.4 hours is the main trap: misreading 1.4 h as 1 h 40 min makes it look like 100 minutes, when 0.4 h is really 24 minutes.",
+        difficulty: "core",
+        guideRef: "time",
+        hints: [
+          "Change all four durations into the same unit — minutes is easiest.",
+          "Careful: 1.4 hours is NOT 1 h 40 min (multiply 0.4 by 60), and seconds → minutes is ÷ 60.",
+          "Compare 84 min, 90 min, 85 min and 80 min.",
+        ],
+        strategy: "Convert to a common unit",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q15",
+        question:
+          "Which of these relationships would give a straight-line graph passing through the origin (0, 0), showing **direct proportion**?",
+        options: [
+          "Converting degrees Celsius (°C) into degrees Fahrenheit (°F)",
+          "A plumber's bill with a $40 call-out fee plus $25 per hour",
+          "Converting inches into centimetres",
+          "A mobile phone plan costing $15 per month plus $2 per gigabyte of data",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Direct proportion requires both a constant rate (straight line) and zero matching zero (passing through the origin). 0 inches = 0 cm, and each inch adds about 2.5 cm, so inches ↔ centimetres passes through (0, 0). The other three all have a fixed starting amount even at zero (32 °F at 0 °C, a $40 call-out fee, a $15 monthly fee), so their straight lines miss the origin.",
+        difficulty: "core",
+        guideRef: "conversion-graphs",
+        hints: [
+          "Test what happens when the first quantity is 0 in each case.",
+          "Only a relationship where 0 maps to 0 passes through the origin (0, 0).",
+        ],
+        strategy: "Check the origin",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q16",
+        question:
+          "A hydraulic press applies a pressure of 450 N/m² over a flat metal plate of area 0.4 m². Using pressure = force ÷ area, what force does it exert?",
+        options: ["180 N", "1125 N", "1800 N", "449.6 N"],
+        answerIndex: 0,
+        explanation:
+          "Rearranging pressure = force ÷ area gives force = pressure × area = 450 × 0.4 = 180 N. (Check: 180 N ÷ 0.4 m² = 450 N/m².) 1125 N divides 450 by 0.4 instead of multiplying. 1800 N multiplies by 4 instead of 0.4 — a place-value slip.",
+        difficulty: "core",
+        guideRef: "pressure",
+        hints: [
+          "Each square metre carries 450 N, and the plate has an area of 0.4 m². Should the force be bigger or smaller than 450 N?",
+          "Rearrange {{P = F/A}} to get force = pressure × area.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q17",
+        question:
+          "A sharp thumbtack presses onto a noticeboard with a pressure of 2.5 N/cm². What is this pressure in pascals (N/m²)?",
+        options: ["250 Pa", "0.00025 Pa", "2500 Pa", "25,000 Pa"],
+        answerIndex: 3,
+        explanation:
+          "1 N/m² = 1 Pa, and 1 m² = 100 × 100 = 10,000 cm². Because a square metre is 10,000 times larger than a square centimetre, a pressure of 2.5 N on *each* cm² puts 2.5 × 10,000 = 25,000 N on a whole square metre — so 25,000 Pa. 0.00025 Pa divides by 10,000 by mistake, forgetting that area is on the *bottom* of pressure = force ÷ area. 250 Pa multiplies by 100 instead of 10,000.",
+        difficulty: "core",
+        guideRef: "pressure",
+        hints: [
+          "How many square centimetres fit inside 1 square metre?",
+          "If every 1 cm² carries 2.5 N, how many newtons would 10,000 of those squares (1 m²) carry?",
+        ],
+        strategy: "Scale up from one unit",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q18",
+        question:
+          "Small wooden cubes, each with edges of 5 cm, are packed neatly into a rectangular cardboard box measuring 0.4 m long, 0.3 m wide and 25 cm high. What is the greatest number of cubes that can fit inside the box?",
+        options: ["240", "6000", "1200", "48"],
+        answerIndex: 0,
+        explanation:
+          "Convert all box dimensions to cm: 0.4 m = 40 cm, 0.3 m = 30 cm, and height = 25 cm. Count how many 5 cm cubes fit along each edge: 40 ÷ 5 = 8 along the length, 30 ÷ 5 = 6 along the width, and 25 ÷ 5 = 5 high. Total cubes = 8 × 6 × 5 = 240. (Volume check: 30,000 cm³ ÷ 125 cm³ = 240.) 6000 divides the box volume by the edge length 5 cm instead of the cube volume 125 cm³. 1200 divides by 25 cm² (the face area) instead of 125 cm³. 48 is only a single bottom layer (8 × 6).",
+        difficulty: "challenge",
+        guideRef: "area-volume-units",
+        hints: [
+          "Put all three dimensions of the cardboard box into centimetres first.",
+          "How many 5 cm cubes fit along 40 cm? Along 30 cm? Along 25 cm?",
+          "Multiply the three counts together: length count × width count × height count.",
+        ],
+        strategy: "Convert first, then calculate",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q19",
+        question:
+          "Maya and Leo start together at the same point on a 400 m circular athletics track and run in the same direction. Maya runs at a steady 5 m/s and Leo runs at a steady 3 m/s. After how many seconds does Maya lap Leo for the first time?",
+        options: ["50 seconds", "200 seconds", "80 seconds", "100 seconds"],
+        answerIndex: 1,
+        explanation:
+          "Because they run in the same direction, Maya pulls 5 − 3 = 2 m further ahead of Leo every second. To lap him, she must gain one full 400 m lap on him, which takes 400 ÷ 2 = 200 seconds. (Check: in 200 s, Maya runs 1000 m and Leo runs 600 m — a gap of 400 m.) 50 seconds adds their speeds (400 ÷ 8), which is when they would meet if running in *opposite* directions. 80 seconds is the time for Maya to run 400 m (400 ÷ 5), ignoring that Leo is also moving forward.",
+        difficulty: "challenge",
+        guideRef: "speed",
+        hints: [
+          "Every second, how many metres further ahead of Leo does Maya get?",
+          "To lap Leo on a 400 m track, how many metres ahead of him must Maya be?",
+          "Time = 400 m ÷ (5 − 3) m/s.",
+        ],
+        strategy: "Find the relative speed",
+      },
+      {
+        kind: "mcq",
+        id: "rates-units-m6-q20",
+        question:
+          "A 400 g box of cereal normally costs $4.00. Two supermarkets run special offers on it:\n\n- **Shop A:** 20% off the price\n- **Shop B:** 25% extra cereal free (still $4.00)\n\nWhich shop gives the lower price per 100 g?",
+        options: [
+          "Shop B — 25% extra free is a bigger percentage than 20% off",
+          "Shop A — you pay $3.20, which is $0.80 less than at Shop B",
+          "They are the same value — both work out to $0.80 per 100 g",
+          "Shop B — it works out to $0.75 per 100 g, against $0.80 per 100 g at Shop A",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Work out the unit price for each offer. Shop A: 20% off $4.00 is $4.00 − $0.80 = $3.20 for 400 g, so $3.20 ÷ 4 = $0.80 per 100 g. Shop B: 25% extra on 400 g gives 400 + 100 = 500 g for $4.00, so $4.00 ÷ 5 = $0.80 per 100 g. Both offers give the exact same value! Choosing Shop B because 25% > 20% compares percentages of different things (mass vs price). Saying Shop B gives $0.75 per 100 g wrongly treats '25% extra free' as '25% off the unit price'.",
+        difficulty: "challenge",
+        guideRef: "density-and-rates",
+        hints: [
+          "Don't compare the percentages directly — work out the price per 100 g at each shop.",
+          "At Shop A, what is the new price for 400 g? At Shop B, what is the new mass for $4.00?",
+          "Divide each shop's price by the number of 100 g portions you get.",
+        ],
+        strategy: "Compare unit rates",
       },
     ],
   },

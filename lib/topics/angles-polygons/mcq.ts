@@ -26,6 +26,17 @@ const D_P4Q11 = `<svg viewBox="0 0 370 300" xmlns="http://www.w3.org/2000/svg" r
 const D_P4Q14 = `<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A folding stool. Two equal legs cross at their midpoints, making an 80 degree angle facing the floor. The seat at the top is parallel to the floor. The acute angle between a leg and the seat is marked with a question mark."><rect width="360" height="250" fill="#ffffff"/><path d="M180 130 L165.9 146.9 A22 22 0 0 0 194.1 146.9 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M244.3 53.4 L220.3 53.4 A24 24 0 0 0 228.9 71.8 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><line x1="30" y1="206.6" x2="330" y2="206.6" stroke="#1f2937" stroke-width="2.5"/><line x1="40" y1="206.6" x2="30" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="70" y1="206.6" x2="60" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="100" y1="206.6" x2="90" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="130" y1="206.6" x2="120" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="160" y1="206.6" x2="150" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="190" y1="206.6" x2="180" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="220" y1="206.6" x2="210" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="250" y1="206.6" x2="240" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="280" y1="206.6" x2="270" y2="216.6" stroke="#334155" stroke-width="1"/><line x1="310" y1="206.6" x2="300" y2="216.6" stroke="#334155" stroke-width="1"/><rect x="85.7" y="43.4" width="188.6" height="10" fill="#bbf7d0" stroke="#1f2937" stroke-width="2"/><line x1="115.7" y1="206.6" x2="244.3" y2="53.4" stroke="#1f2937" stroke-width="2.5"/><line x1="244.3" y1="206.6" x2="115.7" y2="53.4" stroke="#1f2937" stroke-width="2.5"/><circle cx="180" cy="130" r="3" fill="#1f2937"/><text x="180" y="172.6" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">80°</text><text x="209.8" y="74.7" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text><text x="314.3" y="35.6" font-size="12" font-family="sans-serif" fill="#1f2937" text-anchor="middle">seat</text><text x="300" y="198.8" font-size="12" font-family="sans-serif" fill="#1f2937" text-anchor="middle">floor</text></svg>`;
 const D_P4Q15 = `<svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A regular pentagon sits on top of a square, sharing the side AB. Angle x is at B, outside both shapes, between the pentagon's side and the square's side."><rect width="400" height="290" fill="#ffffff"/><polygon points="150,175 250,175 280.9,79.9 200,21.1 119.1,79.9" fill="#bbf7d0" fill-opacity="0.6"/><polygon points="150,175 250,175 250,275 150,275" fill="#bae6fd" fill-opacity="0.6"/><path d="M250 175 L250 199 A24 24 0 0 0 257.4 152.2 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><polygon points="150,175 250,175 280.9,79.9 200,21.1 119.1,79.9" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><polygon points="150,175 250,175 250,275 150,275" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><polyline points="161,175 161,186 150,186" fill="none" stroke="#1f2937" stroke-width="1.5"/><text x="289.5" y="186.5" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-style="italic">x</text><text x="136" y="179.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="238" y="165.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text></svg>`;
 const D_P4Q17 = `<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallel lines AB (top) and CD (bottom). Point P lies between them, to the left of A and C. Angle BAP is 130 degrees, angle DCP is 140 degrees, and angle APC is marked x."><rect width="400" height="260" fill="#ffffff"/><path d="M177.1 50 L163 66.9 A22 22 0 0 0 199.1 50 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M205.3 210 L227.3 210 A22 22 0 0 0 188.5 195.9 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M110 130 L126.9 144.1 A22 22 0 0 0 124.1 113.1 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><line x1="20" y1="50" x2="380" y2="50" stroke="#1f2937" stroke-width="2.5"/><line x1="20" y1="210" x2="380" y2="210" stroke="#1f2937" stroke-width="2.5"/><polyline points="334,55 340,50 334,45" fill="none" stroke="#1f2937" stroke-width="2"/><polyline points="334,215 340,210 334,205" fill="none" stroke="#1f2937" stroke-width="2"/><line x1="177.1" y1="50" x2="110" y2="130" stroke="#1f2937" stroke-width="2.5"/><line x1="205.3" y1="210" x2="110" y2="130" stroke="#1f2937" stroke-width="2.5"/><circle cx="177.1" cy="50" r="2.5" fill="#1f2937"/><circle cx="370" cy="50" r="2.5" fill="#1f2937"/><circle cx="205.3" cy="210" r="2.5" fill="#1f2937"/><circle cx="370" cy="210" r="2.5" fill="#1f2937"/><circle cx="110" cy="130" r="2.5" fill="#1f2937"/><text x="193.2" y="89" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">130°</text><text x="218.3" y="178.8" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">140°</text><text x="145.9" y="132.1" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-style="italic">x</text><text x="177.1" y="38.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="370" y="38.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="205.3" y="232.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="370" y="232.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text><text x="96" y="134.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text></svg>`;
+const D_P5Q06 = `<svg viewBox="0 0 340 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right angle AOC at O, with OA pointing up and OC pointing right. Ray OB splits the right angle into angle AOB labelled (3x + 6) degrees and angle BOC labelled (2x - 1) degrees."><rect width="340" height="235" fill="#ffffff"/><path d="M100 195 L131.9 174.3 A38 38 0 0 0 100 157 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><path d="M100 195 L146 195 A46 46 0 0 0 138.6 169.9 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><polyline points="100,180 115,180 115,195" fill="none" stroke="#1f2937" stroke-width="1.5"/><line x1="100" y1="195" x2="100" y2="40" stroke="#1f2937" stroke-width="2.5"/><line x1="100" y1="195" x2="275" y2="195" stroke="#1f2937" stroke-width="2.5"/><line x1="100" y1="195" x2="242.6" y2="102.4" stroke="#1f2937" stroke-width="2.5"/><text x="153.3" y="134" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">(3x + 6)°</text><text x="216" y="172.2" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">(2x − 1)°</text><text x="100" y="30" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="256.6" y="98.4" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="289" y="200" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="88" y="209" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text></svg>`;
+const D_P5Q13 = `<svg viewBox="0 0 370 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangle ABC with horizontal base BC and parallel segment DE across the triangle, D on AB and E on AC. Angle BDE is 126 degrees, angle ACB is 68 degrees, and angle BAC is marked with a question mark."><rect width="370" height="255" fill="#ffffff"/><path d="M144.8 135.9 L130.7 155.3 A24 24 0 0 0 168.8 135.9 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M290 225 L281 202.7 A24 24 0 0 0 266 225 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M215 39.3 L200.9 58.7 A24 24 0 0 0 224 61.6 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><polygon points="215,39.3 80,225 290,225" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><line x1="144.8" y1="135.9" x2="254" y2="135.9" stroke="#1f2937" stroke-width="2.5"/><polyline points="203.7,131.9 209.4,135.9 203.7,139.9" fill="none" stroke="#1f2937" stroke-width="2"/><polyline points="189.3,221 195,225 189.3,229" fill="none" stroke="#1f2937" stroke-width="2"/><text x="167" y="176.5" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">126°</text><text x="251.2" y="205.5" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">68°</text><text x="209.9" y="86" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text><text x="215" y="27.3" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="66" y="233" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="304" y="233" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="129.8" y="133.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text><text x="269" y="133.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text></svg>`;
+const D_P5Q14 = `<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Points B, C and D lie on a horizontal straight line. Triangle ABC and triangle ACD share side AC. Tick marks show AB = AC = CD. Angle ABC is 74 degrees and angle ADC is marked with a question mark."><rect width="400" height="250" fill="#ffffff"/><path d="M75.8 215 L99.8 215 A24 24 0 0 0 82.4 191.9 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M355 215 L331 196.9 A30 30 0 0 0 325 215 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><polygon points="125.4,42 75.8,215 355,215" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><line x1="125.4" y1="42" x2="175" y2="215" stroke="#1f2937" stroke-width="2.5"/><line x1="105.4" y1="129.9" x2="95.8" y2="127.1" stroke="#1f2937" stroke-width="1.8"/><line x1="155" y1="127.1" x2="145.4" y2="129.9" stroke="#1f2937" stroke-width="1.8"/><line x1="265" y1="210" x2="265" y2="220" stroke="#1f2937" stroke-width="1.8"/><text x="114.9" y="192.5" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">74°</text><text x="303.7" y="202.5" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text><text x="125.4" y="30" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="61.8" y="223" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="175" y="234" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="369" y="223" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text></svg>`;
+const D_P5Q17 = `<svg viewBox="0 0 380 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two parallel horizontal lines. Equilateral triangle PQR has P on the top line, R on the bottom line, and Q between the lines to the left. Side PQ makes a 22 degree angle below the top line on the left. The obtuse angle between side QR and the bottom line on the right is marked x."><rect width="380" height="255" fill="#ffffff"/><polygon points="225,55 75.2,115.5 202.5,215" fill="#bbf7d0" fill-opacity="0.45"/><path d="M225 55 L183 55 A42 42 0 0 0 186.1 70.7 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M202.5 215 L226.5 215 A24 24 0 0 0 183.6 200.2 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><line x1="20" y1="55" x2="360" y2="55" stroke="#1f2937" stroke-width="2.5"/><line x1="20" y1="215" x2="360" y2="215" stroke="#1f2937" stroke-width="2.5"/><polyline points="324.3,51 330,55 324.3,59" fill="none" stroke="#1f2937" stroke-width="2"/><polyline points="324.3,211 330,215 324.3,219" fill="none" stroke="#1f2937" stroke-width="2"/><polygon points="225,55 75.2,115.5 202.5,215" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><line x1="152" y1="89.9" x2="148.2" y2="80.6" stroke="#1f2937" stroke-width="1.8"/><line x1="141.9" y1="161.3" x2="135.8" y2="169.2" stroke="#1f2937" stroke-width="1.8"/><line x1="208.8" y1="134.3" x2="218.7" y2="135.7" stroke="#1f2937" stroke-width="1.8"/><text x="156.2" y="72.2" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">22°</text><text x="230" y="188" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-style="italic">x</text><text x="225" y="43" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text><text x="60.2" y="119.5" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">Q</text><text x="202.5" y="235" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">R</text></svg>`;
+const D_P5Q18 = `<svg viewBox="0 0 385 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isosceles trapezium PQRS with horizontal top PQ parallel to bottom SR. Tick marks show PS = PQ = QR. Angle PSR is 68 degrees. Diagonal PR is drawn, and angle PRQ is marked with a question mark."><rect width="385" height="245" fill="#ffffff"/><path d="M65 205 L91 205 A26 26 0 0 0 74.7 180.9 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M318.6 205 L305.9 173.5 A34 34 0 0 0 290.4 186 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><polygon points="119.3,70.6 264.3,70.6 318.6,205 65,205" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><line x1="119.3" y1="70.6" x2="318.6" y2="205" stroke="#334155" stroke-width="2"/><polyline points="206.1,66.6 211.8,70.6 206.1,74.6" fill="none" stroke="#1f2937" stroke-width="2"/><polyline points="206.1,201 211.8,205 206.1,209" fill="none" stroke="#1f2937" stroke-width="2"/><line x1="87.5" y1="135.9" x2="96.8" y2="139.7" stroke="#1f2937" stroke-width="1.8"/><line x1="191.8" y1="65.6" x2="191.8" y2="75.6" stroke="#1f2937" stroke-width="1.8"/><line x1="296.1" y1="135.9" x2="286.8" y2="139.7" stroke="#1f2937" stroke-width="1.8"/><text x="103.8" y="186.5" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">68°</text><text x="282.6" y="167" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text><text x="109.3" y="58.6" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text><text x="274.3" y="58.6" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">Q</text><text x="332.6" y="213" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">R</text><text x="51" y="213" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text></svg>`;
+const D_P6Q06 = `<svg viewBox="0 0 350 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Straight lines PQ and RS cross at O. Angle POR is 54 degrees. Ray OT bisects the obtuse angle ROQ into two equal angles, marked with matching ticks."><rect width="350" height="245" fill="#ffffff"/><path d="M175 140 L155 112.5 A34 34 0 0 0 141 140 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M175 140 L185.9 118.6 A24 24 0 0 0 160.9 120.6 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><path d="M175 140 L199 140 A24 24 0 0 0 185.9 118.6 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><line x1="173.4" y1="120.1" x2="172.8" y2="112.1" stroke="#334155" stroke-width="1.6"/><line x1="192.1" y1="129.6" x2="198.9" y2="125.4" stroke="#334155" stroke-width="1.6"/><line x1="45" y1="140" x2="305" y2="140" stroke="#1f2937" stroke-width="2.5"/><line x1="105.6" y1="44.5" x2="230.8" y2="216.9" stroke="#1f2937" stroke-width="2.5"/><line x1="175" y1="140" x2="228.6" y2="34.9" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/><text x="122.9" y="119.5" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">54°</text><text x="31" y="145" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text><text x="319" y="145" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">Q</text><text x="97.6" y="34.5" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">R</text><text x="240.8" y="232.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text><text x="238.6" y="24.9" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">T</text><text x="169" y="160" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text></svg>`;
+const D_P6Q13 = `<svg viewBox="0 0 380 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallel horizontal lines AB (top) and CD (bottom). Point E is on AB, points F and G are on CD. Angle AEF is 62 degrees, angle FEG is 49 degrees, and obtuse angle EGD is marked x."><rect width="380" height="235" fill="#ffffff"/><path d="M195 55 L169 55 A26 26 0 0 0 182.8 78 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M195 55 L180 83.3 A32 32 0 0 0 206.5 84.9 Z" fill="#bbf7d0" stroke="#334155" stroke-width="1"/><path d="M248.7 195 L272.7 195 A24 24 0 0 0 240.1 172.6 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><line x1="25" y1="55" x2="355" y2="55" stroke="#1f2937" stroke-width="2.5"/><line x1="25" y1="195" x2="355" y2="195" stroke="#1f2937" stroke-width="2.5"/><polyline points="319.3,51 325,55 319.3,59" fill="none" stroke="#1f2937" stroke-width="2"/><polyline points="319.3,191 325,195 319.3,199" fill="none" stroke="#1f2937" stroke-width="2"/><line x1="195" y1="55" x2="120.6" y2="195" stroke="#1f2937" stroke-width="2.5"/><line x1="195" y1="55" x2="248.7" y2="195" stroke="#1f2937" stroke-width="2.5"/><text x="151.6" y="83.7" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">62°</text><text x="191.9" y="109.9" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">49°</text><text x="276.5" y="164.4" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-style="italic">x</text><text x="32" y="44" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="348" y="44" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="32" y="214" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="348" y="214" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text><text x="195" y="43" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text><text x="120.6" y="214" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text><text x="248.7" y="214" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">G</text></svg>`;
+const D_P6Q14 = `<svg viewBox="0 0 385 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangle ABC with angle B = 72 degrees and angle C = 38 degrees. Line AD bisects angle BAC into two equal angles and meets BC at D. Angle ADB is marked with a question mark."><rect width="385" height="250" fill="#ffffff"/><path d="M55 215 L79 215 A24 24 0 0 0 62.4 192.2 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M335 215 L311.4 196.5 A30 30 0 0 0 305 215 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M165.1 215 L158.1 192 A24 24 0 0 0 141.1 215 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><path d="M111.7 40.5 L103 67.1 A28 28 0 0 0 119.9 67.3 Z" fill="#bbf7d0" stroke="#334155" stroke-width="1"/><path d="M111.7 40.5 L119.9 67.3 A28 28 0 0 0 133.8 57.7 Z" fill="#bbf7d0" stroke="#334155" stroke-width="1"/><line x1="111.5" y1="64.5" x2="111.4" y2="72.5" stroke="#334155" stroke-width="1.6"/><line x1="125.3" y1="60.3" x2="129.8" y2="66.9" stroke="#334155" stroke-width="1.6"/><polygon points="111.7,40.5 55,215 335,215" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><line x1="111.7" y1="40.5" x2="165.1" y2="215" stroke="#334155" stroke-width="2"/><text x="91.4" y="196.5" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">72°</text><text x="281.8" y="202.1" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">38°</text><text x="130.9" y="195.2" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text><text x="111.7" y="28.5" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="41" y="223" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="349" y="223" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="165.1" y="234" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text></svg>`;
+const D_P6Q15 = `<svg viewBox="0 0 350 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kite PQRS with P at the top, Q on the left, R at the bottom and S on the right. Tick marks show PQ = PS and RQ = RS. Diagonals PR and QS cross at M. Angle QPM is 38 degrees and angle RQM is 27 degrees."><rect width="350" height="255" fill="#ffffff"/><path d="M175 30.6 L154.1 57.4 A34 34 0 0 0 175 64.6 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M70 165 L103.9 182.3 A38 38 0 0 0 108 165 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><polygon points="175,30.6 70,165 175,218.5 280,165" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><line x1="175" y1="30.6" x2="175" y2="218.5" stroke="#334155" stroke-width="1.5"/><line x1="70" y1="165" x2="280" y2="165" stroke="#334155" stroke-width="1.5"/><line x1="126.4" y1="100.9" x2="118.6" y2="94.7" stroke="#1f2937" stroke-width="1.8"/><line x1="231.4" y1="94.7" x2="223.6" y2="100.9" stroke="#1f2937" stroke-width="1.8"/><line x1="123.3" y1="197.8" x2="127.9" y2="188.9" stroke="#1f2937" stroke-width="1.8"/><line x1="117.1" y1="194.6" x2="121.7" y2="185.7" stroke="#1f2937" stroke-width="1.8"/><line x1="222.1" y1="188.9" x2="226.7" y2="197.8" stroke="#1f2937" stroke-width="1.8"/><line x1="228.3" y1="185.7" x2="232.9" y2="194.6" stroke="#1f2937" stroke-width="1.8"/><text x="152.8" y="88.5" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">38°</text><text x="132.3" y="184" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">27°</text><text x="175" y="19.6" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text><text x="54" y="170" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">Q</text><text x="175" y="237.5" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">R</text><text x="296" y="170" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text><text x="188" y="157" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text></svg>`;
+const D_P6Q16 = `<svg viewBox="0 0 375 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three consecutive sides AB, BC and CD of a regular nonagon, with dashed extensions of AB and DC meeting outside at point P. Angle BPC is marked with a question mark."><rect width="375" height="235" fill="#ffffff"/><path d="M187.5 82.6 L169.1 98 A24 24 0 0 0 205.9 98 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><polyline points="43.6,203.3 125,135 250,135 331.4,203.3" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/><line x1="125" y1="135" x2="187.5" y2="82.6" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/><line x1="250" y1="135" x2="187.5" y2="82.6" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/><text x="187.5" y="120" font-size="15" font-family="sans-serif" fill="#1f2937" text-anchor="middle">?</text><text x="187.5" y="177" font-size="12" font-family="sans-serif" fill="#475569" text-anchor="middle">part of regular nonagon</text><text x="31.6" y="217.3" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="111" y="129" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="264" y="129" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="343.4" y="217.3" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text><text x="187.5" y="70.6" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text></svg>`;
+const D_P6Q18 = `<svg viewBox="0 0 400 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallel horizontal lines AB (top) and CD (bottom). Point P lies between them to the right of A and C. Angle BAP is labelled (2x + 10) degrees, angle DCP is labelled (3x - 5) degrees, and the reflex angle APC around the outside of P is 265 degrees."><rect width="400" height="245" fill="#ffffff"/><path d="M179.5 55 L199 75.1 A28 28 0 0 0 207.5 55 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M183.1 205 L211.1 205 A28 28 0 0 0 201.5 183.9 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1"/><path d="M250 128 L234.3 146.1 A24 24 0 1 0 233.3 110.7 Z" fill="#fde68a" stroke="#334155" stroke-width="1"/><line x1="20" y1="55" x2="380" y2="55" stroke="#1f2937" stroke-width="2.5"/><line x1="20" y1="205" x2="380" y2="205" stroke="#1f2937" stroke-width="2.5"/><polyline points="339.3,51 345,55 339.3,59" fill="none" stroke="#1f2937" stroke-width="2"/><polyline points="339.3,201 345,205 339.3,209" fill="none" stroke="#1f2937" stroke-width="2"/><line x1="179.5" y1="55" x2="250" y2="128" stroke="#1f2937" stroke-width="2.5"/><line x1="183.1" y1="205" x2="250" y2="128" stroke="#1f2937" stroke-width="2.5"/><circle cx="179.5" cy="55" r="2.5" fill="#1f2937"/><circle cx="183.1" cy="205" r="2.5" fill="#1f2937"/><circle cx="250" cy="128" r="2.5" fill="#1f2937"/><text x="254.9" y="81.7" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">(2x + 10)°</text><text x="257.9" y="184.9" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">(3x − 5)°</text><text x="308" y="131.8" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">265°</text><text x="179.5" y="43" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text><text x="370" y="43" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text><text x="183.1" y="225" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text><text x="370" y="225" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text><text x="236" y="133" font-size="14" font-family="sans-serif" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text></svg>`;
 
 export const mcqPapers: Paper[] = [
   // ======================================================================
@@ -1127,7 +1138,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "angles-polygons-m4-q07",
-        question: "The two horizontal lines are parallel. Find x.",
+        question: "The two horizontal lines are parallel, with angles of (2x + 15)° and (3x + 15)° marked as shown. Find x.",
         diagram: D_P4Q07,
         options: ["x = 0", "x = 66", "x = 33", "x = 30"],
         answerIndex: 3,
@@ -1364,6 +1375,725 @@ export const mcqPapers: Paper[] = [
           "Do the n's cancel? They need to, for the proof to work for every n.",
         ],
         strategy: "Introduce a variable",
+      },
+    ],
+  },
+  // ======================================================================
+  // MCQ Paper 5
+  // ======================================================================
+  {
+    id: "angles-polygons-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q01",
+        question: "A reflex angle of 215° is subtracted from a full turn of 360°. What size and type of angle is left?",
+        options: ["Acute, 35°", "Acute, 145°", "Obtuse, 145°", "Obtuse, 155°"],
+        answerIndex: 2,
+        explanation:
+          "A full turn is 360°, so what is left is 360 − 215 = 145°. Because 145° is between 90° and 180°, it is an obtuse angle. “Acute, 35°” comes from doing 215 − 180 (using a straight line instead of a full turn). “Acute, 145°” gets the subtraction right but forgets that acute angles must be less than 90°. “Obtuse, 155°” comes from a borrowing slip when subtracting 215 from 360.",
+        difficulty: "warmup",
+        guideRef: "angle-facts",
+        hints: ["Subtract 215° from 360°, then check which range (acute, obtuse or reflex) the answer falls in."],
+        strategy: "Subtract from the total",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q02",
+        question: "In an exam question with parallel lines, Nadia spots an F-shape and finds that angle p = 112°. Which written reason earns full marks?",
+        options: [
+          "Corresponding angles are equal",
+          "F angles are equal",
+          "Alternate angles are equal",
+          "Co-interior angles add to 180°",
+        ],
+        answerIndex: 0,
+        explanation:
+          "An F-shape identifies a pair of corresponding angles, which sit in the same position at each crossing and are equal when the lines are parallel. “F angles are equal” is a classic exam trap: letter shapes help you spot a pair, but written reasons must use the proper geometrical name. Alternate angles form a Z-shape, and co-interior angles form a C-shape and add to 180°.",
+        difficulty: "warmup",
+        guideRef: "parallel-lines",
+        hints: ["Letter shapes (F, Z, C) help you spot pairs, but examiners require the proper geometric name."],
+        strategy: "Use precise vocabulary",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q03",
+        question: "A square piece of origami paper is folded diagonally in half to make a triangle. What type of triangle is formed, and what are its angles?",
+        options: [
+          "Right-angled scalene; 90°, 60° and 30°",
+          "Equilateral; 60°, 60° and 60°",
+          "Isosceles obtuse; 100°, 40° and 40°",
+          "Right-angled isosceles; 90°, 45° and 45°",
+        ],
+        answerIndex: 3,
+        explanation:
+          "A square has four equal sides and four 90° corners. Folding along a diagonal keeps one 90° corner and its two equal sides, making a right-angled isosceles triangle. The two base angles share 180 − 90 = 90°, so each is 45°. “Right-angled scalene; 90°, 60° and 30°” confuses this with the other common set square, which does not have equal sides. “Equilateral” wrongly assumes the diagonal is the same length as a side of the square.",
+        difficulty: "warmup",
+        guideRef: "triangles",
+        hints: ["Keep track of the square's corner angle and the lengths of the two edges meeting there."],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q04",
+        question: "The cross-section of a concrete dam is shaped like trapezium PQRS, with top edge PQ parallel to base SR. If ∠QPS = 115°, what is ∠PSR?",
+        options: ["115°", "65°", "245°", "Cannot be found without knowing ∠PQR"],
+        answerIndex: 1,
+        explanation:
+          "Side PS joins the two parallel sides PQ and SR, so ∠QPS and ∠PSR are co-interior angles along the non-parallel side PS. They add to 180°, giving ∠PSR = 180 − 115 = 65°. Choosing 115° treats co-interior angles as equal, or confuses angles along a non-parallel side with base angles of an isosceles trapezium. Choosing 245° subtracts from 360° instead of 180°, and saying it cannot be found forgets the parallel-line rule inside every trapezium.",
+        difficulty: "warmup",
+        guideRef: "quadrilaterals",
+        hints: ["Sketch PQRS in order around the shape, mark arrows on PQ and SR, and look at side PS."],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q05",
+        question: "A decagon has 10 sides. If you pick one corner and draw every possible diagonal from that corner, how many diagonals can you draw?",
+        options: ["7", "8", "9", "10"],
+        answerIndex: 0,
+        explanation:
+          "A corner cannot join by a diagonal to itself or to its two neighbouring corners (which are already joined to it by sides of the polygon). That leaves n − 3 = 10 − 3 = 7 diagonals. 8 is the number of triangles formed (n − 2), which is the most common slip. 9 forgets to exclude the two neighbouring corners, and 10 counts one diagonal per side.",
+        difficulty: "warmup",
+        guideRef: "polygon-angles",
+        hints: ["Which corners can a vertex NOT join to with a diagonal?"],
+        strategy: "Try a simpler case",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q06",
+        question: "In the diagram, angle AOC is a right angle. Ray OB splits it into angle AOB = (3x + 6)° and angle BOC = (2x − 1)°. What is the size of angle AOB?",
+        diagram: D_P5Q06,
+        options: ["33°", "17°", "57°", "111°"],
+        answerIndex: 2,
+        explanation:
+          "The two parts make a right angle, so (3x + 6) + (2x − 1) = 90, which simplifies to 5x + 5 = 90, giving 5x = 85 and x = 17. Then angle AOB = 3(17) + 6 = 57°. Check: angle BOC = 2(17) − 1 = 33°, and 57 + 33 = 90° ✓. 17° stops after finding x without substituting back. 33° is angle BOC, the other part. 111° comes from setting the sum equal to 180° instead of 90° (5x + 5 = 180 → x = 35 → 3(35) + 6 = 111°).",
+        difficulty: "core",
+        guideRef: "angle-facts",
+        hints: [
+          "What does the small square at O tell you about the total of the two angles?",
+          "Form and solve an equation for x, then substitute back into 3x + 6.",
+        ],
+        strategy: "Form an equation",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q07",
+        question:
+          "Two parallel lines are crossed by a transversal. A pair of corresponding angles measure (4x − 24)° and (2x + 18)°. What is the size of an **obtuse** angle at either crossing?",
+        options: ["60°", "21°", "100°", "120°"],
+        answerIndex: 3,
+        explanation:
+          "Corresponding angles on parallel lines are equal, so 4x − 24 = 2x + 18 → 2x = 42 → x = 21. Each corresponding angle is 2(21) + 18 = 60° (check: 4(21) − 24 = 60° ✓). That is acute, so each obtuse angle at either crossing shares a straight line with it: 180 − 60 = 120°. 60° stops at the acute angle instead of finding the obtuse one. 21° stops at x. 100° comes from mistakenly adding the two expressions to 180° as if they were co-interior (6x − 6 = 180 → x = 31 → 4(31) − 24 = 100°).",
+        difficulty: "core",
+        guideRef: "parallel-lines",
+        hints: [
+          "Are corresponding angles equal, or do they add to 180°?",
+          "Solve for x and work out the size of the corresponding angle.",
+          "Check whether that angle is acute or obtuse — if it is acute, subtract from 180°.",
+        ],
+        strategy: "Form an equation",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q08",
+        question: "One angle of an isosceles triangle is 112°. Which statement describes **all** possible sizes for the other two angles?",
+        options: [
+          "34° and 34°, or 112° and 44°",
+          "34° and 34° only",
+          "68° and 68° only",
+          "34° and 34°, or 68° and 112°",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Can 112° be one of the two equal base angles? Two angles of 112° would already total 224°, which is greater than 180°, so that case is impossible. Therefore 112° must be the apex angle, and the two base angles share 180 − 112 = 68°, giving 34° and 34° only. “34° and 34°, or 112° and 44°” mechanically assumes every isosceles problem has two cases and ignores that 112 + 112 + 44 = 268° ≠ 180°. “68° and 68° only” forgets to divide 68° by 2.",
+        difficulty: "core",
+        guideRef: "triangles",
+        hints: [
+          "Try both cases: 112° as the apex angle, and 112° as one of the two equal base angles.",
+          "Check whether both cases actually keep the triangle's total at 180°.",
+        ],
+        strategy: "Split into cases",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q09",
+        question: "Which statement about special quadrilaterals is **false**?",
+        options: [
+          "Every square is a rhombus",
+          "Every rhombus is a parallelogram",
+          "Every rhombus is a kite",
+          "Every kite is a parallelogram",
+        ],
+        answerIndex: 3,
+        explanation:
+          "A typical kite has two pairs of equal adjacent sides, but its opposite sides are not parallel, so a kite is not in general a parallelogram. The other three statements are all true in the quadrilateral hierarchy: a square has four equal sides (so it is a special rhombus), a rhombus has two pairs of parallel sides (so it is a special parallelogram), and a rhombus has two pairs of equal adjacent sides (so it is also a special kite). Many learners wrongly pick “Every rhombus is a kite” because they picture a stretched kite, forgetting that equal sides satisfy the kite definition.",
+        difficulty: "core",
+        guideRef: "quadrilaterals",
+        hints: [
+          "Check the defining property of each family: what does it take to be a rhombus, a parallelogram or a kite?",
+          "Picture a classic diamond-tailed kite. Are its opposite sides parallel?",
+        ],
+        strategy: "Look for a counterexample",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q10",
+        question: "A polygon has its number of sides increased by 3 (for example, from a pentagon to an octagon). By how much does the **sum of its interior angles** increase?",
+        options: ["180°", "540°", "360°", "It depends on how many sides it started with"],
+        answerIndex: 1,
+        explanation:
+          "The interior angle sum is (n − 2) × 180°. Each extra side adds one more triangle, increasing the total by 180°, so 3 extra sides always add 3 × 180 = 540° (check: pentagon 540° to octagon 1080° is a jump of 540°; triangle 180° to hexagon 720° is also 540° ✓). 180° comes from mistakenly plugging 3 into (n − 2) × 180°, applying the formula for a 3-sided polygon to the change in sides. 360° confuses this with the exterior angle sum.",
+        difficulty: "core",
+        guideRef: "polygon-angles",
+        hints: [
+          "Test two concrete examples, such as pentagon → octagon and triangle → hexagon.",
+          "How much does (n − 2) × 180° increase each time n goes up by 1?",
+        ],
+        strategy: "Try concrete examples",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q11",
+        question: "A straight path crosses a straight garden fence, making four angles. Each obtuse angle is 36° larger than each acute angle. What is the size of each acute angle?",
+        options: ["72°", "108°", "144°", "27°"],
+        answerIndex: 0,
+        explanation:
+          "An acute angle and a neighbouring obtuse angle sit together on a straight line, so they add to 180°. Call the acute angle a; then the obtuse angle is a + 36, so a + (a + 36) = 180 → 2a = 144 → a = 72°. Check: 72 + 108 = 180° and 108 − 72 = 36° ✓. 108° is the obtuse angle rather than the acute one. 144° forgets to divide by 2 after 180 − 36. 27° comes from using 90° instead of 180° (2a + 36 = 90).",
+        difficulty: "core",
+        guideRef: "angle-facts",
+        hints: [
+          "What do an acute angle and an obtuse angle next to each other at a crossing add up to?",
+          "Call the acute angle a and the obtuse angle a + 36, then form an equation.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q12",
+        question:
+          "A regular decagon (10 sides) has 10 lines of symmetry. How many of those mirror lines pass through **two opposite corners**, and how many pass through the **midpoints of two opposite sides**?",
+        options: [
+          "10 through opposite corners and 0 through opposite midpoints",
+          "0 through opposite corners and 10 through opposite midpoints",
+          "5 through opposite corners and 5 through opposite midpoints",
+          "10 through opposite corners and 10 through opposite midpoints",
+        ],
+        answerIndex: 2,
+        explanation:
+          "For any regular polygon with an even number of sides n, half of its n mirror lines join opposite corners and half join the midpoints of opposite sides. With 10 corners, pairing opposite corners makes 10 ÷ 2 = 5 corner-to-corner lines, and pairing opposite side midpoints makes 10 ÷ 2 = 5 midpoint-to-midpoint lines (5 + 5 = 10 in total). Choosing 10 of each double-counts every line because each line connects two corners (or two midpoints) at once.",
+        difficulty: "core",
+        guideRef: "regular-polygon-symmetry",
+        hints: [
+          "Try a simpler even regular polygon first, like a square (4 sides) or a regular hexagon (6 sides).",
+          "Each corner-to-corner mirror line uses up TWO corners.",
+        ],
+        strategy: "Try a simpler case",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q13",
+        question: "In triangle ABC, line segment DE is parallel to the base BC, with D on AB and E on AC. Angle BDE = 126° and angle ACB = 68°. What is the size of angle BAC?",
+        diagram: D_P5Q13,
+        options: ["54°", "112°", "122°", "58°"],
+        answerIndex: 3,
+        explanation:
+          "Because DE is parallel to BC, angle BDE and angle ABC are co-interior angles along side BD, so angle ABC = 180 − 126 = 54°. Then in triangle ABC, angles add to 180°, so angle BAC = 180 − 54 − 68 = 58°. (Alternatively, angle ADE = 180 − 126 = 54° on a straight line and angle AED = 68° by corresponding angles, giving 180 − 54 − 68 = 58°.) 54° stops after finding angle ABC. 122° adds 54 + 68 without subtracting from 180°. 112° is 180 − 68, ignoring angle ABC.",
+        difficulty: "core",
+        guideRef: "parallel-lines",
+        hints: [
+          "Use the parallel lines DE and BC to find angle ABC from angle BDE.",
+          "Once you know two angles of triangle ABC, use the angle sum of a triangle.",
+        ],
+        strategy: "Chain angle facts",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q14",
+        question: "In the diagram, B, C and D lie on a straight line. The tick marks show AB = AC = CD, and angle ABC = 74°. What is the size of angle ADC?",
+        diagram: D_P5Q14,
+        options: ["37°", "74°", "106°", "32°"],
+        answerIndex: 0,
+        explanation:
+          "Triangle ABC is isosceles with AB = AC, so its base angles are equal: angle ACB = 74°. Because BCD is a straight line, angle ACD = 180 − 74 = 106°. Triangle ACD is also isosceles with AC = CD, so its base angles (angle CAD and angle ADC) share 180 − 106 = 74°, making angle ADC = 74 ÷ 2 = 37°. (Shortcut: angle ACB is the exterior angle of triangle ACD, so the two equal base angles add to 74°.) 106° stops after finding angle ACD. 74° forgets to halve, and 32° is angle BAC (180 − 74 − 74).",
+        difficulty: "core",
+        guideRef: "triangles",
+        hints: [
+          "Start in isosceles triangle ABC: which other angle equals 74°?",
+          "Use straight line BCD to find angle ACD inside triangle ACD.",
+          "Triangle ACD has AC = CD, so which two angles are equal?",
+        ],
+        strategy: "Chain angle facts",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q15",
+        question: "A heptagon (7 sides) has five interior angles of 130° each. Its other two interior angles are equal. What is the size of each of those two angles?",
+        options: ["250°", "305°", "125°", "130°"],
+        answerIndex: 2,
+        explanation:
+          "The interior angles of a 7-sided polygon add to (7 − 2) × 180 = 5 × 180 = 900°. The five known angles total 5 × 130 = 650°, leaving 900 − 650 = 250° for the other two equal angles, so each is 250 ÷ 2 = 125°. Check: 650 + 125 + 125 = 900° ✓. 250° forgets to divide by 2. 305° comes from using 7 × 180 = 1260° instead of (7 − 2) × 180° ((1260 − 650) ÷ 2 = 305°). 130° wrongly assumes all angles of the heptagon are equal.",
+        difficulty: "core",
+        guideRef: "polygon-angles",
+        hints: [
+          "Find the sum of the interior angles of a 7-sided polygon using (n − 2) × 180°.",
+          "Subtract the total of the five 130° angles, then share what is left equally between the remaining two angles.",
+        ],
+        strategy: "Subtract from the total",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q16",
+        question: "Which quadrilateral has **no** lines of symmetry, yet **does** have rotational symmetry of order 2?",
+        options: [
+          "A kite (that is not a rhombus)",
+          "A parallelogram (that is not a rectangle or rhombus)",
+          "An isosceles trapezium",
+          "A rhombus (that is not a square)",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A general parallelogram has 0 lines of symmetry — folding along a diagonal or midline leaves the slanted corners sticking out — yet turning it through 180° maps it exactly onto itself, so it has rotational symmetry of order 2. A kite and an isosceles trapezium have the opposite combination: 1 line of symmetry and rotational order 1 (no rotational symmetry). A rhombus has rotational order 2, but it also has 2 lines of symmetry along its diagonals.",
+        difficulty: "core",
+        guideRef: "regular-polygon-symmetry",
+        hints: [
+          "Test each shape twice: first try folding it in half, then try turning it half a turn (180°).",
+          "Which shape looks the same upside down even though no fold line matches its halves?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q17",
+        question:
+          "Two horizontal lines are parallel. Equilateral triangle PQR has P on the top line, R on the bottom line, and Q between the lines. Side PQ makes a 22° angle below the top line (to the left of P). Find the obtuse angle x between QR and the bottom line (to the right of R).",
+        diagram: D_P5Q17,
+        options: ["142°", "38°", "158°", "120°"],
+        answerIndex: 0,
+        explanation:
+          "Draw a horizontal line through Q parallel to the other two lines. It splits the 60° angle PQR into two parts: the top part is alternate to the 22° angle at P, so it is 22°, leaving 60 − 22 = 38° for the bottom part. That 38° angle is alternate to the acute angle between QR and the bottom line (to the left of R). Finally, x sits on the bottom straight line with that 38° angle, so x = 180 − 38 = 142°. 38° stops at the acute angle instead of finding the marked obtuse angle x. 158° (180 − 22) ignores the 60° turn of the triangle, and 120° is the exterior angle of an equilateral triangle without accounting for the 22° tilt.",
+        difficulty: "challenge",
+        guideRef: "parallel-lines",
+        hints: [
+          "Add a horizontal construction line through Q, parallel to the top and bottom lines.",
+          "How does that line split the 60° corner at Q? Use alternate angles with the 22° at P.",
+          "Carry the remaining part at Q down to R by alternate angles, then use the straight line at R.",
+        ],
+        strategy: "Add a construction line",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q18",
+        question: "PQRS is an isosceles trapezium with PQ parallel to SR. The tick marks show PS = PQ = QR, and angle PSR = 68°. Diagonal PR is drawn. What is the size of angle PRQ?",
+        diagram: D_P5Q18,
+        options: ["68°", "56°", "22°", "34°"],
+        answerIndex: 3,
+        explanation:
+          "Because PQRS is an isosceles trapezium, its base angles are equal (angle QRS = 68°), and co-interior angles between PQ and SR give angle PQR = 180 − 68 = 112°. Now look at triangle PQR: the tick marks show PQ = QR, so it is isosceles with apex angle 112°. Its two base angles (angle QPR and angle PRQ) are each (180 − 112) ÷ 2 = 34°. 68° is the whole corner angle QRS, not just angle PRQ. 56° wrongly halves the 112° apex angle instead of subtracting it from 180° first. 22° comes from 90 − 68, assuming a right angle that isn't there.",
+        difficulty: "challenge",
+        guideRef: "quadrilaterals",
+        hints: [
+          "Use the symmetry of the isosceles trapezium and the parallel sides to find angle PQR.",
+          "Look closely at triangle PQR: what do the tick marks tell you about two of its sides?",
+          "Find the base angles of isosceles triangle PQR.",
+        ],
+        strategy: "Spot equal lengths",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q19",
+        question:
+          "Polygon A and Polygon B are both regular polygons. Polygon B has **twice** as many sides as Polygon A, and each interior angle of Polygon B is **15° larger** than each interior angle of Polygon A. How many sides does Polygon A have?",
+        options: ["24", "12", "6", "15"],
+        answerIndex: 1,
+        explanation:
+          "Switch to exterior angles (interior + exterior = 180°). Because Polygon B's interior angle is 15° larger, its exterior angle is 15° smaller. Doubling the number of sides halves the exterior angle: if Polygon A has n sides, its exterior angle is 360 ÷ n and Polygon B's is 180 ÷ n. Their difference is (360 ÷ n) − (180 ÷ n) = 180 ÷ n = 15, so n = 180 ÷ 15 = 12. Check: 12 sides → interior 150°; 24 sides → interior 165°; 165 − 150 = 15° ✓. 24 is the number of sides of Polygon B (or comes from dividing 360 ÷ 15 directly without halving). 6 halves 12 by mistake, and 15 confuses the angle difference with the side count.",
+        difficulty: "challenge",
+        guideRef: "polygon-angles",
+        hints: [
+          "If each interior angle goes UP by 15°, what happens to each exterior angle?",
+          "When you double the number of sides of a regular polygon, what happens to its exterior angle?",
+          "So half of Polygon A's exterior angle equals 15°. What is Polygon A's full exterior angle?",
+        ],
+        strategy: "Use the exterior angle",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m5-q20",
+        question:
+          "Daniel makes this claim: “Every quadrilateral whose four sides are equal in length has four right angles.”\n\nWhich response is a valid **disproof** of Daniel's claim?",
+        options: [
+          "Draw a rectangle with sides 4 cm and 7 cm — it has four right angles even though its sides are not all equal",
+          "Draw a square — it has four equal sides and four right angles",
+          "Draw a rhombus with angles 60°, 120°, 60° and 120° — all four sides are equal, yet none of its angles is 90°",
+          "Measure ten different squares with a protractor to check whether all of them have 90° angles",
+        ],
+        answerIndex: 2,
+        explanation:
+          "To disprove a claim that says “every shape with property X has property Y”, one counterexample with property X that fails property Y is enough. A rhombus with angles 60°, 120°, 60° and 120° has four equal sides but no right angles, so Daniel's claim is false. Drawing a 4 cm by 7 cm rectangle is a subtle trap: it disproves the reverse claim (“every shape with four right angles has four equal sides”), not Daniel's claim. Drawing or measuring squares only shows cases where the claim happens to hold, which can neither prove nor disprove a universal statement.",
+        difficulty: "challenge",
+        guideRef: "angle-proofs",
+        hints: [
+          "How many counterexamples do you need to disprove a claim about “every” shape?",
+          "A valid counterexample must obey Daniel's starting condition (four equal sides) while breaking his conclusion (four right angles).",
+        ],
+        strategy: "Look for a counterexample",
+      },
+    ],
+  },
+  // ======================================================================
+  // MCQ Paper 6
+  // ======================================================================
+  {
+    id: "angles-polygons-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q01",
+        question:
+          "A cyclist turns right through 65° at one corner, then turns right again through 85° at the next corner. Through how many more degrees must she turn right to be facing the exact **opposite** direction from where she started?",
+        options: ["150°", "30°", "210°", "115°"],
+        answerIndex: 1,
+        explanation:
+          "Facing the exact opposite direction is a half turn of 180°. She has already turned 65 + 85 = 150°, so she needs 180 − 150 = 30° more. 210° uses a full turn of 360° instead of 180°, which would point her back in the same direction rather than the opposite one. 150° is the turn already completed, not the extra turn needed, and 115° is 180 − 65, forgetting the second turn.",
+        difficulty: "warmup",
+        guideRef: "angle-facts",
+        hints: ["How many degrees is a half turn to face the exact opposite direction?"],
+        strategy: "Subtract from the total",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q02",
+        question: "Two parallel lines are crossed by a transversal. One of the angles formed is 134°. What is the size of its **co-interior** partner?",
+        options: ["134°", "226°", "56°", "46°"],
+        answerIndex: 3,
+        explanation:
+          "Co-interior (allied) angles between parallel lines add to 180°, so the partner is 180 − 134 = 46°. 134° comes from the classic misconception that co-interior angles are equal (that is true of alternate and corresponding angles, not co-interior angles). 226° subtracts from 360° instead of 180°, and 56° is a borrowing error in 180 − 134.",
+        difficulty: "warmup",
+        guideRef: "parallel-lines",
+        hints: ["Do co-interior angles (C-shape) equal each other, or do they add to 180°?"],
+        strategy: "Recall the rule",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q03",
+        question: "Which set of three angles could be the interior angles of a triangle?",
+        options: ["37°, 58° and 85°", "45°, 65° and 80°", "110°, 120° and 130°", "28°, 34° and 28°"],
+        answerIndex: 0,
+        explanation:
+          "The three interior angles of any triangle must add to exactly 180°: 37 + 58 + 85 = 180° ✓. Checking the traps: 45 + 65 + 80 = 190° (10° too much — easy to mis-add mentally), 110 + 120 + 130 = 360° (the total for a quadrilateral, not a triangle), and 28 + 34 + 28 = 90° (a right angle, not a triangle).",
+        difficulty: "warmup",
+        guideRef: "triangles",
+        hints: ["Add each set of three numbers carefully and check which sum equals 180°."],
+        strategy: "Check the angle sum",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q04",
+        question: "Which statement is true about the diagonals of **every** kite (that is not a rhombus)?",
+        options: [
+          "They cross at right angles, and they bisect each other",
+          "They are equal in length, and they bisect each other",
+          "They cross at right angles, and exactly one diagonal bisects the other",
+          "They do not cross at right angles, and neither bisects the other",
+        ],
+        answerIndex: 2,
+        explanation:
+          "In every kite, the diagonals meet at 90°, and the line-of-symmetry diagonal cuts the other diagonal exactly in half — but the shorter (cross) diagonal does not bisect the symmetry diagonal unless the kite is a rhombus. Diagonals crossing at 90° and bisecting each other belongs to a rhombus or square, while equal diagonals bisecting each other belongs to a rectangle or square.",
+        difficulty: "warmup",
+        guideRef: "quadrilaterals",
+        hints: ["Sketch a tall kite with its two diagonals. Which diagonal is the mirror line?"],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q05",
+        question:
+          "A regular pentagon (5 sides) and a regular dodecagon (12 sides) are drawn side by side. How does the **sum** of the exterior angles of the dodecagon compare with the **sum** of the exterior angles of the pentagon?",
+        options: [
+          "They are equal — both sums are 360°",
+          "The dodecagon's sum is larger by 1260°",
+          "The dodecagon's sum is more than twice as large, because it has 12 corners instead of 5",
+          "The pentagon's sum is larger, because each of its exterior angles is 72° compared with 30°",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Walk once around the outside of any polygon and you make one full turn of 360°, no matter how many sides it has. So the exterior angles of both the pentagon (5 × 72° = 360°) and the dodecagon (12 × 30° = 360°) add to 360°. “Larger by 1260°” compares the interior angle sums (1800° − 540° = 1260°). Saying more corners means a larger exterior sum is a common misconception — more sides simply make each exterior angle smaller so the total stays 360°. Comparing 72° with 30° confuses one angle with the sum of all of them.",
+        difficulty: "warmup",
+        guideRef: "polygon-angles",
+        hints: ["What do the exterior angles of ANY polygon add up to?"],
+        strategy: "Use the exterior angle sum",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q06",
+        question: "Straight lines PQ and RS cross at O, with angle POR = 54°. Ray OT bisects (cuts exactly in half) the obtuse angle ROQ. What is the size of angle POT?",
+        diagram: D_P6Q06,
+        options: ["63°", "126°", "81°", "117°"],
+        answerIndex: 3,
+        explanation:
+          "Because PQ is a straight line, angle ROQ = 180 − 54 = 126°. Ray OT bisects angle ROQ into two equal halves, so angle ROT = angle QOT = 126 ÷ 2 = 63°. Then angle POT = angle POR + angle ROT = 54 + 63 = 117° (or along straight line PQ: 180 − 63 = 117° ✓). 63° stops after halving angle ROQ and forgets to include angle POR. 126° is the whole angle ROQ before bisecting. 81° comes from halving 54° (27°) and adding it to 54°.",
+        difficulty: "core",
+        guideRef: "angle-facts",
+        hints: [
+          "Find angle ROQ first using the straight line PQ.",
+          "Ray OT cuts angle ROQ in half — how big is each half?",
+          "Now combine angle POR and angle ROT (or subtract angle QOT from 180°).",
+        ],
+        strategy: "Chain angle facts",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q07",
+        question: "A transversal crosses two straight lines, L and M. Which pair of measurements **guarantees** that L and M are parallel?",
+        options: [
+          "A pair of co-interior angles are both 73°",
+          "A pair of co-interior angles measure 73° and 107°",
+          "A pair of vertically opposite angles are both 73°",
+          "A pair of alternate angles measure 73° and 107°",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Parallel-line rules work backwards: if a pair of co-interior angles add to 180°, the two lines must be parallel, and 73 + 107 = 180° ✓. Co-interior angles of 73° and 73° add to only 146°, so those lines converge instead of staying parallel. Vertically opposite angles are always equal at any single crossing, so knowing they are both 73° tells you nothing about whether L and M are parallel! Alternate angles need to be equal, not add to 180°.",
+        difficulty: "core",
+        guideRef: "parallel-lines",
+        hints: [
+          "Which angle facts connect BOTH lines L and M, rather than just one crossing?",
+          "Check the exact rule for co-interior angles and for alternate angles.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q08",
+        question: "In a right-angled triangle, one of the acute angles is 16° larger than the other acute angle. What is the size of the **smaller** acute angle?",
+        options: ["53°", "74°", "37°", "82°"],
+        answerIndex: 2,
+        explanation:
+          "One angle is 90°, so the two acute angles add to 180 − 90 = 90°. Calling the smaller angle x, the larger is x + 16, so x + (x + 16) = 90 → 2x = 74 → x = 37°. Check: 37 + 53 + 90 = 180° and 53 − 37 = 16° ✓. 53° is the larger acute angle rather than the smaller one. 74° forgets to divide by 2 after 90 − 16. 82° comes from setting x + (x + 16) = 180, forgetting the 90° right angle.",
+        difficulty: "core",
+        guideRef: "triangles",
+        hints: [
+          "In a right-angled triangle, what do the two acute angles add up to?",
+          "Call the smaller angle x and the other x + 16, then solve for x.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q09",
+        question:
+          "In trapezium ABCD, side AB is parallel to side DC. Angle A = (3x + 15)°, angle D = (2x − 10)°, and angle B = (2x + 28)°. What is the size of angle C?",
+        options: ["98°", "82°", "60°", "35°"],
+        answerIndex: 1,
+        explanation:
+          "Because AB is parallel to DC, angles along each non-parallel side are co-interior and add to 180°. Along side AD: (3x + 15) + (2x − 10) = 180 → 5x + 5 = 180 → 5x = 175 → x = 35. Substitute x = 35 into angle B: 2(35) + 28 = 98°. Along side BC, angle B + angle C = 180°, so angle C = 180 − 98 = 82°. (Check: angles 120° + 60° + 98° + 82° = 360° ✓.) 98° stops at angle B. 35° stops at x. 60° assumes the trapezium is isosceles so angle C equals angle D, ignoring angle B.",
+        difficulty: "core",
+        guideRef: "quadrilaterals",
+        hints: [
+          "Sketch ABCD in order with AB parallel to DC. Which two angles add to 180°?",
+          "Use angle A + angle D = 180° to find x, then calculate angle B.",
+          "Now use angle B + angle C = 180° to find angle C.",
+        ],
+        strategy: "Form an equation",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q10",
+        question: "A carpenter cuts a wooden tabletop shaped like a regular 16-sided polygon. How many degrees is each **interior** corner angle of the tabletop?",
+        options: ["157.5°", "22.5°", "158.5°", "164°"],
+        answerIndex: 0,
+        explanation:
+          "Find the exterior angle first: 360 ÷ 16 = 22.5°. Because interior + exterior = 180° at each corner, each interior angle is 180 − 22.5 = 157.5°. (Check: (16 − 2) × 180 ÷ 16 = 2520 ÷ 16 = 157.5° ✓.) 22.5° is the exterior angle, a classic trap from stopping at 360 ÷ n. 158.5° comes from a decimal subtraction slip when computing 180 − 22.5 (forgetting the extra 0.5 reduces 158 to 157.5). 164° comes from doing 180 − 16 instead of 180 − (360 ÷ 16).",
+        difficulty: "core",
+        guideRef: "polygon-angles",
+        hints: [
+          "Start by finding each exterior angle: 360° ÷ 16.",
+          "Subtract the exterior angle from 180° carefully — watch the .5!",
+        ],
+        strategy: "Use the exterior angle",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q11",
+        question:
+          "Three mixtures of regular polygons are tested to see whether they can meet around a single point with no gaps and no overlaps:\n\n- Mixture I: 1 equilateral triangle, 2 squares and 1 regular hexagon\n- Mixture II: 2 equilateral triangles and 2 regular hexagons\n- Mixture III: 1 square, 1 regular hexagon and 1 regular octagon\n\nWhich mixture(s) add up to exactly 360° around the meeting point?",
+        options: [
+          "Mixture II only",
+          "Mixtures I and III only",
+          "All three mixtures",
+          "Mixtures I and II only",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Use the interior angles of each regular polygon: equilateral triangle 60°, square 90°, regular hexagon 120°, regular octagon 135°. Mixture I: 60 + 90 + 90 + 120 = 360° ✓. Mixture II: 60 + 60 + 120 + 120 = 360° ✓. Mixture III: 90 + 120 + 135 = 345° ✗, leaving a 15° gap. Picking “Mixtures I and III” or “All three” usually comes from thinking an octagon's interior angle is 150° (that belongs to a dodecagon) instead of 135°. Picking “Mixture II only” overlooks that three different shapes in Mixture I also sum to 360°.",
+        difficulty: "core",
+        guideRef: "regular-polygon-symmetry",
+        hints: [
+          "Write down the interior angle of an equilateral triangle, a square, a regular hexagon and a regular octagon.",
+          "Add the angles in each of the three mixtures and check which ones equal 360°.",
+        ],
+        strategy: "Check each case",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q12",
+        question:
+          "Two straight lines cross, forming an acute angle of (2x + 21)° and a neighbouring obtuse angle of (5x − 9)°. What is the size of the **obtuse** angle?",
+        options: ["69°", "41°", "111°", "24°"],
+        answerIndex: 2,
+        explanation:
+          "Neighbouring angles where two straight lines cross sit together on a straight line, so they add to 180°: (2x + 21) + (5x − 9) = 180 → 7x + 12 = 180 → 7x = 168 → x = 24. Substitute into the obtuse expression: 5(24) − 9 = 111°. (Check: the acute angle is 2(24) + 21 = 69°, and 69 + 111 = 180° ✓.) 69° is the acute angle rather than the obtuse one. 24° stops at x. 41° comes from setting the two expressions equal as if they were vertically opposite (5x − 9 = 2x + 21 → x = 10 → 41°).",
+        difficulty: "core",
+        guideRef: "angle-facts",
+        hints: [
+          "Are two neighbouring angles at a crossing equal, or do they add to 180°?",
+          "Combine like terms carefully (21 − 9 = 12), solve for x, then evaluate 5x − 9.",
+        ],
+        strategy: "Form an equation",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q13",
+        question: "In the diagram, AB is parallel to CD. Point E lies on AB, and points F and G lie on CD. Angle AEF = 62° and angle FEG = 49°. Find the obtuse angle EGD, marked x.",
+        diagram: D_P6Q13,
+        options: ["111°", "69°", "131°", "118°"],
+        answerIndex: 0,
+        explanation:
+          "Together, angle AEF and angle FEG make angle AEG = 62 + 49 = 111°. Because AB is parallel to CD, angle AEG and angle EGD form a pair of alternate angles across transversal EG, so x = 111°. (Another route: angle EFG = 62° by alternate angles, and x is the exterior angle of triangle EFG at G, so x = 62 + 49 = 111° ✓.) 69° is the acute interior angle EGF (180 − 111) rather than the marked obtuse angle x. 131° (180 − 49) and 118° (180 − 62) each use only one of the given angles.",
+        difficulty: "core",
+        guideRef: "parallel-lines",
+        hints: [
+          "Find the combined angle AEG at the top, or transfer the 62° angle down to F using alternate angles.",
+          "How does angle AEG relate to angle EGD across the parallel lines?",
+        ],
+        strategy: "Chain angle facts",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q14",
+        question: "In triangle ABC, angle B = 72° and angle C = 38°. Line AD bisects (cuts exactly in half) angle BAC and meets BC at D. What is the size of angle ADB?",
+        diagram: D_P6Q14,
+        options: ["107°", "35°", "73°", "90°"],
+        answerIndex: 2,
+        explanation:
+          "In triangle ABC, angle BAC = 180 − 72 − 38 = 70°. Because AD bisects angle BAC, angle BAD = angle CAD = 70 ÷ 2 = 35°. Now in triangle ABD, angle ADB = 180 − 72 − 35 = 73°. (Check using exterior angle of triangle ACD: 38 + 35 = 73° ✓.) 90° is a very common trap — learners often assume an angle bisector meets the opposite side at right angles, which only happens from the apex of an isosceles triangle. 107° is angle ADC on the other side of AD, and 35° stops at angle BAD.",
+        difficulty: "core",
+        guideRef: "triangles",
+        hints: [
+          "Start by finding the whole angle BAC in triangle ABC.",
+          "Halve angle BAC to find angle BAD, then work inside triangle ABD.",
+        ],
+        strategy: "Chain angle facts",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q15",
+        question: "Kite PQRS has PQ = PS and RQ = RS. Its diagonals PR and QS cross at M. Angle QPM = 38° and angle RQM = 27°. What is the size of angle PQR?",
+        diagram: D_P6Q15,
+        options: ["65°", "52°", "115°", "79°"],
+        answerIndex: 3,
+        explanation:
+          "The diagonals of every kite cross at right angles, so angle PMQ = 90°. In right-angled triangle PMQ, angle PQM = 180 − 90 − 38 = 52°. Angle PQR is made of angle PQM and angle RQM together, so angle PQR = 52 + 27 = 79°. 65° wrongly adds the two given angles (38 + 27) even though 38° is at P, not at Q. 52° stops after finding angle PQM and forgets to add 27°. 115° does 180 − (38 + 27), treating P, Q and R as a single triangle.",
+        difficulty: "core",
+        guideRef: "quadrilaterals",
+        hints: [
+          "At what angle do the diagonals of a kite always cross?",
+          "Use right-angled triangle PMQ to find angle PQM, then combine it with angle RQM.",
+        ],
+        strategy: "Split into right-angled triangles",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q16",
+        question:
+          "AB, BC and CD are three consecutive sides of a regular nonagon (9 sides). Sides AB and DC are extended past B and C until they meet at a point P outside the nonagon. What is the size of angle BPC?",
+        diagram: D_P6Q16,
+        options: ["40°", "100°", "140°", "80°"],
+        answerIndex: 1,
+        explanation:
+          "Each exterior angle of a regular nonagon is 360 ÷ 9 = 40°. Extending AB past B creates exterior angle PBC = 40°, and extending DC past C creates exterior angle PCB = 40°. So triangle PBC has two angles of 40°, leaving angle BPC = 180 − 40 − 40 = 100°. 40° stops at the exterior angle. 140° gives the interior angle of the nonagon (or subtracts only one 40° from 180°). 80° adds the two 40° angles together without subtracting from 180°.",
+        difficulty: "core",
+        guideRef: "polygon-angles",
+        hints: [
+          "What special name do angle PBC and angle PCB have for the regular nonagon?",
+          "Find each exterior angle of a regular 9-sided polygon, then use triangle PBC.",
+        ],
+        strategy: "Use the exterior angle",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q17",
+        question:
+          "A regular polygon fits exactly onto its own outline when rotated by **90°** about its centre, and also when rotated by **120°** about its centre. What is the **smallest** number of sides this polygon could have?",
+        options: ["12", "8", "18", "24"],
+        answerIndex: 0,
+        explanation:
+          "If a regular polygon has n sides, its smallest rotation angle is 360° ÷ n, and every working turn must be a multiple of that smallest angle. For 90° to work, n must be a multiple of 360 ÷ 90 = 4; for 120° to work, n must be a multiple of 360 ÷ 120 = 3. The smallest number that is a multiple of both 3 and 4 is 12 (a regular dodecagon, smallest turn 30°, so 90° = 3 × 30° and 120° = 4 × 30° ✓). 8 works for 90° (2 × 45°) but not 120°. 18 works for 120° (6 × 20°) but not 90°. 24 works for both, but it is not the smallest.",
+        difficulty: "challenge",
+        guideRef: "regular-polygon-symmetry",
+        hints: [
+          "What angle must divide cleanly into BOTH 90° and 120°?",
+          "Find the largest angle that divides both 90° and 120° — that gives the smallest possible number of sides.",
+          "Once you have that smallest turn angle, divide 360° by it.",
+        ],
+        strategy: "Use factors and multiples",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q18",
+        question:
+          "In the diagram, AB is parallel to CD, and point P lies between them to the right of A and C. Angle BAP = (2x + 10)°, angle DCP = (3x − 5)°, and the **reflex** angle APC around the outside of P is 265°. What is the size of angle DCP?",
+        diagram: D_P6Q18,
+        options: ["46°", "18°", "151°", "49°"],
+        answerIndex: 3,
+        explanation:
+          "Angles round point P add to 360°, so the interior angle APC is 360 − 265 = 95°. Draw a line through P parallel to AB and CD, pointing left: it splits angle APC into an upper part equal to (2x + 10)° and a lower part equal to (3x − 5)° (alternate angles). So (2x + 10) + (3x − 5) = 95 → 5x + 5 = 95 → 5x = 90 → x = 18. Therefore angle DCP = 3(18) − 5 = 49° (check: angle BAP = 2(18) + 10 = 46°, and 46 + 49 = 95° ✓). 46° is angle BAP instead of angle DCP. 18° stops at x. 151° comes from setting the sum directly equal to the reflex angle 265° (5x + 5 = 265 → x = 52 → 3(52) − 5 = 151°).",
+        difficulty: "challenge",
+        guideRef: "parallel-lines",
+        hints: [
+          "First find the non-reflex angle APC using angles around point P.",
+          "Add a horizontal line through P parallel to AB and CD, then use alternate angles to form an equation for x.",
+          "Once you find x, substitute it into (3x − 5)°.",
+        ],
+        strategy: "Add a construction line",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q19",
+        question:
+          "Identical regular pentagons are joined edge to edge in a closed ring around a central regular polygon, so that each side of the central polygon touches one pentagon and neighbouring pentagons meet along one side with no gaps or overlaps. How many sides does the central regular polygon have?",
+        options: ["5", "10", "8", "12"],
+        answerIndex: 1,
+        explanation:
+          "Each interior angle of a regular pentagon is (5 − 2) × 180 ÷ 5 = 108°. At every corner of the central polygon, two pentagons and one corner of the central polygon meet cleanly around a point (360°), so each interior angle of the central polygon is 360 − 108 − 108 = 144°. Its exterior angle is 180 − 144 = 36°, giving 360 ÷ 36 = 10 sides (a regular decagon). 5 wrongly assumes a ring of pentagons surrounds another pentagon (108 + 108 + 108 = 324°, leaving a 36° gap). 8 (interior 135°, total 351°) and 12 (interior 150°, total 366°) miss 360°.",
+        difficulty: "challenge",
+        guideRef: "polygon-angles",
+        hints: [
+          "Focus on one corner of the central polygon: how many pentagons meet there?",
+          "Find the interior angle of a regular pentagon, then subtract TWO of them from 360°.",
+          "Convert the central polygon's interior angle to its exterior angle to find the number of sides.",
+        ],
+        strategy: "Zoom in on one vertex",
+      },
+      {
+        kind: "mcq",
+        id: "angles-polygons-m6-q20",
+        question:
+          "Liam wants to prove that **vertically opposite angles are equal** whenever two straight lines cross. He labels the four angles in order around the crossing as *p*, *q*, *r* and *s*. Four classmates try to prove that *p* = *r*:\n\n- **Nadia:** Measures *p* and *r* with a protractor on three different pairs of crossing lines and shows they match every time.\n- **Tariq:** Supposes the two lines cross at right angles, so *p* = 90° and *r* = 90°, hence *p* = *r*.\n- **Siti:** Writes *p* + *q* = 180° (angles on a straight line) and *q* + *r* = 180° (angles on a straight line), so both *p* and *r* equal 180° − *q*, hence *p* = *r*.\n- **Ben:** Writes that since *p* and *r* are vertically opposite, *p* = *r*, so *p* + *q* = *r* + *q* = 180°.\n\nWhose attempt is a valid proof?",
+        options: ["Nadia", "Tariq", "Siti", "Ben"],
+        answerIndex: 2,
+        explanation:
+          "Siti gives a valid general proof: she uses letters so her argument covers every possible crossing, justifies each step with a known angle fact, and shows both p and r equal 180° − q. Nadia only measures three examples, which checks a few cases rather than proving it for all crossings. Tariq secretly assumes a special case (perpendicular lines), so his argument says nothing about slanted lines. Ben uses circular reasoning — he starts by assuming p = r, the very statement he was asked to prove.",
+        difficulty: "challenge",
+        guideRef: "angle-proofs",
+        hints: [
+          "Check each attempt against the rules of a proof: no measuring, no special cases, and no circular reasoning.",
+          "Which classmate uses general letters and known straight-line facts without assuming p = r first?",
+        ],
+        strategy: "Check each step",
       },
     ],
   },

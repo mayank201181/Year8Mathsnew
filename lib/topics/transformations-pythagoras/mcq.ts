@@ -1,5 +1,5 @@
 // MCQ papers for "Transformations & Symmetry" (transformations-pythagoras).
-// 4 papers × 20 questions. Column vectors are written inline as (top over bottom),
+// 6 papers × 20 questions. Column vectors are written inline as (top over bottom),
 // matching the guide; plain (x, y) is always a coordinate.
 import type { Paper } from "../../types.ts";
 
@@ -1292,7 +1292,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "transformations-pythagoras-m4-q10",
-        question: "Triangle B is the image of triangle A after a single transformation. Which description is correct?",
+        question: "On the coordinate grid shown, triangle B is the image of triangle A after a single transformation. Which description is correct?",
         diagram: `<svg viewBox="0 0 296 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate grid. Triangle A has vertices (2, 1), (5, 1) and (2, 3). Triangle B has vertices (1, 2), (1, 5) and (−1, 2)."><rect x="0" y="0" width="296" height="240" fill="#ffffff"/><path d="M22 22V218M50 22V218M78 22V218M106 22V218M134 22V218M162 22V218M190 22V218M218 22V218M246 22V218M274 22V218M22 218H274M22 190H274M22 162H274M22 134H274M22 106H274M22 78H274M22 50H274M22 22H274" stroke="#e2e8f0" stroke-width="1" fill="none"/><line x1="22" y1="190" x2="274" y2="190" stroke="#334155" stroke-width="1.5"/><line x1="106" y1="218" x2="106" y2="22" stroke="#334155" stroke-width="1.5"/><polygon points="162,162 246,162 162,106" fill="#bae6fd" fill-opacity="0.9" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><polygon points="134,134 134,50 78,134" fill="#fde68a" fill-opacity="0.9" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><g stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="282" y="194" font-size="12" font-family="sans-serif" fill="#334155">x</text><text x="102" y="14" font-size="12" font-family="sans-serif" fill="#334155">y</text><text x="22" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">−3</text><text x="50" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">−2</text><text x="78" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">−1</text><text x="134" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">1</text><text x="162" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">2</text><text x="190" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">3</text><text x="218" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">4</text><text x="246" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">5</text><text x="274" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">6</text><text x="102" y="222" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">−1</text><text x="102" y="166" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">1</text><text x="102" y="138" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">2</text><text x="102" y="110" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">3</text><text x="102" y="82" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">4</text><text x="102" y="54" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">5</text><text x="102" y="26" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">6</text><text x="102" y="203" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">0</text></g><text x="187.2" y="151.6" font-size="14" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="middle">A</text><text x="118.6" y="118" font-size="14" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="middle">B</text></svg>`,
         options: [
           "Rotation 90° clockwise about (1, 1)",
@@ -1512,6 +1512,788 @@ export const mcqPapers: Paper[] = [
           "Set the two expressions equal. Then expand the brackets and see what cancels!",
         ],
         strategy: "Count the same thing two ways",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // MCQ PAPER 5
+  // ===========================================================================
+  {
+    id: "transformations-pythagoras-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q01",
+        question:
+          "A pennant flag is shaped like a scalene triangle with three different side lengths. What is its order of rotational symmetry?",
+        options: ["0", "1", "2", "3"],
+        answerIndex: 1,
+        explanation:
+          "A scalene triangle does not fit onto its own outline during any turn smaller than 360°, so it has no rotational symmetry. Because every shape fits back onto itself once in a full 360° turn, the order of rotational symmetry is **1**, never 0. Choosing 0 is a common trap that forgets the full turn at the end, while 3 belongs only to an equilateral triangle whose sides and angles are all equal.",
+        difficulty: "warmup",
+        guideRef: "symmetry",
+        hints: [
+          "How many times does ANY shape fit onto its own outline during one complete 360° turn?",
+        ],
+        strategy: "Use symmetry",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q02",
+        question:
+          "A marker at (−4, 3) is translated 7 units straight down, with no sideways move. What are the column vector and the new coordinates of the marker?",
+        options: [
+          "Vector (−7 over 0), image (−11, 3)",
+          "Vector (0 over 7), image (−4, 10)",
+          "Vector (0 over −7), image (−4, 4)",
+          "Vector (0 over −7), image (−4, −4)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "No sideways move means 0 on top, and 7 units down means −7 on the bottom, giving the column vector (0 over −7). Adding this to (−4, 3) gives (−4 + 0, 3 − 7) = (−4, −4). Vector (−7 over 0) swaps the top and bottom numbers so it slides left instead of down, vector (0 over 7) forgets the minus sign for moving down, and (−4, 4) comes from subtracting 3 from 7 instead of working out 3 − 7.",
+        difficulty: "warmup",
+        guideRef: "translation",
+        hints: [
+          "The top number is the move across (0 here) and the bottom number is the move up or down (negative for down).",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q03",
+        question: "Which equation describes a horizontal mirror line that passes through the point (4, −2)?",
+        options: ["y = −2", "x = 4", "x = −2", "y = 4"],
+        answerIndex: 0,
+        explanation:
+          "Every point on a horizontal line shares the same y-coordinate. Since the line passes through (4, −2), every point on it has y = −2, so its equation is **y = −2**. The line x = 4 is the vertical line through (4, −2), mixing up vertical (x = …) and horizontal (y = …). The line x = −2 also confuses vertical with horizontal, while y = 4 swaps the x- and y-coordinates of the point.",
+        difficulty: "warmup",
+        guideRef: "reflection",
+        hints: [
+          "Pick two other points on the same horizontal line as (4, −2) — which coordinate stays the same?",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q04",
+        question:
+          "A grid marker sits at (−3, −2). It is rotated 90° anticlockwise about the origin (0, 0). Where does the marker land?",
+        options: ["(−2, 3)", "(−2, −3)", "(2, −3)", "(3, 2)"],
+        answerIndex: 2,
+        explanation:
+          "For a 90° anticlockwise turn about the origin, the rule is (x, y) → (−y, x). Substituting x = −3 and y = −2 gives (−(−2), −3) = (2, −3). Visually, (−3, −2) is 3 left and 2 down; turning a quarter turn anticlockwise sends '3 left' to '3 down' and '2 down' to '2 right'. (−2, 3) is a 90° clockwise turn (wrong direction), (−2, −3) drops the double negative in −(−2), and (3, 2) is a 180° half-turn.",
+        difficulty: "warmup",
+        guideRef: "rotation",
+        hints: [
+          "Use the rule (x, y) → (−y, x) and watch the double negative carefully when y is already negative.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q05",
+        question:
+          "A square has side length 12 cm. It is enlarged by scale factor {{1/3}}. What is the side length of the image?",
+        options: ["36 cm", "4 cm", "9 cm", "3 cm"],
+        answerIndex: 1,
+        explanation:
+          "An enlargement multiplies every length by its scale factor: 12 × {{1/3}} = 4 cm. A scale factor between 0 and 1 makes the image smaller, even though mathematicians still call the transformation an enlargement. 36 cm multiplies by 3 because 'enlargement' sounds like getting bigger, 9 cm subtracts 3 instead of multiplying, and 3 cm confuses the denominator with the new side length.",
+        difficulty: "warmup",
+        guideRef: "enlargement",
+        hints: [
+          "Multiply the original side length by the scale factor {{1/3}}.",
+        ],
+        strategy: "Multiply every length",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q06",
+        question:
+          "In a plain capital font, look at these six letters: E, H, M, N, T, Z. How many of them have rotational symmetry of order 2?",
+        options: ["3", "2", "4", "1"],
+        answerIndex: 0,
+        explanation:
+          "Turn each letter through 180° (upside down) to test for order 2: **H**, **N** and **Z** all look exactly the same after a half-turn, so **3** letters have rotational symmetry of order 2. E faces left when turned upside down, M turns into W, and T turns upside down, so those three have order 1. Choosing 2 comes from skipping H because it also has mirror lines, while choosing 4 comes from counting the letters with line symmetry (E, H, M, T) instead of rotational symmetry.",
+        difficulty: "core",
+        guideRef: "symmetry",
+        hints: [
+          "Test each letter one by one by imagining turning the page completely upside down (180°).",
+          "Does a letter with mirror lines (like H) still count if it also matches itself upside down?",
+        ],
+        strategy: "Split into cases",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q07",
+        question:
+          "After a translation by the column vector (−5 over 3), a vertex lands at B′(2, −4). What were the coordinates of the original vertex B?",
+        options: ["(−3, −1)", "(7, −1)", "(7, −7)", "(−3, −7)"],
+        answerIndex: 2,
+        explanation:
+          "To go backwards from the image B′ to the original point B, apply the reverse vector (5 over −3), which changes both signs: (2 + 5, −4 − 3) = (7, −7). Check forward: (7 − 5, −7 + 3) = (2, −4). (−3, −1) applies (−5 over 3) forwards instead of reversing it, while (7, −1) and (−3, −7) only reverse one of the two signs.",
+        difficulty: "core",
+        guideRef: "translation",
+        hints: [
+          "You know the finishing point B′ and the move that got there. How do you undo a translation by (−5 over 3)?",
+          "Change both signs of the vector to get the reverse move, then add it to B′(2, −4).",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q08",
+        question:
+          "A counter starts at a point P. It is translated by (4 over −3), then by (−1 over 5), and finally by a third column vector that brings it straight back to P. What must the third column vector be?",
+        options: ["(3 over 2)", "(−5 over −8)", "(−3 over 2)", "(−3 over −2)"],
+        answerIndex: 3,
+        explanation:
+          "First combine the first two translations by adding matching parts: across is 4 + (−1) = 3 and up is −3 + 5 = 2, giving (3 over 2). To return to P, the third move must undo (3 over 2) by changing both signs, giving **(−3 over −2)**. Check: 4 + (−1) + (−3) = 0 and −3 + 5 + (−2) = 0. Choosing (3 over 2) stops after combining the first two moves instead of reversing them, and (−3 over 2) forgets to change the sign of the bottom number.",
+        difficulty: "core",
+        guideRef: "translation",
+        hints: [
+          "Combine the first two column vectors into a single translation by adding their top numbers and adding their bottom numbers.",
+          "To finish back at P, what single translation undoes that combined move?",
+        ],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q09",
+        question:
+          "Daniel reflects the point P(1, 5) in the line y = x and writes the image as (5, −1). What error has Daniel made, and what is the true image?",
+        options: [
+          "He should have changed both signs as well; the image is (−5, −1)",
+          "He used the 90° clockwise rotation rule instead of just swapping; the image is (5, 1)",
+          "He swapped the coordinates when he shouldn't have; the image is (1, −5)",
+          "He changed the wrong sign; the image is (−5, 1)",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Reflecting in the line y = x simply swaps the coordinates without changing any signs: (x, y) → (y, x), so (1, 5) maps to **(5, 1)**. Daniel's answer (5, −1) comes from (x, y) → (y, −x), which is a 90° clockwise rotation about the origin. Choosing (−5, −1) confuses y = x with the other diagonal y = −x, and (1, −5) reflects in the x-axis instead of y = x.",
+        difficulty: "core",
+        guideRef: "reflection",
+        hints: [
+          "Check the midpoint of P(1, 5) and Daniel's point (5, −1). Does it lie on the line y = x?",
+          "Recall the rule for reflecting in y = x: what happens to the coordinates (x, y)?",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q10",
+        question:
+          "A rotation of 180° maps vertex P(−4, 5) of a shape onto P′(2, −3). What are the coordinates of the centre of rotation?",
+        options: ["(−1, 1)", "(−3, 4)", "(−2, 2)", "(1, −1)"],
+        answerIndex: 0,
+        explanation:
+          "For a 180° half-turn, the centre of rotation is always the exact midpoint of any point and its image. Averaging the coordinates gives x = {{(-4 + 2)/2}} = −1 and y = {{(5 + (-3))/2}} = 1, so the centre is **(−1, 1)**. Check: from (−1, 1) to P(−4, 5) is 3 left and 4 up; turning 180° gives 3 right and 4 down, landing on (2, −3). (−2, 2) adds the coordinates without halving them, and (−3, 4) subtracts instead of adding (finding half the step rather than the midpoint).",
+        difficulty: "core",
+        guideRef: "rotation",
+        hints: [
+          "For a half-turn (180°), where does the centre of rotation always lie in relation to a point and its image?",
+          "Find the midpoint of (−4, 5) and (2, −3) by averaging the x-coordinates and averaging the y-coordinates.",
+        ],
+        strategy: "Use symmetry",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q11",
+        question:
+          "On a coordinate grid, vertex A(2, −1) is turned 90° clockwise about the centre of rotation C(−1, −3). What are the coordinates of the image A′?",
+        options: ["(−3, 0)", "(−1, −2)", "(−4, −5)", "(1, −6)"],
+        answerIndex: 3,
+        explanation:
+          "Measure the step from the centre C(−1, −3) to A(2, −1): across 2 − (−1) = 3 and up −1 − (−3) = 2, so the step is (3, 2). Rotate that step 90° clockwise using (dx, dy) → (dy, −dx) to get (2, −3). Add this turned step back onto C(−1, −3): (−1 + 2, −3 − 3) = **(1, −6)**. (−3, 0) turns 90° anticlockwise instead of clockwise, (−1, −2) applies the origin rule directly to A without shifting to C, and (−4, −5) rotates by 180° instead of 90°.",
+        difficulty: "core",
+        guideRef: "rotation",
+        hints: [
+          "Find the step from C(−1, −3) to A(2, −1) first: how many units right and how many units up?",
+          "Turn that step 90° clockwise: 'right' becomes 'down', and 'up' becomes 'right'.",
+          "Add the turned step back onto the centre C(−1, −3).",
+        ],
+        strategy: "Measure from the centre",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q12",
+        question:
+          "Point A(7, −1) is a vertex of a shape. The shape is enlarged by scale factor {{1/2}} with centre of enlargement C(1, 3). Where is the image A′?",
+        options: ["(3.5, −0.5)", "(13, −5)", "(4, 1)", "(3, −2)"],
+        answerIndex: 2,
+        explanation:
+          "Find the step from the centre C(1, 3) to A(7, −1): 7 − 1 = 6 right and −1 − 3 = −4 (4 down). Multiply both parts by the scale factor {{1/2}} to get 3 right and 2 down. Add that new step onto the centre C(1, 3): (1 + 3, 3 − 2) = **(4, 1)**. Notice that with scale factor {{1/2}}, A′ is simply the midpoint of C and A. (3.5, −0.5) halves A's coordinates as if the centre were (0, 0), (3, −2) forgets to add the step back onto C, and (13, −5) doubles the step instead of halving it.",
+        difficulty: "core",
+        guideRef: "enlargement",
+        hints: [
+          "Find the step from the centre C(1, 3) to A(7, −1).",
+          "Multiply both parts of that step by {{1/2}}.",
+          "Measure the shortened step from C(1, 3) — do not start from the origin.",
+        ],
+        strategy: "Measure from the centre",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q13",
+        question:
+          "A triangle is enlarged by scale factor 3. The area of the enlarged image is 54 cm². What was the area of the original triangle?",
+        options: ["6 cm²", "18 cm²", "162 cm²", "486 cm²"],
+        answerIndex: 0,
+        explanation:
+          "When every length is multiplied by scale factor 3, both the base and the height triple, so the area is multiplied by {{3^2}} = 9. Working backwards from the enlarged area, divide by 9: 54 ÷ 9 = **6 cm²**. 18 cm² divides by 3 instead of 9 (the classic trap of treating area like a length), while 162 cm² and 486 cm² multiply instead of dividing, making the original larger than its scale-factor-3 enlargement.",
+        difficulty: "core",
+        guideRef: "enlargement",
+        hints: [
+          "If every side length is multiplied by 3, what number is the AREA multiplied by?",
+          "Work backwards from 54 cm² by dividing by that area factor.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q14",
+        question:
+          "This table shows three vertices of a triangle and their images after a single transformation.\n\n| Object | Image |\n|---|---|\n| (1, 3) | (3, −1) |\n| (4, 3) | (3, −4) |\n| (4, 5) | (5, −4) |\n\nWhich single transformation maps the object onto the image?",
+        options: [
+          "Reflection in the line y = −x",
+          "Rotation 90° clockwise about (0, 0)",
+          "Rotation 90° anticlockwise about (0, 0)",
+          "Reflection in the x-axis",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In every row, the old y-coordinate moves to the x-position unchanged, and the old x-coordinate moves to the y-position with its sign changed: (x, y) → (y, −x). That is the exact rule for a **rotation 90° clockwise about (0, 0)**. A reflection in y = −x would change both signs, sending (1, 3) to (−3, −1); a 90° anticlockwise turn would send (1, 3) to (−3, 1); and a reflection in the x-axis would keep x in place, giving (1, −3).",
+        difficulty: "core",
+        guideRef: "describing-transformations",
+        hints: [
+          "Compare each object point (x, y) with its image: did the two numbers swap places, and which sign changed?",
+          "Match the rule (x, y) → (y, −x) to the rotations and reflections about the origin.",
+        ],
+        strategy: "Find a pattern",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q15",
+        question:
+          "Four rectangles have these dimensions:\n\n- Rectangle W: 4 cm by 6 cm\n- Rectangle X: 6 cm by 8 cm\n- Rectangle Y: 10 cm by 15 cm\n- Rectangle Z: 8 cm by 10 cm\n\nWhich two rectangles are mathematically similar to each other?",
+        options: ["W and X", "X and Z", "W and Z", "W and Y"],
+        answerIndex: 3,
+        explanation:
+          "Similar shapes must have matching sides in the exact same ratio (the same scale factor multiplies both sides). For W (4 by 6), multiplying both sides by 2.5 gives 4 × 2.5 = 10 cm and 6 × 2.5 = 15 cm, which is Y! Both have side ratio 2 : 3. Comparing W and X (or X and Z) falls into the additive trap of adding 2 cm to both sides, which changes the ratio from 2 : 3 to 3 : 4 to 4 : 5 — adding a fixed amount never produces a similar rectangle unless it is a square.",
+        difficulty: "core",
+        guideRef: "describing-transformations",
+        hints: [
+          "All rectangles have four 90° angles, so you must check whether the matching sides are multiplied by the SAME scale factor.",
+          "Simplify the ratio (short side : long side) for each of the four rectangles.",
+        ],
+        strategy: "Find the scale factor first",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q16",
+        question:
+          "The diagram shows a right-angled triangle with its right angle at the top. The bottom side is 20 cm and the left slanted side is 16 cm. What is the length of the side marked x?",
+        diagram: `<svg viewBox="0 0 320 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A right-angled triangle resting on its horizontal hypotenuse of length 20 cm. The right angle is at the top vertex. The left slanted side is labelled 16 cm and the right slanted side is labelled x."><rect x="0" y="0" width="320" height="195" fill="#ffffff"/><polygon points="40,160 280,160 193.6,44.8" fill="#bae6fd" fill-opacity="0.85" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><polyline points="182.4,53.2 190.8,64.4 202,56" fill="none" stroke="#1f2937" stroke-width="1.5"/><text x="160" y="180" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">20 cm</text><text x="102" y="94" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="end">16 cm</text><text x="249" y="96" font-size="14" font-style="italic" font-family="sans-serif" fill="#1f2937" text-anchor="start">x</text></svg>`,
+        options: ["144 cm", "About 25.6 cm", "12 cm", "4 cm"],
+        answerIndex: 2,
+        explanation:
+          "First spot the hypotenuse: it is opposite the right angle, so the 20 cm bottom side is the hypotenuse and x is a shorter side. Subtract the squares: {{x^2 = 20^2 - 16^2 = 400 - 256 = 144}}, then square-root to get x = {{sqrt(144)}} = **12 cm**. About 25.6 cm adds the squares instead of subtracting (a common trap when the triangle is turned so the hypotenuse lies flat at the bottom!), 144 cm forgets the final square root, and 4 cm subtracts 20 − 16 without squaring.",
+        difficulty: "core",
+        guideRef: "pythagoras",
+        hints: [
+          "Locate the right-angle square first. Which side is opposite it (the hypotenuse)?",
+          "Because x is a shorter side, subtract: {{x^2 = 20^2 - 16^2}}.",
+          "Remember to take the square root at the end.",
+        ],
+        strategy: "Identify the hypotenuse first",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q17",
+        question:
+          "A regular decagon (10 equal sides) has 10 lines of symmetry altogether. How many of those lines pass through two opposite vertices (rather than the midpoints of opposite sides)?",
+        options: ["5", "10", "20", "4"],
+        answerIndex: 0,
+        explanation:
+          "In a regular polygon with an even number of sides, every mirror line either joins two opposite vertices or joins the midpoints of two opposite sides. A decagon has 10 vertices, and each vertex-to-vertex mirror line uses up 2 vertices, so there are 10 ÷ 2 = **5** vertex-to-vertex lines (and 5 midpoint-to-midpoint lines, making 10 in total). Choosing 10 forgets that half the lines join midpoints of sides, while 20 counts all 20 special points (10 vertices + 10 midpoints) instead of pairing them.",
+        difficulty: "challenge",
+        guideRef: "symmetry",
+        hints: [
+          "Test a simpler even-sided regular polygon first, such as a square (4 sides) and a regular hexagon (6 sides).",
+          "In a regular decagon, every vertex lies on one line of symmetry, and that line also passes through the vertex directly opposite it.",
+          "If 10 vertices are paired up two per line, how many vertex-to-vertex lines are there?",
+        ],
+        strategy: "Try small cases",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q18",
+        question:
+          "A shape is reflected in the line x = 3, and then its image is reflected in the line y = −1. Which single transformation has the exact same overall effect?",
+        options: [
+          "Rotation 180° about (0, 0)",
+          "Translation by the column vector (6 over −2)",
+          "Rotation 180° about (3, −1)",
+          "Reflection in the line y = x",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The mirror lines x = 3 (vertical) and y = −1 (horizontal) are perpendicular and cross at (3, −1). Two reflections in perpendicular mirror lines always produce a **rotation of 180° about their crossing point**, which is **(3, −1)**. Check with a point like (5, 2): reflecting in x = 3 sends it to (1, 2), and reflecting in y = −1 sends (1, 2) to (1, −4), whose midpoint with (5, 2) is (3, −1). Rotation 180° about (0, 0) wrongly assumes perpendicular reflections always turn about the origin, while a translation only comes from two parallel mirror lines.",
+        difficulty: "challenge",
+        guideRef: "reflection",
+        hints: [
+          "Pick a simple test point such as (5, 2) and follow it through both reflections.",
+          "Now test a second point, such as (3, −1). What happens to the point where the two mirror lines cross?",
+          "Find the midpoint of (5, 2) and its final image (1, −4). What single transformation does this match?",
+        ],
+        strategy: "Track one point",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q19",
+        question:
+          "Shape A is rotated 90° clockwise about the origin, and then its image is reflected in the x-axis. Which single transformation maps shape A straight onto the final image?",
+        options: [
+          "Reflection in the line y = −x",
+          "Reflection in the line y = x",
+          "Rotation 90° anticlockwise about (0, 0)",
+          "Reflection in the y-axis",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Track any point (x, y) step by step: rotating 90° clockwise about (0, 0) sends (x, y) → (y, −x), and reflecting in the x-axis changes the sign of the second coordinate, sending (y, −x) → (y, x). Swapping x and y is a **reflection in the line y = x**. Check with (1, 4): (1, 4) → (4, −1) → (4, 1). Choosing rotation 90° anticlockwise misses that one rotation plus one reflection must reverse orientation (so the single move has to be a reflection), and reflection in y = −x comes from getting the sign change in the x-axis reflection wrong.",
+        difficulty: "challenge",
+        guideRef: "describing-transformations",
+        hints: [
+          "Pick a point with two different coordinates, such as (1, 4), and apply both moves in order.",
+          "Where does (1, 4) go after 90° clockwise about (0, 0)? Where does that point go after reflecting in the x-axis?",
+          "Test a second point like (2, 2) that stays fixed, and match the overall rule (x, y) → (y, x).",
+        ],
+        strategy: "Track one point",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m5-q20",
+        question:
+          "The diagonals of a rhombus cut each other in half at right angles. This rhombus has diagonals of total length 10 cm and 24 cm. What is the perimeter of the rhombus?",
+        diagram: `<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A rhombus with dashed diagonals meeting at a right angle in the centre. The horizontal diagonal has total length 24 cm and the vertical diagonal has total length 10 cm."><rect x="0" y="0" width="320" height="190" fill="#ffffff"/><polygon points="40,95 160,45 280,95 160,145" fill="#fde68a" fill-opacity="0.8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><line x1="40" y1="95" x2="280" y2="95" stroke="#475569" stroke-width="1.5" stroke-dasharray="5,4"/><line x1="160" y1="45" x2="160" y2="145" stroke="#475569" stroke-width="1.5" stroke-dasharray="5,4"/><polyline points="160,83 172,83 172,95" fill="none" stroke="#1f2937" stroke-width="1.5"/><text x="160" y="172" font-size="12" font-family="sans-serif" fill="#334155" text-anchor="middle">Horizontal diagonal = 24 cm · Vertical diagonal = 10 cm</text></svg>`,
+        options: ["104 cm", "13 cm", "68 cm", "52 cm"],
+        answerIndex: 3,
+        explanation:
+          "Because the diagonals bisect each other at 90°, they split the rhombus into four identical right-angled triangles with shorter sides 10 ÷ 2 = 5 cm and 24 ÷ 2 = 12 cm. By Pythagoras' theorem, each outer side of the rhombus is {{sqrt(5^2 + 12^2) = sqrt(25 + 144) = sqrt(169)}} = 13 cm. All four sides are equal, so the perimeter is 4 × 13 = **52 cm**. 104 cm forgets to halve the diagonals before applying Pythagoras, 13 cm finds just one side instead of the perimeter, and 68 cm treats 10 cm and 24 cm as the side lengths of a rectangle.",
+        difficulty: "challenge",
+        guideRef: "pythagoras",
+        hints: [
+          "The two diagonals split the rhombus into four right-angled triangles. What are the lengths of the two shorter sides of one triangle?",
+          "Use Pythagoras' theorem on half of each diagonal (5 cm and 12 cm) to find one side of the rhombus.",
+          "Remember that the question asks for the PERIMETER of the rhombus, not just one side.",
+        ],
+        strategy: "Split into right-angled triangles",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // MCQ PAPER 6
+  // ===========================================================================
+  {
+    id: "transformations-pythagoras-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q01",
+        question:
+          "A road sign is shaped like a regular octagon (8 equal sides and 8 equal angles). Ignoring the writing on it, what is the smallest angle you can turn the sign through about its centre so that it fits onto its own outline?",
+        options: ["40°", "8°", "45°", "135°"],
+        answerIndex: 2,
+        explanation:
+          "A regular 8-sided polygon has rotational symmetry of order 8, so the smallest turn that maps it onto itself is {{360/8}}° = **45°**. 40° divides 360° by 9 instead of 8, 8° confuses the order of symmetry with the angle in degrees, and 135° is the interior angle of a regular octagon (180° − 45°), not the symmetry turn.",
+        difficulty: "warmup",
+        guideRef: "symmetry",
+        hints: [
+          "For rotational symmetry of order n, the smallest turn that works is {{360/n}}°.",
+        ],
+        strategy: "Use symmetry",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q02",
+        question:
+          "A horizontal line segment joins A(−2, 1) to B(3, 1). The whole segment is translated by the column vector (4 over −2). What is the length of the image segment A′B′, and where is A′?",
+        options: [
+          "Length 5 units, A′ at (2, −1)",
+          "Length 9 units, A′ at (2, −1)",
+          "Length 5 units, A′ at (−4, 5)",
+          "Length 5 units, A′ at (−6, 3)",
+        ],
+        answerIndex: 0,
+        explanation:
+          "A translation slides every point by the same move, so lengths never change: AB runs horizontally from x = −2 to x = 3, which is 3 − (−2) = **5 units**, so A′B′ is also **5 units**. Moving A(−2, 1) by (4 over −2) gives (−2 + 4, 1 − 2) = **(2, −1)**. Length 9 units wrongly adds the horizontal shift 4 onto the length, (−4, 5) swaps the top and bottom numbers of the vector, and (−6, 3) subtracts the vector instead of adding it.",
+        difficulty: "warmup",
+        guideRef: "translation",
+        hints: [
+          "Does sliding a line segment change its length? Add the top number to x and the bottom number to y to locate A′.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q03",
+        question:
+          "A point stays in the exact same place when it is reflected in the line y = −x. Which of these points could it be?",
+        options: ["(4, 4)", "(0, −4)", "(−4, 0)", "(4, −4)"],
+        answerIndex: 3,
+        explanation:
+          "Points that do not move under a reflection are the points lying on the mirror line itself. A point lies on y = −x when its y-coordinate is the negative of its x-coordinate, and for **(4, −4)** we have −4 = −(4), so it stays fixed. (4, 4) lies on y = x (confusing the two diagonal mirrors) and reflects to (−4, −4); (0, −4) reflects to (4, 0); and (−4, 0) reflects to (0, 4).",
+        difficulty: "warmup",
+        guideRef: "reflection",
+        hints: [
+          "Which points never move under a reflection? Test which coordinates satisfy y = −x.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q04",
+        question:
+          "A spinner arrow starts pointing due north. It is rotated through 270° anticlockwise about its centre. Which compass direction does the arrow point to now?",
+        options: ["West", "East", "South", "North"],
+        answerIndex: 1,
+        explanation:
+          "Each 90° quarter turn moves one compass point. Turning anticlockwise from north goes north → west (90°) → south (180°) → **east** (270°). Equivalently, 270° anticlockwise lands in the exact same place as 90° clockwise from north, which is east. Choosing west turns clockwise instead of anticlockwise (or turns only 90° anticlockwise), south is a 180° half-turn, and north confuses 270° with a full 360° turn.",
+        difficulty: "warmup",
+        guideRef: "rotation",
+        hints: [
+          "How many 90° quarter turns make 270°, and which way is anticlockwise from north?",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q05",
+        question:
+          "A pentagon is enlarged by scale factor 3, using one of its own vertices as the centre of enlargement. How many of the pentagon's vertices stay in the exact same position?",
+        options: ["1", "0", "2", "5"],
+        answerIndex: 0,
+        explanation:
+          "In any enlargement with scale factor different from 1, only the centre of enlargement stays fixed (its distance from the centre is 0, and 3 × 0 = 0). Since the centre is one vertex of the pentagon, **1** vertex stays where it is and the other 4 move three times as far away from it. Choosing 0 assumes every point always moves in an enlargement, while choosing 5 confuses fixed angles with fixed vertex positions.",
+        difficulty: "warmup",
+        guideRef: "enlargement",
+        hints: [
+          "What is the distance from the centre of enlargement to itself, and what happens when you multiply 0 by 3?",
+        ],
+        strategy: "Measure from the centre",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q06",
+        question:
+          "Every line of symmetry of a certain regular polygon joins one vertex to the midpoint of the opposite side. Which polygon could this be?",
+        options: [
+          "Regular hexagon (6 sides)",
+          "Regular octagon (8 sides)",
+          "Regular decagon (10 sides)",
+          "Regular heptagon (7 sides)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "In a regular polygon with an **odd** number of sides — like a triangle (3), pentagon (5) or **regular heptagon (7)** — each vertex lies directly opposite the midpoint of a side, so every line of symmetry goes from a vertex to the midpoint of the opposite side. In every regular polygon with an even number of sides (6, 8 or 10), vertices sit opposite vertices and sides sit opposite sides, so lines of symmetry join either two vertices or two midpoints, never one of each.",
+        difficulty: "core",
+        guideRef: "symmetry",
+        hints: [
+          "Sketch a regular triangle (3 sides) and a square (4 sides) and draw their lines of symmetry.",
+          "Notice the difference between regular polygons with an odd number of sides and those with an even number of sides.",
+        ],
+        strategy: "Try small cases",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q07",
+        question:
+          "Three vertices of a rectangle are P(−2, 1), Q(3, 1) and R(3, 4). The rectangle is translated so that P moves to P′(1, −3). Where does vertex R land?",
+        options: ["(0, 8)", "(6, 0)", "(−1, 7)", "(6, 8)"],
+        answerIndex: 1,
+        explanation:
+          "First find the column vector from P(−2, 1) to P′(1, −3) using image minus object: across is 1 − (−2) = 3 and up is −3 − 1 = −4, so the vector is (3 over −4). Every vertex shifts by the same vector, so R(3, 4) moves to (3 + 3, 4 − 4) = **(6, 0)**. (0, 8) subtracts the vector instead of adding it, (−1, 7) swaps the top and bottom components to (−4 over 3), and (6, 8) adds 4 instead of subtracting 4 for the y-coordinate.",
+        difficulty: "core",
+        guideRef: "translation",
+        hints: [
+          "Use P(−2, 1) and its image P′(1, −3) to find the column vector of the translation.",
+          "Apply that exact same column vector to R(3, 4).",
+        ],
+        strategy: "Track one point",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q08",
+        question:
+          "Aisha translates a counter by the column vector (a over b), and then repeats the exact same move two more times (three identical translations in total). The counter starts at (−5, 8) and finishes at (7, −1). What is the column vector (a over b)?",
+        options: ["(12 over −9)", "(6 over −4.5)", "(4 over −3)", "(−4 over 3)"],
+        answerIndex: 2,
+        explanation:
+          "The total change from (−5, 8) to (7, −1) is (7 − (−5) over −1 − 8) = (12 over −9). Because this comes from 3 identical translations, divide both parts by 3: a = 12 ÷ 3 = 4 and b = −9 ÷ 3 = −3, giving **(4 over −3)**. Check: (−5, 8) → (−1, 5) → (3, 2) → (7, −1). (12 over −9) forgets to divide by 3, (6 over −4.5) divides by 2 after misreading 'two more times' as two moves in total, and (−4 over 3) subtracts start minus finish.",
+        difficulty: "core",
+        guideRef: "translation",
+        hints: [
+          "Find the single combined translation vector from (−5, 8) straight to (7, −1).",
+          "How many identical steps make up that total move? Divide both parts of the combined vector by that count.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q09",
+        question:
+          "A reflection sends vertex P(−5, 2) to P′(1, 2) and vertex Q(−3, −4) to Q′(−1, −4). Which line is the mirror line?",
+        options: ["x = −2", "y = −2", "x = −3", "x = 2"],
+        answerIndex: 0,
+        explanation:
+          "The mirror line passes through the midpoint of every object–image pair. Halfway between x = −5 and x = 1 is {{(-5 + 1)/2}} = −2, and halfway between x = −3 and x = −1 is {{(-3 + (-1))/2}} = −2. Because only the x-coordinates changed, the mirror line is vertical: **x = −2**. Choosing y = −2 confuses vertical and horizontal lines, x = −3 takes half the gap (6 ÷ 2 = 3) with a minus sign instead of averaging the coordinates, and x = 2 drops the negative sign.",
+        difficulty: "core",
+        guideRef: "reflection",
+        hints: [
+          "Find the midpoint of P(−5, 2) and P′(1, 2), and check the midpoint of Q and Q′ too.",
+          "Both midpoints have the same x-coordinate. Is that a vertical line (x = …) or a horizontal line (y = …)?",
+        ],
+        strategy: "Use symmetry",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q10",
+        question:
+          "A vertical line segment has endpoints (2, −1) and (2, 5). It is reflected in the line y = x. Which description matches the image segment?",
+        options: [
+          "A vertical segment from (−2, −1) to (−2, 5), length 6 units",
+          "A horizontal segment from (−1, 2) to (5, 2), length 6 units",
+          "A horizontal segment from (1, −2) to (−5, −2), length 6 units",
+          "A vertical segment from (2, 1) to (2, −5), length 6 units",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Reflecting in y = x swaps the coordinates of each endpoint: (2, −1) → (−1, 2) and (2, 5) → (5, 2). Both image endpoints have y = 2, so the vertical segment becomes a **horizontal segment from (−1, 2) to (5, 2)**, keeping its length of 5 − (−1) = **6 units**. (−2, −1) to (−2, 5) reflects in the y-axis, (1, −2) to (−5, −2) reflects in y = −x (changing signs as well as swapping), and (2, 1) to (2, −5) reflects in the x-axis.",
+        difficulty: "core",
+        guideRef: "reflection",
+        hints: [
+          "Reflect each endpoint in y = x using the swap rule (x, y) → (y, x).",
+          "Look at the two new endpoints: do they share the same x-coordinate (vertical) or the same y-coordinate (horizontal)?",
+        ],
+        strategy: "Track one point",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q11",
+        question:
+          "On this coordinate grid, triangle Q is the image of triangle P after a single transformation. Which full description maps triangle P onto triangle Q?",
+        diagram: `<svg viewBox="0 0 278 198" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate grid. Triangle P has vertices (0, 1), (3, 1) and (0, 2). Triangle Q has vertices (4, 3), (1, 3) and (4, 2)."><rect x="0" y="0" width="278" height="198" fill="#ffffff"/><path d="M26 22V174M64 22V174M102 22V174M140 22V174M178 22V174M216 22V174M254 22V174M26 174H254M26 136H254M26 98H254M26 60H254M26 22H254" stroke="#e2e8f0" stroke-width="1" fill="none"/><line x1="26" y1="174" x2="254" y2="174" stroke="#334155" stroke-width="1.5"/><line x1="64" y1="174" x2="64" y2="22" stroke="#334155" stroke-width="1.5"/><polygon points="64,136 178,136 64,98" fill="#bae6fd" fill-opacity="0.9" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><polygon points="216,60 102,60 216,98" fill="#fde68a" fill-opacity="0.9" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><g stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="262" y="178" font-size="12" font-family="sans-serif" fill="#334155">x</text><text x="60" y="14" font-size="12" font-family="sans-serif" fill="#334155">y</text><text x="26" y="187" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">−1</text><text x="102" y="187" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">1</text><text x="140" y="187" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">2</text><text x="178" y="187" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">3</text><text x="216" y="187" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">4</text><text x="254" y="187" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">5</text><text x="59" y="140" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">1</text><text x="59" y="102" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">2</text><text x="59" y="64" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">3</text><text x="59" y="26" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">4</text><text x="59" y="187" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">0</text></g><text x="88" y="129" font-size="14" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="middle">P</text><text x="192" y="78" font-size="14" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="middle">Q</text></svg>`,
+        options: [
+          "Reflection in the line y = 2",
+          "Rotation 180° about (0, 0)",
+          "Translation by the column vector (1 over 2)",
+          "Rotation 180° about (2, 2)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Compare matching vertices: the right-angle corner moves from (0, 1) to (4, 3), the long-leg tip moves from (3, 1) to (1, 3), and the short-leg tip moves from (0, 2) to (4, 2). Every pair has the exact same midpoint **(2, 2)**, showing a **rotation of 180° about (2, 2)**. A reflection in y = 2 is a classic trap because P sits below y = 2 and Q sits above it, but reflecting (0, 1) in y = 2 lands on (0, 3), not (4, 3) — Q is turned right around, not flipped vertically. A translation cannot turn a triangle upside down, and rotating 180° about (0, 0) would move P into negative coordinates.",
+        difficulty: "core",
+        guideRef: "rotation",
+        hints: [
+          "Match the right-angled corner of P at (0, 1) with the right-angled corner of Q at (4, 3).",
+          "Test reflection in y = 2 on (0, 1) — does it land on Q? If not, P must have been turned 180°.",
+          "For a 180° rotation, find the midpoint of (0, 1) and (4, 3) to locate the centre.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q12",
+        question:
+          "On the grid below, triangle Q is an enlargement of triangle P. What are the scale factor and the centre of enlargement that map P onto Q?",
+        diagram: `<svg viewBox="0 0 310 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate grid. Triangle P has vertices (5, 2), (9, 2) and (5, 4). Triangle Q has vertices (3, 1), (5, 1) and (3, 2)."><rect x="0" y="0" width="310" height="176" fill="#ffffff"/><path d="M26 22V152M52 22V152M78 22V152M104 22V152M130 22V152M156 22V152M182 22V152M208 22V152M234 22V152M260 22V152M286 22V152M26 152H286M26 126H286M26 100H286M26 74H286M26 48H286M26 22H286" stroke="#e2e8f0" stroke-width="1" fill="none"/><line x1="26" y1="152" x2="286" y2="152" stroke="#334155" stroke-width="1.5"/><line x1="26" y1="152" x2="26" y2="22" stroke="#334155" stroke-width="1.5"/><polygon points="156,100 260,100 156,48" fill="#bae6fd" fill-opacity="0.9" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><polygon points="104,126 156,126 104,100" fill="#fde68a" fill-opacity="0.9" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><g stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="294" y="156" font-size="12" font-family="sans-serif" fill="#334155">x</text><text x="22" y="14" font-size="12" font-family="sans-serif" fill="#334155">y</text><text x="52" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">1</text><text x="78" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">2</text><text x="104" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">3</text><text x="130" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">4</text><text x="156" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">5</text><text x="182" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">6</text><text x="208" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">7</text><text x="234" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">8</text><text x="260" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">9</text><text x="286" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">10</text><text x="21" y="130" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">1</text><text x="21" y="104" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">2</text><text x="21" y="78" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">3</text><text x="21" y="52" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">4</text><text x="21" y="26" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">5</text><text x="21" y="165" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">0</text></g><text x="182" y="88" font-size="14" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="middle">P</text><text x="118" y="122" font-size="12" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="middle">Q</text></svg>`,
+        options: [
+          "Scale factor 2, centre (1, 0)",
+          "Scale factor {{1/2}}, centre (0, 0)",
+          "Scale factor {{1/2}}, centre (1, 0)",
+          "Scale factor 2, centre (0, 0)",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Read the direction carefully: we are mapping **P onto Q**, so P is the object (base 4) and Q is the image (base 2). The scale factor is image ÷ object = 2 ÷ 4 = **{{1/2}}**. Draw ray lines through matching vertices: from (5, 2) through (3, 1) goes 2 left and 1 down each step, hitting **(1, 0)**; from (5, 4) through (3, 2) goes 2 left and 2 down each step, also hitting **(1, 0)**. Scale factor 2 maps Q onto P (the reverse direction), and centre (0, 0) fails because halving (5, 2) would give (2.5, 1), not (3, 1).",
+        difficulty: "core",
+        guideRef: "enlargement",
+        hints: [
+          "Check which triangle is the object (P) and which is the image (Q): is the image bigger or smaller than the object?",
+          "Scale factor = image length ÷ matching object length.",
+          "Join (5, 2) to (3, 1) and (5, 4) to (3, 2), and continue both straight lines until they meet.",
+        ],
+        strategy: "Draw ray lines",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q13",
+        question:
+          "Four students each write down a full description of a single transformation. Only ONE student gives a complete and valid description. Which one is it?",
+        options: [
+          "Rotation 180° about (−2, 3)",
+          "Rotation 90° about (−2, 3)",
+          "Enlargement, scale factor 3",
+          "Reflection in the y-axis, then translation by (2 over 0)",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**Rotation 180° about (−2, 3)** is complete because a 180° half-turn lands in the exact same place whether you turn clockwise or anticlockwise, so no direction is needed. Many students wrongly assume 180° is missing a direction! By contrast, 'Rotation 90° about (−2, 3)' is incomplete without clockwise or anticlockwise, 'Enlargement, scale factor 3' is missing the centre of enlargement, and 'Reflection in the y-axis, then translation by (2 over 0)' gives two transformations instead of a single transformation.",
+        difficulty: "core",
+        guideRef: "describing-transformations",
+        hints: [
+          "Check every required detail: rotation needs centre, angle and direction (except for one special angle); enlargement needs scale factor and centre.",
+          "Does a 180° turn need you to say clockwise or anticlockwise?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q14",
+        question: "Which statement about congruent and similar shapes is FALSE?",
+        options: [
+          "Every pair of congruent shapes is also similar, with scale factor 1",
+          "Similar shapes always have equal matching angles",
+          "Every pair of similar shapes is also congruent",
+          "A reflection produces an image that is congruent to the object",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Saying that **every pair of similar shapes is also congruent** is FALSE: similar shapes have the same shape (equal angles and sides in the same ratio), but they can be different sizes — for example, a square of side 2 cm and a square of side 6 cm are similar (scale factor 3) but not congruent. The reverse IS true: every pair of congruent shapes is similar with scale factor 1, and reflections preserve all side lengths and angles so they always give a congruent image.",
+        difficulty: "core",
+        guideRef: "describing-transformations",
+        hints: [
+          "Congruent means same shape AND same size. Similar means same shape, possibly different size.",
+          "Test each statement on a 2 cm square and a 6 cm square.",
+        ],
+        strategy: "Look for a counterexample",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q15",
+        question:
+          "Pythagoras' theorem holds only for right-angled triangles. Which set of three side lengths forms a right-angled triangle?",
+        options: [
+          "8 cm, 12 cm, 15 cm",
+          "10 cm, 24 cm, 26 cm",
+          "6 cm, 9 cm, 12 cm",
+          "5 cm, 10 cm, 12 cm",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Check {{a^2 + b^2 = c^2}} with the longest side as c. For **10 cm, 24 cm, 26 cm**: {{10^2 + 24^2 = 100 + 576 = 676}}, and {{26^2 = 676}} — an exact match (it is double the 5, 12, 13 Pythagorean triple!). The others fail: {{8^2 + 12^2 = 208 ≠ 225}}, {{6^2 + 9^2 = 117 ≠ 144}}, and {{5^2 + 10^2 = 125 ≠ 144}}. Notice the trap in 6, 9, 12: going up in equal steps (like 3, 4, 5) does not make a right-angled triangle unless the ratio is 3 : 4 : 5 (6, 9, 12 is 2 : 3 : 4).",
+        difficulty: "core",
+        guideRef: "pythagoras",
+        hints: [
+          "In any right-angled triangle, the longest side must be the hypotenuse c, and {{a^2 + b^2}} must equal {{c^2}}.",
+          "Can you spot a multiple of one of the famous Pythagorean triples (3, 4, 5 · 5, 12, 13 · 8, 15, 17 · 7, 24, 25)?",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q16",
+        question:
+          "What is the straight-line distance between the points P(−2, 9) and Q(6, −6) on a coordinate grid?",
+        options: ["5 units", "23 units", "289 units", "17 units"],
+        answerIndex: 3,
+        explanation:
+          "Find the horizontal and vertical gaps carefully across the axes: horizontally from −2 to 6 is 6 − (−2) = 8 units, and vertically from 9 down to −6 is 9 − (−6) = 15 units. By Pythagoras' theorem, the straight-line distance is {{sqrt(8^2 + 15^2) = sqrt(64 + 225) = sqrt(289)}} = **17 units**. 5 units is the classic negative-number trap: dropping the minus signs gives 6 − 2 = 4 and 9 − 6 = 3, which happens to form a 3-4-5 triangle! 23 units adds 8 + 15 instead of using Pythagoras, and 289 units forgets the square root.",
+        difficulty: "core",
+        guideRef: "pythagoras",
+        hints: [
+          "How far across is it from x = −2 to x = 6? How far down is it from y = 9 to y = −6?",
+          "Draw a right-angled triangle with those horizontal and vertical distances as its two shorter sides.",
+          "Use Pythagoras' theorem on 8 and 15 — remember to square-root at the end.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q17",
+        question:
+          "A badge is shaped like a regular 12-sided polygon, with every third vertex painted gold and all other vertices painted silver. Counting the colours as part of the design, what are its order of rotational symmetry and the smallest turn that maps it onto itself?",
+        options: [
+          "Order 3 and smallest turn 120°",
+          "Order 4 and smallest turn 90°",
+          "Order 12 and smallest turn 30°",
+          "Order 4 and smallest turn 30°",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Number the vertices 1 to 12: painting every third vertex gold paints 12 ÷ 3 = 4 evenly spaced gold vertices (such as 3, 6, 9 and 12). Each vertex step is {{360/12}}° = 30°, so turning 3 steps moves each gold vertex onto the next gold vertex: 3 × 30° = **90°**, giving rotational symmetry of **order 4** ({{360/90}} = 4). Order 3 with 120° confuses 'every third vertex' with '3 gold vertices', order 12 ignores the colours, and order 4 with 30° forgets that a 30° turn moves a gold vertex onto a silver one.",
+        difficulty: "challenge",
+        guideRef: "symmetry",
+        hints: [
+          "Number the 12 vertices in order around the badge and mark which ones are gold (e.g. 3, 6, 9, 12).",
+          "How many gold vertices are there altogether, and how many vertex steps separate one gold vertex from the next?",
+          "Each vertex step is {{360/12}}° = 30°. Multiply by the number of steps to the next gold vertex.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q18",
+        question:
+          "Marcus tests whether order matters when combining a rotation and a translation, starting from P(2, 3):\n\n- Order 1: rotate 90° clockwise about (0, 0), then translate by (4 over −2).\n- Order 2: translate by (4 over −2), then rotate 90° clockwise about (0, 0).\n\nWhere does P finish in Order 1 and in Order 2?",
+        options: [
+          "Order 1: (7, −4) and Order 2: (1, −6)",
+          "Both orders finish at (7, −4)",
+          "Order 1: (1, −6) and Order 2: (7, −4)",
+          "Order 1: (1, 0) and Order 2: (−1, 6)",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Apply each sequence carefully in the exact order given, using (x, y) → (y, −x) for 90° clockwise about (0, 0). In **Order 1**: (2, 3) rotates to (3, −2), then translates by (4 over −2) to **(7, −4)**. In **Order 2**: (2, 3) translates by (4 over −2) to (6, 1), then rotates 90° clockwise to **(1, −6)**. Saying both finish at (7, −4) falls for the misconception that transformation order never matters, swapping the two answers mixes up Order 1 and Order 2, and (1, 0) / (−1, 6) uses 90° anticlockwise instead of clockwise.",
+        difficulty: "challenge",
+        guideRef: "rotation",
+        hints: [
+          "For Order 1, apply 90° clockwise about (0, 0) using (x, y) → (y, −x) to (2, 3) first, then add (4 over −2).",
+          "For Order 2, start fresh at (2, 3): add (4 over −2) first to get an intermediate point, then rotate that point 90° clockwise.",
+          "Compare the two final coordinates — do they land in the same place?",
+        ],
+        strategy: "Track one point",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q19",
+        question:
+          "An enlargement with scale factor 4 maps the point P(5, 2) onto P′(11, −4). What are the coordinates of the centre of enlargement?",
+        options: ["(3.5, 3.5)", "(7, 0)", "(8, −1)", "(3, 4)"],
+        answerIndex: 3,
+        explanation:
+          "Let the centre be C. Because the scale factor is 4, C, P and P′ lie on one straight line with CP′ = 4 × CP, which means the gap PP′ is 4 − 1 = **3** times the step CP. From P(5, 2) to P′(11, −4) is 6 right and 6 down. Dividing by 3 gives the step from C to P as 2 right and 2 down. Stepping backwards from P(5, 2) by 2 left and 2 up gives C = **(3, 4)**. Check: from (3, 4) to (5, 2) is (2, −2); × 4 is (8, −8); (3 + 8, 4 − 8) = (11, −4). (3.5, 3.5) divides PP′ by 4 instead of 3, (7, 0) steps forwards from P instead of backwards, and (8, −1) takes the midpoint of P and P′.",
+        difficulty: "challenge",
+        guideRef: "enlargement",
+        hints: [
+          "Sketch C, P and P′ in order along a straight ray line. If CP is 1 part and CP′ is 4 parts, how many parts is the gap from P to P′?",
+          "Find the step from P(5, 2) to P′(11, −4) and divide both parts by 3 to find the step from C to P.",
+          "Go backwards by that step from P(5, 2) to land on C, then check your answer forwards.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "transformations-pythagoras-m6-q20",
+        question:
+          "The diagram shows a right-angled trapezium ABCD with parallel horizontal sides AB = 11 cm and DC = 5 cm, and vertical side AD = 8 cm. What is the perimeter of the trapezium?",
+        diagram: `<svg viewBox="0 0 320 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A right-angled trapezium ABCD with right angles at A and D. The top horizontal side DC is 5 cm, the left vertical side AD is 8 cm, and the bottom horizontal side AB is 11 cm."><rect x="0" y="0" width="320" height="205" fill="#ffffff"/><polygon points="60,174 258,174 150,30 60,30" fill="#bae6fd" fill-opacity="0.85" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/><polyline points="60,162 72,162 72,174" fill="none" stroke="#1f2937" stroke-width="1.5"/><polyline points="60,42 72,42 72,30" fill="none" stroke="#1f2937" stroke-width="1.5"/><text x="48" y="180" font-size="13" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="end">A</text><text x="266" y="180" font-size="13" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="start">B</text><text x="158" y="26" font-size="13" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="start">C</text><text x="48" y="34" font-size="13" font-weight="bold" font-family="sans-serif" fill="#1f2937" text-anchor="end">D</text><text x="105" y="22" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">5 cm</text><text x="159" y="194" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="middle">11 cm</text><text x="46" y="106" font-size="13" font-family="sans-serif" fill="#1f2937" text-anchor="end">8 cm</text></svg>`,
+        options: ["32 cm", "10 cm", "34 cm", "38 cm"],
+        answerIndex: 2,
+        explanation:
+          "Drop a vertical line straight down from C to meet AB at a right angle. This splits the trapezium into a 5 cm by 8 cm rectangle and a right-angled triangle with base 11 − 5 = 6 cm and height 8 cm. By Pythagoras' theorem, the slanted side BC = {{sqrt(6^2 + 8^2) = sqrt(36 + 64) = sqrt(100)}} = 10 cm. Adding all four outer sides gives the perimeter: 11 + 10 + 5 + 8 = **34 cm**. 10 cm stops after finding BC without adding the other sides, 32 cm wrongly assumes BC equals the vertical side 8 cm, and 38 cm adds 6 + 8 = 14 cm for BC instead of using Pythagoras.",
+        difficulty: "challenge",
+        guideRef: "pythagoras",
+        hints: [
+          "Split the trapezium into a rectangle on the left and a right-angled triangle on the right by dropping a vertical line from C down to AB.",
+          "What are the base and height of that right-angled triangle? Use Pythagoras' theorem to find the slanted side BC.",
+          "Add all four outer sides (AB, BC, CD and DA) to get the perimeter.",
+        ],
+        strategy: "Split into simpler shapes",
       },
     ],
   },

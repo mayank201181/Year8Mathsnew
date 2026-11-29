@@ -46,6 +46,27 @@ const STAIRCASE = `<svg viewBox="0 0 300 235" xmlns="http://www.w3.org/2000/svg"
 // Triangle (1,1), (6,2), (3,5) on a 1 cm grid (30 px per unit).
 const GRID_TRIANGLE = `<svg viewBox="0 0 260 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangle on a 1 cm grid with corners at (1, 1), (6, 2) and (3, 5)"><rect x="0" y="0" width="260" height="225" fill="#ffffff"/><g stroke="#cbd5e1" stroke-width="1"><line x1="60" y1="20" x2="60" y2="200"/><line x1="90" y1="20" x2="90" y2="200"/><line x1="120" y1="20" x2="120" y2="200"/><line x1="150" y1="20" x2="150" y2="200"/><line x1="180" y1="20" x2="180" y2="200"/><line x1="210" y1="20" x2="210" y2="200"/><line x1="240" y1="20" x2="240" y2="200"/><line x1="30" y1="170" x2="240" y2="170"/><line x1="30" y1="140" x2="240" y2="140"/><line x1="30" y1="110" x2="240" y2="110"/><line x1="30" y1="80" x2="240" y2="80"/><line x1="30" y1="50" x2="240" y2="50"/><line x1="30" y1="20" x2="240" y2="20"/></g><g stroke="#334155" stroke-width="1.5"><line x1="30" y1="200" x2="240" y2="200"/><line x1="30" y1="20" x2="30" y2="200"/></g><polygon points="60,170 210,140 120,50" fill="#c7d2fe" fill-opacity="0.85" stroke="#1f2937" stroke-width="2"/><g font-size="11" font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="30" y="214">0</text><text x="60" y="214">1</text><text x="90" y="214">2</text><text x="120" y="214">3</text><text x="150" y="214">4</text><text x="180" y="214">5</text><text x="210" y="214">6</text><text x="240" y="214">7</text></g><g font-size="11" font-family="sans-serif" fill="#1f2937" text-anchor="end"><text x="24" y="174">1</text><text x="24" y="144">2</text><text x="24" y="114">3</text><text x="24" y="84">4</text><text x="24" y="54">5</text><text x="24" y="24">6</text></g></svg>`;
 
+// Right-angled triangle 15-20-25 resting on its 25 cm hypotenuse with dashed altitude h (10 px per cm).
+const RIGHT_TRIANGLE_ALTITUDE = `<svg viewBox="0 0 320 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right-angled triangle with sides 15 cm, 20 cm and 25 cm, resting on the 25 cm side; a dashed perpendicular height h runs from the 25 cm base up to the right-angled corner"><rect x="0" y="0" width="320" height="205" fill="#ffffff"/><polygon points="35,165 285,165 125,45" fill="#c7d2fe" stroke="#1f2937" stroke-width="2"/><line x1="125" y1="45" x2="125" y2="165" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M125 155 h10 v10" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M117.8 54.6 L127.4 61.8 L134.6 52.2" fill="none" stroke="#334155" stroke-width="1.5"/><text x="68" y="98" font-size="13" font-family="sans-serif" text-anchor="end" fill="#1f2937">15 cm</text><text x="216" y="98" font-size="13" font-family="sans-serif" fill="#1f2937">20 cm</text><text x="160" y="186" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">25 cm</text><text x="133" y="116" font-size="14" font-family="sans-serif" font-style="italic" fill="#1f2937">h</text></svg>`;
+
+// Right-angled trapezium with vertical parallel sides 5 cm and 11 cm, horizontal base 8 cm, sloping top 10 cm (14 px per cm).
+const VERTICAL_TRAPEZIUM = `<svg viewBox="0 0 260 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trapezium with two vertical parallel sides of 5 cm on the left and 11 cm on the right, a horizontal base of 8 cm at right angles to both, and a sloping top edge of 10 cm"><rect x="0" y="0" width="260" height="215" fill="#ffffff"/><polygon points="60,180 172,180 172,26 60,110" fill="#bbf7d0" stroke="#1f2937" stroke-width="2"/><path d="M60 170 h10 v10 M172 170 h-10 v10" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M56 149 l4 -7 l4 7 M168 107 l4 -7 l4 7" fill="none" stroke="#1f2937" stroke-width="1.5"/><text x="48" y="150" font-size="13" font-family="sans-serif" text-anchor="end" fill="#1f2937">5 cm</text><text x="184" y="108" font-size="13" font-family="sans-serif" fill="#1f2937">11 cm</text><text x="116" y="200" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">8 cm</text><text x="108" y="60" font-size="13" font-family="sans-serif" text-anchor="end" fill="#1f2937">10 cm</text></svg>`;
+
+// Rectangle ABCD (16 cm by 10 cm) with midpoints M on AB and N on BC; triangle DMN shaded (14 px per cm).
+const RECT_MIDPOINTS_DMN = `<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rectangle ABCD, 16 cm long and 10 cm wide, with M the midpoint of bottom side AB and N the midpoint of right side BC; triangle DMN is shaded"><rect x="0" y="0" width="320" height="210" fill="#ffffff"/><rect x="44" y="34" width="224" height="140" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><polygon points="44,34 156,174 268,104" fill="#c7d2fe" stroke="#1f2937" stroke-width="2"/><g font-size="13" font-family="sans-serif" fill="#1f2937"><text x="32" y="188">A</text><text x="272" y="188">B</text><text x="272" y="30">C</text><text x="32" y="30">D</text><text x="156" y="192" text-anchor="middle">M</text><text x="278" y="108">N</text><text x="156" y="24" text-anchor="middle">16 cm</text><text x="36" y="108" text-anchor="end">10 cm</text><text x="100" y="192" text-anchor="middle" fill="#475569">8 cm</text><text x="212" y="192" text-anchor="middle" fill="#475569">8 cm</text><text x="276" y="72" fill="#475569">5 cm</text><text x="276" y="144" fill="#475569">5 cm</text></g></svg>`;
+
+// Five identical rectangles forming a larger rectangle: 3 upright on top, 2 flat below (8 px per cm).
+const FIVE_RECTANGLES = `<svg viewBox="0 0 300 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five identical rectangles fitted together into one larger rectangle: three standing upright side by side across the top and two lying flat end to end along the bottom"><rect x="0" y="0" width="300" height="210" fill="#ffffff"/><g stroke="#1f2937" stroke-width="2"><rect x="54" y="25" width="64" height="96" fill="#bae6fd"/><rect x="118" y="25" width="64" height="96" fill="#fde68a"/><rect x="182" y="25" width="64" height="96" fill="#bae6fd"/><rect x="54" y="121" width="96" height="64" fill="#bbf7d0"/><rect x="150" y="121" width="96" height="64" fill="#c7d2fe"/></g></svg>`;
+
+// Cube net in 3-3 layout: top row 1, 2, 3; bottom row 4, 5, 6 with 4 directly under 3.
+const CUBE_NET_3_3 = `<svg viewBox="0 0 260 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cube net made of six numbered squares: a top row 1, 2, 3 and a bottom row 4, 5, 6 with square 4 attached directly below square 3"><rect x="0" y="0" width="260" height="140" fill="#ffffff"/><g fill="#bae6fd" stroke="#1f2937" stroke-width="2"><rect x="30" y="30" width="40" height="40"/><rect x="70" y="30" width="40" height="40"/><rect x="110" y="30" width="40" height="40"/><rect x="110" y="70" width="40" height="40"/><rect x="150" y="70" width="40" height="40"/><rect x="190" y="70" width="40" height="40"/></g><g font-size="14" font-family="sans-serif" text-anchor="middle" fill="#1f2937"><text x="50" y="55">1</text><text x="90" y="55">2</text><text x="130" y="55">3</text><text x="130" y="95">4</text><text x="170" y="95">5</text><text x="210" y="95">6</text></g></svg>`;
+
+// Swallowtail banner: 20 cm by 12 cm rectangle with a 5 cm deep triangular cut from the right edge (10 px per cm).
+const SWALLOWTAIL_BANNER = `<svg viewBox="0 0 290 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rectangular banner 20 cm long and 12 cm tall with a triangular notch cut 5 cm inwards from the right-hand 12 cm edge"><rect x="0" y="0" width="290" height="185" fill="#ffffff"/><polygon points="50,35 250,35 200,95 250,155 50,155" fill="#fde68a" stroke="#1f2937" stroke-width="2"/><line x1="250" y1="35" x2="250" y2="155" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="200" y1="95" x2="250" y2="95" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M250 85 h-10 v10" fill="none" stroke="#334155" stroke-width="1.5"/><text x="150" y="26" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">20 cm</text><text x="42" y="100" font-size="13" font-family="sans-serif" text-anchor="end" fill="#1f2937">12 cm</text><text x="225" y="88" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">5 cm</text></svg>`;
+
+// Trapezium with parallel sides 6 cm and 10 cm split by a diagonal; smaller triangle shaded and labelled 21 cm².
+const TRAPEZIUM_DIAGONAL = `<svg viewBox="0 0 280 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trapezium with parallel sides of 6 cm at the top and 10 cm at the bottom, split into two triangles by a diagonal; the smaller top-left triangle is shaded and labelled 21 square centimetres"><rect x="0" y="0" width="280" height="205" fill="#ffffff"/><polygon points="50,165 230,165 182,39 74,39" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/><polygon points="50,165 74,39 182,39" fill="#c7d2fe" stroke="#1f2937" stroke-width="2"/><path d="M124 35 l7 4 l-7 4 M136 161 l7 4 l-7 4" fill="none" stroke="#1f2937" stroke-width="1.5"/><text x="128" y="28" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">6 cm</text><text x="140" y="185" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">10 cm</text><text x="102" y="88" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">21 cm²</text></svg>`;
+
 // ---------------------------------------------------------------------------
 // MCQ papers
 // ---------------------------------------------------------------------------
@@ -1472,6 +1493,711 @@ export const mcqPapers: Paper[] = [
           "Compare the volumes first, then the surface areas.",
         ],
         strategy: "Split into cases",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ Paper 5
+  // =========================================================================
+  {
+    id: "perimeter-area-volume-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q01",
+        question: "A rectangular bookmark has an area of 84 cm² and a length of 14 cm. What is its width?",
+        options: ["12 cm", "70 cm", "6 cm", "3 cm"],
+        answerIndex: 2,
+        explanation:
+          "For a rectangle, {{A = l * w}}, so width = {{84/14}} = 6 cm (check: 14 × 6 = 84 cm²). 12 cm doubles the area first ({{(2 * 84)/14}}), which is the inverse rule for a triangle, not a rectangle. 3 cm halves the answer unnecessarily, and 70 cm subtracts 14 from 84 instead of dividing.",
+        difficulty: "warmup",
+        guideRef: "rectangles-triangles",
+        hints: ["Area of a rectangle is length × width. Which number multiplied by 14 gives 84?"],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q02",
+        question: "A parallelogram has an area of 56 cm² and a base of 8 cm. What is its perpendicular height?",
+        options: ["7 cm", "14 cm", "48 cm", "3.5 cm"],
+        answerIndex: 0,
+        explanation:
+          "A parallelogram has area {{A = b h}}, so h = {{56/8}} = 7 cm (check: 8 × 7 = 56 cm²). 14 cm doubles the area before dividing, mixing up a parallelogram with a triangle's {{A = 1/2 b h}} formula. 3.5 cm halves 7 for the same reason, and 48 cm subtracts 8 from 56 instead of dividing.",
+        difficulty: "warmup",
+        guideRef: "parallelograms-trapezia",
+        hints: ["For a parallelogram, area = base × perpendicular height — there is no half in the formula."],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q03",
+        question: "Which 3D solid has exactly 4 faces, 6 edges and 4 vertices?",
+        options: ["Triangular prism", "Square-based pyramid", "Cuboid", "Tetrahedron"],
+        answerIndex: 3,
+        explanation:
+          "A tetrahedron (triangular-based pyramid) has 4 triangular faces, 6 edges (3 round the base and 3 rising to the apex) and 4 vertices; Euler checks it: 4 + 4 − 6 = 2. A triangular prism is a tempting mix-up, but it has 5 faces, 9 edges and 6 vertices. A square-based pyramid has 5 faces, 8 edges and 5 vertices, and a cuboid has 6 faces, 12 edges and 8 vertices.",
+        difficulty: "warmup",
+        guideRef: "nets-and-euler",
+        hints: ["A pyramid with a 3-sided base has 3 + 1 faces and 2 × 3 edges. What is it called?"],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q04",
+        question:
+          "A cuboid is 7 cm long, 3 cm wide and 5 cm tall. It rests on a table with its 7 cm long side facing you. What are the measurements of its side elevation?",
+        options: ["7 cm by 3 cm", "3 cm by 5 cm", "7 cm by 5 cm", "7 cm by 3 cm by 5 cm"],
+        answerIndex: 1,
+        explanation:
+          "Walking round to the side of the cuboid lets you see its width (3 cm) and its height (5 cm), so the side elevation is a 3 cm by 5 cm rectangle. 7 cm by 3 cm is the plan (looking straight down from above), and 7 cm by 5 cm is the front elevation. 7 cm by 3 cm by 5 cm lists all three dimensions, whereas a 2D elevation always shows only two.",
+        difficulty: "warmup",
+        guideRef: "plans-elevations",
+        hints: ["When you look straight at the cuboid from the side, which two edges can you see?"],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q05",
+        question: "A metal bar is a prism 12 cm long. The area of its cross-section is 15 cm². What is the volume of the bar?",
+        options: ["90 cm³", "180 cm³", "27 cm³", "180 cm²"],
+        answerIndex: 1,
+        explanation:
+          "For any prism, volume = area of cross-section × length = 15 × 12 = 180 cm³. 180 cm² has the right number but the wrong unit — volume is measured in cubic units (cm³), not square units (cm²). 90 cm³ halves the product as if every prism needed a {{1/2}}, and 27 cm³ adds 15 and 12 instead of multiplying.",
+        difficulty: "warmup",
+        guideRef: "volume",
+        hints: ["Use volume = area of cross-section × length, and check the units carefully."],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q06",
+        question:
+          "This right-angled triangle has sides of 15 cm, 20 cm and 25 cm, with the right angle between the 15 cm and 20 cm sides. A dashed perpendicular height h is drawn from the 25 cm side to the right-angled corner. What is the length of h?",
+        diagram: RIGHT_TRIANGLE_ALTITUDE,
+        options: ["6 cm", "10 cm", "17.5 cm", "12 cm"],
+        answerIndex: 3,
+        explanation:
+          "Every base–height pair of a triangle gives the same area. Using the two sides at the right angle: area = {{1/2}} × 15 × 20 = 150 cm². Using the 25 cm side as base: {{1/2}} × 25 × h = 150, so 25h = 300 and h = 12 cm. 6 cm comes from 150 ÷ 25, forgetting the {{1/2}} in the triangle formula. 10 cm simply subtracts 25 − 15, and 17.5 cm averages 15 and 20.",
+        difficulty: "core",
+        guideRef: "rectangles-triangles",
+        hints: [
+          "Every triangle has three base–height pairs, and all three give the same area.",
+          "Find the area first using the 15 cm and 20 cm sides that meet at the right angle.",
+          "Now set {{1/2}} × 25 × h equal to 150 and solve for h.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q07",
+        question:
+          "A rectangular sheet of metal measures 14 cm by 9 cm. A rectangular notch 5 cm wide and 4 cm deep is cut into the middle of one of the 14 cm edges, making a U-shape. What is the perimeter of the U-shape?",
+        options: ["54 cm", "46 cm", "50 cm", "59 cm"],
+        answerIndex: 0,
+        explanation:
+          "The original rectangle has perimeter 2 × (14 + 9) = 46 cm. Pushing the 5 cm floor of the notch back out to the edge exactly replaces the 5 cm removed from the top, while the two 4 cm inside walls are extra: 46 + 4 + 4 = 54 cm. 46 cm treats a notch like a corner cut-out, where the perimeter stays unchanged. 50 cm adds the 4 cm depth only once instead of counting both walls, and 59 cm double-counts the 5 cm notch floor.",
+        difficulty: "core",
+        guideRef: "compound-shapes",
+        hints: [
+          "Start with the perimeter of the full 14 cm by 9 cm rectangle.",
+          "The 5 cm floor of the notch replaces the 5 cm piece missing from the top edge.",
+          "Which two edges of the notch are extra length? Add both of them.",
+        ],
+        strategy: "Look for an invariant",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q08",
+        question:
+          "A wooden frame made of four hinged strips forms a rectangle 10 cm long and 6 cm wide. Ravi pushes the top edge sideways so the frame leans into a parallelogram whose perpendicular height drops to 4.5 cm. By how much does the area decrease?",
+        options: ["0 cm²", "45 cm²", "15 cm²", "33 cm²"],
+        answerIndex: 2,
+        explanation:
+          "The rectangle's area is 10 × 6 = 60 cm². When it leans, the base is still 10 cm and the perpendicular height is 4.5 cm, so the parallelogram's area is 10 × 4.5 = 45 cm². The decrease is 60 − 45 = 15 cm². 0 cm² assumes that keeping the same four side lengths keeps the area unchanged, but squashing a parallelogram lowers its height and shrinks its area. 45 cm² gives the new area rather than the decrease, and 33 cm² multiplies the sloping side 6 by 4.5 before subtracting.",
+        difficulty: "core",
+        guideRef: "parallelograms-trapezia",
+        hints: [
+          "Does the area of a hinged frame stay the same when you squash it into a parallelogram?",
+          "Find both areas: the 10 cm by 6 cm rectangle, and the parallelogram with base 10 cm and perpendicular height 4.5 cm.",
+          "The question asks by how much the area decreases — subtract the two areas.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q09",
+        question:
+          "A dodecahedron is a polyhedron with 12 faces and 20 vertices. Using Euler's formula ({{V + F - E = 2}}), how many edges does it have?",
+        options: ["30", "34", "32", "10"],
+        answerIndex: 0,
+        explanation:
+          "Substitute V = 20 and F = 12 into {{V + F - E = 2}}: 20 + 12 − E = 2, so 32 − E = 2 and E = 30. (Check: 20 + 12 − 30 = 2.) 34 adds 2 instead of subtracting 2 (a classic rearranging mistake with −E). 32 forgets the 2 completely, and 10 subtracts 12 from 20 instead of adding V and F.",
+        difficulty: "core",
+        guideRef: "nets-and-euler",
+        hints: [
+          "Put V = 20 and F = 12 into V + F − E = 2.",
+          "You get 32 − E = 2. What number subtracted from 32 leaves 2?",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q10",
+        question:
+          "An architect draws the front elevation of a community centre at a scale of 1 : 250. On the drawing, the building is 5 cm tall. How tall is the real building?",
+        options: ["125 m", "1.25 m", "50 m", "12.5 m"],
+        answerIndex: 3,
+        explanation:
+          "At a scale of 1 : 250, every 1 cm on the drawing stands for 250 cm in real life. So 5 cm represents 5 × 250 = 1250 cm, and dividing by 100 cm per metre gives 12.5 m. 125 m divides by 10 instead of 100, and 1.25 m divides by 1000 instead of 100. 50 m divides 250 by 5 instead of multiplying.",
+        difficulty: "core",
+        guideRef: "plans-elevations",
+        hints: [
+          "A scale of 1 : 250 means the real building is 250 times taller than the drawing.",
+          "Multiply 5 cm by 250 to get the real height in cm, then divide by 100 to convert to metres.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q11",
+        question:
+          "This trapezium has two vertical parallel sides of 5 cm and 11 cm, a horizontal base of 8 cm, and a sloping top edge of 10 cm. What is its area?",
+        diagram: VERTICAL_TRAPEZIUM,
+        options: ["80 cm²", "64 cm²", "128 cm²", "99 cm²"],
+        answerIndex: 1,
+        explanation:
+          "In {{A = 1/2 (a + b) h}}, a and b are always the two parallel sides — here the vertical 5 cm and 11 cm sides — and h is the perpendicular distance between them (the 8 cm base). So area = {{1/2}} × (5 + 11) × 8 = 8 × 8 = 64 cm². 80 cm² mistakenly uses the sloping 10 cm edge as h. 128 cm² forgets the {{1/2}}, and 99 cm² treats the bottom and sloping top (8 and 10) as the parallel sides with height 11.",
+        difficulty: "core",
+        guideRef: "parallelograms-trapezia",
+        hints: [
+          "In {{1/2}}(a + b)h, a and b must be the two parallel sides — even when they stand vertically.",
+          "Which edge meets both parallel sides at right angles? That is h.",
+          "Substitute a = 5, b = 11 and h = 8 into {{1/2}}(a + b)h.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q12",
+        question:
+          "A prism is 10 cm long. Its cross-section is a trapezium with parallel sides of 4 cm and 10 cm, two sloping sides of 5 cm each, and a perpendicular height of 4 cm. What is the total surface area of the prism?",
+        options: ["268 cm²", "280 cm²", "296 cm²", "240 cm²"],
+        answerIndex: 2,
+        explanation:
+          "Area of one trapezium end = {{1/2}} × (4 + 10) × 4 = 28 cm², so the two ends total 2 × 28 = 56 cm². Perimeter of the trapezium = 4 + 10 + 5 + 5 = 24 cm, so the four rectangular side faces have total area 24 × 10 = 240 cm². Total surface area = 56 + 240 = 296 cm². 268 cm² counts only one trapezium end. 240 cm² leaves out both ends, and 280 cm² finds the prism's volume (28 × 10) instead of its surface area.",
+        difficulty: "core",
+        guideRef: "surface-area",
+        hints: [
+          "Use the prism shortcut: SA = 2 × (area of cross-section) + (perimeter of cross-section) × length.",
+          "Find the area of one trapezium end: {{1/2}} × (4 + 10) × 4.",
+          "Find the perimeter of the trapezium (4 + 10 + 5 + 5) and multiply by 10 cm, then add both ends.",
+        ],
+        strategy: "Split into parts",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q13",
+        question:
+          "A road-sign blank is made by cutting four identical right-angled triangles from the corners of a 12 cm by 12 cm square. Each triangle has perpendicular sides of 3 cm and 3 cm. What is the area of the sign that remains?",
+        options: ["108 cm²", "139.5 cm²", "162 cm²", "126 cm²"],
+        answerIndex: 3,
+        explanation:
+          "Start with the full square: 12 × 12 = 144 cm². Each corner triangle has area {{1/2}} × 3 × 3 = 4.5 cm², so all four together have area 4 × 4.5 = 18 cm². Remaining area = 144 − 18 = 126 cm². 108 cm² forgets the {{1/2}} for the triangles and removes four 3 × 3 squares (36 cm²). 139.5 cm² subtracts only one corner triangle, and 162 cm² adds the four triangles instead of subtracting them.",
+        difficulty: "core",
+        guideRef: "compound-shapes",
+        hints: [
+          "Use 'big minus missing': find the area of the full 12 cm by 12 cm square first.",
+          "Find the area of one right-angled corner triangle ({{1/2}} × 3 × 3), then multiply by 4.",
+          "Subtract the four corner triangles from 144 cm².",
+        ],
+        strategy: "Split into parts",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q14",
+        question:
+          "A rectangular aquarium has a base of 40 cm by 30 cm and contains water 15 cm deep. All the water is poured into an empty rectangular tank with a base of 50 cm by 20 cm. How deep is the water in the second tank?",
+        options: ["18 cm", "15 cm", "12.5 cm", "12 cm"],
+        answerIndex: 0,
+        explanation:
+          "The volume of water stays the same: 40 × 30 × 15 = 18 000 cm³. The second tank has a base area of 50 × 20 = 1000 cm², so the new depth is 18 000 ÷ 1000 = 18 cm. 15 cm assumes the depth doesn't change — tempting because both bases have the same perimeter (40 + 30 = 50 + 20), even though their areas are different (1200 cm² vs 1000 cm²). 12 cm only scales by the lengths (40 ÷ 50 × 15) and ignores the widths, and 12.5 cm flips the area ratio.",
+        difficulty: "core",
+        guideRef: "volume",
+        hints: [
+          "The volume of water doesn't change when you pour it into the second tank.",
+          "Find the volume of water in the first tank: 40 × 30 × 15.",
+          "Divide that volume by the base area of the second tank (50 × 20).",
+        ],
+        strategy: "Look for an invariant",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q15",
+        question: "A cylindrical drum has a diameter of 8 cm and a height of 10 cm. What is its volume, in terms of π?",
+        options: ["640π cm³", "80π cm³", "160π cm³", "40π cm³"],
+        answerIndex: 2,
+        explanation:
+          "Halve the diameter first: radius r = 8 ÷ 2 = 4 cm. Then volume = {{pi r^2 h}} = π × 4² × 10 = 160π cm³. 640π cm³ puts the diameter 8 straight into {{pi r^2 h}} instead of the radius, making the answer 4 times too big. 80π cm³ uses {{2 pi r h}} (the curved surface area), and 40π cm³ forgets to square the radius.",
+        difficulty: "core",
+        guideRef: "cylinders",
+        hints: [
+          "The volume formula {{V = pi r^2 h}} needs the radius, not the diameter.",
+          "Halve 8 cm to get r = 4 cm, then square r before multiplying by 10.",
+        ],
+        strategy: "Check by substituting",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q16",
+        question:
+          "A square-based pyramid has a base with edges of 8 cm and a total surface area of 144 cm². What is the slant height of each triangular face?",
+        options: ["2.5 cm", "5 cm", "9 cm", "10 cm"],
+        answerIndex: 1,
+        explanation:
+          "The square base has area 8 × 8 = 64 cm², leaving 144 − 64 = 80 cm² for the 4 identical triangular faces. Each triangle has area 80 ÷ 4 = 20 cm² and base 8 cm, so {{1/2}} × 8 × l = 20, giving 4l = 20 and l = 5 cm. 2.5 cm divides 20 by 8 and forgets the {{1/2}} in the triangle formula. 9 cm forgets to subtract the square base before dividing, and 10 cm divides 80 by 8 without sharing across the 4 triangles.",
+        difficulty: "core",
+        guideRef: "surface-area",
+        hints: [
+          "Subtract the area of the 8 cm by 8 cm square base from 144 cm².",
+          "Share the remaining 80 cm² equally among the 4 identical triangular faces.",
+          "Each triangle has base 8 cm and area 20 cm². Solve {{1/2}} × 8 × slant height = 20.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q17",
+        question:
+          "Rectangle ABCD is 16 cm long and 10 cm wide. Point M is the midpoint of side AB, and point N is the midpoint of side BC. What is the area of the shaded triangle DMN?",
+        diagram: RECT_MIDPOINTS_DMN,
+        options: ["60 cm²", "80 cm²", "100 cm²", "40 cm²"],
+        answerIndex: 0,
+        explanation:
+          "Subtract the three unshaded right-angled corner triangles from the 16 × 10 = 160 cm² rectangle. Triangle DAM = {{1/2}} × 8 × 10 = 40 cm², triangle MBN = {{1/2}} × 8 × 5 = 20 cm², and triangle NCD = {{1/2}} × 16 × 5 = 40 cm². Together they total 100 cm², leaving 160 − 100 = 60 cm². 100 cm² is the area of the three white corners, not the shaded triangle. 80 cm² assumes the triangle is half the rectangle, and 40 cm² multiplies the half-sides 8 × 5.",
+        difficulty: "challenge",
+        guideRef: "rectangles-triangles",
+        hints: [
+          "None of the sides of triangle DMN lies along the rectangle's grid lines — use big rectangle minus the three white triangles.",
+          "M splits the 16 cm side into 8 cm and 8 cm; N splits the 10 cm side into 5 cm and 5 cm.",
+          "Find the areas of triangles DAM, MBN and NCD, add them up, and subtract from 160 cm².",
+        ],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q18",
+        question:
+          "Five identical rectangles are fitted together, with no gaps or overlaps, to make a larger rectangle whose perimeter is 88 cm. Three stand upright side by side across the top, and two lie flat end to end along the bottom. What is the area of the large rectangle?",
+        diagram: FIVE_RECTANGLES,
+        options: ["96 cm²", "440 cm²", "480 cm²", "484 cm²"],
+        answerIndex: 2,
+        explanation:
+          "Across the top are 3 widths and across the bottom are 2 lengths, so 2 lengths = 3 widths. Let each width be 2u and each length be 3u. Then the large rectangle is 6u wide and 3u + 2u = 5u tall, giving perimeter 2 × (6u + 5u) = 22u = 88 cm, so u = 4 cm. The large rectangle measures 24 cm by 20 cm, with area 24 × 20 = 480 cm² (five 12 × 8 rectangles of 96 cm²). 96 cm² is just one small rectangle. 484 cm² assumes the large shape is a 22 × 22 square, and 440 cm² simply multiplies the perimeter 88 by 5.",
+        difficulty: "challenge",
+        guideRef: "compound-shapes",
+        hints: [
+          "Compare the top width (3 short sides) with the bottom width (2 long sides): 2 lengths = 3 widths.",
+          "Call one short side 2 units and one long side 3 units. Then the big rectangle is 6 units wide and 5 units tall.",
+          "Its perimeter is 2 × (6 + 5) = 22 units = 88 cm, so 1 unit = 4 cm. Now find the big rectangle's area.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q19",
+        question:
+          "Every one of the 8 corners of a solid wooden cube is sliced off cleanly to make a small flat triangular face, without any of the cuts meeting. How many edges does the new solid have?",
+        options: ["24", "36", "20", "28"],
+        answerIndex: 1,
+        explanation:
+          "Each of the cube's 12 original edges is shortened, not removed, and every corner cut adds a new triangle with 3 new edges. Across 8 corners that adds 8 × 3 = 24 new edges, giving 12 + 24 = 36 edges in total. Check with Euler: F = 6 + 8 = 14, V = 8 + 8 × 2 = 24, and 24 + 14 − 36 = 2. 24 counts only the new triangle edges (and forgets the 12 original cube edges). 28 adds 2 edges per corner, confusing edges with the net +2 change in vertices, and 20 adds only 1 edge per corner.",
+        difficulty: "challenge",
+        guideRef: "nets-and-euler",
+        hints: [
+          "Start by slicing off just ONE corner of a cube: how many new edges appear, and do any old edges disappear?",
+          "All 12 original edges remain (just shorter), and each new triangular face adds 3 new edges.",
+          "Work out 12 + 8 × 3, and double-check using V + F − E = 2.",
+        ],
+        strategy: "Try small cases",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m5-q20",
+        question:
+          "Cylinder X has radius r and height h. Cylinder Y has twice the radius (2r) and half the height ({{1/2}}h). How does the volume of Cylinder Y compare with the volume of Cylinder X?",
+        options: [
+          "They have the same volume",
+          "Cylinder Y has half the volume of Cylinder X",
+          "Cylinder Y has four times the volume of Cylinder X",
+          "Cylinder Y has twice the volume of Cylinder X",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Volume is {{pi r^2 h}}. Replacing r with 2r multiplies {{r^2}} by {{2^2 = 4}}, and halving h multiplies by {{1/2}}, so Cylinder Y has volume {{pi (2r)^2 (1/2 h) = 2 pi r^2 h}} — twice the volume of Cylinder X. (Try r = 2, h = 6: X is 24π and Y is π × 16 × 3 = 48π.) \"They have the same volume\" is the classic trap of thinking doubling and halving cancel out, forgetting that the radius is squared. \"Four times\" squares the radius factor but forgets to halve the height.",
+        difficulty: "challenge",
+        guideRef: "cylinders",
+        hints: [
+          "Test it with easy numbers: try r = 2 cm and h = 6 cm for Cylinder X.",
+          "Then Cylinder Y has radius 4 cm and height 3 cm. Find both volumes using {{pi r^2 h}}.",
+          "Doubling the radius multiplies {{r^2}} by 4, while halving the height divides by 2.",
+        ],
+        strategy: "Try small cases",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ Paper 6
+  // =========================================================================
+  {
+    id: "perimeter-area-volume-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q01",
+        question: "A triangular pennant flag has an area of 45 cm² and a perpendicular height of 9 cm. What is the length of its base?",
+        options: ["5 cm", "10 cm", "2.5 cm", "36 cm"],
+        answerIndex: 1,
+        explanation:
+          "Using {{A = 1/2 b h}}, we get {{b = (2A)/h}} = (2 × 45) ÷ 9 = 90 ÷ 9 = 10 cm (check: {{1/2}} × 10 × 9 = 45 cm²). 5 cm divides 45 by 9 and forgets the {{1/2}} in the triangle formula. 2.5 cm halves 5 instead of doubling it when working backwards, and 36 cm subtracts 9 from 45 instead of dividing.",
+        difficulty: "warmup",
+        guideRef: "rectangles-triangles",
+        hints: ["Put the numbers into {{A = 1/2 b h}}: 45 = {{1/2}} × b × 9. Remember to double 45 first."],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q02",
+        question: "Which expression gives the number of faces of a prism whose end faces are polygons with n sides?",
+        options: ["n + 1", "2n", "3n", "n + 2"],
+        answerIndex: 3,
+        explanation:
+          "An n-sided prism has 2 identical end faces joined by n rectangular side faces, making n + 2 faces in all (check: a triangular prism has 3 + 2 = 5 faces; a cuboid has 4 + 2 = 6). n + 1 is the number of faces of an n-sided pyramid, which has only one base. 2n gives the number of vertices of the prism, and 3n gives its number of edges.",
+        difficulty: "warmup",
+        guideRef: "nets-and-euler",
+        hints: ["Test it on a triangular prism (n = 3) and a cuboid (n = 4): count the side rectangles plus the two ends."],
+        strategy: "Try small cases",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q03",
+        question:
+          "A cone stands upright on its circular base on a flat table. Which pair describes its plan (looking straight down from above) and its front elevation?",
+        options: [
+          "Plan: a circle with a dot at the centre; front elevation: an isosceles triangle",
+          "Plan: an isosceles triangle; front elevation: a circle",
+          "Plan: a circle; front elevation: a rectangle",
+          "Plan: a square with two diagonals; front elevation: an isosceles triangle",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Looking straight down at an upright cone, you see its circular base with the pointed apex directly at the centre. Looking straight at it from the front at eye level, its outline is an isosceles triangle. \"Plan: an isosceles triangle; front elevation: a circle\" swaps the two views. A circular plan with a rectangular front elevation belongs to a cylinder, while a square with diagonals is the plan of a square-based pyramid.",
+        difficulty: "warmup",
+        guideRef: "plans-elevations",
+        hints: ["Picture looking straight down at the tip of an upright cone, then looking across at it from eye level."],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q04",
+        question: "A storage cube has a volume of 27 cm³. What is its total surface area?",
+        options: ["9 cm²", "18 cm²", "54 cm²", "162 cm²"],
+        answerIndex: 2,
+        explanation:
+          "Since 3 × 3 × 3 = 27, each edge of the cube is 3 cm. One square face has area 3 × 3 = 9 cm², so all 6 faces have total surface area 6 × 9 = 54 cm². 9 cm² stops at the area of a single face. 18 cm² multiplies the edge 3 by 6 instead of squaring the edge first, and 162 cm² multiplies the volume 27 by 6.",
+        difficulty: "warmup",
+        guideRef: "surface-area",
+        hints: [
+          "First find the edge length of the cube: which number cubed equals 27?",
+          "Find the area of one square face, then multiply by 6 faces.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q05",
+        question:
+          "A rectangular bento box is 20 cm long, 15 cm wide and 6 cm deep inside. How many litres does it hold when completely full?",
+        options: ["1.8 litres", "18 litres", "180 litres", "0.18 litres"],
+        answerIndex: 0,
+        explanation:
+          "Volume = 20 × 15 × 6 = 1800 cm³. Because 1000 cm³ = 1 litre, divide by 1000: 1800 ÷ 1000 = 1.8 litres. 18 litres divides by 100 instead of 1000, 180 litres divides by 10, and 0.18 litres divides by 10 000 — slipping a place value in the conversion.",
+        difficulty: "warmup",
+        guideRef: "volume",
+        hints: ["Find the volume in cm³ first, then divide by 1000 because 1000 cm³ = 1 litre."],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q06",
+        question: "A rectangular dining tabletop has an area of 2.5 m². What is its area in cm²?",
+        options: ["250 cm²", "2500 cm²", "25 000 cm²", "2 500 000 cm²"],
+        answerIndex: 2,
+        explanation:
+          "A 1 m by 1 m square is 100 cm by 100 cm, so 1 m² = 100 × 100 = 10 000 cm². Therefore 2.5 m² = 2.5 × 10 000 = 25 000 cm². 250 cm² multiplies by 100 — converting only one dimension instead of both. 2500 cm² multiplies by 1000 (mixing up square units with litres or millimetres), and 2 500 000 cm² uses the cubic conversion 1 m³ = 1 000 000 cm³.",
+        difficulty: "core",
+        guideRef: "rectangles-triangles",
+        hints: [
+          "Picture a 1 m by 1 m square: how many centimetres long is each side?",
+          "1 m² = 100 cm × 100 cm = 10 000 cm², because both length and width are converted.",
+          "Now multiply 2.5 by 10 000.",
+        ],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q07",
+        question: "This net of six numbered squares folds up to make a cube. Which face ends up opposite face 2?",
+        diagram: CUBE_NET_3_3,
+        options: ["Face 4", "Face 5", "Face 6", "Face 3"],
+        answerIndex: 1,
+        explanation:
+          "In any straight row of squares, two faces with one square between them fold up opposite each other. So face 1 is opposite face 3 (top row), and face 4 is opposite face 6 (bottom row). That leaves face 2 and face 5 as the third opposite pair. (Fold with face 3 on the bottom: 2 is left, 1 is top, 4 is front, 5 is right, 6 is back.) Face 3 shares an edge with face 2, so it can never be opposite it, and Face 4 and Face 6 are already paired up or adjacent when folded.",
+        difficulty: "core",
+        guideRef: "nets-and-euler",
+        hints: [
+          "In a straight row of three squares, the two outer squares end up opposite each other.",
+          "Pair up the outer squares in the top row (1 and 3) and the outer squares in the bottom row (4 and 6).",
+          "Only two faces are left — they must be opposite each other.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q08",
+        question:
+          "A parallelogram has sides of 12 cm and 8 cm. The perpendicular distance between the two 12 cm sides is 6 cm. What is the perpendicular distance between the two 8 cm sides?",
+        options: ["4 cm", "6 cm", "10 cm", "9 cm"],
+        answerIndex: 3,
+        explanation:
+          "A parallelogram's area is the same whichever pair of parallel sides you choose as the base. Using the 12 cm base gives area = 12 × 6 = 72 cm². Using the 8 cm base: 8 × h = 72, so h = 72 ÷ 8 = 9 cm. 4 cm flips the ratio (6 × 8 ÷ 12), mistakenly assuming the shorter base must have a shorter height. 6 cm assumes both heights of a parallelogram are equal, and 10 cm adds the difference 12 − 8 = 4 to 6.",
+        difficulty: "core",
+        guideRef: "parallelograms-trapezia",
+        hints: [
+          "The parallelogram has the same area no matter which side you treat as the base.",
+          "Find its area using the 12 cm side and the 6 cm perpendicular height.",
+          "Now use the 8 cm side as the base: 8 × height = 72.",
+        ],
+        strategy: "Look for an invariant",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q09",
+        question:
+          "A solid is made from 1 cm cubes. Its plan shows the number of cubes in each stack, with the front row nearest to you:\n\n| | Left | Middle | Right |\n|---|---|---|---|\n| **Back row** | 1 | 4 | 2 |\n| **Middle row** | 2 | 1 | 3 |\n| **Front row** | 1 | 2 | 1 |\n\nWhen you look straight at the solid from the **left-hand side**, what are the heights of the three columns you see, from left to right?",
+        options: ["2, 3, 4", "4, 3, 2", "1, 2, 1", "2, 4, 3"],
+        answerIndex: 1,
+        explanation:
+          "From a side view, each row becomes one column as tall as the tallest stack in that row: Back row = 4, Middle row = 3, Front row = 2. Standing on the left-hand side facing the solid, the Back row is on your left and the Front row is on your right, so the heights from left to right are 4, 3, 2. 2, 3, 4 reverses the order — that is the view from the right-hand side. 1, 2, 1 reads only the nearest left-hand stacks and ignores taller stacks rising behind them, while 2, 4, 3 is the front elevation.",
+        difficulty: "core",
+        guideRef: "plans-elevations",
+        hints: [
+          "In a side elevation, each row of the plan gives one column equal to the tallest stack in that row.",
+          "Find the tallest stack in the Back row (4), Middle row (3) and Front row (2).",
+          "Imagine standing on the left side looking across the solid: the Back row is on your left and the Front row is on your right.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q10",
+        question:
+          "A rectangular banner is 20 cm long and 12 cm tall. A triangle is cut out of its right-hand end: the cut goes 5 cm inwards from the 12 cm edge. What is the area of the banner that remains?",
+        diagram: SWALLOWTAIL_BANNER,
+        options: ["210 cm²", "180 cm²", "270 cm²", "190 cm²"],
+        answerIndex: 0,
+        explanation:
+          "Full rectangle area = 20 × 12 = 240 cm². The missing triangle has base 12 cm (along the right edge) and perpendicular height 5 cm, so its area is {{1/2}} × 12 × 5 = 30 cm². Banner area = 240 − 30 = 210 cm². 180 cm² forgets the {{1/2}} and subtracts a 12 × 5 rectangle (60 cm²). 270 cm² adds the triangle instead of subtracting it, and 190 cm² mistakenly uses 20 cm as the triangle's base.",
+        difficulty: "core",
+        guideRef: "compound-shapes",
+        hints: [
+          "Use 'big minus missing': start with the area of the whole 20 cm by 12 cm rectangle.",
+          "The cut-out triangle has base 12 cm and perpendicular height 5 cm — don't forget the {{1/2}}.",
+        ],
+        strategy: "Split into parts",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q11",
+        question:
+          "A cylindrical pencil pot has an open top (a circular base and a curved side, with no lid). Its radius is 4 cm and its height is 10 cm. What is its outer surface area, in terms of π?",
+        options: ["112π cm²", "80π cm²", "160π cm²", "96π cm²"],
+        answerIndex: 3,
+        explanation:
+          "An open-topped cylinder has one circular base ({{pi r^2}}) plus the curved wall ({{2 pi r h}}). Base = π × 4² = 16π cm²; curved wall = 2 × π × 4 × 10 = 80π cm²; total = 16π + 80π = 96π cm². 112π cm² includes two circular ends, forgetting that the top is open. 80π cm² counts only the curved wall and misses the base, while 160π cm² calculates the volume ({{pi r^2 h}}) instead of surface area.",
+        difficulty: "core",
+        guideRef: "cylinders",
+        hints: [
+          "Because the top is open, the outside consists of ONE circular base plus the curved rectangle.",
+          "Find the base area using {{pi r^2}} and the curved wall area using {{2 pi r h}}.",
+          "Add 16π and 80π.",
+        ],
+        strategy: "Split into parts",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q12",
+        question: "A rectangular vegetable garden is three times as long as it is wide. Its perimeter is 48 m. What is its area?",
+        options: ["432 m²", "144 m²", "108 m²", "128 m²"],
+        answerIndex: 2,
+        explanation:
+          "Call the width w, so the length is 3w. The perimeter goes round all four sides: 2 × (w + 3w) = 8w = 48, giving w = 6 m and length = 18 m. Area = 6 × 18 = 108 m². 432 m² forgets the factor of 2 in the perimeter (setting w + 3w = 48 to get 12 m by 36 m). 144 m² assumes the garden is a 12 m by 12 m square, and 128 m² splits the half-perimeter 24 into 3 parts instead of 4 (8 m by 16 m).",
+        difficulty: "core",
+        guideRef: "rectangles-triangles",
+        hints: [
+          "Introduce a variable: call the width w, so the length is 3w.",
+          "Remember a rectangle has two widths and two lengths: w + 3w + w + 3w = 8w = 48.",
+          "Once you know w = 6 m and length = 18 m, multiply them to get the area.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q13",
+        question: "A pyramid has 9 vertices. How many edges does it have?",
+        options: ["16", "18", "24", "10"],
+        answerIndex: 0,
+        explanation:
+          "An n-sided pyramid has n + 1 vertices (n corners round the base plus 1 apex at the top), so 9 = n + 1 and the base is an octagon (n = 8). It has 8 edges round the base and 8 sloping edges rising to the apex: E = 2n = 16. (Euler checks it: F = 9, V = 9, 9 + 9 − 16 = 2.) 18 forgets to subtract the apex and doubles 9. 24 finds n = 8 correctly but uses 3n — the edge rule for a prism instead of a pyramid — and 10 simply adds 1 to 9.",
+        difficulty: "core",
+        guideRef: "nets-and-euler",
+        hints: [
+          "One of the pyramid's 9 vertices is the apex at the top. How many vertices lie on its base?",
+          "An n-sided pyramid has n edges round the base and n sloping edges up to the apex (2n edges in all).",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q14",
+        question:
+          "A rectangular block is 6 cm long, 4 cm wide and 4 cm tall. A step 2 cm deep is cut right across the front half of its top, so the front half is 2 cm tall while the back half stays 4 cm tall. What does the front elevation look like?",
+        options: [
+          "A plain 6 cm by 4 cm rectangle with no inside lines",
+          "A 6 cm by 4 cm rectangle with a horizontal line across it, 2 cm from the bottom",
+          "An L-shape 6 cm wide and 4 cm tall",
+          "A 6 cm by 2 cm rectangle, because the back half is hidden behind the front",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Looking straight at the front, the block is 6 cm wide and reaches 4 cm high at the back, so the outline is a 6 cm by 4 cm rectangle. Because the surface steps back at a height of 2 cm, you draw a horizontal line right across the rectangle 2 cm from the bottom wherever there is an edge. A plain rectangle misses that edge line. An L-shape is the side elevation, not the front elevation, and a 6 cm by 2 cm rectangle forgets that the taller 4 cm back half rises clearly above the 2 cm front step.",
+        difficulty: "core",
+        guideRef: "plans-elevations",
+        hints: [
+          "Standing in front of the block, you see the 2 cm front step AND the 4 cm back wall rising above it.",
+          "Remember: on an elevation, draw a line wherever the surface has an edge that changes height or depth.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q15",
+        question:
+          "Two identical cuboids, each measuring 6 cm by 4 cm by 3 cm, are glued together along their 6 cm by 4 cm faces to make one larger cuboid. What is the total surface area of the new cuboid?",
+        options: ["216 cm²", "192 cm²", "144 cm²", "168 cm²"],
+        answerIndex: 3,
+        explanation:
+          "Joining along the 6 cm by 4 cm faces doubles the 3 cm edge, creating a 6 cm by 4 cm by 6 cm cuboid. Its surface area is 2 × (6 × 4 + 6 × 6 + 4 × 6) = 2 × (24 + 36 + 24) = 168 cm². (Check: two separate cuboids have surface area 2 × 108 = 216 cm², and two 6 × 4 = 24 cm² faces are hidden at the join: 216 − 48 = 168 cm².) 216 cm² forgets the hidden join completely. 192 cm² subtracts the 24 cm² face only once instead of twice, and 144 cm² finds the volume (6 × 4 × 6) instead of surface area.",
+        difficulty: "core",
+        guideRef: "surface-area",
+        hints: [
+          "When you glue the two 6 cm by 4 cm faces together, what are the length, width and height of the new cuboid?",
+          "Or start from both cuboids' surface areas (2 × 108 cm²) and subtract TWO hidden 6 cm by 4 cm faces.",
+        ],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q16",
+        question: "A cylindrical water bottle has a radius of 3 cm and a volume of 108π cm³. How tall is the bottle?",
+        options: ["36 cm", "18 cm", "12 cm", "6 cm"],
+        answerIndex: 2,
+        explanation:
+          "Use {{V = pi r^2 h}}: 108π = π × 3² × h = 9π h. Cancel π from both sides to get 9h = 108, so h = 108 ÷ 9 = 12 cm. 36 cm forgets to square the radius (dividing 108 by 3). 18 cm uses 2r = 6 instead of {{r^2 = 9}}, and 6 cm divides by {{2 r^2 = 18}}.",
+        difficulty: "core",
+        guideRef: "cylinders",
+        hints: [
+          "Substitute V = 108π and r = 3 into {{V = pi r^2 h}}.",
+          "Remember to square the radius first: 3² = 9, so 108π = 9π h.",
+          "Cancel π from both sides and divide 108 by 9.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q17",
+        question:
+          "A diagonal splits this trapezium into two triangles. The parallel sides are 6 cm and 10 cm, and the shaded smaller triangle has an area of 21 cm². What is the total area of the trapezium?",
+        diagram: TRAPEZIUM_DIAGONAL,
+        options: ["42 cm²", "56 cm²", "35 cm²", "28 cm²"],
+        answerIndex: 1,
+        explanation:
+          "Both triangles share the same perpendicular height h — the height of the trapezium. From the smaller triangle, {{1/2}} × 6 × h = 21, so 3h = 21 and h = 7 cm. Then the whole trapezium has area {{1/2}} × (6 + 10) × 7 = 8 × 7 = 56 cm². (Shortcut: equal heights mean areas follow the base ratio 6 : 10 = 3 : 5, so 3 parts = 21 gives 8 parts = 56.) 42 cm² assumes a diagonal halves a trapezium (that works for a parallelogram, not a trapezium). 35 cm² is only the larger triangle, and 28 cm² forgets the {{1/2}} when finding h.",
+        difficulty: "challenge",
+        guideRef: "parallelograms-trapezia",
+        hints: [
+          "Both triangles have the same perpendicular height h — the perpendicular distance between the 6 cm and 10 cm sides.",
+          "Use the shaded triangle (base 6 cm, area 21 cm²) to find h from {{1/2}} × 6 × h = 21.",
+          "Now substitute a = 6, b = 10 and h = 7 into {{1/2}}(a + b)h.",
+        ],
+        strategy: "Split into parts",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q18",
+        question:
+          "A rectangular park is 30 m long and 20 m wide. Two straight paths, each 2 m wide, cut across the park: one runs parallel to the 30 m edges and the other runs parallel to the 20 m edges, crossing each other at right angles. The rest of the park is grass. What is the area of the grass?",
+        options: ["500 m²", "496 m²", "416 m²", "504 m²"],
+        answerIndex: 3,
+        explanation:
+          "The whole park is 30 × 20 = 600 m². The two paths have areas 30 × 2 = 60 m² and 20 × 2 = 40 m², but they overlap in a 2 m by 2 m = 4 m² square, so the true path area is 60 + 40 − 4 = 96 m², leaving 600 − 96 = 504 m² of grass. (Shortcut: slide both paths to the edges — the grass forms one (30 − 2) × (20 − 2) = 28 × 18 = 504 m² rectangle.) 500 m² subtracts 60 + 40 = 100 and removes the crossing square twice. 496 m² subtracts the 4 m² overlap a third time instead of adding it back, and 416 m² treats the paths like a border all round the inside (26 × 16).",
+        difficulty: "challenge",
+        guideRef: "compound-shapes",
+        hints: [
+          "Find the area of the whole park (30 × 20), then look carefully at the square where the two paths cross.",
+          "If you add 30 × 2 and 20 × 2, the 2 m by 2 m overlap is counted twice — subtract 4 m² from the path area.",
+          "Shortcut: slide one path to the bottom edge and the other to the right edge — what rectangle do the grass pieces make?",
+        ],
+        strategy: "Look for an invariant",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q19",
+        question:
+          "A solid wooden cube has edges of 5 cm. A small 2 cm by 2 cm by 2 cm cube is cut away from one of its corners. What is the total surface area of the remaining solid?",
+        options: ["150 cm²", "138 cm²", "126 cm²", "162 cm²"],
+        answerIndex: 0,
+        explanation:
+          "The original 5 cm cube has surface area 6 × 5² = 150 cm². Cutting out a 2 cm corner cube removes three 2 cm by 2 cm squares from the outer faces, but reveals three identical 2 cm by 2 cm squares inside the cut-out corner — push those three inner squares straight outwards and they fill the exact missing corner! So the total surface area is unchanged at 150 cm². 138 cm² subtracts the three removed outer squares (12 cm²) and forgets the three new faces inside. 126 cm² subtracts the whole 24 cm² surface area of a 2 cm cube, and 162 cm² adds the three new inner faces without subtracting the three removed outer squares.",
+        difficulty: "challenge",
+        guideRef: "surface-area",
+        hints: [
+          "First find the total surface area of the original 5 cm cube: 6 × 5².",
+          "Cutting away the corner removes three 2 cm by 2 cm squares from the outside — what new faces appear inside the cut?",
+          "Imagine pushing those three new inside squares straight outwards. How do they compare with the pieces removed?",
+        ],
+        strategy: "Look for an invariant",
+      },
+      {
+        kind: "mcq",
+        id: "perimeter-area-volume-m6-q20",
+        question:
+          "Two solid metal cubes are compared. The total surface area of the large cube is 9 times the total surface area of the small cube. The small cube has a volume of 8 cm³. What is the volume of the large cube?",
+        options: ["72 cm³", "24 cm³", "216 cm³", "648 cm³"],
+        answerIndex: 2,
+        explanation:
+          "When every length scales by k, area scales by {{k^2}} and volume scales by {{k^3}}. Since {{k^2 = 9}}, each edge of the large cube is k = 3 times as long, so its volume is {{3^3 = 27}} times as big: 27 × 8 = 216 cm³. (Or work via edges: small cube volume 8 cm³ gives edge 2 cm and SA 24 cm²; large cube SA is 9 × 24 = 216 cm², giving one face 36 cm², edge 6 cm, and volume {{6^3 = 216}} cm³.) 72 cm³ multiplies the volume by 9, assuming volume scales like surface area. 24 cm³ multiplies by the length factor 3 instead of {{3^3}}, and 648 cm³ multiplies by {{9^2 = 81}} instead of taking the square root of 9 first.",
+        difficulty: "challenge",
+        guideRef: "volume",
+        hints: [
+          "If every length is multiplied by k, area is multiplied by {{k^2}} and volume is multiplied by {{k^3}}.",
+          "Because the surface area is 9 times as big, what is the scale factor k for each edge? (Or find the small cube's 2 cm edge and work out the large cube's edge.)",
+          "Multiply the volume 8 cm³ by {{k^3 = 3^3 = 27}} (or work out {{6^3}}).",
+        ],
+        strategy: "Work backwards",
       },
     ],
   },

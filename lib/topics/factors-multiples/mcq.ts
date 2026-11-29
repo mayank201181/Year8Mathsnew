@@ -1,7 +1,7 @@
 import type { Paper } from "../../types.ts";
 
 // ---------------------------------------------------------------------------
-// Factors, Multiples & Primes — 4 MCQ papers × 20 questions.
+// Factors, Multiples & Primes — 6 MCQ papers × 20 questions.
 // Sections: factors-multiples-primes · prime-factorisation · hcf-lcm ·
 // hcf-lcm-problems · squares-cubes-from-primes · counting-factors (stretch)
 // ---------------------------------------------------------------------------
@@ -40,7 +40,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "factors-multiples-m1-q02",
-        question: "Which of these numbers is prime?",
+        question: "Which of these four odd numbers is prime?",
         options: ["87", "93", "89", "119"],
         answerIndex: 2,
         explanation:
@@ -93,7 +93,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "factors-multiples-m1-q06",
-        question: "Which of these numbers is divisible by 9?",
+        question: "Which of these four-digit numbers is divisible by 9?",
         options: ["4518", "7129", "5214", "2381"],
         answerIndex: 0,
         explanation:
@@ -1414,6 +1414,692 @@ export const mcqPapers: Paper[] = [
           "Which students change locker 12? How many is that?",
           "A locker ends open if it is changed an odd number of times.",
           "Which numbers have an odd number of factors?",
+        ],
+        strategy: "Try small cases",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ PAPER 5
+  // =========================================================================
+  {
+    id: "factors-multiples-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q01",
+        question: "What is the largest multiple of 13 that is less than 100?",
+        options: ["78", "93", "91", "98"],
+        answerIndex: 2,
+        explanation:
+          "Count up in 13s: 13, 26, 39, 52, 65, 78, 91, 104. Since 13 × 7 = 91 and 13 × 8 = 104 is over 100, the largest multiple below 100 is 91. 78 = 13 × 6 stops one multiple too soon. 93 ends in 3, but 93 = 3 × 31 leaves remainder 2 when divided by 13. 98 = 14 × 7 is a multiple of 14, not 13.",
+        difficulty: "warmup",
+        guideRef: "factors-multiples-primes",
+        hints: ["Multiply 13 by 7 and by 8 to see which multiple sits just below 100."],
+        strategy: "Work systematically",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q02",
+        question: "Write 150 as a product of prime factors in index form.",
+        options: ["{{2 * 3 * 5^2}}", "{{2 * 5 * 15}}", "{{2^2 * 3 * 5}}", "{{6 * 5^2}}"],
+        answerIndex: 0,
+        explanation:
+          "150 = 10 × 15 = (2 × 5) × (3 × 5) = {{2 * 3 * 5^2}} (check: 2 × 3 × 25 = 150). {{2 * 5 * 15}} and {{6 * 5^2}} both equal 150, but 15 and 6 are composite numbers — a prime factorisation must use primes only. {{2^2 * 3 * 5}} = 60 squares the 2 instead of the 5.",
+        difficulty: "warmup",
+        guideRef: "prime-factorisation",
+        hints: ["Start by splitting 150 into 10 × 15, then split both numbers into primes."],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q03",
+        question: "What is the lowest common multiple (LCM) of 16 and 24?",
+        options: ["8", "96", "384", "48"],
+        answerIndex: 3,
+        explanation:
+          "List multiples of the larger number, 24: 24, 48 — and 48 = 3 × 16, so the LCM is 48. (Using primes: {{16 = 2^4}} and {{24 = 2^3 * 3}}, giving {{2^4 * 3 = 48}}.) 8 is the HCF, not the LCM. 96 is a common multiple, but not the lowest, and 384 = 16 × 24 multiplies the numbers together, counting their shared factor 8 twice.",
+        difficulty: "warmup",
+        guideRef: "hcf-lcm",
+        hints: ["List multiples of 24 and stop at the first one that 16 divides exactly."],
+        strategy: "Make a list",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q04",
+        question:
+          "Kenji has two wooden planks, one 40 cm long and the other 56 cm long. He saws both planks into equal lengths, as long as possible, with no wood left over. How long is each piece?",
+        options: ["4 cm", "8 cm", "16 cm", "280 cm"],
+        answerIndex: 1,
+        explanation:
+          "Each piece must divide evenly into both 40 cm and 56 cm, and be as long as possible: that is HCF(40, 56). {{40 = 2^3 * 5}} and {{56 = 2^3 * 7}}, so the HCF is {{2^3 = 8}} cm (giving 5 pieces and 7 pieces). 4 cm also divides both, but it isn't the longest. 16 cm is the difference 56 − 40, which divides neither 40 nor 56. 280 cm is the LCM — much longer than the planks themselves.",
+        difficulty: "warmup",
+        guideRef: "hcf-lcm-problems",
+        hints: ["The piece length must divide into both 40 cm and 56 cm, so find their highest common factor."],
+        strategy: "Make a list",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q05",
+        question: "Which of these numbers is **neither** a square number **nor** a cube number?",
+        options: ["32", "16", "27", "64"],
+        answerIndex: 0,
+        explanation:
+          "{{32 = 2^5}}: its prime power, 5, is neither even nor a multiple of 3, so 32 is neither a square nor a cube (it lies between {{5^2 = 25}} and {{6^2 = 36}}, and between {{3^3 = 27}} and {{4^3 = 64}}). Being a pure power of 2 can look tempting, but the power itself has to be even for a square or a multiple of 3 for a cube. {{16 = 4^2}} is a square, {{27 = 3^3}} is a cube, and {{64 = 8^2 = 4^3}} is both.",
+        difficulty: "warmup",
+        guideRef: "squares-cubes-from-primes",
+        hints: ["Write each number as a power of a prime: a square needs an even power and a cube needs a power divisible by 3."],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q06",
+        question: "The four-digit number 641□ is divisible by 4, where □ is a single digit. Which digit could go in the box?",
+        options: ["0", "4", "2", "8"],
+        answerIndex: 2,
+        explanation:
+          "Because 100 is a multiple of 4, only the **last two digits** decide divisibility by 4. Putting 2 in the box makes 12, which is a multiple of 4, so 6412 = 4 × 1603 works. Students often assume ending in 0, 4 or 8 guarantees divisibility by 4, but here those give 10, 14 and 18 — none of which is a multiple of 4.",
+        difficulty: "core",
+        guideRef: "factors-multiples-primes",
+        hints: [
+          "Which digits of a number decide whether it is divisible by 4?",
+          "Every hundred is divisible by 4, so look only at the last two digits: 1□.",
+          "Test 10, 14, 12 and 18 — which one is in the 4 times table?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q07",
+        question: "Three of these numbers are prime and one is composite. Which one is **composite**?",
+        options: ["107", "143", "109", "113"],
+        answerIndex: 1,
+        explanation:
+          "143 = 11 × 13, so 143 is composite. A common trap is stopping after testing 2, 3, 5 and 7 — for 143 you must also check 11, because {{11^2 = 121 <= 143}}. The other three (107, 109 and 113) are all smaller than 121, so once 2, 3, 5 and 7 fail to divide them, they are guaranteed to be prime.",
+        difficulty: "core",
+        guideRef: "factors-multiples-primes",
+        hints: [
+          "None of these numbers is divisible by 2, 3 or 5 — check the next prime divisors.",
+          "Try dividing each number by 7, and remember to test 11 for any number of 121 or more.",
+          "Does 11 divide 143?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q08",
+        question: "Given that {{504 = 2^3 * 3^2 * 7}}, what is 504 ÷ 12 written as a product of prime factors?",
+        options: ["{{2^5 * 3^3 * 7}}", "{{2^2 * 3 * 7}}", "{{2 * 3^2 * 7}}", "{{2 * 3 * 7}}"],
+        answerIndex: 3,
+        explanation:
+          "Write {{12 = 2^2 * 3}}. Dividing {{2^3 * 3^2 * 7}} by {{2^2 * 3}} removes two 2s and one 3, leaving {{2 * 3 * 7}} (= 42, and 42 × 12 = 504). {{2^5 * 3^3 * 7}} multiplies by 12 instead of dividing. {{2^2 * 3 * 7}} = 84 removes only one 2 (dividing by 6 instead of 12), and {{2 * 3^2 * 7}} = 126 removes the 4 but forgets to divide by 3.",
+        difficulty: "core",
+        guideRef: "prime-factorisation",
+        hints: [
+          "You don't need long division — write 12 as a product of primes first.",
+          "{{12 = 2^2 * 3}}.",
+          "Dividing by {{2^2 * 3}} subtracts 2 from the power of 2 and 1 from the power of 3.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q09",
+        question:
+          "Nadia uses the ladder method to find the prime factorisation of 396. She divides by 2, then by 2, then by 3, then by 3. What number is left on her ladder before the final division to reach 1?",
+        options: ["11", "33", "9", "7"],
+        answerIndex: 0,
+        explanation:
+          "Follow the ladder step by step: 396 ÷ 2 = 198, 198 ÷ 2 = 99, 99 ÷ 3 = 33 and 33 ÷ 3 = 11. Since 11 is prime, dividing by 11 reaches 1 (giving {{396 = 2^2 * 3^2 * 11}}). 33 stops after dividing by 3 only once. 9 swaps the divisor and quotient in 99 ÷ 9 = 11, and 7 does not divide 99.",
+        difficulty: "core",
+        guideRef: "prime-factorisation",
+        hints: [
+          "Dividing by 2 twice is the same as dividing by 4.",
+          "396 ÷ 4 = 99.",
+          "Now divide 99 by 3, and then divide by 3 one more time.",
+        ],
+        strategy: "Work systematically",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q10",
+        question: "What is the lowest common multiple (LCM) of {{2^2 * 3^4 * 5}} and {{2^3 * 3^2 * 7}}, written in index form?",
+        options: ["{{2^2 * 3^2}}", "{{2^3 * 3^4}}", "{{2^3 * 3^4 * 5 * 7}}", "{{2^5 * 3^6 * 5 * 7}}"],
+        answerIndex: 2,
+        explanation:
+          "The LCM takes **every** prime that appears in either number, each to its **higher** power: {{2^3}}, {{3^4}}, 5 and 7, giving {{2^3 * 3^4 * 5 * 7}}. {{2^2 * 3^2}} is the HCF (shared primes with lower powers). {{2^3 * 3^4}} uses only the shared primes and leaves out 5 and 7. {{2^5 * 3^6 * 5 * 7}} adds the powers — that gives the product of the two numbers, not their LCM.",
+        difficulty: "core",
+        guideRef: "hcf-lcm",
+        hints: [
+          "A common multiple must contain every prime from *both* numbers.",
+          "For primes that appear in both numbers, take the *higher* power.",
+          "Include 5 and 7 too, and be careful not to add the powers together.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q11",
+        question: "What is the lowest common multiple (LCM) of 8, 12 and 18?",
+        options: ["36", "2", "144", "72"],
+        answerIndex: 3,
+        explanation:
+          "Write each number in prime factors: {{8 = 2^3}}, {{12 = 2^2 * 3}} and {{18 = 2 * 3^2}}. Take the highest power of every prime across all three: {{2^3 * 3^2 = 8 * 9 = 72}} (check: 72 ÷ 8 = 9, 72 ÷ 12 = 6, 72 ÷ 18 = 4). 36 is LCM(12, 18), but 8 does not divide 36. 2 is the HCF of the three numbers, and 144 is a common multiple (8 × 18) but not the lowest.",
+        difficulty: "core",
+        guideRef: "hcf-lcm",
+        hints: [
+          "Write 8, 12 and 18 as products of prime factors.",
+          "{{8 = 2^3}}, {{12 = 2^2 * 3}} and {{18 = 2 * 3^2}}.",
+          "Take the highest power of 2 and the highest power of 3 appearing among the three numbers.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q12",
+        question: "Which of these problems is solved by finding a **highest common factor**?",
+        options: [
+          "Two MRT trains leave a depot together at 6:00 am, one every 8 minutes and the other every 12 minutes. When do they next leave together?",
+          "A baker packs 48 scones and 64 muffins into identical boxes, using every item, to make as many boxes as possible. How many boxes can she make?",
+          "Juice cartons come in packs of 10 and snack bars in packs of 15. What is the smallest equal number of each you can buy?",
+          "Two cyclists start together and take 35 seconds and 45 seconds per lap. After how many seconds do they next cross the start line together?",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Splitting 48 scones and 64 muffins evenly into identical boxes means the number of boxes must divide both 48 and 64 — so the greatest number of boxes is HCF(48, 64) = 16. The MRT trains (LCM = 24 min), matching juice cartons and snack bars (LCM = 30) and the cyclists meeting at the start line (LCM = 315 s) all build up in multiples until two intervals line up, so those are LCM problems.",
+        difficulty: "core",
+        guideRef: "hcf-lcm-problems",
+        hints: [
+          "Ask yourself: am I building up in steps (LCM), or breaking down into equal parts (HCF)?",
+          "Repeating timetables, laps and matching pack sizes all need a common multiple.",
+          "Look for the problem where two amounts are shared equally with nothing left over.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q13",
+        question:
+          "A rectangular vegetable plot measures 36 m by 48 m. Fence posts are placed equally spaced all around the edge, with a post at every corner. The gap between neighbouring posts is a whole number of metres and is as **large** as possible. How many posts are needed altogether?",
+        diagram: `<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A rectangular vegetable plot 48 metres long and 36 metres wide, with a post marked at each corner."><rect x="0" y="0" width="320" height="210" fill="#ffffff"/><rect x="64" y="24" width="200" height="150" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><g fill="#1f2937"><circle cx="64" cy="24" r="4"/><circle cx="264" cy="24" r="4"/><circle cx="64" cy="174" r="4"/><circle cx="264" cy="174" r="4"/></g><g font-family="sans-serif" font-size="14" fill="#1f2937" text-anchor="middle"><text x="164" y="198">48 m</text><text x="34" y="104">36 m</text></g></svg>`,
+        options: ["14", "12", "18", "7"],
+        answerIndex: 0,
+        explanation:
+          "The gap must divide both 36 m and 48 m and be as large as possible: HCF(36, 48) = 12 m. The perimeter is 2 × (36 + 48) = 168 m, which splits into 168 ÷ 12 = 14 equal gaps. Around a closed rectangle, each gap starts at one post, so 14 posts are needed (4 corner posts + 3 interior posts on each 48 m side + 2 interior posts on each 36 m side). 12 is the gap in metres, not the number of posts. 18 counts every corner post twice (5 + 5 + 4 + 4), and 7 counts only two sides (3 + 4).",
+        difficulty: "core",
+        guideRef: "hcf-lcm-problems",
+        hints: [
+          "The gap between posts must divide both 36 m and 48 m evenly, so find HCF(36, 48) first.",
+          "With 12 m gaps, how many gaps fit all the way round the perimeter?",
+          "On a closed loop, the number of posts equals the number of gaps — be careful not to count the four corner posts twice.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q14",
+        question:
+          "Two delivery vans both visit a school canteen on Monday 4 May. Van A visits every 6 days and Van B visits every 8 days. On what **day of the week** do both vans next visit on the same day?",
+        options: ["Monday", "Wednesday", "Thursday", "Sunday"],
+        answerIndex: 2,
+        explanation:
+          "Both vans next visit together after LCM(6, 8) = 24 days. Since every 7 days brings you back to Monday, 24 = 3 × 7 + 3 means 3 weeks and 3 days after Monday, which is Thursday. Wednesday comes from using HCF(6, 8) = 2 days (or an off-by-one slip of 23 days). Monday comes from adding 6 + 8 = 14 days (2 exact weeks), and Sunday comes from multiplying 6 × 8 = 48 days (6 weeks and 6 days) instead of finding the LCM.",
+        difficulty: "core",
+        guideRef: "hcf-lcm-problems",
+        hints: [
+          "First find how many days pass until both vans visit together again: that is LCM(6, 8).",
+          "LCM(6, 8) = 24 days, and 21 days is 3 full weeks.",
+          "Count forward the remaining 3 days from Monday.",
+        ],
+        strategy: "Work systematically",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q15",
+        question: "{{2160 = 2^4 * 3^3 * 5}}. What is the smallest positive whole number you can **divide** 2160 by so that the answer is a **cube** number?",
+        options: ["100", "10", "80", "2"],
+        answerIndex: 1,
+        explanation:
+          "In a cube number, every prime power must be a multiple of 3 (or 0 if that prime is removed). Dividing by 2 × 5 = 10 strips off one 2 and the lone 5, leaving {{2^3 * 3^3 = 216 = 6^3}}. 100 = {{2^2 * 5^2}} is the smallest number to *multiply* by to make a cube — a very common trap when reading carelessly. 80 = {{2^4 * 5}} removes all four 2s (leaving {{3^3 = 27}}), which works but is larger than necessary. Dividing by 2 alone leaves the lone 5 behind.",
+        difficulty: "core",
+        guideRef: "squares-cubes-from-primes",
+        hints: [
+          "Every prime power in a cube number must be a multiple of 3.",
+          "Dividing *removes* prime factors — remove as few as possible so each leftover power is 0 or a multiple of 3.",
+          "{{3^3}} is already a cube; remove one 2 from {{2^4}} and remove the single 5.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q16",
+        question: "The number {{n = 2^a * 3^2}} has **exactly 15 factors**. What is the value of a?",
+        options: ["5", "11", "13", "4"],
+        answerIndex: 3,
+        explanation:
+          "By the factor-counting rule, {{2^a * 3^2}} has {{(a + 1)(2 + 1) = 3(a + 1)}} factors. Setting 3(a + 1) = 15 gives a + 1 = 5, so a = 4 (check: {{2^4 * 3^2 = 144}} has 15 factors). 5 forgets to subtract 1 after dividing 15 by 3 (solving 3a = 15). 11 comes from adding (a + 1) + (2 + 1) = 15 instead of multiplying, and 13 comes from solving a + 2 = 15.",
+        difficulty: "core",
+        guideRef: "counting-factors",
+        hints: [
+          "If {{n = p^a * q^b}}, the number of factors is {{(a + 1)(b + 1)}}.",
+          "Here {{(a + 1)(2 + 1) = 15}}, so {{3(a + 1) = 15}}.",
+          "Find a + 1 first, then subtract 1 to get a.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q17",
+        question:
+          "The number {{N = 2^a * 3^2 * 5^b}} ends in **exactly two** zeros when written out in full, and is divisible by **8** but **not** by **16**. What is the value of N?",
+        options: ["1800", "900", "3600", "9000"],
+        answerIndex: 0,
+        explanation:
+          "Since {{8 = 2^3}} divides N but {{16 = 2^4}} does not, the power of 2 must be a = 3. Each trailing zero comes from one 10 = 2 × 5 pair; with three 2s available, ending in *exactly* two zeros forces b = 2. Thus {{N = 2^3 * 3^2 * 5^2 = 8 * 9 * 25 = 1800}} (check: 1800 ÷ 8 = 225, 1800 ÷ 16 = 112.5). 900 = {{2^2 * 3^2 * 5^2}} ends in two zeros but fails the divisibility-by-8 check. 3600 = {{2^4 * 3^2 * 5^2}} is divisible by 16, and 9000 = {{2^3 * 3^2 * 5^3}} ends in three zeros.",
+        difficulty: "challenge",
+        guideRef: "prime-factorisation",
+        hints: [
+          "What does 'divisible by 8 but not by 16' tell you about a?",
+          "{{8 = 2^3}} and {{16 = 2^4}}, so a must equal 3.",
+          "Each trailing zero needs one 2 paired with one 5. With three 2s, how many 5s give *exactly* two zeros?",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q18",
+        question:
+          "A teacher shares a box of whiteboard markers into equal packs. In packs of 6, there are 5 markers left over. In packs of 8, there are 7 left over. In packs of 10, there are 9 left over. What is the **smallest** possible number of markers in the box?",
+        options: ["121", "239", "479", "119"],
+        answerIndex: 3,
+        explanation:
+          "Notice that every remainder is **1 less** than the pack size (5 = 6 − 1, 7 = 8 − 1, 9 = 10 − 1). Adding 1 extra marker to the box would make it divide evenly by 6, 8 and 10. Since {{6 = 2 * 3}}, {{8 = 2^3}} and {{10 = 2 * 5}}, LCM(6, 8, 10) = {{2^3 * 3 * 5 = 120}}, so the smallest box holds 120 − 1 = 119 markers (check: 119 = 19 × 6 + 5 = 14 × 8 + 7 = 11 × 10 + 9). 121 adds 1 instead of subtracting 1 (mixing this up with a '1 left over' problem). 239 = 240 − 1 multiplies LCM(6, 8) = 24 by 10 instead of finding the true LCM, and 479 = 6 × 8 × 10 − 1 multiplies all three numbers.",
+        difficulty: "challenge",
+        guideRef: "hcf-lcm-problems",
+        hints: [
+          "Compare each remainder with its pack size: 5 from 6, 7 from 8, 9 from 10. What pattern do you spot?",
+          "If she added 1 more marker to the box, how many would be left over in packs of 6, 8 or 10?",
+          "Find LCM(6, 8, 10), then take that 1 extra marker back away.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q19",
+        question: "{{432 = 2^4 * 3^3}}. What is the smallest positive whole number k such that 432k is **both** a square number and a cube number?",
+        options: ["12", "108", "4", "3"],
+        answerIndex: 1,
+        explanation:
+          "To be a square, every prime power must be even; to be a cube, every prime power must be a multiple of 3. To be **both**, every power must be a multiple of 6. {{2^4}} needs {{2^2}} more to reach {{2^6}}, and {{3^3}} needs {{3^3}} more to reach {{3^6}}. So {{k = 2^2 * 3^3 = 4 * 27 = 108}} (giving {{432 * 108 = 2^6 * 3^6 = 216^2 = 36^3}}). 3 alone makes a square ({{2^4 * 3^4}}) and 4 alone makes a cube ({{2^6 * 3^3}}). 12 = 3 × 4 is a tempting trap — multiplying the square fix by the cube fix gives {{2^6 * 3^4}}, whose power of 3 is 4, so it is no longer a cube.",
+        difficulty: "challenge",
+        guideRef: "squares-cubes-from-primes",
+        hints: [
+          "For a square, every prime power is a multiple of 2. For a cube, every power is a multiple of 3.",
+          "So for a number to be *both* a square and a cube, what must every prime power be a multiple of?",
+          "Raise {{2^4}} to {{2^6}} and {{3^3}} to {{3^6}}.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m5-q20",
+        question: "A whole number n is **odd** and has **exactly 6 factors**. How many factors does 2n have?",
+        options: ["7", "8", "12", "It depends on which odd number n is"],
+        answerIndex: 2,
+        explanation:
+          "Because n is odd, 2 is *not* already one of its prime factors. Multiplying by 2 introduces a brand-new prime factor {{2^1}}, which multiplies the number of factors by (1 + 1) = 2, giving 2 × 6 = 12 factors. You can also see why by pairing: every factor d of n is odd, and 2n has both d and 2d as distinct factors — for instance, 45 has 6 factors and 90 has 12. 7 assumes multiplying by 2 only adds the single factor 2, and 8 assumes it only adds 2 and 2n. Saying it depends on n misses that being odd guarantees no overlap with the existing factors.",
+        difficulty: "challenge",
+        guideRef: "counting-factors",
+        hints: [
+          "Test an odd number with 6 factors, such as 45 (= {{3^2 * 5}}), and count the factors of 90. Then try 243 (= {{3^5}}).",
+          "Because n is odd, 2 does *not* appear in the prime factorisation of n.",
+          "In the factor-counting rule, multiplying by a new prime {{2^1}} multiplies the total factor count by {{1 + 1}}.",
+        ],
+        strategy: "Try small cases",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ PAPER 6
+  // =========================================================================
+  {
+    id: "factors-multiples-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q01",
+        question: "What is the sum of all the prime numbers less than 15?",
+        options: ["39", "41", "42", "50"],
+        answerIndex: 1,
+        explanation:
+          "The prime numbers below 15 are 2, 3, 5, 7, 11 and 13, and their sum is 2 + 3 + 5 + 7 + 11 + 13 = 41. 39 leaves out 2 — remember 2 is the only even prime. 42 includes 1, which is *not* prime because it has only one factor. 50 includes 9, which is odd but composite (9 = 3 × 3).",
+        difficulty: "warmup",
+        guideRef: "factors-multiples-primes",
+        hints: ["List every prime below 15 carefully: remember 2 is prime, 1 is not, and 9 = 3 × 3 is composite."],
+        strategy: "Make a list",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q02",
+        question:
+          "Four students write different numbers as products of prime factors. Exactly one student has **not** finished factorising into primes. Which expression is unfinished?",
+        options: ["{{2^3 * 3 * 13}}", "{{2^2 * 5 * 11}}", "{{2 * 3^2 * 17}}", "{{2^2 * 3 * 21}}"],
+        answerIndex: 3,
+        explanation:
+          "In {{2^2 * 3 * 21}}, the number 21 is composite (21 = 3 × 7), so the factorisation is not finished — it should be {{2^2 * 3^2 * 7}} (= 252). In the other three expressions, every base (2, 3, 5, 11, 13 and 17) is genuinely prime. A common exam mistake is stopping while a composite odd number like 9, 15 or 21 is still inside the product.",
+        difficulty: "warmup",
+        guideRef: "prime-factorisation",
+        hints: ["Check the largest number in each product — is it definitely a prime number?"],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q03",
+        question: "What is the highest common factor (HCF) of 32 and 48?",
+        options: ["16", "8", "32", "96"],
+        answerIndex: 0,
+        explanation:
+          "{{32 = 2^5}} and {{48 = 2^4 * 3}}, so the highest common factor is {{2^4 = 16}} (32 = 2 × 16 and 48 = 3 × 16). 8 is a common factor, but not the *highest*. 32 only works as the HCF when the smaller number divides the larger, and 32 does not divide 48. 96 is the LCM — a multiple, not a factor.",
+        difficulty: "warmup",
+        guideRef: "hcf-lcm",
+        hints: ["List the factors of 32 from largest to smallest and find the first one that divides 48."],
+        strategy: "Make a list",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q04",
+        question:
+          "Two metronomes click together at the start of a music rehearsal. One clicks every 6 beats and the other clicks every 9 beats. After how many beats do they next click together?",
+        options: ["3", "15", "18", "54"],
+        answerIndex: 2,
+        explanation:
+          "They click together again at the lowest common multiple of 6 and 9. Multiples of 9: 9, 18 — and 18 = 3 × 6, so the answer is 18 beats. 3 is the HCF (smaller than both intervals, so neither metronome has clicked again). 15 adds 6 + 9, and 54 = 6 × 9 is a common multiple, but not the first time they line up.",
+        difficulty: "warmup",
+        guideRef: "hcf-lcm-problems",
+        hints: ["List multiples of 9 until you reach one that is also in the 6 times table."],
+        strategy: "Make a list",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q05",
+        question: "A solid cube has a volume of {{3375 = 3^3 * 5^3}} cm³. What is the length of one edge of the cube?",
+        options: ["8 cm", "45 cm", "1125 cm", "15 cm"],
+        answerIndex: 3,
+        explanation:
+          "The edge length is the cube root of the volume. Divide every prime power by 3: {{cbrt(3^3 * 5^3) = 3 * 5 = 15}} cm (check: 15 × 15 × 15 = 3375). 1125 cm divides 3375 by 3 instead of taking the cube root. 45 cm = {{3^2 * 5}} subtracts 1 from a power instead of dividing by 3, and 8 cm adds 3 + 5 instead of multiplying.",
+        difficulty: "warmup",
+        guideRef: "squares-cubes-from-primes",
+        hints: ["To find the cube root from prime factors, divide every power by 3."],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q06",
+        question: "Which of these three-digit numbers is divisible by **both** 4 and 9?",
+        options: ["576", "594", "552", "536"],
+        answerIndex: 0,
+        explanation:
+          "Test both rules: for 9, the digit sum must be a multiple of 9; for 4, the last two digits must be a multiple of 4. For 576, 5 + 7 + 6 = 18 (multiple of 9) and 76 = 4 × 19 (multiple of 4), so 576 passes both (576 = 4 × 144 = 9 × 64). 594 has digit sum 18 and is even, but 94 ÷ 4 = 23.5 — being even does not guarantee divisibility by 4. 552 passes the test for 4 (52 = 4 × 13), but its digit sum is 12 — divisible by 3, not by 9. 536 is divisible by 4 (36 = 4 × 9), but its digit sum is 14.",
+        difficulty: "core",
+        guideRef: "factors-multiples-primes",
+        hints: [
+          "Use the digit-sum test for 9 and the last-two-digits test for 4.",
+          "First narrow down to the numbers whose digits add up to a multiple of 9 (such as 18).",
+          "Between 576 and 594, check whether 76 or 94 is a multiple of 4.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q07",
+        question:
+          "To test whether a whole number n is prime, Nadia checks primes p with {{p^2 <= n}}. For her chosen number n, the primes she needs to check are **2, 3, 5 and 7** (and no larger primes). Which of these could be n?",
+        options: ["47", "121", "113", "139"],
+        answerIndex: 2,
+        explanation:
+          "Needing to check 7 means {{7^2 = 49 <= n}}, and *not* needing to check the next prime, 11, means {{n < 11^2 = 121}}. Only 113 sits in the range 49 ≤ n < 121. For 47, {{7^2 = 49 > 47}}, so she would stop at 5 and would not need to check 7. 121 is a classic boundary trap: {{11^2 = 121 <= 121}}, so 11 *must* be checked (indeed 121 = 11 × 11 is not prime). For 139, 11 must also be checked since 121 ≤ 139.",
+        difficulty: "core",
+        guideRef: "factors-multiples-primes",
+        hints: [
+          "Because she needs to check 7, n must be at least {{7^2}}.",
+          "Because she does *not* need to check the next prime, 11, n must be strictly less than {{11^2}}.",
+          "Check which option satisfies 49 ≤ n < 121 — watch the boundary at 121.",
+        ],
+        strategy: "Consider extremes",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q08",
+        question: "Which of these numbers is a **multiple** of {{2^2 * 3^3 * 5}}?",
+        options: ["{{2^4 * 3^2 * 5^2}}", "{{2^3 * 3^3 * 5 * 7}}", "{{2 * 3^3 * 5}}", "{{2^2 * 3^4 * 7}}"],
+        answerIndex: 1,
+        explanation:
+          "A multiple of {{2^2 * 3^3 * 5}} must contain at least two 2s, at least three 3s and at least one 5 (extra prime factors like 7 are fine). {{2^3 * 3^3 * 5 * 7}} meets every requirement: dividing by {{2^2 * 3^3 * 5}} gives 2 × 7 = 14 exactly. {{2^4 * 3^2 * 5^2}} (= 3600) is a tempting trap because it is much bigger than 540, yet it only has {{3^2}}, so {{3^3}} cannot divide it. {{2 * 3^3 * 5}} (= 270) is a *factor*, not a multiple, and {{2^2 * 3^4 * 7}} is missing the prime factor 5.",
+        difficulty: "core",
+        guideRef: "prime-factorisation",
+        hints: [
+          "Any multiple of {{2^2 * 3^3 * 5}} must include every one of its prime factors, with powers at least as large.",
+          "Check each option's powers of 2, 3 and 5 against 2, 3 and 1.",
+          "A bigger overall number still fails if even *one* prime power is too small or missing.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q09",
+        question:
+          "The Venn diagram shows the prime factors of 84 and 140, with one prime factor in the overlap hidden by `?`. What number is hidden by `?`?",
+        diagram: `<svg viewBox="0 0 360 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Venn diagram of prime factors of 84 and 140. Only in 84: 3. In the overlap: 2, 2 and a question mark. Only in 140: 5."><rect x="0" y="0" width="360" height="210" fill="#ffffff"/><circle cx="140" cy="115" r="82" fill="#c7d2fe" fill-opacity="0.6" stroke="#334155" stroke-width="2"/><circle cx="220" cy="115" r="82" fill="#fde68a" fill-opacity="0.6" stroke="#334155" stroke-width="2"/><g font-family="sans-serif" fill="#1f2937" text-anchor="middle"><text x="90" y="24" font-size="15" font-weight="bold">84</text><text x="270" y="24" font-size="15" font-weight="bold">140</text><text x="94" y="120" font-size="15">3</text><text x="180" y="88" font-size="15">2</text><text x="180" y="118" font-size="15">2</text><text x="180" y="150" font-size="16" font-weight="bold">?</text><text x="266" y="120" font-size="15">5</text></g></svg>`,
+        options: ["14", "21", "28", "7"],
+        answerIndex: 3,
+        explanation:
+          "Every number in a circle multiplies together to give the circle's value. Inside circle 84: 3 × 2 × 2 × ? = 12 × ? = 84, so ? = 7. Check inside circle 140: 2 × 2 × 7 × 5 = 140 ✓. 28 is the entire HCF (2 × 2 × 7), not just the single hidden prime. 14 forgets one of the 2s in the overlap (84 ÷ 6), and 21 forgets the 3 outside the overlap (84 ÷ 4).",
+        difficulty: "core",
+        guideRef: "hcf-lcm",
+        hints: [
+          "All the numbers inside circle 84 (including the overlap) must multiply to give 84.",
+          "Multiply the visible numbers inside circle 84: 3 × 2 × 2 = 12.",
+          "Divide 84 by 12, then check that the same number makes circle 140 multiply to 140.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q10",
+        question: "What is the lowest common multiple (LCM) of {{10a^3 b}} and {{15a b^2}}?",
+        options: ["{{30a^3 b^2}}", "{{5ab}}", "{{30ab}}", "{{150a^4 b^3}}"],
+        answerIndex: 0,
+        explanation:
+          "Handle the numbers and each letter like prime factors. LCM(10, 15) = 30. Take the **higher** power of each letter: {{a^3}} and {{b^2}}, giving {{30a^3 b^2}}. {{5ab}} is the HCF (lower powers). {{30ab}} finds the LCM of the numbers but wrongly takes the lower powers of the letters. {{150a^4 b^3}} multiplies the two expressions together, counting the shared factor {{5ab}} twice.",
+        difficulty: "core",
+        guideRef: "hcf-lcm",
+        hints: [
+          "Treat the numbers, the a's and the b's separately, just like prime factors.",
+          "For an LCM, take LCM(10, 15) and the *higher* power of each letter.",
+          "LCM(10, 15) = 30 (not 150), and the higher powers are {{a^3}} and {{b^2}}.",
+        ],
+        strategy: "Make it simpler",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q11",
+        question: "The HCF of 45 and 105 is 15. Using the link between HCF and LCM, what is the LCM of 45 and 105?",
+        options: ["105", "315", "675", "4725"],
+        answerIndex: 1,
+        explanation:
+          "For any two whole numbers, HCF × LCM = the product of the two numbers. So 15 × LCM = 45 × 105, giving LCM = (45 ÷ 15) × 105 = 3 × 105 = 315. (Check with primes: {{45 = 3^2 * 5}} and {{105 = 3 * 5 * 7}}, so LCM = {{3^2 * 5 * 7 = 315}}.) 4725 = 45 × 105 forgets to divide by the HCF. 675 = 45 × 15 multiplies one number by the HCF, and 105 assumes 45 divides 105.",
+        difficulty: "core",
+        guideRef: "hcf-lcm",
+        hints: [
+          "Recall the rule connecting two numbers to their HCF and LCM: {{HCF(a, b) * LCM(a, b) = a * b}}.",
+          "Substitute the known values: 15 × LCM = 45 × 105.",
+          "Divide 45 by 15 first (45 ÷ 15 = 3), then multiply by 105.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q12",
+        question:
+          "Lucas lays identical rectangular tiles, each 20 cm long and 15 cm wide, all facing the same way with no gaps or overlaps, to make the **smallest possible square**. How many tiles does he need?",
+        diagram: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A rectangular tile 20 centimetres long and 15 centimetres wide."><rect x="0" y="0" width="320" height="200" fill="#ffffff"/><rect x="70" y="25" width="180" height="135" fill="#fde68a" stroke="#334155" stroke-width="2"/><g font-family="sans-serif" font-size="14" fill="#1f2937" text-anchor="middle"><text x="160" y="184">20 cm</text><text x="36" y="97">15 cm</text></g></svg>`,
+        options: ["5", "7", "12", "60"],
+        answerIndex: 2,
+        explanation:
+          "Lucas is building up to a square, so its side length must be a multiple of 20 cm and of 15 cm: LCM(20, 15) = 60 cm. Along one side he fits 60 ÷ 20 = 3 tiles; along the other he fits 60 ÷ 15 = 4 tiles. In a grid, that takes 3 × 4 = 12 tiles (area check: 12 × 300 = 3600 = {{60^2}}). 60 is the side length in centimetres, not the number of tiles. 7 adds 3 + 4 instead of multiplying, and 5 = HCF(20, 15) uses the HCF when the problem needs the LCM.",
+        difficulty: "core",
+        guideRef: "hcf-lcm-problems",
+        hints: [
+          "You are building a larger square out of tiles, so the square's side must be a multiple of both 20 cm and 15 cm.",
+          "Find LCM(20, 15) to get the side length of the smallest square.",
+          "Count how many tiles fit along the length and how many along the width, then multiply.",
+        ],
+        strategy: "Draw a diagram",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q13",
+        question:
+          "Two automated shuttle trains arrive together at a station at **11:15 am**. Train X arrives every 18 minutes and Train Y arrives every 24 minutes. When was the **last** time before 11:15 am that both trains arrived together?",
+        options: ["11:09 am", "10:03 am", "10:33 am", "12:27 pm"],
+        answerIndex: 1,
+        explanation:
+          "Both trains arrive together every LCM(18, 24) minutes. {{18 = 2 * 3^2}} and {{24 = 2^3 * 3}}, so LCM = {{2^3 * 3^2 = 72}} minutes = 1 hour 12 minutes. Because the question asks for the *last* time *before* 11:15 am, subtract 1 hour 12 minutes from 11:15 am to get 10:03 am. 12:27 pm adds 72 minutes instead of subtracting — answering the *next* meeting time instead of the previous one. 11:09 am subtracts HCF(18, 24) = 6 minutes, and 10:33 am subtracts 18 + 24 = 42 minutes.",
+        difficulty: "core",
+        guideRef: "hcf-lcm-problems",
+        hints: [
+          "First find how often both trains arrive together using LCM(18, 24).",
+          "LCM(18, 24) = 72 minutes, which is 1 hour 12 minutes.",
+          "Read carefully: you want the time *before* 11:15 am, so count backwards.",
+        ],
+        strategy: "Read the question carefully",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q14",
+        question: "Given that {{n = 2^2 * 3 * 5^3}}, what is {{n^2}} written as a product of prime factors in index form?",
+        options: ["{{2^4 * 3 * 5^9}}", "{{2^4 * 3^3 * 5^5}}", "{{2^4 * 3 * 5^6}}", "{{2^4 * 3^2 * 5^6}}"],
+        answerIndex: 3,
+        explanation:
+          "Squaring a number multiplies it by itself, so **every** prime power doubles: {{(2^2 * 3^1 * 5^3)^2 = 2^4 * 3^2 * 5^6}}. {{2^4 * 3 * 5^9}} falls into the trap of *squaring* the exponents ({{3^2 = 9}}, {{1^2 = 1}}) instead of doubling them. {{2^4 * 3^3 * 5^5}} *adds* 2 to each power instead of multiplying by 2. {{2^4 * 3 * 5^6}} forgets that 3 on its own means {{3^1}}, which doubles to {{3^2}}.",
+        difficulty: "core",
+        guideRef: "squares-cubes-from-primes",
+        hints: [
+          "{{n^2 = n * n}}, so every prime factor is multiplied twice as many times.",
+          "Remember that 3 on its own has a hidden power of 1: {{3 = 3^1}}.",
+          "Multiply every power by 2 — don't square the powers or add 2 to them.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q15",
+        question: "Given that {{729 = 3^6}}, what are {{sqrt(729)}} and {{cbrt(729)}}?",
+        options: ["27 and 9", "81 and 9", "9 and 6", "27 and 243"],
+        answerIndex: 0,
+        explanation:
+          "A square root halves the power, so {{sqrt(3^6) = 3^3 = 27}} (check: 27 × 27 = 729). A cube root divides the power by 3, so {{cbrt(3^6) = 3^2 = 9}} (check: 9 × 9 × 9 = 729). \"81 and 9\" subtracts 2 from the power 6 (giving {{3^4 = 81}}) instead of dividing the power by 2. \"9 and 6\" multiplies the base 3 by the halved/thirded powers (3 × 3 and 3 × 2) instead of evaluating powers of 3. \"27 and 243\" divides 729 by 3 for the cube root instead of dividing the power by 3.",
+        difficulty: "core",
+        guideRef: "squares-cubes-from-primes",
+        hints: [
+          "To find a square root, *halve* the power; to find a cube root, *divide the power by 3*.",
+          "That gives {{3^3}} and {{3^2}}.",
+          "Work out {{3^3 = 3 * 3 * 3}} and {{3^2 = 3 * 3}} carefully.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q16",
+        question: "{{180 = 2^2 * 3^2 * 5}}. How many of the factors of 180 are **even**?",
+        options: ["9", "6", "12", "18"],
+        answerIndex: 2,
+        explanation:
+          "Any factor of 180 is {{2^a * 3^b * 5^c}}. To be **even**, it must include at least one 2, so a can be 1 or 2 (**2** choices, not 3). Meanwhile b can be 0, 1 or 2 (3 choices) and c can be 0 or 1 (2 choices), giving 2 × 3 × 2 = 12 even factors. (Alternatively, total factors = 3 × 3 × 2 = 18, odd factors = 3 × 2 = 6, so even factors = 18 − 6 = 12.) 9 is a very common trap: assuming *half* of the 18 factors are even and half are odd. 6 counts the *odd* factors instead, and 18 counts all factors.",
+        difficulty: "core",
+        guideRef: "counting-factors",
+        hints: [
+          "Every factor of 180 chooses a power of 2, a power of 3 and a power of 5.",
+          "For a factor to be *even*, it cannot choose {{2^0}} — how many choices are left for the power of 2?",
+          "Multiply the choices: 2 choices for 2 ({{2^1}} or {{2^2}}), 3 choices for 3, and 2 choices for 5.",
+        ],
+        strategy: "Count systematically",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q17",
+        question: "Two **different** prime numbers multiply together to give an **even** number. Which statement about their **sum** must be true?",
+        options: [
+          "Their sum is always odd",
+          "Their sum is always even",
+          "Their sum is always a prime number",
+          "Their sum is always a multiple of 3",
+        ],
+        answerIndex: 0,
+        explanation:
+          "An odd number times an odd number is always odd, so if the product is even, at least one of the two primes must be even. Since 2 is the **only** even prime, one of the primes must be 2. Because the two primes are *different*, the other prime must be greater than 2 and therefore odd. Adding 2 to any odd number always gives an **odd** sum (such as 2 + 3 = 5, 2 + 5 = 7, 2 + 7 = 9). Notice 2 + 7 = 9 disproves \"always prime\", 2 + 5 = 7 disproves \"always a multiple of 3\", and 2 + 3 = 5 disproves \"always even\".",
+        difficulty: "challenge",
+        guideRef: "factors-multiples-primes",
+        hints: [
+          "If two whole numbers multiply to give an even answer, what must be true of at least one of them?",
+          "Which prime is even? And since the two primes are *different*, is the other prime even or odd?",
+          "Test a few valid pairs like (2, 3), (2, 5) and (2, 7) to rule out the false statements.",
+        ],
+        strategy: "Find a counterexample",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q18",
+        question: "The LCM of 12, 15 and a whole number n is **180**. What is the **smallest** possible value of n?",
+        options: ["3", "18", "9", "180"],
+        answerIndex: 2,
+        explanation:
+          "Write each number in prime factors: {{12 = 2^2 * 3}}, {{15 = 3 * 5}} and {{180 = 2^2 * 3^2 * 5}}. Together, 12 and 15 already supply {{2^2}} and 5, so LCM(12, 15) = 60 = {{2^2 * 3 * 5}}. To raise the highest power of 3 from {{3^1}} to {{3^2}}, n itself must be divisible by {{3^2 = 9}}, and indeed LCM(12, 15, 9) = 180. 3 is the classic trap (dividing 180 ÷ 60 = 3): because 12 and 15 already have a single factor of 3, LCM(12, 15, 3) stays 60, not 180. 18 = 2 × 9 works, but adds an extra 2 that isn't needed, and 180 is far bigger than necessary.",
+        difficulty: "challenge",
+        guideRef: "hcf-lcm",
+        hints: [
+          "Write 12, 15 and 180 as products of prime factors.",
+          "{{12 = 2^2 * 3}}, {{15 = 3 * 5}} and {{180 = 2^2 * 3^2 * 5}}. What is still missing to reach 180?",
+          "Check n = 3 carefully: what is LCM(12, 15, 3)? To push the highest power of 3 up to {{3^2}}, n must contain all of {{3^2}}.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q19",
+        question:
+          "A solid wooden block measures 24 cm by 36 cm by 60 cm. A carpenter saws the entire block into identical solid cubes, as **large** as possible, with no wood left over. How many cubes does she make?",
+        options: ["12", "30", "10", "240"],
+        answerIndex: 1,
+        explanation:
+          "The edge length of each cube must divide 24, 36 and 60 exactly and be as large as possible: HCF(24, 36, 60). Since {{24 = 2^3 * 3}}, {{36 = 2^2 * 3^2}} and {{60 = 2^2 * 3 * 5}}, the HCF is {{2^2 * 3 = 12}} cm. That fits 24 ÷ 12 = 2 cubes along the width, 36 ÷ 12 = 3 along the depth and 60 ÷ 12 = 5 along the length, giving 2 × 3 × 5 = 30 cubes (volume check: 30 × {{12^3}} = 51 840 = 24 × 36 × 60). 12 is the edge length in centimetres, not the number of cubes. 10 adds 2 + 3 + 5 instead of multiplying, and 240 uses 6 cm cubes (4 × 6 × 10) instead of the largest possible 12 cm cubes.",
+        difficulty: "challenge",
+        guideRef: "hcf-lcm-problems",
+        hints: [
+          "Each cube's edge length must divide 24 cm, 36 cm and 60 cm evenly, so start by finding HCF(24, 36, 60).",
+          "With 12 cm cubes, how many fit along the 24 cm, 36 cm and 60 cm edges?",
+          "The cubes form a 3D grid, so multiply the three counts together.",
+        ],
+        strategy: "Use prime factors",
+      },
+      {
+        kind: "mcq",
+        id: "factors-multiples-m6-q20",
+        question: "The highest common factor (HCF) of two whole numbers A and B is **36**. How many **common factors** do A and B have?",
+        options: ["4", "8", "It cannot be found without knowing A and B", "9"],
+        answerIndex: 3,
+        explanation:
+          "Every common factor of A and B must divide their HCF, 36, and every factor of 36 divides both A and B. So the common factors of A and B are *always* the factors of 36: 1, 2, 3, 4, 6, 9, 12, 18 and 36. Using prime factors, {{36 = 2^2 * 3^2}} has (2 + 1)(2 + 1) = 9 factors. Saying it cannot be found without knowing A and B misses that the HCF captures all the prime factors A and B share. 4 multiplies 2 × 2 without adding 1 to each power, and 8 forgets to count 1 or 36.",
+        difficulty: "challenge",
+        guideRef: "counting-factors",
+        hints: [
+          "Try an example pair with HCF 36, such as 36 and 72, and list their common factors. Then try 108 and 180.",
+          "Every common factor of A and B must divide their HCF, 36 — and every factor of 36 divides both A and B.",
+          "Count all the factors of {{36 = 2^2 * 3^2}} using {{(a + 1)(b + 1)}}.",
         ],
         strategy: "Try small cases",
       },

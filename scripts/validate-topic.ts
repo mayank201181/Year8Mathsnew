@@ -74,31 +74,46 @@ if (guide) {
   if (diagrams < Math.min(4, guide.guide.length)) issues.push({ where: `${id}.guide`, problem: `only ${diagrams} sections have a diagram; need at least 4` });
 }
 
-// Expected shapes.
-const expectPapers = (papers: Paper[], prefix: string, nums: number[], per: number, label: string) => {
-  const ids = papers.map((p) => p.id);
-  const want = nums.map((n) => `${id}-${prefix}${n}`);
-  if (ids.join(",") !== want.join(",")) issues.push({ where: label, problem: `paper ids must be [${want.join(", ")}]; got [${ids.join(", ")}]` });
-  for (const p of papers) {
-    if (p.questions.length !== per) issues.push({ where: p.id, problem: `has ${p.questions.length} questions, needs ${per}` });
+// Expected shapes (>=6x20 MCQ and >=4x10 written/practice papers).
+const expectPapers = (papers: Paper[], prefix: string, minCount: number, minPer: number, label: string, startAt = 1) => {
+  if (papers.length < minCount) {
+    issues.push({ where: label, problem: `has ${papers.length} papers, needs at least ${minCount}` });
+  }
+  papers.forEach((p, idx) => {
+    const wantPaperId = `${id}-${prefix}${startAt + idx}`;
+    if (p.id !== wantPaperId) issues.push({ where: label, problem: `paper[${idx}] id must be ${wantPaperId}; got ${p.id}` });
+    if (p.questions.length < minPer) issues.push({ where: p.id, problem: `has ${p.questions.length} questions, needs at least ${minPer}` });
     p.questions.forEach((q, i) => {
       const wantId = `${p.id}-q${String(i + 1).padStart(2, "0")}`;
       if (q.id !== wantId) issues.push({ where: `${p.id}[${i}]`, problem: `id should be ${wantId} (got ${q.id})` });
     });
-  }
+  });
 };
-if (mcqPapers.length) expectPapers(mcqPapers, "m", [1, 2, 3, 4], 20, "mcq.ts");
+if (mcqPapers.length) expectPapers(mcqPapers, "m", 6, 20, "mcq.ts", 1);
 if (practice) {
-  expectPapers(practice.papers, "p", [1, 2], 20, "practice.ts");
+  expectPapers(practice.papers, "p", 2, 10, "practice.ts", 1);
   if (practice.quiz.length !== 10) issues.push({ where: "practice.quiz", problem: `has ${practice.quiz.length}, needs 10` });
   practice.quiz.forEach((q, i) => { const w = `${id}-quiz-q${String(i + 1).padStart(2, "0")}`; if (q.id !== w) issues.push({ where: `quiz[${i}]`, problem: `id should be ${w}` }); });
   if (practice.challenge.length !== 10) issues.push({ where: "practice.challenge", problem: `has ${practice.challenge.length}, needs 10` });
   practice.challenge.forEach((q, i) => { const w = `${id}-ch-q${String(i + 1).padStart(2, "0")}`; if (q.id !== w) issues.push({ where: `challenge[${i}]`, problem: `id should be ${w}` }); });
 }
-if (practice2.length) expectPapers(practice2, "p", [3, 4], 20, "practice2.ts");
+if (practice2.length) expectPapers(practice2, "p", 2, 10, "practice2.ts", (practice?.papers.length ?? 2) + 1);
+if (topic.practicePapers.length < 4) {
+  issues.push({ where: `${id}.practicePapers`, problem: `has ${topic.practicePapers.length} written/practice papers total, needs at least 4` });
+}
 
 const { issues: vIssues, counts } = validateTopic(topic);
 issues.push(...vIssues);
+
+// Duplicate-stem check across ALL papers in the topic (old and new).
+const normStem = (s: string) => s.toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff\u00c0-\u024f]+/g, " ").trim();
+const seenStems = new Map<string, string>();
+for (const q of [...topic.quiz, ...topic.mcqPapers.flatMap((p) => p.questions), ...topic.practicePapers.flatMap((p) => p.questions), ...topic.challenge]) {
+  const key = normStem(q.question);
+  const prev = seenStems.get(key);
+  if (prev) issues.push({ where: q.id, problem: `duplicate question stem (matches ${prev})` });
+  else seenStems.set(key, q.id);
+}
 
 // Every guide section should be practised somewhere.
 const refs = new Set([...topic.quiz, ...topic.mcqPapers.flatMap((p) => p.questions), ...topic.practicePapers.flatMap((p) => p.questions), ...topic.challenge].map((q) => q.guideRef).filter(Boolean));

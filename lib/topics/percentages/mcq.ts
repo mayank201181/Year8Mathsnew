@@ -1447,4 +1447,691 @@ export const mcqPapers: Paper[] = [
       },
     ],
   },
+
+  // =========================================================================
+  // MCQ PAPER 5
+  // =========================================================================
+  {
+    id: "percentages-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "percentages-m5-q01",
+        question: "A phone battery shows 62.5% remaining. What fraction of a full charge is left, in simplest form?",
+        options: ["{{5/80}}", "{{5/8}}", "{{6/25}}", "{{3/5}}"],
+        answerIndex: 1,
+        explanation:
+          "62.5% = {{62.5/100}} = {{625/1000}} = {{5/8}} (divide top and bottom by 125; or notice {{1/8}} = 12.5%, so 5 × 12.5% = 62.5%). {{5/80}} is only 6.25% (a place-value slip), {{6/25}} misreads the digits 6, 2 and 5 as a fraction (that is 24%), and {{3/5}} is 60%, dropping the extra 2.5%.",
+        difficulty: "warmup",
+        guideRef: "fdp-conversions",
+        hints: ["Start from {{62.5/100}}. Multiply top and bottom by 2 to clear the decimal, then simplify."],
+        strategy: "Think 'out of 100'",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q02",
+        question: "Using the swap trick, find 16% of 25 without a calculator.",
+        options: ["0.4", "9", "40", "4"],
+        answerIndex: 3,
+        explanation:
+          "Swap the percentage and the amount: 16% of 25 = 25% of 16 = {{1/4}} of 16 = 4. (Check: 0.16 × 25 = 4.) 0.4 and 40 are place-value slips from 16 × 25 = 400 (dividing by 1000 or 10 instead of 100), and 9 subtracts 16 from 25 instead of finding a percentage.",
+        difficulty: "warmup",
+        guideRef: "percentage-of-amount",
+        hints: ["Remember that x% of y equals y% of x. What is 25% of 16?"],
+        strategy: "Swap percentage and amount",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q03",
+        question: "To reduce a price by 12.5% in one step on a calculator, what number should you multiply by?",
+        options: ["× 0.875", "× 0.125", "× 1.125", "× 0.885"],
+        answerIndex: 0,
+        explanation:
+          "Taking 12.5% away from 100% leaves 87.5%, and 87.5 ÷ 100 = 0.875. × 0.125 finds only the 12.5% removed, × 1.125 is a 12.5% *increase*, and × 0.885 comes from a subtraction slip (100 − 12 = 88, then keeping the .5 instead of subtracting it too).",
+        difficulty: "warmup",
+        guideRef: "multipliers",
+        hints: ["Subtract 12.5% from 100% carefully, then divide by 100."],
+        strategy: "Write the new amount as a % of the old",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q04",
+        question: "A $90 tennis racket is reduced by 20% in a sale. What is the sale price?",
+        options: ["$18", "$70", "$72", "$108"],
+        answerIndex: 2,
+        explanation:
+          "After 20% off you pay 80%: 90 × 0.8 = $72 (or 20% of $90 is $18, and 90 − 18 = $72). $18 is only the discount saved, not the sale price; $70 subtracts $20 instead of 20%; and $108 adds 20% instead of taking it off.",
+        difficulty: "warmup",
+        guideRef: "money-percentages",
+        hints: ["Find 20% of $90 and take it away — or multiply $90 by 0.8."],
+        strategy: "Use a single multiplier",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q05",
+        question: "In a box of 50 coloured markers, 19 are blue. What percentage of the markers are blue?",
+        options: ["38%", "19%", "62%", "31%"],
+        answerIndex: 0,
+        explanation:
+          "Double top and bottom to make the denominator 100: {{19/50}} = {{38/100}} = 38%. 19% treats the count as if there were 100 markers, 62% is the percentage that are *not* blue, and 31% treats the 31 non-blue markers as a percentage.",
+        difficulty: "warmup",
+        guideRef: "one-as-percentage-of-another",
+        hints: ["Write 19 out of 50 as a fraction, then double top and bottom to make it out of 100."],
+        strategy: "Make the denominator 100",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q06",
+        question: "A science lab uses a 0.4% salt solution. Which fraction in simplest form is equal to 0.4%?",
+        options: ["{{2/5}}", "{{1/25}}", "{{1/250}}", "{{1/2500}}"],
+        answerIndex: 2,
+        explanation:
+          "0.4% = {{0.4/100}} = {{4/1000}} = {{1/250}} (divide top and bottom by 4). Because 0.4% is less than 1%, the fraction must be smaller than {{1/100}}. {{2/5}} converts 0.4 without dividing by 100 (that is 40%), {{1/25}} is 4%, and {{1/2500}} is 0.04% — one decimal place too far.",
+        difficulty: "core",
+        guideRef: "fdp-conversions",
+        hints: [
+          "0.4% is less than 1%, so the fraction must be smaller than {{1/100}}.",
+          "Write 0.4% as {{0.4/100}}, then multiply top and bottom by 10 to clear the decimal.",
+          "Simplify {{4/1000}} by dividing top and bottom by 4.",
+        ],
+        strategy: "Think 'out of 100'",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q07",
+        question:
+          "A smartphone battery holds 4000 mAh of charge. It loses 0.5% of its capacity each month. How many mAh of capacity does it lose in one month?",
+        options: ["2000 mAh", "20 mAh", "200 mAh", "2 mAh"],
+        answerIndex: 1,
+        explanation:
+          "1% of 4000 is 40, so 0.5% (half of 1%) is 20 mAh (or 0.005 × 4000 = 20). 2000 mAh treats 0.5% as 0.5 (half the battery!), 200 mAh finds 5% instead of 0.5%, and 2 mAh is only 0.05%.",
+        difficulty: "core",
+        guideRef: "percentage-of-amount",
+        hints: [
+          "Careful: 0.5% is half of 1%, not half of the whole battery.",
+          "Find 1% of 4000 first by dividing by 100.",
+          "1% of 4000 is 40. Now halve it.",
+        ],
+        strategy: "Build from 1%",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q08",
+        question: "Express 18 minutes as a percentage of 1.5 hours.",
+        options: ["12%", "30%", "18%", "20%"],
+        answerIndex: 3,
+        explanation:
+          "Convert to the same units first: 1.5 hours = 60 + 30 = 90 minutes. Then {{18/90}} = {{1/5}} = 20%. 12% comes from turning 1.5 hours into 150 minutes ({{18/150}} = 12%), 30% compares 18 minutes with just 1 hour ({{18/60}}), and 18% uses the number of minutes straight as a percentage.",
+        difficulty: "core",
+        guideRef: "one-as-percentage-of-another",
+        hints: [
+          "Put both times into minutes before dividing.",
+          "1 hour is 60 minutes, so how many minutes is 1.5 hours?",
+          "1.5 hours = 90 minutes. Simplify {{18/90}} and multiply by 100.",
+        ],
+        strategy: "Same units first",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q09",
+        question:
+          "A water flask holds 720 ml and a mug holds 400 ml. What is the flask's capacity as a percentage of the mug's capacity?",
+        options: ["180%", "80%", "about 55.6%", "18%"],
+        answerIndex: 0,
+        explanation:
+          "The mug is the quantity after 'of', so it goes on the bottom: {{720/400}} × 100 = 180% (divide top and bottom by 4 to get {{180/100}}). A percentage over 100% is completely fine whenever the first amount is bigger than the second. 80% is only how much *more* the flask holds ({{320/400}}), about 55.6% divides the wrong way round ({{400/720}}), and 18% slips a place value.",
+        difficulty: "core",
+        guideRef: "one-as-percentage-of-another",
+        hints: [
+          "Which quantity comes after 'of'? That one goes in the denominator.",
+          "Write {{720/400}} × 100. Can a percentage be more than 100%?",
+          "Divide top and bottom of {{720/400}} by 4 to make the denominator 100.",
+        ],
+        strategy: "Part over whole",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q10",
+        question:
+          "To update last year's ticket sales to this year's figure, an analyst multiplies by 2.35. By what percentage did ticket sales increase?",
+        options: ["235%", "35%", "23.5%", "135%"],
+        answerIndex: 3,
+        explanation:
+          "× 2.35 gives 235% of last year's sales. Since last year's sales are 100%, the *increase* is 235% − 100% = 135%. 235% is this year's total as a percentage of last year's, not the increase; 35% reads only the .35 part and forgets the extra whole 100%; and 23.5% moves the decimal point the wrong way.",
+        difficulty: "core",
+        guideRef: "multipliers",
+        hints: [
+          "Write 2.35 as a percentage of last year's sales.",
+          "2.35 = 235%. Remember that last year's sales are 100%.",
+          "How much *more* than 100% is 235%?",
+        ],
+        strategy: "Read the multiplier as a percentage",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q11",
+        question:
+          "A café advertises: 'Iced matcha sales are up 200% this month!' Last month it sold 45 cups. How many cups did it sell this month?",
+        options: ["90", "135", "245", "180"],
+        answerIndex: 1,
+        explanation:
+          "Up 200% means the original 100% plus 200% more = 300% of last month, which is three times as many: 3 × 45 = 135 cups (or 45 + 90 = 135). 90 confuses 'up 200%' with doubling (doubling is only up 100%), 245 adds 200 cups instead of 200%, and 180 multiplies by 4 instead of 3.",
+        difficulty: "core",
+        guideRef: "percentage-change",
+        hints: [
+          "Does 'up 200%' mean 200% of before, or 200% *more* than before?",
+          "Find 200% of 45, then add it to last month's 45 cups.",
+          "100% + 200% = 300% = 3 times the original amount.",
+        ],
+        strategy: "Write the new amount as a % of the old",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q12",
+        question:
+          "A school library buys 30 new science-fiction books, bringing its collection to 150 science-fiction books. What was the percentage increase?",
+        options: ["20%", "30%", "25%", "125%"],
+        answerIndex: 2,
+        explanation:
+          "First find the original number of books: 150 − 30 = 120. Percentage increase = change ÷ original × 100 = {{30/120}} × 100 = {{1/4}} × 100 = 25%. 20% divides 30 by the *new* total (150) instead of the original, 30% treats 30 books as 30%, and 125% is the new total as a percentage of the old ({{150/120}}).",
+        difficulty: "core",
+        guideRef: "percentage-change",
+        hints: [
+          "How many science-fiction books were in the library *before* the 30 new ones arrived?",
+          "Original = 150 − 30 = 120.",
+          "Divide the increase (30) by the original (120) and multiply by 100.",
+        ],
+        strategy: "Compare with the original",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q13",
+        question: "After an 18% discount, a desk lamp costs $49.20. Which single calculation gives the original price?",
+        options: ["49.20 ÷ 0.82", "49.20 × 1.18", "49.20 ÷ 0.18", "49.20 × 0.82"],
+        answerIndex: 0,
+        explanation:
+          "After 18% off, 100% − 18% = 82% of the original price remains, so original × 0.82 = 49.20 and original = 49.20 ÷ 0.82 (= $60). 49.20 × 1.18 tries to undo the discount by adding 18% of the sale price back on, 49.20 ÷ 0.18 divides by the 18% taken off instead of the 82% left, and 49.20 × 0.82 takes a second 18% off.",
+        difficulty: "core",
+        guideRef: "reverse-percentages",
+        hints: [
+          "What percentage of the original price is $49.20?",
+          "Original price × 0.82 = 49.20.",
+          "How do you undo multiplying by 0.82?",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q14",
+        question:
+          "A gadget shop buys Bluetooth speakers for $32 each and sells them for $40 each. What is the shop's percentage profit?",
+        options: ["20%", "8%", "25%", "125%"],
+        answerIndex: 2,
+        explanation:
+          "Profit = 40 − 32 = $8. Percentage profit is always over the *cost price*: {{8/32}} × 100 = {{1/4}} × 100 = 25%. 20% divides the $8 profit by the selling price ($40) instead of the cost price, 8% treats the $8 profit as 8%, and 125% compares the selling price with the cost price ({{40/32}}).",
+        difficulty: "core",
+        guideRef: "money-percentages",
+        hints: [
+          "Find the profit in dollars first.",
+          "Percentage profit = profit ÷ cost price × 100 — always divide by what the shop paid.",
+          "Simplify {{8/32}} and convert it to a percentage.",
+        ],
+        strategy: "Compare with the original",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q15",
+        question:
+          "Daniel puts $1600 into a savings account that pays 3.5% simple interest per year. How much money is in the account in total after 2 years?",
+        options: ["$112", "$1656", "$1713.96", "$1712"],
+        answerIndex: 3,
+        explanation:
+          "Interest = {{(1600 * 3.5 * 2)/100}} = $112 ($56 per year for 2 years), so the total in the account is 1600 + 112 = $1712. $112 is only the interest earned (reread the question: it asks for the total), $1656 adds only 1 year's interest, and $1713.96 uses *compound* interest ({{1600 * 1.035^2}}) instead of simple interest.",
+        difficulty: "core",
+        guideRef: "money-percentages",
+        hints: [
+          "Use {{I = (PRT)/100}} to find the interest earned over 2 years.",
+          "Interest = {{(1600 * 3.5 * 2)/100}} = $112.",
+          "Add the interest to the $1600 principal to get the total.",
+        ],
+        strategy: "Find one year first",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q16",
+        question:
+          "Nadia invests $4000 in an account paying 5% compound interest per year. How much is in the account after 2 years?",
+        options: ["$4400", "$4410", "$4200", "$410"],
+        answerIndex: 1,
+        explanation:
+          "Multiply by 1.05 each year: 4000 × {{1.05^2}} = $4410 (Year 1: $4000 + $200 = $4200; Year 2: $4200 + 5% of $4200 = $4200 + $210 = $4410). $4400 uses *simple* interest (forgetting that Year 1's $200 also earns 5% in Year 2), $4200 stops after 1 year, and $410 is only the interest earned rather than the total balance.",
+        difficulty: "core",
+        guideRef: "repeated-change",
+        hints: [
+          "With compound interest, Year 2's 5% is calculated on the new balance at the end of Year 1.",
+          "Apply the multiplier 1.05 twice: 4000 × {{1.05^2}}.",
+          "After Year 1 she has $4200. Now add 5% of $4200.",
+        ],
+        strategy: "Use a single multiplier",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q17",
+        question: "A family's restaurant bill comes to $65.40, which already includes 9% GST. How much of this $65.40 is GST?",
+        options: ["$5.89", "$60.00", "$5.40", "$9.00"],
+        answerIndex: 2,
+        explanation:
+          "$65.40 is 109% of the pre-GST bill, so the bill before GST is 65.40 ÷ 1.09 = $60.00, and the GST is 65.40 − 60.00 = $5.40 (check: 9% of $60 = $5.40). $5.89 mistakenly finds 9% of the GST-inclusive $65.40, $60.00 gives the price before GST instead of the GST itself, and $9.00 treats 9% as $9.",
+        difficulty: "challenge",
+        guideRef: "reverse-percentages",
+        hints: [
+          "Was the 9% GST charged on $65.40, or on the smaller amount before GST?",
+          "$65.40 is 109% of the pre-GST bill. Divide by 1.09 to find the pre-GST bill.",
+          "Pre-GST bill = $60.00. Now subtract to find how much is GST.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q18",
+        question:
+          "A streaming service increases its monthly price by 20% in January, then reduces the new price by 10% in June. What is the overall percentage change from before January to June?",
+        options: ["8% increase", "10% increase", "12% increase", "8% decrease"],
+        answerIndex: 0,
+        explanation:
+          "Multiply the multipliers: × 1.2 then × 0.9 gives × 1.08 overall, which is an 8% increase (on $100: $100 → $120 → $108). '10% increase' simply subtracts 20% − 10% without allowing for the 10% cut acting on the bigger price, '12% increase' mistakes the $12 cut on $120 for the overall change, and '8% decrease' gets the direction wrong (1.08 is above 1).",
+        difficulty: "challenge",
+        guideRef: "repeated-change",
+        hints: [
+          "Write each change as a multiplier — or test both changes on a starting price of $100.",
+          "+20% is × 1.2 and −10% is × 0.9.",
+          "Multiply them: 1.2 × 0.9 = 1.08. What percentage change does 1.08 represent?",
+        ],
+        strategy: "Multiply the multipliers",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q19",
+        question:
+          "A savings account pays 5% simple interest per year. After 4 years, an investment has earned $180 in interest. How much money was invested at the start?",
+        options: ["$3600", "$36", "$720", "$900"],
+        answerIndex: 3,
+        explanation:
+          "Over 4 years the account earns 4 × 5% = 20% of the principal (or $180 ÷ 4 = $45 per year, which is 5%). Since 20% = $180, 100% = 5 × $180 = $900. (Check: {{(900 * 5 * 4)/100}} = $180.) $3600 divides $180 by 0.05 as if all $180 were earned in 1 year, $36 finds 20% *of* $180 instead of dividing by 0.2, and $720 multiplies $180 by 4 instead of dividing by 4.",
+        difficulty: "challenge",
+        guideRef: "money-percentages",
+        hints: [
+          "How much interest is earned in just 1 year?",
+          "1 year's interest is $180 ÷ 4 = $45, and that $45 is 5% of the starting amount.",
+          "If 5% is $45, multiply by 20 to find 100%.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m5-q20",
+        question:
+          "A patch of floating duckweed increases its area by 30% every day. After how many full days will its area first be more than double its starting area?",
+        options: ["After 4 days", "After 3 days", "After 2 days", "After 7 days"],
+        answerIndex: 1,
+        explanation:
+          "Multiply by 1.3 each day: Day 1 = 1.3, Day 2 = {{1.3^2}} = 1.69, Day 3 = {{1.3^3}} = 2.197. It first passes 2 (double) after 3 days. 'After 4 days' uses simple/linear growth (3 × 30% = 90%, needing a 4th day to pass +100%) and misses the compounding; 'After 2 days' stops at 1.69; and 'After 7 days' confuses doubling (+100%) with +200% (200 ÷ 30 ≈ 6.7).",
+        difficulty: "challenge",
+        guideRef: "repeated-change",
+        hints: [
+          "Each day's 30% growth builds on the new, larger area — so multiply by 1.3 each day.",
+          "Track the area as a multiple of the start: 1 → 1.3 → {{1.3^2}} → …",
+          "Compute {{1.3^2}} = 1.69 and {{1.3^3}} = 2.197. When does it first exceed 2?",
+        ],
+        strategy: "Find a pattern",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ PAPER 6
+  // =========================================================================
+  {
+    id: "percentages-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "percentages-m6-q01",
+        question: "A large batch of pancakes needs {{1 3/5}} times the usual amount of flour. What is {{1 3/5}} as a percentage?",
+        options: ["60%", "135%", "160%", "16%"],
+        answerIndex: 2,
+        explanation:
+          "1 whole is 100% and {{3/5}} = {{60/100}} = 60%, so {{1 3/5}} = 160% (or {{8/5}} = 1.6 = 160%). 60% converts only {{3/5}} and drops the whole 1, 135% reads the digits 1, 3 and 5 straight off, and 16% multiplies 1.6 by 10 instead of 100.",
+        difficulty: "warmup",
+        guideRef: "fdp-conversions",
+        hints: ["1 whole is 100%. What percentage is {{3/5}}?"],
+        strategy: "Think 'out of 100'",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q02",
+        question: "A crate of fruit weighs 180 kg. Without a calculator, find 95% of 180 kg.",
+        options: ["171 kg", "162 kg", "85 kg", "9 kg"],
+        answerIndex: 0,
+        explanation:
+          "95% = 100% − 5%. Since 10% of 180 is 18, 5% is 9, so 95% = 180 − 9 = 171 kg. 162 kg subtracts 10% (18 kg) instead of 5%, 85 kg subtracts 95 kg instead of finding 95%, and 9 kg gives the 5% you subtract rather than the 95%.",
+        difficulty: "warmup",
+        guideRef: "percentage-of-amount",
+        hints: ["Instead of building up to 95%, find 5% of 180 kg and subtract it from 180 kg."],
+        strategy: "Subtract from 100%",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q03",
+        question: "Bus fares rise by 2.5%. Which decimal multiplier finds a new fare from the old fare in one step?",
+        options: ["× 1.25", "× 0.025", "× 0.975", "× 1.025"],
+        answerIndex: 3,
+        explanation:
+          "2.5% = 2.5 ÷ 100 = 0.025, so an increase of 2.5% multiplies by 1 + 0.025 = 1.025. × 1.25 is a 25% increase (missing the zero in the tenths place), × 0.025 finds only the 2.5% increase itself, and × 0.975 is a 2.5% *decrease*.",
+        difficulty: "warmup",
+        guideRef: "multipliers",
+        hints: ["Write 2.5% as a decimal by dividing by 100, then add it to 1."],
+        strategy: "Write the new amount as a % of the old",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q04",
+        question: "A rainwater tank is 75% full and holds 45 litres. How many litres does the tank hold when completely full?",
+        options: ["33.75 litres", "60 litres", "70 litres", "180 litres"],
+        answerIndex: 1,
+        explanation:
+          "45 litres is 75% (three quarters) of a full tank, so one quarter (25%) is 45 ÷ 3 = 15 litres, and 100% is 4 × 15 = 60 litres (or 45 ÷ 0.75 = 60). 33.75 litres takes 75% *of* 45 litres instead of dividing, 70 litres adds 25 litres instead of 25%, and 180 litres multiplies 45 by 4 as if 45 litres were 25%.",
+        difficulty: "warmup",
+        guideRef: "reverse-percentages",
+        hints: ["45 litres is 75% (three quarters) of the tank. What is one quarter (25%)?"],
+        strategy: "Use a bar model",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q05",
+        question: "A café cuts the price of a muffin from $5.00 to $4.20. What is the percentage decrease?",
+        options: ["80%", "84%", "16%", "about 19%"],
+        answerIndex: 2,
+        explanation:
+          "The price dropped by 80 cents out of 500 cents: {{80/500}} × 100 = 16%. 80% turns 80 cents directly into 80%, 84% is the new price as a percentage of the old ({{420/500}}) rather than the decrease, and about 19% divides the 80 cents by the *new* price ($4.20) instead of the original.",
+        difficulty: "warmup",
+        guideRef: "percentage-change",
+        hints: ["Find the price drop in cents, then divide by the original price of 500 cents."],
+        strategy: "Compare with the original",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q06",
+        question: "Which of these four numbers is the **largest**?",
+        options: ["{{11/25}}", "0.438", "{{7/16}}", "43.5%"],
+        answerIndex: 0,
+        explanation:
+          "Convert all four to percentages: {{11/25}} = {{44/100}} = 44%, 0.438 = 43.8%, {{7/16}} = 7 ÷ 16 = 0.4375 = 43.75%, and 43.5%. So {{11/25}} (44%) is the largest. Picking 0.438 comes from comparing 438 with 44 as if more decimal digits meant a bigger number, and picking {{7/16}} comes from estimating 7 ÷ 16 too roughly.",
+        difficulty: "core",
+        guideRef: "fdp-conversions",
+        hints: [
+          "Convert all four numbers into decimals (or all into percentages) so you can compare them directly.",
+          "Make {{11/25}} out of 100 by multiplying top and bottom by 4.",
+          "Compare 0.440, 0.438, 0.4375 (from 7 ÷ 16) and 0.435.",
+        ],
+        strategy: "Convert to one form",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q07",
+        question:
+          "In a community orchard of 800 fruit trees, 45% are mango trees. Of the mango trees, 20% are ready to harvest. How many mango trees are ready to harvest?",
+        options: ["160", "520", "360", "72"],
+        answerIndex: 3,
+        explanation:
+          "First find the mango trees: 45% of 800 = 0.45 × 800 = 360. Then find 20% of those 360 trees: 0.2 × 360 = 72. 160 takes 20% of *all 800 trees* instead of just the mango trees, 520 adds the percentages (65% of 800), and 360 stops after finding the total number of mango trees.",
+        difficulty: "core",
+        guideRef: "percentage-of-amount",
+        hints: [
+          "First work out how many mango trees there are out of 800.",
+          "45% of 800 = 360 mango trees.",
+          "Now find 20% of 360 (not 20% of 800).",
+        ],
+        strategy: "Break into steps",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q08",
+        question:
+          "A nature trail at MacRitchie Reservoir is 4 km long. Farhan has walked 700 m so far. What percentage of the trail does he still have left to walk?",
+        options: ["17.5%", "82.5%", "30%", "83.5%"],
+        answerIndex: 1,
+        explanation:
+          "Use metres for both: 4 km = 4000 m, so Farhan has 4000 − 700 = 3300 m left. {{3300/4000}} × 100 = 82.5% (or he walked {{700/4000}} = 17.5%, leaving 100% − 17.5% = 82.5%). 17.5% is the part already *walked*, 30% compares 700 m with 1 km instead of 4 km, and 83.5% is a subtraction slip when doing 100 − 17.5.",
+        difficulty: "core",
+        guideRef: "one-as-percentage-of-another",
+        hints: [
+          "Change 4 km into metres first (1 km = 1000 m).",
+          "How many metres does Farhan still have *left* to walk?",
+          "3300 m out of 4000 m: work out {{3300/4000}} × 100.",
+        ],
+        strategy: "Same units first",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q09",
+        question:
+          "The pie chart shows the favourite fruits of a group of students. What percentage of the students chose Mango?",
+        diagram: `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pie chart of favourite fruits with four sectors: Durian 144 degrees, Apple 90 degrees, Banana 72 degrees, and Mango with an unlabelled angle."><rect x="0" y="0" width="320" height="220" fill="#ffffff"/><path d="M150,110 L150,30 A80,80 0 0,1 197.02,174.72 Z" fill="#fde68a" stroke="#334155" stroke-width="1.5"/><path d="M150,110 L197.02,174.72 A80,80 0 0,1 85.28,157.02 Z" fill="#fecaca" stroke="#334155" stroke-width="1.5"/><path d="M150,110 L85.28,157.02 A80,80 0 0,1 85.28,62.98 Z" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/><path d="M150,110 L85.28,62.98 A80,80 0 0,1 150,30 Z" fill="#c7d2fe" stroke="#334155" stroke-width="1.5"/><text x="194" y="92" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">Durian</text><text x="194" y="108" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#334155">144°</text><text x="142" y="156" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">Apple</text><text x="142" y="172" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#334155">90°</text><text x="104" y="106" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">Banana</text><text x="104" y="122" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#334155">72°</text><text x="130" y="72" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#334155">?</text><line x1="117" y1="46" x2="86" y2="28" stroke="#334155"/><text x="82" y="31" font-size="13" font-family="sans-serif" text-anchor="end" fill="#1f2937">Mango</text></svg>`,
+        options: ["54%", "25%", "15%", "30%"],
+        answerIndex: 2,
+        explanation:
+          "Angles around the centre sum to 360°, so Mango has an angle of 360° − 144° − 90° − 72° = 54°. As a percentage of the full circle: {{54/360}} × 100 = {{3/20}} × 100 = 15%. 54% reads the angle in degrees straight as a percentage, 30% divides 54° by 180° instead of 360°, and 25% assumes each of the four sectors is a quarter.",
+        difficulty: "core",
+        guideRef: "one-as-percentage-of-another",
+        hints: [
+          "The angles around the centre of a pie chart add up to 360°.",
+          "Find the missing Mango angle: 360° − 144° − 90° − 72°.",
+          "Mango is 54°. Work out {{54/360}} × 100.",
+        ],
+        strategy: "Part over whole",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q10",
+        question: "Multiplying a positive number by 0.08 has the same effect as…",
+        options: ["a 92% decrease", "an 8% decrease", "an 8% increase", "a 20% decrease"],
+        answerIndex: 0,
+        explanation:
+          "0.08 = 8%, so multiplying by 0.08 leaves only 8% of the number — meaning 100% − 8% = 92% has been removed. 'An 8% decrease' mistakes the multiplier for the percentage taken off (an 8% decrease is × 0.92), 'an 8% increase' would be × 1.08, and 'a 20% decrease' misreads 0.08 as 0.8 (80% left).",
+        difficulty: "core",
+        guideRef: "multipliers",
+        hints: [
+          "Write 0.08 as a percentage of the original number.",
+          "0.08 = 8%. If only 8% of the number is left, how much was taken away?",
+          "100% − 8% = ?",
+        ],
+        strategy: "Read the multiplier as a percentage",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q11",
+        question:
+          "A monthly piano lesson fee of $m increases by r%. Which expression gives the new monthly fee, in dollars?",
+        options: ["{{m + r}}", "{{m(1 + r)}}", "{{(mr)/100}}", "{{m(1 + r/100)}}"],
+        answerIndex: 3,
+        explanation:
+          "The multiplier for an r% increase is {{1 + r/100}}, so the new fee is {{m(1 + r/100)}} (which equals {{m + (mr)/100}}). {{m + r}} adds $r instead of r%, {{m(1 + r)}} forgets to divide r by 100 (turning e.g. 5% into 500%), and {{(mr)/100}} gives only the *increase*, not the new fee.",
+        difficulty: "core",
+        guideRef: "multipliers",
+        hints: [
+          "Write the multiplier for an increase of r%.",
+          "r% as a fraction is {{r/100}}, so the multiplier is {{1 + r/100}}.",
+          "Multiply the original fee m by that multiplier.",
+        ],
+        strategy: "Introduce a variable",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q12",
+        question:
+          "Attendance at a concert hall fell from 19 850 one month to 15 020 the next. Which is the best estimate of the percentage decrease?",
+        options: ["about 33%", "about 25%", "about 75%", "about 5%"],
+        answerIndex: 1,
+        explanation:
+          "Round to friendly numbers: attendance fell from about 20 000 to about 15 000, a drop of about 5000. Comparing with the *original* 20 000: {{5000/20000}} = {{1/4}} = 25% (exact: about 24.3%). About 33% divides 5000 by the *new* attendance (15 000), about 75% is the attendance still remaining, and about 5% turns a drop of 5 thousand into 5%.",
+        difficulty: "core",
+        guideRef: "percentage-change",
+        hints: [
+          "Round both numbers to the nearest thousand first.",
+          "Attendance dropped from about 20 000 to about 15 000 — a fall of about 5000.",
+          "Divide 5000 by the ORIGINAL attendance of 20 000.",
+        ],
+        strategy: "Estimate first",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q13",
+        question: "After a 30% discount, a study chair costs $112. How much money was taken off the original price?",
+        options: ["$33.60", "$160", "$145.60", "$48"],
+        answerIndex: 3,
+        explanation:
+          "$112 is 70% of the original price. So 10% is 112 ÷ 7 = $16, and the 30% discount is 3 × $16 = $48 (original = $160; check: 160 − 48 = 112). $33.60 mistakenly takes 30% of the *sale* price ($112), $160 is the original price rather than the discount asked for, and $145.60 adds 30% of $112 on.",
+        difficulty: "core",
+        guideRef: "reverse-percentages",
+        hints: [
+          "Is $112 equal to 100% or 70% of the original price?",
+          "70% = $112, so divide by 7 to find 10%.",
+          "10% = $16. The discount is 30%, which is 3 lots of 10%.",
+        ],
+        strategy: "Find 10% first",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q14",
+        question:
+          "Chloe deposits $1500 into a fixed-deposit account paying 4% simple interest per year. After how many years will her total balance reach $1860?",
+        options: ["6 years", "31 years", "24 years", "9 years"],
+        answerIndex: 0,
+        explanation:
+          "First find the interest needed: 1860 − 1500 = $360. Each year she earns 4% of $1500 = $60, so it takes 360 ÷ 60 = 6 years (check: {{(1500 * 4 * 6)/100}} = $360, giving $1860). 31 years divides the whole $1860 balance by $60 without subtracting the $1500 principal, 24 years divides $360 by 1% ($15) — finding the total 24% interest rate rather than the number of years — and 9 years divides $360 by 40 instead of 60.",
+        difficulty: "core",
+        guideRef: "money-percentages",
+        hints: [
+          "First subtract the $1500 deposit from $1860 to find how much interest Chloe needs.",
+          "Work out 1 year's interest: 4% of $1500 = $60.",
+          "How many lots of $60 make $360?",
+        ],
+        strategy: "Find one year first",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q15",
+        question:
+          "After selling a skateboard for $92, Kai made a 20% loss on what he paid for it. How much did Kai pay for the skateboard?",
+        options: ["$110.40", "$73.60", "$115", "$112"],
+        answerIndex: 2,
+        explanation:
+          "A 20% loss means he sold it for 80% of what he paid, so cost price × 0.8 = 92 and cost price = 92 ÷ 0.8 = $115 (check: 20% of $115 is $23, and 115 − 23 = 92). $110.40 adds 20% of $92 back on (wrong whole), $73.60 takes 20% off $92 even though he must have paid *more* than $92, and $112 adds $20 instead of undoing 20%.",
+        difficulty: "core",
+        guideRef: "money-percentages",
+        hints: [
+          "Because Kai made a loss, did he originally pay more or less than $92?",
+          "$92 is 80% of the cost price: cost price × 0.8 = 92.",
+          "Divide 92 by 0.8.",
+        ],
+        strategy: "Use the inverse",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q16",
+        question: "A camera bought for $2000 loses 10% of its value each year. What is its value after 3 years?",
+        options: ["$1400", "$1458", "$1620", "$542"],
+        answerIndex: 1,
+        explanation:
+          "Multiply by 0.9 each year: 2000 × {{0.9^3}} = 2000 × 0.729 = $1458 (year by year: $2000 → $1800 → $1620 → $1458). $1400 takes off 30% of $2000 in one go (ignoring that each year's 10% comes off a smaller value), $1620 stops after 2 years, and $542 is the total *loss* in value rather than what the camera is worth.",
+        difficulty: "core",
+        guideRef: "repeated-change",
+        hints: [
+          "Each year's 10% drop acts on the new, lower value — so multiply by 0.9 each year.",
+          "After 3 years, value = 2000 × {{0.9^3}}.",
+          "Follow it step by step: $2000 → $1800 → $1620 → …",
+        ],
+        strategy: "Use a single multiplier",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q17",
+        question: "A bank lowers its home-loan interest rate from 5% to 4%. Which statement is accurate?",
+        options: [
+          "It fell by 1 percentage point, which is a 20% decrease.",
+          "It fell by 1 percentage point, which is a 25% decrease.",
+          "It fell by 20 percentage points, which is a 1% decrease.",
+          "It fell by 1%, which is the same as 1 percentage point.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The straight difference between 5% and 4% is 1 **percentage point**. Relative to the original rate of 5%, the percentage decrease is {{1/5}} × 100 = 20%. 'A 25% decrease' divides 1 by the *new* rate (4%) instead of the original 5%, '20 percentage points' swaps the two ideas, and saying '1%' blurs percentage points with percentage change.",
+        difficulty: "challenge",
+        guideRef: "percentage-change",
+        hints: [
+          "The difference between two percentages (5% − 4%) is measured in *percentage points*.",
+          "For the percentage decrease, divide the change (1) by the ORIGINAL rate (5).",
+          "{{1/5}} × 100 = 20%.",
+        ],
+        strategy: "Compare with the original",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q18",
+        question:
+          "A music store sells a digital keyboard for $144 and makes a 20% profit on the cost price. How much profit, in dollars, did the store make?",
+        options: ["$28.80", "$120", "$20", "$24"],
+        answerIndex: 3,
+        explanation:
+          "Profit is 20% of the *cost price*, so $144 is 120% of the cost price. Cost price = 144 ÷ 1.2 = $120, and profit = 144 − 120 = $24 (check: 20% of $120 = $24). $28.80 mistakenly finds 20% of the selling price ($144), $120 gives the cost price instead of the profit, and $20 treats 20% as $20.",
+        difficulty: "challenge",
+        guideRef: "money-percentages",
+        hints: [
+          "Percentage profit is always based on the cost price, so $144 is 120% of the cost price.",
+          "Find the cost price first: $144 ÷ 1.2 = $120.",
+          "Profit = selling price − cost price.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q19",
+        question:
+          "After 2 years of 10% compound interest per year, a savings account holds $3630. How much was invested at the start?",
+        options: ["$3025", "$3000", "$3300", "$2904"],
+        answerIndex: 1,
+        explanation:
+          "Two years of 10% compound interest multiplies by {{1.1^2}} = 1.21, so original = 3630 ÷ 1.21 = $3000 (check: $3000 → $3300 → $3630). $3025 divides by 1.20 as if it were 20% *simple* interest, $3300 divides by 1.1 only once (undoing just 1 year), and $2904 takes 20% off $3630 instead of dividing by the multiplier.",
+        difficulty: "challenge",
+        guideRef: "repeated-change",
+        hints: [
+          "Write an equation linking the starting amount P to $3630 using the multiplier 1.1.",
+          "P × {{1.1^2}} = 3630, and {{1.1^2}} = 1.21.",
+          "Divide 3630 by 1.21.",
+        ],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "percentages-m6-q20",
+        question:
+          "In a clearance sale, a shop takes 15% off a watch and then adds 9% GST to the discounted price. A customer pays $185.30. What was the original marked price of the watch before the discount?",
+        options: ["$170", "$197.13", "$200", "$218"],
+        answerIndex: 2,
+        explanation:
+          "Work backwards one multiplier at a time: undo the 9% GST first (185.30 ÷ 1.09 = $170), then undo the 15% discount (170 ÷ 0.85 = $200). Equivalently, the combined multiplier is 0.85 × 1.09 = 0.9265, and 185.30 ÷ 0.9265 = $200. $170 stops after undoing only the GST, $218 undoes only the discount (185.30 ÷ 0.85), and $197.13 adds the percentages (−15% + 9% = −6%) and divides by 0.94 instead of multiplying the multipliers.",
+        difficulty: "challenge",
+        guideRef: "reverse-percentages",
+        hints: [
+          "Work backwards one step at a time, or combine the two multipliers into one.",
+          "Undo the 9% GST first: $185.30 ÷ 1.09 = $170.",
+          "$170 is 85% of the marked price. Divide $170 by 0.85.",
+        ],
+        strategy: "Work backwards",
+      },
+    ],
+  },
 ];

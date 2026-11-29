@@ -1509,7 +1509,7 @@ export const practice: TopicPractice = {
     {
       kind: "short",
       id: "standard-form-ch-q02",
-      question: "How many digits does {{2^10 * 5^13}} have when it is written out in full?",
+      question: "Without a calculator, how many digits does {{2^10 * 5^13}} have when written out in full?",
       answer: { type: "number", value: 13 },
       traps: [
         {
