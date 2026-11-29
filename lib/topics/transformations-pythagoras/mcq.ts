@@ -1302,7 +1302,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "From (1, 1), the vertex (5, 1) is 4 right. A quarter turn anticlockwise makes that 4 up, landing on (1, 5), a vertex of B. The other vertices work too: (2, 1) → (1, 2) and (2, 3) → (−1, 2). Reflection in y = x is tempting because (2, 1) → (1, 2) and (5, 1) → (1, 5) both fit, but it sends (2, 3) to (3, 2), not (−1, 2). Rotating anticlockwise about (0, 0) gives the right direction but lands one square too far left: (5, 1) → (−1, 5).",
+          "From (1, 1), the vertex (5, 1) is 4 right. A quarter turn anticlockwise makes that 4 up, landing on (1, 5), a vertex of B. The other vertices work too: (2, 1) → (1, 2) and (2, 3) → (−1, 2). Reflection in y = x is tempting because (2, 1) → (1, 2) and (5, 1) → (1, 5) both fit, but it sends (2, 3) to (3, 2), not (−1, 2). Rotating anticlockwise about (0, 0) gives the right direction but lands two squares too far left: (5, 1) → (−1, 5) instead of (1, 5).",
         difficulty: "core",
         guideRef: "rotation",
         hints: [

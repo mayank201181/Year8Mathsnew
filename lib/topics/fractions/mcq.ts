@@ -1506,7 +1506,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{1/2}}", "{{5/12}}", "{{5/6}}", "2"],
         answerIndex: 0,
         explanation:
-          "Cancel common factors across any top and bottom before multiplying: 4 and 16 cancel (÷4) to 1 and 4; 15 and 5 cancel (÷5) to 3 and 1; then 3 × 6 = 18 cancels with 9 to leave 2 on top, and 2 cancels with 4 to give {{1/2}}. {{5/12}} is only the product of the first two fractions ({{4/9 × 15/16}}). {{5/6}} comes from adding tops and adding bottoms ({{25/30 = 5/6}}), and 2 flips the final fraction upside down.",
+          "Cancel common factors across any top and bottom before multiplying: 4 and 16 cancel (÷4) to 1 and 4; 15 and 5 cancel (÷5) to 3 and 1; then 3 × 6 = 18 cancels with 9 to leave 2 on top, and 2 cancels with 4 to give {{1/2}}. {{5/12}} is only the product of the first two fractions ({{4/9 × 15/16}}). {{5/6}} comes from adding tops and adding bottoms ({{25/30 = 5/6}}), and 2 is the correct answer turned upside down (the reciprocal of {{1/2}}).",
         difficulty: "core",
         guideRef: "multiplying",
         hints: [

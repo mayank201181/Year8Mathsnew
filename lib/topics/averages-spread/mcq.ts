@@ -1585,7 +1585,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Seven pupils ran a 4 km charity jog and collected these sponsorships: $45, $50, $48, $52, $46, $49 and $4 (Dev was away all week and only had time to ask one neighbour). Which statement is most sensible?",
         options: [
-          "Delete $4 as a mistake so the mean rises to $48",
+          "Delete $4 as a mistake so the mean rises to about $48.33",
           "Use the mean ($42), because it includes every pupil's amount",
           "Keep the $4 because it is genuine, and use the median ($48) because the low outlier drags the mean down to $42",
           "Use the mode, because there is an outlier",

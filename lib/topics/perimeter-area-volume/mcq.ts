@@ -1633,7 +1633,7 @@ export const mcqPapers: Paper[] = [
         options: ["30", "34", "32", "10"],
         answerIndex: 0,
         explanation:
-          "Substitute V = 20 and F = 12 into {{V + F - E = 2}}: 20 + 12 − E = 2, so 32 − E = 2 and E = 30. (Check: 20 + 12 − 30 = 2.) 34 adds 2 instead of subtracting 2 (a classic rearranging mistake with −E). 32 forgets the 2 completely, and 10 subtracts 12 from 20 instead of adding V and F.",
+          "Substitute V = 20 and F = 12 into {{V + F - E = 2}}: 20 + 12 − E = 2, so 32 − E = 2 and E = 30. (Check: 20 + 12 − 30 = 2.) 34 adds 2 instead of subtracting 2 (a classic rearranging mistake with −E). 32 forgets the 2 completely, and 10 comes from 20 − 12 + 2, which subtracts F instead of adding it and adds the 2 instead of subtracting it.",
         difficulty: "core",
         guideRef: "nets-and-euler",
         hints: [

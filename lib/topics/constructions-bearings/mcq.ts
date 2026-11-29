@@ -2363,11 +2363,11 @@ export const mcqPapers: Paper[] = [
         options: [
           "1 : 500",
           "1 : 5000",
-          "1 : 20 000",
+          "1 : 500 000",
           "1 : 50 000",
         ],
         answerIndex: 3,
-        explanation: "Convert 4.5 km to centimetres using 1 km = 100 000 cm: 4.5 × 100 000 = 450 000 cm. The ratio is 9 cm : 450 000 cm; dividing both sides by 9 gives **1 : 50 000**. 1 : 500 stops at metres (4500 ÷ 9) without converting to centimetres; 1 : 5000 drops a zero (using 1 km = 10 000 cm); 1 : 20 000 divides the wrong way round (9 ÷ 4.5 = 2).",
+        explanation: "Convert 4.5 km to centimetres using 1 km = 100 000 cm: 4.5 × 100 000 = 450 000 cm. The ratio is 9 cm : 450 000 cm; dividing both sides by 9 gives **1 : 50 000**. 1 : 500 stops at metres (4500 ÷ 9) without converting to centimetres; 1 : 5000 drops a zero (using 1 km = 10 000 cm); 1 : 500 000 adds a zero (using 1 km = 1 000 000 cm).",
         difficulty: "core",
         guideRef: "scale-drawings",
         hints: [
@@ -2387,7 +2387,7 @@ export const mcqPapers: Paper[] = [
           "Infinitely many",
         ],
         answerIndex: 2,
-        explanation: "The two crossing paths create **four** right-angled corners around O. Points equidistant from both paths lie along the **two angle bisectors** through O (four rays leaving O at 45° to the paths). Points exactly 5 m from O lie on a **circle** of radius 5 m centred at O, which crosses those four rays at **4** distinct points — one in each corner. Answering 1 only bisects a single corner; answering 2 draws only one straight bisector line through O and misses the perpendicular bisector in the other two corners; 'infinitely many' ignores the 5 m circle.",
+        explanation: "The two crossing paths create **four** right-angled corners around O. Points equidistant from both paths lie along the **two angle bisectors** through O (four rays leaving O at 45° to the paths). Points exactly 5 m from O lie on a **circle** of radius 5 m centred at O, which crosses those four rays at **4** distinct points — one in each corner. Answering 1 only bisects a single corner; answering 2 draws only one straight bisector line through O and misses the second angle-bisector line (at right angles to the first), which runs through the other two corners; 'infinitely many' ignores the 5 m circle.",
         difficulty: "core",
         guideRef: "loci",
         hints: [

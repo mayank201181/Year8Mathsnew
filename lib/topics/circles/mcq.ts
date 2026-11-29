@@ -1540,7 +1540,7 @@ export const mcqPapers: Paper[] = [
         options: ["22 m", "11 m", "38.5 m", "220 m"],
         answerIndex: 0,
         explanation:
-          "One turn equals one circumference: C = 2 × {{22/7}} × 35 = 2 × 22 × 5 = 220 cm = 2.2 m. Ten turns give 10 × 2.2 = **22 m**. 11 m uses {{pi r}} instead of {{2 pi r}} (missing the factor of 2). 220 m forgets to convert 2200 cm into metres properly (dividing by 10 instead of 100). 38.5 m mistakenly uses the area formula ({{22/7}} × 35² = 3850).",
+          "One turn equals one circumference: C = 2 × {{22/7}} × 35 = 2 × 22 × 5 = 220 cm = 2.2 m. Ten turns give 10 × 2.2 = **22 m**. 11 m uses {{pi r}} instead of {{2 pi r}} (missing the factor of 2). 220 m forgets to convert 2200 cm into metres properly (dividing by 10 instead of 100). 38.5 m uses the area formula for one turn ({{22/7}} × 35² = 3850) instead of the circumference, reads it as 3850 cm = 38.5 m, and forgets the ten turns.",
         difficulty: "core",
         guideRef: "circumference",
         hints: [

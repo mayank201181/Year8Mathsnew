@@ -1566,7 +1566,7 @@ export const mcqPapers: Paper[] = [
         options: ["324 m/s", "1.5 m/s", "15 m/s", "25 m/s"],
         answerIndex: 3,
         explanation:
-          "90 km/h = 90,000 m in 3600 s, so 90,000 ÷ 3600 = 25 m/s (equivalently, 90 ÷ 3.6 = 25). 324 m/s multiplies by 3.6 instead of dividing — that is faster than the speed of sound! 1.5 m/s is 90 ÷ 60, which is actually 1.5 km per minute, not metres per second.",
+          "90 km/h = 90,000 m in 3600 s, so 90,000 ÷ 3600 = 25 m/s (equivalently, 90 ÷ 3.6 = 25). 324 m/s multiplies by 3.6 instead of dividing — that is nearly the speed of sound (about 340 m/s)! 1.5 m/s is 90 ÷ 60, which is actually 1.5 km per minute, not metres per second.",
         difficulty: "core",
         guideRef: "speed",
         hints: [

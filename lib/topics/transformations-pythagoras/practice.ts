@@ -657,7 +657,7 @@ export const practice: TopicPractice = {
             "Reflect in y = x by swapping the coordinates: (2, 5) → (5, 2).",
             "Rotate 90° clockwise about the origin with (x, y) → (y, −x): (5, 2) → (2, −5).",
             "The final point is (2, −5).",
-            "Notice: (2, 5) has ended up exactly where a reflection in the x-axis would send it — see the second method.",
+            "Notice: (2, 5) has ended up exactly where a reflection in the x-axis would send it. In general (x, y) → (y, x) → (x, −y), so the two steps together equal a single reflection in the x-axis.",
           ],
           solutions: [
             {

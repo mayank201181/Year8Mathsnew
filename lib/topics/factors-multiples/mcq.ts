@@ -1830,7 +1830,7 @@ export const mcqPapers: Paper[] = [
         options: ["8 cm", "45 cm", "1125 cm", "15 cm"],
         answerIndex: 3,
         explanation:
-          "The edge length is the cube root of the volume. Divide every prime power by 3: {{cbrt(3^3 * 5^3) = 3 * 5 = 15}} cm (check: 15 × 15 × 15 = 3375). 1125 cm divides 3375 by 3 instead of taking the cube root. 45 cm = {{3^2 * 5}} subtracts 1 from a power instead of dividing by 3, and 8 cm adds 3 + 5 instead of multiplying.",
+          "The edge length is the cube root of the volume. Divide every prime power by 3: {{cbrt(3^3 * 5^3) = 3 * 5 = 15}} cm (check: 15 × 15 × 15 = 3375). 1125 cm divides 3375 by 3 instead of taking the cube root. 45 cm = {{3^2 * 5}} lowers the powers unevenly instead of dividing each by 3, and 8 cm adds 3 + 5 instead of multiplying.",
         difficulty: "warmup",
         guideRef: "squares-cubes-from-primes",
         hints: ["To find the cube root from prime factors, divide every power by 3."],

@@ -1654,7 +1654,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Convert the Johor Bahru price to Singapore dollars by dividing by 3.40: RM306 ÷ 3.40 = S$90. Comparing S$90 with S$98, the shoes are cheaper in Johor Bahru by S$98 − S$90 = S$8. S$27.20 finds the difference in ringgit (RM333.20 − RM306 = RM27.20) and wrongly labels it as Singapore dollars. S$942.40 multiplies 306 by 3.40 instead of dividing.",
+          "Convert the Johor Bahru price to Singapore dollars by dividing by 3.40: RM306 ÷ 3.40 = S$90. Comparing S$90 with S$98, the shoes are cheaper in Johor Bahru by S$98 − S$90 = S$8. S$27.20 finds the difference in ringgit (RM333.20 − RM306 = RM27.20) and wrongly labels it as Singapore dollars. S$942.40 multiplies 306 by 3.40 instead of dividing (giving 1040.40) and then subtracts S$98.",
         difficulty: "core",
         guideRef: "recipes-and-currency",
         hints: [
@@ -1979,7 +1979,7 @@ export const mcqPapers: Paper[] = [
         options: ["1 : 2 : 5", "5 : 6 : 11", "3 : 5 : 7", "5 : 6 : 4"],
         answerIndex: 3,
         explanation:
-          "Write both fractions over their common denominator 15: running = {{1/3 = 5/15}} and jumping = {{2/5 = 6/15}}. Together they make {{11/15}}, leaving {{1 - 11/15 = 4/15}} for throwing. So running : jumping : throwing = 5 : 6 : 4. 1 : 2 : 5 comes from wrongly adding fractions straight across ({{1/3 + 2/5 = 3/8}}, leaving {{5/8}}). 5 : 6 : 11 uses the sum 5 + 6 instead of subtracting from 15, and 3 : 5 : 7 copies the denominators directly.",
+          "Write both fractions over their common denominator 15: running = {{1/3 = 5/15}} and jumping = {{2/5 = 6/15}}. Together they make {{11/15}}, leaving {{1 - 11/15 = 4/15}} for throwing. So running : jumping : throwing = 5 : 6 : 4. 1 : 2 : 5 comes from wrongly adding fractions straight across ({{1/3 + 2/5 = 3/8}}, leaving {{5/8}}). 5 : 6 : 11 uses the sum 5 + 6 instead of subtracting from 15, and 3 : 5 : 7 copies the denominators 3 and 5 and continues the pattern, ignoring what the fractions mean.",
         difficulty: "core",
         guideRef: "ratios-and-fractions",
         hints: [
