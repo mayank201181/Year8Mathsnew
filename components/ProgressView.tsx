@@ -192,6 +192,8 @@ export function ProgressView({ summaries }: { summaries: TopicSummary[] }) {
         </div>
       </section>
 
+      <PaperBests />
+
       <TopicList summaries={summaries} masteries={masteries} />
 
       <div className="grid gap-6 md:grid-cols-2">
@@ -321,6 +323,43 @@ function RankCard({ stars }: { stars: number }) {
           Stars come from first-time correct answers (a bonus for no hints), skills reaching Secure or Mastered, and finishing the Daily 5.
         </p>
       </details>
+    </section>
+  );
+}
+
+function formatPaperBestKey(key: string): string {
+  const raw = key.replace(/^(?:paper|quiz|exam):/, "");
+  return raw
+    .split(/[-_:]+/)
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+function PaperBests() {
+  const { data } = useStore();
+  const entries = useMemo(
+    () =>
+      Object.entries(data.bests)
+        .filter(([k, v]) => (k.startsWith("paper:") || k.startsWith("quiz:") || k.startsWith("exam:")) && typeof v === "number" && Number.isFinite(v))
+        .sort(([a], [b]) => a.localeCompare(b)),
+    [data.bests],
+  );
+  if (!entries.length) return null;
+  return (
+    <section aria-labelledby="paper-bests-h" className="card p-4 sm:p-5">
+      <h2 id="paper-bests-h" className="section-title">
+        🏆 Best paper scores
+      </h2>
+      <p className="mt-0.5 text-xs text-ink-2">Your highest score on each practice paper stays saved here even when you reset and redo a paper.</p>
+      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+        {entries.map(([key, score]) => (
+          <li key={key} className="flex items-center justify-between gap-2 rounded-xl border border-line bg-surface-2 px-3 py-2 text-sm">
+            <span className="truncate font-bold">{formatPaperBestKey(key)}</span>
+            <span className="chip shrink-0 border-0 bg-accent-soft text-warn tabular-nums">{score}%</span>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

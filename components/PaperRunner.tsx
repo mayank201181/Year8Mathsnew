@@ -39,7 +39,19 @@ const CHIP: Record<string, string> = {
   answered: "bg-brand-soft text-brand border-brand",
 };
 
+function scorePctOf(qs: Question[], res: Record<string, QResult>): number {
+  if (!qs.length) return 0;
+  let score = 0;
+  for (const x of qs) score += res[x.id]?.r ?? 0;
+  return Math.round((score / qs.length) * 100);
+}
+
 export function PaperRunner(props: PaperRunnerProps) {
+  const { activeProfile } = useStore();
+  return <PaperRunnerInner key={`${activeProfile?.id ?? "guest"}:${props.attemptKey}`} {...props} />;
+}
+
+function PaperRunnerInner(props: PaperRunnerProps) {
   const { attemptKey, title, questions, topicId, mode = "practice", onExit } = props;
   const store = useStore();
   const saved = store.data.attempts[attemptKey];
@@ -48,6 +60,8 @@ export function PaperRunner(props: PaperRunnerProps) {
   );
   const [retry, setRetry] = useState<Question[] | null>(null);
   const [review, setReview] = useState(false);
+  const [confirmReset, setConfirmReset] = useState(false);
+  const [resetNonce, setResetNonce] = useState(0);
   // Results show only when the learner asks (so the last question's feedback stays visible).
   const [viewResults, setViewResults] = useState(() => !!saved?.completed);
   // Mirrors `state` for handlers; every write goes through persist/restart so it never lags.
@@ -84,6 +98,7 @@ export function PaperRunner(props: PaperRunnerProps) {
     // An exam only finishes through finishExam; self-marking a written answer afterwards must not reopen it.
     const completed = exam ? cur.completed : questions.every((x) => results[x.id]);
     persist({ ...cur, results, answers, completed });
+    store.setBest(attemptKey, scorePctOf(questions, results));
     store.recordAnswer({
       qid: question.id,
       topicId: question.topicId ?? topicId,
@@ -123,6 +138,7 @@ export function PaperRunner(props: PaperRunnerProps) {
       // Written answers are self-marked on the results page.
     }
     persist({ ...cur, results, completed: true });
+    store.setBest(attemptKey, scorePctOf(questions, results));
     setViewResults(true);
     if (typeof window !== "undefined") window.scrollTo({ top: 0 });
   }
@@ -148,6 +164,29 @@ export function PaperRunner(props: PaperRunnerProps) {
     }
     return { score, marked, pct: marked ? Math.round((score / total) * 100) : 0, byTopic };
   }, [questions, state.results, total, topicId]);
+
+  const bestPct = store.data.bests[attemptKey];
+  const hasAnyProgress =
+    state.completed || Object.keys(state.results).length > 0 || Object.keys(state.answers).length > 0;
+
+  function handleConfirmReset() {
+    if (summary.marked > 0) store.setBest(attemptKey, summary.pct);
+    store.clearAttempts([attemptKey, retryKey]);
+    setViewResults(false);
+    setReview(false);
+    setConfirmReset(false);
+    const fresh: AttemptState = {
+      index: 0,
+      answers: {},
+      results: {},
+      completed: false,
+      updatedAt: Date.now(),
+      ...(exam ? { startedAt: Date.now() } : {}),
+    };
+    stateRef.current = fresh;
+    setState(fresh);
+    setResetNonce((n) => n + 1);
+  }
 
   if (retry) {
     return (
@@ -178,48 +217,58 @@ export function PaperRunner(props: PaperRunnerProps) {
           <div className="mt-1 text-5xl font-black text-brand">{summary.pct}%</div>
           <div className="mt-1 text-ink-2">
             {Math.round(summary.score * 10) / 10} out of {total}
+            {bestPct !== undefined ? ` · Best: ${bestPct}%` : ""}
             {pendingWritten.length ? ` · ${pendingWritten.length} written answer${pendingWritten.length === 1 ? "" : "s"} still to self-mark` : ""}
           </div>
           <p className="mx-auto mt-3 max-w-md text-sm">
             {summary.pct >= 90 ? "Superb — you really know this." : summary.pct >= 70 ? "Strong work. Fix the few you missed and you've got it." : summary.pct >= 40 ? "Good effort — the mistakes show exactly what to practise next." : "This one was tough. Re-read the lesson sections linked from the questions, then try again."}
           </p>
-          <div className="mt-4 flex flex-wrap justify-center gap-2">
-            <button type="button" className="btn btn-secondary" onClick={() => setReview(true)}>
-              {exam ? "Review & mark answers" : "Review my answers"}
-            </button>
-            {missed.length && !exam ? (
-              <button
-                type="button"
-                className="btn btn-primary"
-                onClick={() => {
-                  // Each retry is a fresh run: never resume (or show the summary of) an old one.
-                  store.clearAttempt(retryKey);
-                  setRetry(missed);
-                }}
-              >
-                Retry the {missed.length} I missed
-              </button>
-            ) : null}
-            <button
-              type="button"
-              className="btn btn-ghost"
-              onClick={() => {
-                store.clearAttempt(attemptKey);
-                store.clearAttempt(retryKey);
-                setViewResults(false);
-                const fresh: AttemptState = { index: 0, answers: {}, results: {}, completed: false, updatedAt: Date.now(), ...(exam ? { startedAt: Date.now() } : {}) };
-                stateRef.current = fresh;
-                setState(fresh);
-              }}
+          {confirmReset ? (
+            <div
+              role="alertdialog"
+              aria-label="Confirm paper reset"
+              className="mx-auto mt-4 max-w-md rounded-xl border border-warn bg-warn-soft p-3.5 text-left text-sm"
             >
-              Start again
-            </button>
-            {onExit ? (
-              <button type="button" className="btn btn-ghost" onClick={onExit}>
-                Done
+              <p>
+                Clear your answers for <strong>{title}</strong>? Your best score stays in My Progress.
+              </p>
+              <div className="mt-3 flex flex-wrap justify-end gap-2">
+                <button type="button" className="btn btn-ghost btn-sm" onClick={() => setConfirmReset(false)}>
+                  Cancel
+                </button>
+                <button type="button" className="btn btn-secondary btn-sm border-bad bg-bad-soft text-bad" onClick={handleConfirmReset}>
+                  Confirm reset
+                </button>
+              </div>
+            </div>
+          ) : (
+            <div className="mt-4 flex flex-wrap justify-center gap-2">
+              <button type="button" className="btn btn-secondary" onClick={() => setReview(true)}>
+                {exam ? "Review & mark answers" : "Review my answers"}
               </button>
-            ) : null}
-          </div>
+              {missed.length && !exam ? (
+                <button
+                  type="button"
+                  className="btn btn-primary"
+                  onClick={() => {
+                    // Each retry is a fresh run: never resume (or show the summary of) an old one.
+                    store.clearAttempt(retryKey);
+                    setRetry(missed);
+                  }}
+                >
+                  Retry the {missed.length} I missed
+                </button>
+              ) : null}
+              <button type="button" className="btn btn-ghost" onClick={() => setConfirmReset(true)}>
+                ↺ Reset &amp; redo
+              </button>
+              {onExit ? (
+                <button type="button" className="btn btn-ghost" onClick={onExit}>
+                  Done
+                </button>
+              ) : null}
+            </div>
+          )}
         </div>
         {exam && props.topicTitles ? (
           <div className="card p-4">
@@ -279,16 +328,24 @@ export function PaperRunner(props: PaperRunnerProps) {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 className="text-lg font-extrabold">{title}</h2>
-          <div className="text-sm text-ink-2">
-            {answeredCount} of {total} {exam ? "answered" : "done"}
+          <div className="flex flex-wrap items-center gap-2 text-sm text-ink-2">
+            <span>
+              {answeredCount} of {total} {exam ? "answered" : "done"}
+            </span>
+            {bestPct !== undefined ? <span className="chip border-0 bg-accent-soft text-warn">Best: {bestPct}%</span> : null}
             {remaining !== null ? (
-              <span className={`ml-2 font-bold tabular-nums ${remaining < 300000 ? "text-bad" : ""}`}>
+              <span className={`font-bold tabular-nums ${remaining < 300000 ? "text-bad" : ""}`}>
                 ⏱ {Math.floor(remaining / 60000)}:{String(Math.floor((remaining % 60000) / 1000)).padStart(2, "0")}
               </span>
             ) : null}
           </div>
         </div>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
+          {hasAnyProgress && !confirmReset ? (
+            <button type="button" className="btn btn-ghost btn-sm" onClick={() => setConfirmReset(true)}>
+              ↺ Reset &amp; redo
+            </button>
+          ) : null}
           {exam ? (
             <button
               type="button"
@@ -308,6 +365,25 @@ export function PaperRunner(props: PaperRunnerProps) {
           ) : null}
         </div>
       </div>
+      {confirmReset ? (
+        <div
+          role="alertdialog"
+          aria-label="Confirm paper reset"
+          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-warn bg-warn-soft p-3.5 text-sm"
+        >
+          <p className="min-w-0 flex-1">
+            Clear your answers for <strong>{title}</strong>? Your best score stays in My Progress.
+          </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <button type="button" className="btn btn-secondary btn-sm border-bad bg-bad-soft text-bad" onClick={handleConfirmReset}>
+              Confirm reset
+            </button>
+            <button type="button" className="btn btn-ghost btn-sm" onClick={() => setConfirmReset(false)}>
+              Cancel
+            </button>
+          </div>
+        </div>
+      ) : null}
       <nav className="nav-scroll -mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1" aria-label="Questions">
         {questions.map((x, i) => {
           const st = exam ? (state.answers[x.id] !== undefined && state.answers[x.id] !== "" ? "answered" : "none") : statusOf(state.results[x.id]);
@@ -326,7 +402,7 @@ export function PaperRunner(props: PaperRunnerProps) {
         })}
       </nav>
       <QuestionCard
-        key={q.id}
+        key={`${q.id}:${resetNonce}`}
         q={q}
         topicId={q.topicId ?? topicId}
         mode={exam ? "exam" : "practice"}

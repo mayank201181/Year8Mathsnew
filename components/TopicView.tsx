@@ -5,7 +5,7 @@
 // The tab (and an open practice runner) live in the URL: ?tab=...&open=...
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo, useRef, type KeyboardEvent, type MouseEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
 import type { Paper, Question, Topic, TopicExtras } from "@/lib/types";
 import type { AttemptState } from "@/lib/profileTypes";
 import type { Drill } from "@/lib/drills/types";
@@ -144,7 +144,8 @@ function PractiseTab({
   onOpen: (open: string | null) => void;
   onLesson: (sectionId: string) => void;
 }) {
-  const { data } = useStore();
+  const { data, clearAttempts, setBest } = useStore();
+  const [confirmKey, setConfirmKey] = useState<string | null>(null);
   const close = () => onOpen(null);
   const runnerBox = useRef<HTMLDivElement>(null);
 
@@ -187,6 +188,30 @@ function PractiseTab({
     ...topic.mcqPapers.map((paper) => ({ paper, mcq: true })),
     ...topic.practicePapers.map((paper) => ({ paper, mcq: false })),
   ];
+  const hasAnyPaperProgress = papers.some(({ paper }) => {
+    const a = data.attempts[`paper:${paper.id}`];
+    return !!a && (a.completed || Object.keys(a.results).length > 0 || Object.keys(a.answers).length > 0);
+  });
+
+  function resetOnePaper(paper: Paper) {
+    const key = `paper:${paper.id}`;
+    const info = attemptInfo(data.attempts[key], paper.questions);
+    if (info.done > 0) setBest(key, info.pct);
+    clearAttempts([key, `${key}:retry`]);
+    setConfirmKey(null);
+  }
+
+  function resetAllPapers() {
+    const keys: string[] = [];
+    for (const { paper } of papers) {
+      const key = `paper:${paper.id}`;
+      const info = attemptInfo(data.attempts[key], paper.questions);
+      if (info.done > 0) setBest(key, info.pct);
+      keys.push(key, `${key}:retry`);
+    }
+    clearAttempts(keys);
+    setConfirmKey(null);
+  }
 
   return (
     <div className="space-y-6">
@@ -266,14 +291,48 @@ function PractiseTab({
       </section>
 
       <section aria-labelledby="pr-papers">
-        <h2 id="pr-papers" className="section-title">
-          📝 Practice papers
-        </h2>
-        <p className="text-sm text-ink-2">Multiple-choice papers first, then papers with short and written answers. Your place is saved as you go.</p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 id="pr-papers" className="section-title">
+            📝 Practice papers
+          </h2>
+          {papers.length ? (
+            <button
+              type="button"
+              className="btn btn-ghost btn-sm min-h-9"
+              disabled={!hasAnyPaperProgress}
+              onClick={() => setConfirmKey("__ALL__")}
+            >
+              ↺ Reset all papers in this topic
+            </button>
+          ) : null}
+        </div>
+        <p className="mt-1 text-sm text-ink-2">Multiple-choice papers first, then papers with short and written answers. Your place is saved as you go.</p>
+        {confirmKey === "__ALL__" ? (
+          <div
+            role="alertdialog"
+            aria-label="Confirm reset all papers"
+            className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-warn bg-warn-soft p-3.5 text-sm"
+          >
+            <p className="min-w-0 flex-1">
+              Clear your answers for all practice papers in this topic? Your best scores stay in My Progress.
+            </p>
+            <div className="flex flex-wrap items-center gap-2">
+              <button type="button" className="btn btn-secondary btn-sm border-bad bg-bad-soft text-bad" onClick={resetAllPapers}>
+                Confirm reset
+              </button>
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => setConfirmKey(null)}>
+                Cancel
+              </button>
+            </div>
+          </div>
+        ) : null}
         {papers.length ? (
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             {papers.map(({ paper, mcq }) => {
-              const info = attemptInfo(data.attempts[`paper:${paper.id}`], paper.questions);
+              const key = `paper:${paper.id}`;
+              const info = attemptInfo(data.attempts[key], paper.questions);
+              const best = data.bests[key];
+              const confirming = confirmKey === paper.id;
               return (
                 <li key={paper.id} className="card flex flex-col p-4">
                   <div className="flex items-start justify-between gap-2">
@@ -283,9 +342,12 @@ function PractiseTab({
                   <div className="mt-1 text-sm text-ink-2">
                     {paper.questions.length} question{paper.questions.length === 1 ? "" : "s"}
                   </div>
-                  <div className={`mt-2 text-sm font-bold ${statusClass(info)}`}>{info.text}</div>
+                  <div className="mt-2 flex flex-wrap items-center gap-2">
+                    <span className={`text-sm font-bold ${statusClass(info)}`}>{info.text}</span>
+                    {best !== undefined ? <span className="chip border-0 bg-accent-soft text-warn">Best: {best}%</span> : null}
+                  </div>
                   <ProgressLine info={info} total={paper.questions.length} />
-                  <div className="mt-auto pt-3">
+                  <div className="mt-auto flex flex-wrap items-center gap-2 pt-3">
                     <button
                       type="button"
                       className={`btn btn-sm min-h-10 ${info.state === "progress" ? "btn-primary" : "btn-secondary"}`}
@@ -294,7 +356,39 @@ function PractiseTab({
                     >
                       {ACTION_LABEL[info.state]}
                     </button>
+                    {info.state !== "new" && !confirming ? (
+                      <button
+                        type="button"
+                        className="btn btn-ghost btn-sm min-h-10"
+                        onClick={() => setConfirmKey(paper.id)}
+                      >
+                        ↺ Reset &amp; redo
+                      </button>
+                    ) : null}
                   </div>
+                  {confirming ? (
+                    <div
+                      role="alertdialog"
+                      aria-label={`Confirm reset for ${paper.title}`}
+                      className="mt-3 rounded-xl border border-warn bg-warn-soft p-3 text-xs"
+                    >
+                      <p>
+                        Clear your answers for <strong>{paper.title}</strong>? Your best score stays in My Progress.
+                      </p>
+                      <div className="mt-2 flex flex-wrap justify-end gap-2">
+                        <button type="button" className="btn btn-ghost btn-sm" onClick={() => setConfirmKey(null)}>
+                          Cancel
+                        </button>
+                        <button
+                          type="button"
+                          className="btn btn-secondary btn-sm border-bad bg-bad-soft text-bad"
+                          onClick={() => resetOnePaper(paper)}
+                        >
+                          Confirm reset
+                        </button>
+                      </div>
+                    </div>
+                  ) : null}
                 </li>
               );
             })}

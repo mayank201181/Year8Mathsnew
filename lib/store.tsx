@@ -196,6 +196,7 @@ interface StoreValue {
   award: (key: string, amount: number) => number;
   saveAttempt: (key: string, state: AttemptState) => void;
   clearAttempt: (key: string) => void;
+  clearAttempts: (keys: string[]) => void;
   markSectionRead: (topicId: string, sectionId: string) => void;
   finishDaily: (correct: number, total: number) => number;
   setBest: (key: string, value: number) => boolean;
@@ -830,6 +831,28 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     [update],
   );
 
+  const clearAttempts = useCallback(
+    (keys: string[]) => {
+      if (!keys.length) return;
+      update((d) => {
+        const attempts = { ...d.attempts };
+        let removed = d.removed;
+        let changed = false;
+        const now = Date.now();
+        for (const key of keys) {
+          const cur = attempts[key];
+          if (!cur) continue;
+          delete attempts[key];
+          removed = withRemoved(removed, `attempt:${key}`, Math.max(now, cur.updatedAt + 1));
+          changed = true;
+        }
+        if (!changed) return d;
+        return { ...d, attempts, removed };
+      });
+    },
+    [update],
+  );
+
   const markSectionRead = useCallback(
     (topicId: string, sectionId: string) => {
       const key = `${topicId}#${sectionId}`;
@@ -955,6 +978,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       award,
       saveAttempt,
       clearAttempt,
+      clearAttempts,
       markSectionRead,
       finishDaily,
       setBest,
@@ -965,7 +989,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       flagQuestion,
       resetAll,
     }),
-    [status, mode, cloudAvailable, account, activeProfile, data, focusTopics, signup, login, logout, startGuest, leaveGuest, createProfile, importGuest, updateProfile, deleteProfile, selectProfile, switchProfile, retryLoad, refreshAccount, guestHasProgress, recordAnswer, recordSkill, award, saveAttempt, clearAttempt, markSectionRead, finishDaily, setBest, setGoalMinutes, setWeeklyDays, setFocusTopics, setLast, flagQuestion, resetAll],
+    [status, mode, cloudAvailable, account, activeProfile, data, focusTopics, signup, login, logout, startGuest, leaveGuest, createProfile, importGuest, updateProfile, deleteProfile, selectProfile, switchProfile, retryLoad, refreshAccount, guestHasProgress, recordAnswer, recordSkill, award, saveAttempt, clearAttempt, clearAttempts, markSectionRead, finishDaily, setBest, setGoalMinutes, setWeeklyDays, setFocusTopics, setLast, flagQuestion, resetAll],
   );
 
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
