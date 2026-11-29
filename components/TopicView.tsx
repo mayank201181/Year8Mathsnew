@@ -569,7 +569,7 @@ export function TopicView({
 
       <div ref={anchorRef} aria-hidden />
       <div className="no-print sticky top-[57px] z-20 -mx-4 mt-4 border-b border-line bg-bg/95 px-4 backdrop-blur">
-        <div ref={tabListRef} role="tablist" aria-label="Topic sections" className="nav-scroll relative -mb-px flex gap-1 overflow-x-auto">
+        <div ref={tabListRef} role="tablist" aria-label="Topic sections" className="relative -mb-px flex flex-wrap gap-1">
           {TABS.map((t, i) => {
             const active = t.id === tab;
             return (
