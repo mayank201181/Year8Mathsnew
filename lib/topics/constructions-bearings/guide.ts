@@ -471,7 +471,7 @@ export const guide: TopicGuide = {
         {
           title: "Choosing a scale",
           problem:
-            "Marcus must draw a park that measures 4.2 km by 2.8 km on A4 paper (about 27 cm by 19 cm). Is a scale of 1 cm : 100 m sensible? Suggest a better one.",
+            "Marcus must draw a park that measures 4.2 km by 2.8 km on A4 paper (about 30 cm by 21 cm). Is a scale of 1 cm : 100 m sensible? Suggest a better one.",
           steps: [
             "At 1 cm : 100 m, 4.2 km = 4200 m becomes 4200 ÷ 100 = 42 cm — far too long for the page.",
             "Try 1 cm : 200 m: 4200 ÷ 200 = 21 cm and 2800 ÷ 200 = 14 cm.",

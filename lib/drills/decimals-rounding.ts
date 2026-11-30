@@ -604,7 +604,7 @@ export const drills: Drill[] = [
         prompt,
         answer: { type: "number", value, allowFraction: false },
         solution,
-        hint: "Can you turn the denominator into 10, 100 or 1000?",
+        hint: "Can you turn the denominator into a power of 10 (10, 100, 1000, …)?",
         traps,
       };
     },

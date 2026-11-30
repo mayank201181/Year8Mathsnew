@@ -405,7 +405,7 @@ export const guide: TopicGuide = {
       ],
       keyPoints: [
         "Direct proportion means y = kx: a straight line through the origin.",
-        "k is the gradient, the rate and the unit value: {{k = y/x}} for any point on the line.",
+        "k is the gradient, the rate and the unit value: {{k = y/x}} for any point on the line except the origin.",
         "A straight line that misses the origin (y = mx + c with c ≠ 0) is NOT direct proportion.",
         "In a table, y ÷ x is the same for every pair.",
       ],

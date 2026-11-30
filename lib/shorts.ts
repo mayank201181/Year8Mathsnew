@@ -256,7 +256,7 @@ export const SHORTS: ShortClip[] = [
     "index": 4,
     "totalInTopic": 6,
     "title": "School",
-    "summary": "(−3)² = (−3) × (−3) = 9 · −3² = −(3 × 3) = −9 · √49 → 7 or −7",
+    "summary": "(−3)² = (−3) × (−3) = 9 · −3² = −(3 × 3) = −9 · Square roots of 49 → 7 and −7",
     "startSec": 216.0,
     "endSec": 294.75,
     "durationSec": 78.75,
@@ -7241,7 +7241,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 110.04,
         "who": "Tara",
-        "text": "Okay, fine. Twelve wins three times out of four."
+        "text": "Okay, fine. Twelve wins two times out of three."
       },
       {
         "t": 113.58,
