@@ -88,7 +88,7 @@ L("centi", "But with no brackets, the square happens first and the minus sign wa
 L("teacher", "Exactly right. Wait. Who said that? Is that a monster in your pencil case?", mood="shock", shot="close")
 L("centi", "I'm a calculator. Please ignore the eyes.", mood="bored", shot="close")
 L("teacher", "Fine. Next. Every positive number has two square roots. The square roots of forty nine?", mood="teach", shot="close")
-L("tara", "Seven. And negative seven. Because negative seven squared is also forty nine.", mood="happy", shot="close", board="√49 → 7 or −7")
+L("tara", "Seven. And negative seven. Because negative seven squared is also forty nine.", mood="happy", shot="close", board="Square roots of 49 → 7 and −7")
 L("teacher", "Good. Order of operations. Ten, minus two times three, plus two squared.", mood="teach", shot="close",
   boardClear=True, board="10 − 2 × 3 + 2² = ?")
 L("tara", "Brackets first, then powers, then multiply and divide, then add and subtract. Two squared is four. Two times three is six. Ten minus six plus four. Eight.", mood="thinking", shot="close",

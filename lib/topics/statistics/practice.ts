@@ -1020,7 +1020,7 @@ export const practice: TopicPractice = {
             "The table shows how many bowls of ice kachang (in thousands) a dessert stall sold each quarter for two years.\n\n| | Jan–Mar | Apr–Jun | Jul–Sep | Oct–Dec |\n|---|---|---|---|---|\n| 2024 | 12 | 18 | 16 | 10 |\n| 2025 | 14 | 21 | 19 | 12 |\n\nThe data is plotted as a time-series graph. Describe (a) the **seasonal pattern** and (b) the **trend**. Use numbers from the table.",
           marks: 3,
           modelAnswer:
-            "(a) Seasonal pattern: in both years sales rise to a peak in Apr–Jun (18 thousand, then 21 thousand), stay fairly high in Jul–Sep, and are lowest in Oct–Dec (10 thousand, then 12 thousand), the cooler, wetter monsoon months. The graph zig-zags the same way each year.\n\n(b) Trend: every quarter of 2025 is higher than the same quarter of 2024, by 2 or 3 thousand bowls (12 → 14, 18 → 21, 16 → 19, 10 → 12). So the overall trend is upwards.",
+            "(a) Seasonal pattern: in both years sales rise to a peak in Apr–Jun (18 thousand, then 21 thousand), stay fairly high in Jul–Sep, and are lowest in Oct–Dec (10 thousand, then 12 thousand), the wetter end-of-year months. The graph zig-zags the same way each year.\n\n(b) Trend: every quarter of 2025 is higher than the same quarter of 2024, by 2 or 3 thousand bowls (12 → 14, 18 → 21, 16 → 19, 10 → 12). So the overall trend is upwards.",
           markScheme: [
             { point: "Peak in Apr–Jun, the highest quarter in both years", keywords: ["apr", "jun", "peak", "highest", "21", "18"] },
             {

@@ -68,7 +68,7 @@ L("centi", "The median. Put them in ORDER and take the middle one. Ten, twelve, 
   board="Median = middle value (in order) = $12")
 L("centi", "The mode is the most common value. Twelve again. And the range is the biggest minus the smallest. One hundred and fifty two minus ten. One hundred and forty two.", mood="teach", shot="close",
   board="Mode = $12 · Range = 152 − 10 = $142")
-L("tara", "Okay, fine. Twelve wins three times out of four.", mood="sad", shot="close")
+L("tara", "Okay, fine. Twelve wins two times out of three.", mood="sad", shot="close")
 L("centi", "Jun Wei's grandma is an outlier. One extreme value drags the mean way up. The median doesn't care. The median has boundaries.", mood="smug", shot="close",
   boardClear=True, board="Outlier drags the MEAN · MEDIAN resists", diagram=D_POCKET)
 L("dad", "Aha. So the TRUE average is twelve dollars. Exactly what you get already. Case closed.", mood="smug", shot="close")
