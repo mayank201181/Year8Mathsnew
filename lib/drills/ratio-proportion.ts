@@ -1283,11 +1283,11 @@ export const drills: Drill[] = [
       const wrongM = clean((S * back) / 100);
       traps.push({ spec: { type: "number", value: wrongM }, feedback: `You multiplied. Each ${cur.show(1)} costs S$${(back / 100).toFixed(2)}, so divide S$${S} by ${num(back / 100)}.` });
       return {
-        prompt: `The exchange rate is ${brate}. ${nm} changes S$${S} into ${cur.name}. How many ${cur.name} does ${nm} get? Give your answer to the nearest cent.`,
+        prompt: `The exchange rate is ${brate}. ${nm} changes S$${S} into ${cur.name}. How many ${cur.name} does ${nm} get? Give your answer to 2 decimal places.`,
         answer: { type: "number", value: F, display: cur.show(F) },
         solution: [
           `Each ${cur.show(1)} costs S$${(back / 100).toFixed(2)}, so divide: ${S} ÷ ${num(back / 100)} = ${quotient(S * 100, back)}`,
-          `To the nearest cent: ${cur.show(F)}.`,
+          `To 2 decimal places: ${cur.show(F)}.`,
         ],
         hint: "How many lots of S$" + (back / 100).toFixed(2) + " fit into S$" + S + "?",
         traps,
@@ -1548,12 +1548,12 @@ export const drills: Drill[] = [
       const keep = c.speed ? `Inverse proportion: speed × time stays the same, ${x1} × ${y1} = ${P}.` : `Inverse proportion: ${c.stays} stays the same, ${x1} × ${y1} = ${P} ${c.pu}.`;
       if (mode === "askY") {
         const direct = (y1 * x2) / x1;
-        if (Number.isInteger(direct * 100) && Math.abs(direct - y2) > 1e-9) traps.push({ spec: { type: "number", value: clean(direct) }, feedback: `That's direct proportion. With ${c.speed ? (x2 > x1 ? "a faster speed" : "a slower speed") : `${x2 > x1 ? "more" : "fewer"} ${c.xw}`}, the time should go ${x2 > x1 ? "down" : "up"}. Multiply to find the total, then divide.` });
+        if (Number.isInteger(direct * 100) && Math.abs(direct - y2) > 1e-9) traps.push({ spec: { type: "number", value: clean(direct) }, feedback: `That's direct proportion. With ${c.speed ? (x2 > x1 ? "a faster speed" : "a slower speed") : `${x2 > x1 ? "more" : "fewer"} ${c.xw}`}, ${c.xw === "hikers" ? `the rice should last ${x2 > x1 ? "fewer" : "more"} days` : `the time should go ${x2 > x1 ? "down" : "up"}`}. Multiply to find the total, then divide.` });
         return {
           prompt: `${c.lead(x1, y1)} ${c.askY(x2)}`,
           answer: { type: "number", value: y2 },
           solution: [keep, `${P} ÷ ${x2} = ${y2} ${c.yw}.`],
-          hint: `Will ${c.speed ? (x2 > x1 ? "a faster speed" : "a slower speed") : `${x2 > x1 ? "more" : "fewer"} ${c.xw}`} take more time or less? Multiply the two numbers you know.`,
+          hint: c.xw === "hikers" ? `Will the rice last longer or run out sooner with ${x2 > x1 ? "more" : "fewer"} hikers? Multiply the two numbers you know.` : `Will ${c.speed ? (x2 > x1 ? "a faster speed" : "a slower speed") : `${x2 > x1 ? "more" : "fewer"} ${c.xw}`} take more time or less? Multiply the two numbers you know.`,
           traps,
         };
       }
@@ -1569,7 +1569,7 @@ export const drills: Drill[] = [
         }
         ans = Math.abs(x2 - x1);
       }
-      if (!askMore && Number.isInteger(direct * 100) && Math.abs(direct - x2) > 1e-9) traps.push({ spec: { type: "number", value: clean(direct) }, feedback: c.speed ? `That's direct proportion. To take ${y2 < y1 ? "less" : "more"} time the bus must go ${y2 < y1 ? "faster" : "slower"}.` : `That's direct proportion. To take ${y2 < y1 ? "less" : "more"} time you need ${y2 < y1 ? "more" : "fewer"} ${c.xw}.` });
+      if (!askMore && Number.isInteger(direct * 100) && Math.abs(direct - x2) > 1e-9) traps.push({ spec: { type: "number", value: clean(direct) }, feedback: c.speed ? `That's direct proportion. To take ${y2 < y1 ? "less" : "more"} time the bus must go ${y2 < y1 ? "faster" : "slower"}.` : c.xw === "hikers" ? `That's direct proportion. For the rice to last ${y2 < y1 ? "fewer" : "more"} days there must be ${y2 < y1 ? "more" : "fewer"} hikers.` : `That's direct proportion. To take ${y2 < y1 ? "less" : "more"} time you need ${y2 < y1 ? "more" : "fewer"} ${c.xw}.` });
       if (askMore && x2 !== ans) traps.push({ spec: { type: "number", value: x2 }, feedback: c.speed ? `That's the new speed. The question asks how much faster than ${x1} km/h it is.` : `That's the total number of ${c.xw}. The question asks how many ${reduce ? "fewer" : "more"} than ${x1}.` });
       return {
         prompt: `${c.lead(x1, y1)} ${askMore ? c.more(y2) : c.askX(y2)}`,

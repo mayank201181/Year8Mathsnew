@@ -820,7 +820,7 @@ export const drills: Drill[] = [
           const toSpec = (r: Q): AnswerSpec => (r[1] === 1 ? { type: "number", value: r[0] } : decimal ? { type: "number", value: clean(r[0] / r[1]) } : { type: "fraction", n: r[0], d: r[1] });
           if (x[0] < 0 && t.some(([, p]) => p === 2)) {
             const wrong = qsum(t.map(([c, p]) => qmul(q(c), p === 2 ? qmul(q(-1), qpow(x, 2)) : qpow(x, p))));
-            traps.push({ spec: toSpec(wrong), feedback: `Square the whole negative number: ${M(`${xs}^2 = ${qin(qpow(x, 2))}`)} — a negative times a negative is positive. Then use the sign in front of the term.` });
+            traps.push({ spec: toSpec(wrong), feedback: `Square the whole negative number: ${M(`${xs}^2 = ${decimal ? clean(Math.pow(x[0] / x[1], 2)) : qin(qpow(x, 2))}`)} — a negative times a negative is positive. Then use the sign in front of the term.` });
           }
           if (x[0] < 0 && t.some(([, p]) => p === 3)) {
             const wrong = qsum(t.map(([c, p]) => qmul(q(c), p === 3 ? qmul(q(-1), qpow(x, 3)) : qpow(x, p))));
