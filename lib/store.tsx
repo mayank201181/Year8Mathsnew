@@ -22,6 +22,7 @@ import { emptyProgress, mergeProgress, normalizeProgress, progressDelta, samePro
 import { createProgressSaveQueue, withProgressTimeout, type ProgressSaveSnapshot } from "./progressSaveQueue";
 import { DRILL_STAR_CAP, nextSrs, skillLevel, slipKey, starsFor, updateSkill } from "./learning";
 import { todayISO } from "./dates";
+import { readVisitorName, subscribeVisitorName } from "./visitor";
 
 export type Status = "loading" | "anon" | "no-profile" | "ready" | "load-error";
 export type Mode = "cloud" | "guest";
@@ -306,6 +307,15 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
+  // Guest mode shows the visitor's first name (asked once per device); follow "Change name".
+  useEffect(
+    () =>
+      subscribeVisitorName(() => {
+        setActiveProfile((p) => (p && p.id === GUEST_PROFILE.id ? { ...p, name: readVisitorName() ?? p.name } : p));
+      }),
+    [],
+  );
+
   // ---------------------------------------------------------------- loading
   const loadGuest = useCallback(() => {
     ++loadVersion.current;
@@ -322,7 +332,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     doc = { ...doc, analytics: pushLog({ ...doc, analytics: { ...doc.analytics, sessionCount: doc.analytics.sessionCount + 1 } }, "start") };
     setMode("guest");
     setAccount(null);
-    setActiveProfile(GUEST_PROFILE);
+    setActiveProfile({ ...GUEST_PROFILE, name: readVisitorName() ?? GUEST_PROFILE.name });
     setData(doc);
     lsSet(k.mode, "guest");
     canSaveRef.current = true;

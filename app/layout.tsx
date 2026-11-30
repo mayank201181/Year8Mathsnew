@@ -3,6 +3,7 @@ import { Nunito } from "next/font/google";
 import "./globals.css";
 import { StoreProvider } from "@/lib/store";
 import { AppGate } from "@/components/AppGate";
+import { NameGate } from "@/components/NameGate";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 
 const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: "swap" });
@@ -35,9 +36,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-screen antialiased">
         <ErrorBoundary>
-          <StoreProvider>
-            <AppGate>{children}</AppGate>
-          </StoreProvider>
+          <NameGate app="Year8Mathsnew">
+            <StoreProvider>
+              <AppGate>{children}</AppGate>
+            </StoreProvider>
+          </NameGate>
         </ErrorBoundary>
       </body>
     </html>
