@@ -92,8 +92,8 @@ CHAPTERS = [
              "cap": "**Cal:** Temperature check. Ulaanbaatar rises from **−26 °C** to **−14 °C**. Final minus start: −14 − (−26) = −14 + 26 = **+12 °C**. Singapore at 31 °C minus Harbin at −19 °C? **50 degrees**.",
              "say": "Temperature check. Ulaanbaatar rises from minus twenty six degrees Celsius to minus fourteen degrees. Final minus start: minus fourteen minus negative twenty six equals minus fourteen plus twenty six, which is plus twelve degrees. Singapore at thirty one minus Harbin at minus nineteen? Fifty degrees."},
             {"id": "bank", "who": "nadia",
-             "cap": "**Nadia:** Same with Priya's bank balance: **−$38**, pay in **$50** to reach **$12**, take out a **$27** phone bill to hit **−$15**, plus a **$5** overdrawn fee — final balance **−$20**.",
-             "say": "Same with Priya's bank balance: minus thirty eight dollars, pay in fifty dollars to reach twelve dollars, take out a twenty seven dollar phone bill to hit minus fifteen, plus a five dollar overdrawn fee: final balance minus twenty dollars."},
+             "cap": "**Nadia:** Same with Priya's bank balance: **−$38**, pay in **$50** to reach **$12**, take out a **$27** phone bill to hit **−$15**, minus a **$5** overdrawn fee — final balance **−$20**.",
+             "say": "Same with Priya's bank balance: minus thirty eight dollars, pay in fifty dollars to reach twelve dollars, take out a twenty seven dollar phone bill to hit minus fifteen, minus a five dollar overdrawn fee: final balance minus twenty dollars."},
         ],
     },
 
