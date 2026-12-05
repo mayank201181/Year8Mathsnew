@@ -1,0 +1,587 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Tipping the Balance",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 45.139,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 0.6,
+     "end": 7.277,
+     "cap": "Room 8M, Bukit Timah. A level brass scale holds three mystery bags and 4 kg against 19 kg.",
+     "who": "narr"
+    },
+    {
+     "id": "minus1",
+     "start": 7.577,
+     "end": 12.335,
+     "cap": "**Minus:** Easy! Grab the 4 kg off the left pan and — WHOA! Why is the scale crashing?!",
+     "who": "minus"
+    },
+    {
+     "id": "tan1",
+     "start": 12.635,
+     "end": 18.544,
+     "cap": "**Mrs Tan:** You only cleared ONE pan, Minus! Equations stay true only when you do the same move to **both** sides.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "cal1",
+     "start": 18.844,
+     "end": 26.673,
+     "cap": "**Cal:** Meanwhile, someone wrote **4(x + 3) = 4x + 3**. They multiplied x and abandoned the 3!",
+     "who": "cal"
+    },
+    {
+     "id": "nadia1",
+     "start": 26.973,
+     "end": 33.331,
+     "cap": "**Nadia:** And the Sentosa ride sign said taller than 120 cm — so my 120 cm cousin got turned away!",
+     "who": "nadia"
+    },
+    {
+     "id": "tan2",
+     "start": 33.631,
+     "end": 39.967,
+     "cap": "**Mrs Tan:** Today Room 8M unlocks unknowns with the **balance method** — and pins down ranges with **inequalities**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 40.267,
+     "end": 43.339,
+     "cap": "**ZERO TO HERO** — Episode 10: Tipping the Balance.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "title": "Balance & two-step equations",
+   "short": "Balance method",
+   "card": true,
+   "start": 45.139,
+   "end": 117.159,
+   "lines": [
+    {
+     "id": "vocab",
+     "start": 46.939,
+     "end": 53.019,
+     "cap": "**Mrs Tan:** An **equation** says two expressions are equal. The letter is the **unknown**, and **solving** finds its **solution**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "scale1",
+     "start": 53.319,
+     "end": 61.063,
+     "cap": "**Mrs Tan:** Here **3x + 4 = 19**. Take 4 kg off **both** pans so the scale stays level: **3x = 15**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "scale2",
+     "start": 61.363,
+     "end": 68.211,
+     "cap": "**Nadia:** Share **both** pans into 3 equal parts: **x = 5**! Check in the original: **3 × 5 + 4 = 19** ✓!",
+     "who": "nadia"
+    },
+    {
+     "id": "zero",
+     "start": 68.511,
+     "end": 78.644,
+     "cap": "**Cal:** One forbidden move: never divide by **zero**! **0 × 3 = 0 × 7** is true, yet dividing by 0 claims **3 = 7**.",
+     "who": "cal"
+    },
+    {
+     "id": "socks",
+     "start": 78.944,
+     "end": 89.888,
+     "cap": "**Nadia:** Work backwards with **inverse operations** (+ with −, × with ÷) — **socks and shoes**! In **5x − 3 = 27**: add 3 (**5x = 30**), divide by 5 (**x = 6**).",
+     "who": "nadia"
+    },
+    {
+     "id": "shapes",
+     "start": 90.188,
+     "end": 103.841,
+     "cap": "**Indi:** Fractions and negatives are totally normal! **3x + 4 = 6** gives **x = 2/3**. And **6x + 11 = 2** gives **6x = −9**, so **x = −3/2** (or −1.5).",
+     "who": "indi"
+    },
+    {
+     "id": "subx",
+     "start": 104.141,
+     "end": 116.259,
+     "cap": "**Minus:** Subtracted x? In **20 − 3x = 8**, add **3x**: **20 = 8 + 3x**, **12 = 3x**, **x = 4**. And in **3x = 12**, divide by 3 — never subtract 3!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "brackets",
+   "title": "Brackets & unknowns both sides",
+   "short": "Brackets & both",
+   "card": true,
+   "start": 117.159,
+   "end": 205.073,
+   "lines": [
+    {
+     "id": "area",
+     "start": 118.959,
+     "end": 128.473,
+     "cap": "**Mrs Tan:** To **expand** a bracket, multiply **every** term inside. A rectangle 4 tall and (x + 3) wide has area **4(x + 3) = 4x + 12** — the **distributive law**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "routes",
+     "start": 128.773,
+     "end": 140.272,
+     "cap": "**Nadia:** In **4(x + 3) = 20**, divide by 4 first: **x + 3 = 5**, **x = 2**. For **4(x + 3) = 18**, expand instead: **4x + 12 = 18**, **x = 3/2**.",
+     "who": "nadia"
+    },
+    {
+     "id": "negbrk",
+     "start": 140.572,
+     "end": 153.543,
+     "cap": "**Minus:** A negative outside flips every sign: **−2(x − 3) = −2x + 6**! In **5(x + 1) − 2(x − 3) = 26**, collect **like terms** (matching letter parts): **3x + 11 = 26**, so **x = 5**!",
+     "who": "minus"
+    },
+    {
+     "id": "bikes",
+     "start": 153.843,
+     "end": 164.403,
+     "cap": "**Nadia:** East Coast Park bikes! Bike stall A costs **$3 + $5/hr** (**5h + 3**); bike stall B costs **$15 + $2/hr** (**2h + 15**). When are they equal?",
+     "who": "nadia"
+    },
+    {
+     "id": "barsolve",
+     "start": 164.703,
+     "end": 173.001,
+     "cap": "**Nadia:** Set **5h + 3 = 2h + 15**. Chop **2h** off both bars: **3h + 3 = 15**, **3h = 12**, **h = 4 hours** — both **$23**!",
+     "who": "nadia"
+    },
+    {
+     "id": "larger",
+     "start": 173.301,
+     "end": 184.587,
+     "cap": "**Mrs Tan:** Collect x on the side with the **larger coefficient** (the number multiplying x). In **2x + 9 = 5x − 6**, subtract 2x: **9 = 3x − 6**, **15 = 3x**, **x = 5**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "combo",
+     "start": 184.887,
+     "end": 196.556,
+     "cap": "**Cal:** Brackets plus negative x: **4(2x − 1) = 11 − 2x**. Expand to **8x − 4 = 11 − 2x**, add **2x** and **4**: **10x = 15**, so **x = 3/2**.",
+     "who": "cal"
+    },
+    {
+     "id": "surprise",
+     "start": 196.856,
+     "end": 204.173,
+     "cap": "**Indi:** If all x's vanish: **6 = 6** (like **3(x + 2) = 3x + 6**) is an **identity** — true for every x! **6 = 5** means **no solution**!",
+     "who": "indi"
+    }
+   ]
+  },
+  {
+   "id": "fractions",
+   "title": "Equations with fractions",
+   "short": "Fractions",
+   "card": true,
+   "start": 205.073,
+   "end": 278.585,
+   "lines": [
+    {
+     "id": "clear",
+     "start": 206.873,
+     "end": 218.095,
+     "cap": "**Mrs Tan:** A fraction bar means divide, so multiply by the denominator to **clear the fraction**! In **x/3 + 2 = 7**, subtract 2 (**x/3 = 5**), then × 3: **x = 15**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "whole",
+     "start": 218.395,
+     "end": 229.595,
+     "cap": "**Nadia:** A whole side over one denominator — **(2x − 1)/5 = 3** — hides invisible brackets! Multiply by 5 first: **2x − 1 = 15**, **2x = 16**, **x = 8**.",
+     "who": "nadia"
+    },
+    {
+     "id": "recip",
+     "start": 229.895,
+     "end": 239.857,
+     "cap": "**Indi:** For **(2/3)x = 8**, times 3 (**2x = 24**) and divide by 2 (**x = 12**) — or multiply by the **reciprocal**, the flipped fraction **3/2**, in one leap!",
+     "who": "indi"
+    },
+    {
+     "id": "lcm",
+     "start": 240.157,
+     "end": 253.213,
+     "cap": "**Mrs Tan:** Several denominators? Multiply **every term** by their **LCM** (lowest common multiple). In **x/2 + x/3 = 10**, × 6 gives **3x + 2x = 60**, **x = 12**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "bothf",
+     "start": 253.513,
+     "end": 266.825,
+     "cap": "**Cal:** Fractions on both sides: **(x + 1)/2 = (x + 5)/3**. Times 6: **3(x + 1) = 2(x + 5)** → **3x + 3 = 2x + 10**, so **x = 7**.",
+     "who": "cal"
+    },
+    {
+     "id": "trap",
+     "start": 267.125,
+     "end": 277.685,
+     "cap": "**Cal:** Classic trap! In **x/4 + 3 = 5**, multiplying by 4 hits **every** term: **x + 12 = 20** (**x = 8**), NOT x + 3 = 20!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "forming",
+   "title": "Forming equations from words",
+   "short": "Word problems",
+   "card": true,
+   "start": 278.585,
+   "end": 347.852,
+   "lines": [
+    {
+     "id": "consec",
+     "start": 280.385,
+     "end": 291.735,
+     "cap": "**Nadia:** Three **consecutive** whole numbers (in a row) add to 96: **n + (n + 1) + (n + 2) = 96** → **3n + 3 = 96**, **n = 31** → **31, 32, 33**! Always a multiple of 3, so never 100.",
+     "who": "nadia"
+    },
+    {
+     "id": "routine",
+     "start": 292.035,
+     "end": 302.467,
+     "cap": "**Mrs Tan:** Four steps: **Define** the letter with units, **Express** the rest, **Form** an equation, **Solve** and answer! '5 less than n' is **n − 5**; consecutive odds or evens are **n, n + 2, n + 4**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "perim",
+     "start": 302.767,
+     "end": 314.841,
+     "cap": "**Cal:** Rectangle length **(2x + 3) cm**, width **x cm**, perimeter **36 cm**: **2(2x + 3) + 2x = 36** → **6x + 6 = 36** → **x = 5**, so length is **13 cm**!",
+     "who": "cal"
+    },
+    {
+     "id": "angles",
+     "start": 315.141,
+     "end": 327.109,
+     "cap": "**Mrs Tan:** Straight line and triangle add to **180°**; point and quadrilateral to **360°**. Here **(3x + 10) + (2x + 20) = 180** → **5x + 30 = 180** → **x = 30**: **100° and 80°**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "ages",
+     "start": 327.409,
+     "end": 340.252,
+     "cap": "**Nadia:** Aisha is **3j**, brother Jun is **j**. In 6 years she's twice his age: **3j + 6 = 2(j + 6)** → **3j + 6 = 2j + 12** → **j = 6**. Jun is **6**, Aisha is **18**!",
+     "who": "nadia"
+    },
+    {
+     "id": "finish",
+     "start": 340.552,
+     "end": 346.952,
+     "cap": "**Nadia:** Check the story: in 6 years they're 12 and 24 — **24 = 2 × 12** ✓! Remember, **x** is often just a stepping stone.",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "inequalities",
+   "title": "Inequalities, number lines & flip",
+   "short": "Inequalities",
+   "card": true,
+   "start": 347.852,
+   "end": 449.719,
+   "lines": [
+    {
+     "id": "limits",
+     "start": 349.652,
+     "end": 361.855,
+     "cap": "**Nadia:** Now for ranges: an **inequality** gives a whole **range** of answers. Lift 'Maximum 8 people' is **p ≤ 8** (8 allowed); Sentosa 'taller than 120 cm' is **h > 120** (120 NOT allowed!).",
+     "who": "nadia"
+    },
+    {
+     "id": "syms",
+     "start": 362.155,
+     "end": 371.499,
+     "cap": "**Mrs Tan:** Four symbols: **<**, **>**, **≤**, **≥**. **Small end, small number** — the point faces the smaller value, so **x < 4** and **4 > x** match.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "circles",
+     "start": 371.799,
+     "end": 381.868,
+     "cap": "**Nadia:** On a number line: **a line underneath fills the circle in**! **≤** and **≥** take a **closed circle ●** (included); **<** and **>** take an **open circle ○** (excluded).",
+     "who": "nadia"
+    },
+    {
+     "id": "twoside",
+     "start": 382.168,
+     "end": 393.965,
+     "cap": "**Mrs Tan:** For **−2 < x ≤ 3**, draw an open circle at −2, a closed circle at 3, and join them. The **integers** (whole numbers, including negatives and 0) are **−1, 0, 1, 2, 3**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "solve",
+     "start": 394.265,
+     "end": 409.519,
+     "cap": "**Mrs Tan:** Balance works the same for +, −, and ×/÷ by a **positive**! **3x − 5 > 10** → **x > 5** (a range, never x = 5!). And **7x + 2 ≤ 4x + 14** → **x ≤ 4**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hawker",
+     "start": 409.819,
+     "end": 424.219,
+     "cap": "**Nadia:** Budgets! Zara has $20 for a $2 drink and $4 plates: **4p + 2 ≤ 20** → **p ≤ 4.5**, so **4 plates** (round down; buses round up!). Coach: **250 + 12s ≤ 730** → **s ≤ 40**.",
+     "who": "nadia"
+    },
+    {
+     "id": "flip1",
+     "start": 424.519,
+     "end": 434.908,
+     "cap": "**Minus:** Stretch warning! In **−2x < 6**, test **x = 0** (0 < 6 ✓) and **x = −5** (10 < 6 ✗)! Dividing by a negative **flips** the sign: **x > −3**, NOT x < −3!",
+     "who": "minus"
+    },
+    {
+     "id": "flip2",
+     "start": 435.208,
+     "end": 448.819,
+     "cap": "**Mrs Tan:** Times **−1** reflects the number line across 0: **2 < 5**, yet **−2 > −5**! For **11 − 3x ≥ 2**, flip **−3x ≥ −9** to **x ≤ 3** — or add **3x** first so x stays positive!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "simultaneous",
+   "title": "Simultaneous equations (stretch)",
+   "short": "Simultaneous",
+   "card": true,
+   "start": 449.719,
+   "end": 521.908,
+   "lines": [
+    {
+     "id": "boba",
+     "start": 451.519,
+     "end": 462.079,
+     "cap": "**Nadia:** Stretch at the bubble-tea stall! **2t + w = 11** and **t + w = 7**. Subtract the orders: the waffle vanishes, so 1 tea is **$4** and 1 waffle is **$3**!",
+     "who": "nadia"
+    },
+    {
+     "id": "def",
+     "start": 462.379,
+     "end": 473.131,
+     "cap": "**Mrs Tan:** Two equations true together are **simultaneous equations**, solved by a **pair** of values. Cancelling one letter is **elimination**: **SSS — Same Signs Subtract**; opposite signs, **add**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "sub",
+     "start": 473.431,
+     "end": 483.543,
+     "cap": "**Nadia:** Same signs: **3x + y = 14** and **x + y = 6**. Subtract: **2x = 8**, **x = 4**. Substitute: **y = 2**. Check: **3 × 4 + 2 = 14** ✓!",
+     "who": "nadia"
+    },
+    {
+     "id": "add",
+     "start": 483.843,
+     "end": 495.832,
+     "cap": "**Minus:** Opposite signs: **2x + 3y = 13** and **5x − 3y = 1**. Add to cancel **3y**: **7x = 14**, **x = 2**. Substitute: **4 + 3y = 13**, **y = 3**. Check: **10 − 9 = 1** ✓!",
+     "who": "minus"
+    },
+    {
+     "id": "scale",
+     "start": 496.132,
+     "end": 510.596,
+     "cap": "**Cal:** No matching coefficients? In **x + 2y = 8** and **3x + y = 9**, times the first by 3 (**3x + 6y = 24**), subtract (**5y = 15**, **y = 3**), then **x = 2**!",
+     "who": "cal"
+    },
+    {
+     "id": "graph",
+     "start": 510.896,
+     "end": 521.008,
+     "cap": "**Mrs Tan:** On a graph, each equation is a straight line! **x + y = 7** and **x − y = 1** cross at one exact point: **(4, 3)**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 521.908,
+   "end": 591.753,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 523.708,
+     "end": 528.209,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six exam traps that save easy marks.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 528.509,
+     "end": 536.445,
+     "cap": "**Nadia:** **Socks and shoes** (undo in reverse). **Small end, small number**. **Line underneath fills the circle**. And **SSS — Same Signs Subtract**!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 536.745,
+     "end": 547.497,
+     "cap": "**Cal:** Trap 1: bracket slips! **4(x + 3) = 4x + 12**, NOT 4x + 3. And **−2(x − 3) = −2x + 6**!",
+     "who": "cal"
+    },
+    {
+     "id": "t2",
+     "start": 547.797,
+     "end": 558.464,
+     "cap": "**Minus:** Trap 2: 'moving across' or sign slips! **3x = 12** gives **x = 4** (divide!), and **5x − 2 = 2x + 13** gives **3x = 15**, NOT 11!",
+     "who": "minus"
+    },
+    {
+     "id": "t3",
+     "start": 558.764,
+     "end": 568.855,
+     "cap": "**Indi:** Trap 3: multiplying only ONE term to clear fractions! In **x/4 + 3 = 5**, × 4 gives **x + 12 = 20** (**x = 8**), NOT x + 3 = 20!",
+     "who": "indi"
+    },
+    {
+     "id": "t4",
+     "start": 569.155,
+     "end": 574.637,
+     "cap": "**Nadia:** Trap 4: stopping at **x** in word problems — or skipping the check! Answer what's asked, and substitute back.",
+     "who": "nadia"
+    },
+    {
+     "id": "t5",
+     "start": 574.937,
+     "end": 583.023,
+     "cap": "**Mrs Tan:** Trap 5: wrong number-line circle, or writing **x = 5** for an inequality! Keep **x > 5** and check both end values.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "t6",
+     "start": 583.323,
+     "end": 590.853,
+     "cap": "**Minus:** Trap 6: forgetting to **flip** when dividing by a negative! **−2x < 6** reverses to **x > −3**!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 591.753,
+   "end": 700.595,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 593.553,
+     "end": 598.161,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 598.461,
+     "end": 605.16,
+     "cap": "**Mrs Tan:** Question 1: Solve **4x − 7 = 21**, and **3(x − 4) = 21**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 609.46,
+     "end": 615.156,
+     "cap": "**Nadia:** **x = 7** (4x = 28) and **x = 11** (divide by 3 for x − 4 = 7, add 4)!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 615.456,
+     "end": 620.085,
+     "cap": "**Cal:** Question 2: Solve **2x + 9 = 5x − 6**.",
+     "who": "cal"
+    },
+    {
+     "id": "a2",
+     "start": 624.385,
+     "end": 632.513,
+     "cap": "**Cal:** **x = 5**! Subtract 2x (**9 = 3x − 6**), add 6 (**15 = 3x**), divide by 3: **x = 5**!",
+     "who": "cal"
+    },
+    {
+     "id": "q3",
+     "start": 632.813,
+     "end": 636.995,
+     "cap": "**Indi:** Question 3: Solve **(2x − 1)/5 = 3**.",
+     "who": "indi"
+    },
+    {
+     "id": "a3",
+     "start": 641.295,
+     "end": 648.271,
+     "cap": "**Indi:** **x = 8**! Times 5 (**2x − 1 = 15**), add 1 (**2x = 16**), divide by 2: **x = 8**!",
+     "who": "indi"
+    },
+    {
+     "id": "q4",
+     "start": 648.571,
+     "end": 655.696,
+     "cap": "**Minus:** Question 4: List integers in **−2 < n ≤ 3**, and solve **−2x < 6**!",
+     "who": "minus"
+    },
+    {
+     "id": "a4",
+     "start": 659.996,
+     "end": 666.652,
+     "cap": "**Minus:** **−1, 0, 1, 2, 3** (−2 open, 3 closed!), and divide by −2 and flip: **x > −3**!",
+     "who": "minus"
+    },
+    {
+     "id": "q5",
+     "start": 666.952,
+     "end": 672.733,
+     "cap": "**Mrs Tan:** Question 5 (Stretch): Solve **3x + y = 14** and **x + y = 6**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a5",
+     "start": 677.033,
+     "end": 683.604,
+     "cap": "**Nadia:** **x = 4, y = 2**! Same Signs Subtract gives **2x = 8** (**x = 4**), then **y = 2**!",
+     "who": "nadia"
+    },
+    {
+     "id": "outro",
+     "start": 683.904,
+     "end": 687.68,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 687.98,
+     "end": 692.887,
+     "cap": "**Minus:** Good news, Mrs Tan — I re-balanced the brass scale! Both pans are dead level!",
+     "who": "minus"
+    },
+    {
+     "id": "sting2",
+     "start": 693.187,
+     "end": 699.395,
+     "cap": "**Cal:** Because you put ME in the right pan! Three bags of x plus four equals one furious calculator!",
+     "who": "cal"
+    }
+   ]
+  }
+ ],
+ "total": 700.595
+}

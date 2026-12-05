@@ -1,0 +1,580 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Off the Charts!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 46.356,
+   "lines": [
+    {
+     "id": "park",
+     "start": 0.6,
+     "end": 6.019,
+     "cap": "East Coast Park, Singapore. Thursday morning. Nadia tests a tiny school drone over a giant grid.",
+     "who": "narr"
+    },
+    {
+     "id": "nadia1",
+     "start": 6.319,
+     "end": 12.441,
+     "cap": "**Nadia:** My drone flies from **A(−3, −2)** to **B(5, 4)** and stops halfway. Where does it hover?",
+     "who": "nadia"
+    },
+    {
+     "id": "room",
+     "start": 12.741,
+     "end": 17.392,
+     "cap": "Meanwhile, in Room 8M, Cal has hijacked the whiteboard — and started a graph riot.",
+     "who": "narr"
+    },
+    {
+     "id": "cal1",
+     "start": 17.692,
+     "end": 23.175,
+     "cap": "**Cal:** Three sits on the x-axis. Therefore, **x = 3** is obviously horizontal.",
+     "who": "cal"
+    },
+    {
+     "id": "minus1",
+     "start": 23.475,
+     "end": 29.064,
+     "cap": "**Minus:** WRONG! And you called a downhill gradient of **−2** a **+2**! You threw me off the slope!",
+     "who": "minus"
+    },
+    {
+     "id": "indi1",
+     "start": 29.364,
+     "end": 33.012,
+     "cap": "**Indi:** While you argue, can I sneak **y = x²** onto the board?",
+     "who": "indi"
+    },
+    {
+     "id": "tan1",
+     "start": 33.312,
+     "end": 41.269,
+     "cap": "**Mrs Tan:** Not today, Indi. Today Room 8M learns how **y = mx + c** draws straight lines — and how graphs tell real stories.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 41.569,
+     "end": 44.556,
+     "cap": "**ZERO TO HERO** — Episode 12: Off the Charts!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "coords",
+   "title": "Coordinates, midpoints & special lines",
+   "short": "Coords & lines",
+   "card": true,
+   "start": 46.356,
+   "end": 139.583,
+   "lines": [
+    {
+     "id": "plane",
+     "start": 48.156,
+     "end": 57.884,
+     "cap": "**Mrs Tan:** A **coordinate pair (x, y)** fixes a point on the **Cartesian plane**, where the **x-axis** and **y-axis** meet at the **origin (0, 0)**. Across first, then up or down.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "quads",
+     "start": 58.184,
+     "end": 70.728,
+     "cap": "**Nadia:** Order matters: **(2, 5) ≠ (5, 2)**! Four **quadrants** run anticlockwise from top right: First **(+, +)**, Second **(−, +)**, Third **(−, −)**, Fourth **(+, −)**. Points on axes like **(0, 5)** sit in no quadrant.",
+     "who": "nadia"
+    },
+    {
+     "id": "drone",
+     "start": 71.028,
+     "end": 79.775,
+     "cap": "**Nadia:** Now my drone! **A(−3, −2)** to **B(5, 4)** is **8 across** and **6 up**. Halfway is **4 across, 3 up** — landing at **M(1, 1)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "midform",
+     "start": 80.075,
+     "end": 90.72,
+     "cap": "**Mrs Tan:** Notice 1 is the **mean** — average — of −3 and 5, and of −2 and 4. So **midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)**: add and halve each pair.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "midex",
+     "start": 91.02,
+     "end": 102.177,
+     "cap": "**Cal:** Midpoint of **P(−4, 7)** and **Q(6, −1)** is **(1, 3)**. And **(2, 5)** with **(7, −4)** gives **(4.5, 0.5)** — midpoints can be decimals.",
+     "who": "cal"
+    },
+    {
+     "id": "back",
+     "start": 102.477,
+     "end": 111.843,
+     "cap": "**Nadia:** Working backwards! If **M(2, −1)** is the midpoint of **A(−3, 4)** and **B**, step **+5 across, −5 down** from A to M, then repeat to reach **B(7, −6)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "vert",
+     "start": 112.143,
+     "end": 123.151,
+     "cap": "**Minus:** Fix Cal's blunder! Plot **(3, −1)**, **(3, 0)**, **(3, 5)**: x stays 3 while y roams freely, so **x = a** is **vertical** and **y = b** is **horizontal**! **x = 3** and **y = −2** cross at **(3, −2)**.",
+     "who": "minus"
+    },
+    {
+     "id": "diag",
+     "start": 123.451,
+     "end": 138.683,
+     "cap": "**Mrs Tan:** The **x-axis is y = 0**; the **y-axis is x = 0**. **y = x** rises at 45° with equal coordinates, meeting x = −3 at **(−3, −3)**; **y = −x** falls at 45° with opposite coordinates, meeting y = 4 at **(−4, 4)**.",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "plotting",
+   "title": "Plotting straight lines",
+   "short": "Plotting lines",
+   "card": true,
+   "start": 139.583,
+   "end": 202.64,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 141.383,
+     "end": 152.412,
+     "cap": "**Nadia:** Table of values for **y = 2x − 1** (x = −2 to 3): y is **−5, −3, −1, 1, 3, 5**. Each +1 in x adds **+2** to y — equal steps make a **straight line**!",
+     "who": "nadia"
+    },
+    {
+     "id": "linear",
+     "start": 152.712,
+     "end": 163.741,
+     "cap": "**Mrs Tan:** A **linear equation** has x with no x² or 1/x. Make a table, **substitute** each x, plot neat crosses, and draw **one ruled line** across the full range — never dot-to-dot.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "negsub",
+     "start": 164.041,
+     "end": 175.753,
+     "cap": "**Minus:** Use brackets on negatives! For **y = 4 − 3x** at x = −1, **4 − 3 × (−1) = 4 + 3 = 7**! Across x = −1 to 3, y is **7, 4, 1, −2, −5** — falling by 3 each step.",
+     "who": "minus"
+    },
+    {
+     "id": "err",
+     "start": 176.053,
+     "end": 189.067,
+     "cap": "**Nadia:** Check differences before plotting! Mei's table for **y = 3x + 2** gives **−4, −1, 2, 6, 8**: steps are +3, +3, **+4, +2**! Check x = 1: **3 × 1 + 2 = 5**, not 6!",
+     "who": "nadia"
+    },
+    {
+     "id": "online",
+     "start": 189.367,
+     "end": 201.74,
+     "cap": "**Cal:** Is a point on **y = 3x − 1**? Substitute x! **(−3, −10)**: 3 × (−3) − 1 = **−10** — yes! **(4, 12)**: 3 × 4 − 1 = **11**, not 12 — off the line!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "gradient",
+   "title": "Gradient & y = mx + c",
+   "short": "Gradient & y=mx+c",
+   "card": true,
+   "start": 202.64,
+   "end": 282.212,
+   "lines": [
+    {
+     "id": "ramps",
+     "start": 204.44,
+     "end": 216.643,
+     "cap": "**Nadia:** Three skate ramps! **Ramp A**: 2 m over 4 m (**0.5**). **Ramp B**: 3 m over 5 m (**0.6**). **Ramp C**: 1 m over 2 m (**0.5**). B is steepest; A and C match!",
+     "who": "nadia"
+    },
+    {
+     "id": "def",
+     "start": 216.943,
+     "end": 226.372,
+     "cap": "**Mrs Tan:** That ratio is the **gradient**: **rise ÷ run = change in y ÷ change in x**. Run left to right, and use **axis values**, never just count grid squares.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "signs",
+     "start": 226.672,
+     "end": 238.256,
+     "cap": "**Minus:** Going uphill is **positive**: **y = 2x + 1** runs 2, rises 4, so **m = 2**. Going downhill is **negative**: **y = −½x + 3** runs 4, falls 2, so **m = −½**!",
+     "who": "minus"
+    },
+    {
+     "id": "zero",
+     "start": 238.556,
+     "end": 247.857,
+     "cap": "**Cal:** Horizontal **y = 7** has **gradient = 0**. Vertical **x = 3** has run zero — dividing by zero gives **no gradient**! Error!",
+     "who": "cal"
+    },
+    {
+     "id": "ymxc",
+     "start": 248.157,
+     "end": 258.205,
+     "cap": "**Nadia:** Every non-vertical line fits **y = mx + c**. **m** is the gradient — change in y per +1 in x. **c** is the **y-intercept**, crossing the y-axis at **(0, c)**.",
+     "who": "nadia"
+    },
+    {
+     "id": "reord",
+     "start": 258.505,
+     "end": 271.327,
+     "cap": "**Minus:** Watch reordered terms! In **y = 5 − 2x**, the number times x is **m = −2, c = 5**! In **y = 6 − x**, **m = −1, c = 6**. In **y = x/3 + 2**, **m = 1/3, c = 2**.",
+     "who": "minus"
+    },
+    {
+     "id": "road",
+     "start": 271.627,
+     "end": 281.312,
+     "cap": "**Cal:** Road signs! **1 in 8** gives **0.125**, while **15 m over 100 m** gives **0.15** — the second hill is steeper!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "equations",
+   "title": "Parallel lines & two-point equations",
+   "short": "Parallel & 2-point",
+   "card": true,
+   "start": 282.212,
+   "end": 380.089,
+   "lines": [
+    {
+     "id": "four",
+     "start": 284.012,
+     "end": 296.321,
+     "cap": "**Mrs Tan:** Compare **y = 2x + 3**, **y = 2x − 1**, **y = −2x + 3**, and **y = 3 + 2x**. First and last match; **2x + 3** and **−2x + 3** both cross at **(0, 3)**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "match",
+     "start": 296.621,
+     "end": 304.301,
+     "cap": "**Nadia:** Match an equation to its graph using three clues: the **sign of m** (up or down), **how big m is** (steep or shallow), and **c** (y-intercept).",
+     "who": "nadia"
+    },
+    {
+     "id": "para",
+     "start": 304.601,
+     "end": 314.18,
+     "cap": "**Mrs Tan:** **Parallel lines** share the **same gradient** (**m₁ = m₂**): **y = 2x + 3**, **y = 2x**, and **y = 2x − 2** keep a fixed vertical gap and never meet.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "parapt",
+     "start": 314.48,
+     "end": 327.493,
+     "cap": "**Cal:** Parallel to **y = 2x + 7** through **(3, 1)**? Write **y = 2x + c**, sub **(3, 1)**: **1 = 6 + c**, so **c = −5** → **y = 2x − 5**!",
+     "who": "cal"
+    },
+    {
+     "id": "words",
+     "start": 327.793,
+     "end": 344.668,
+     "cap": "**Nadia:** Words to equations! Gym $30 plus $25/month: **C = 25n + 30**. Phone 80% losing 5%/h: **B = 80 − 5t**. 200-litre tank draining 15 L/min: **V = 200 − 15t**, empty after **13 min 20 s**!",
+     "who": "nadia"
+    },
+    {
+     "id": "rearr",
+     "start": 344.968,
+     "end": 354.099,
+     "cap": "**Mrs Tan:** Stretch: rearrange **2x + y = 6** to make **y the subject**: **y = −2x + 6**, so **m = −2** and **c = 6**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "twopt1",
+     "start": 354.399,
+     "end": 367.796,
+     "cap": "**Nadia:** Two points fix a line: **m = (y₂ − y₁)/(x₂ − x₁)** — same order top and bottom! For **P(2, 1)** and **Q(6, 7)**: m = **6/4 = 3/2**; step back 2 to **c = −2** → **y = (3/2)x − 2**!",
+     "who": "nadia"
+    },
+    {
+     "id": "twopt2",
+     "start": 368.096,
+     "end": 379.189,
+     "cap": "**Minus:** Negatives **(−2, 7)** and **(3, −8)**: m = **(−8 − 7)/(3 − (−2)) = −15/5 = −3**! Sub (−2, 7): 7 = 6 + c → **c = 1**, so **y = −3x + 1** — checked at (3, −8)!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "proportion",
+   "title": "Direct proportion & conversion graphs",
+   "short": "Direct proportion",
+   "card": true,
+   "start": 380.089,
+   "end": 451.488,
+   "lines": [
+    {
+     "id": "plans",
+     "start": 381.889,
+     "end": 395.18,
+     "cap": "**Nadia:** Mobile plans! **Plan P** ($3/GB) costs **$0, $3, $6, $12** for 0, 1, 2, 4 GB — doubling doubles cost! **Plan Q** ($6 + $2/GB) costs **$6, $8, $10, $14** — doubling fails!",
+     "who": "nadia"
+    },
+    {
+     "id": "def",
+     "start": 395.48,
+     "end": 409.709,
+     "cap": "**Mrs Tan:** **Direct proportion** is **y = kx**, where **k** is the **constant of proportionality** — gradient and unit rate. It needs **BOTH** a **straight line** AND **(0, 0)**. **°F = 1.8°C + 32** misses (0, 0)!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "rice",
+     "start": 410.009,
+     "end": 424.9,
+     "cap": "**Cal:** In a table, **y ÷ x** stays constant! If **5 kg** of rice costs **$9**, **k = 9 ÷ 5 = 1.8**, so **C = 1.8w**, and **12 kg** costs **$21.60**!",
+     "who": "cal"
+    },
+    {
+     "id": "conv",
+     "start": 425.2,
+     "end": 438.235,
+     "cap": "**Nadia:** A **conversion graph** passes through **(0, 0)**. For **km = 1.6 × miles**, read up from **25 miles** and across to **40 km** — or scale **10 miles = 16 km** to **100 miles = 160 km**!",
+     "who": "nadia"
+    },
+    {
+     "id": "ringgit",
+     "start": 438.535,
+     "end": 450.588,
+     "cap": "**Indi:** Reading backwards! At **$1 = RM 3.40**, a Johor Bahru durian costs **RM 51**. Divide by the gradient: **51 ÷ 3.4 = $15**!",
+     "who": "indi"
+    }
+   ]
+  },
+  {
+   "id": "reallife",
+   "title": "Distance–time & real-life graphs",
+   "short": "Distance–time",
+   "card": true,
+   "start": 451.488,
+   "end": 519.389,
+   "lines": [
+    {
+     "id": "axes",
+     "start": 453.288,
+     "end": 460.989,
+     "cap": "**Mrs Tan:** Always read the **axes and units first**, then the shape. On a **distance–time graph**, the **gradient is speed**: distance ÷ time.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "priya1",
+     "start": 461.289,
+     "end": 473.279,
+     "cap": "**Nadia:** Watch Priya ride to East Coast Park! **Section A**: 6 km in 30 minutes (**½ hour**) gives **12 km/h**. **Section B**, 30 to 50 minutes, is **flat at 6 km** — **resting**, stationary!",
+     "who": "nadia"
+    },
+    {
+     "id": "priya2",
+     "start": 473.579,
+     "end": 483.328,
+     "cap": "**Minus:** **Section C** slopes **down** back to 0 km in 20 minutes (**⅓ hour**) — **6 ÷ ⅓ = 18 km/h**! Steeper line means faster speed heading home!",
+     "who": "minus"
+    },
+    {
+     "id": "curves",
+     "start": 483.628,
+     "end": 490.689,
+     "cap": "**Indi:** What if a distance–time graph **curves**? Speed is **changing**! Curving steeper means **speeding up**; flattening out means **slowing down**.",
+     "who": "indi"
+    },
+    {
+     "id": "meet",
+     "start": 490.989,
+     "end": 503.853,
+     "cap": "**Nadia:** Crossing lines match! At 9:00, Aisha walks out (**d = 4t**) while Ethan cycles back (**d = 6 − 8t**). **4t = 6 − 8t** gives **t = ½ hour** — they meet at **9:30**, **2 km** from home!",
+     "who": "nadia"
+    },
+    {
+     "id": "break",
+     "start": 504.153,
+     "end": 518.489,
+     "cap": "**Cal:** On cost graphs, crossing is the **break-even point**! Bike Shop X (**C = 3h + 8**) meets Shop Y (**C = 5h**) at **4 hours ($20)**. For 6 hours, Shop X (**$26**) beats Shop Y (**$30**)!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 519.389,
+   "end": 594.76,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 521.189,
+     "end": 524.859,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six classic exam traps.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 525.159,
+     "end": 534.887,
+     "cap": "**Nadia:** **Corridor then stairs** for (x, y). **Parallel to the OTHER axis** for x = a and y = b. **Rise over run** — rise before you run. **m for mountain, c for crossing**!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 535.187,
+     "end": 542.952,
+     "cap": "**Minus:** Trap 1: swapping **(x, y)** or calling **x = 3** horizontal! **(2, 5) ≠ (5, 2)**, and **x = 3** is **vertical**!",
+     "who": "minus"
+    },
+    {
+     "id": "t2",
+     "start": 543.252,
+     "end": 554.089,
+     "cap": "**Minus:** Trap 2: negative sign slips and dot-to-dot lines! For **y = 4 − 3x** at x = −2, **4 − 3 × (−2) = 10**, NOT −2 — and draw **one ruled line**!",
+     "who": "minus"
+    },
+    {
+     "id": "t3",
+     "start": 554.389,
+     "end": 566.016,
+     "cap": "**Cal:** Trap 3: reading **m = 5** in **y = 5 − 2x**, flipping to **run ÷ rise**, or counting squares instead of **axis values**! Here **m = −2**!",
+     "who": "cal"
+    },
+    {
+     "id": "t4",
+     "start": 566.316,
+     "end": 576.769,
+     "cap": "**Indi:** Trap 4: dropping the minus on downhill slopes, mismatching order in **(y₂ − y₁)/(x₂ − x₁)**, or forgetting to halve both midpoint coordinates!",
+     "who": "indi"
+    },
+    {
+     "id": "t5",
+     "start": 577.069,
+     "end": 585.624,
+     "cap": "**Nadia:** Trap 5: calling ANY straight line direct proportion! **y = 3x + 2** misses **(0, 0)** — direct proportion MUST pass through the origin!",
+     "who": "nadia"
+    },
+    {
+     "id": "t6",
+     "start": 585.924,
+     "end": 593.86,
+     "cap": "**Mrs Tan:** Trap 6: calling a flat distance–time line 'steady speed' — flat means **stationary**! And convert **minutes to hours** for km/h!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 594.76,
+   "end": 708.508,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 596.56,
+     "end": 601.104,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 601.404,
+     "end": 608.764,
+     "cap": "**Mrs Tan:** Question 1: Find the midpoint of **(−4, 7)** and **(6, −1)** — and is **x = 5** vertical or horizontal?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 613.064,
+     "end": 617.501,
+     "cap": "**Nadia:** Midpoint **(1, 3)** — add and halve! And **x = 5** is **vertical**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 617.801,
+     "end": 626.591,
+     "cap": "**Minus:** Question 2: Find m and c for **y = 8 − 5x** — and are **y = 2x + 3** and **y = 2x − 1** parallel?",
+     "who": "minus"
+    },
+    {
+     "id": "a2",
+     "start": 630.891,
+     "end": 636.181,
+     "cap": "**Minus:** **m = −5**, **c = 8**! And **yes**, both share gradient **2**, so they are **parallel**!",
+     "who": "minus"
+    },
+    {
+     "id": "q3",
+     "start": 636.481,
+     "end": 641.495,
+     "cap": "**Cal:** Question 3: Find the equation of the line through **(1, 5)** and **(4, 14)**.",
+     "who": "cal"
+    },
+    {
+     "id": "a3",
+     "start": 645.795,
+     "end": 653.176,
+     "cap": "**Cal:** **m = (14 − 5) ÷ (4 − 1) = 3**. Sub (1, 5): **c = 2**. Equation: **y = 3x + 2**!",
+     "who": "cal"
+    },
+    {
+     "id": "q4",
+     "start": 653.476,
+     "end": 661.497,
+     "cap": "**Indi:** Question 4: Is **y = 2x + 6** direct proportion? And if **5 kg** of rice costs **$9**, what is **k**?",
+     "who": "indi"
+    },
+    {
+     "id": "a4",
+     "start": 665.797,
+     "end": 670.896,
+     "cap": "**Nadia:** **No** — it misses **(0, 0)**! And **k = 9 ÷ 5 = 1.8** ($1.80 per kg)!",
+     "who": "nadia"
+    },
+    {
+     "id": "q5",
+     "start": 671.196,
+     "end": 679.9,
+     "cap": "**Mrs Tan:** Question 5: A cyclist rides **6 km** in **20 minutes**, then her graph goes **flat**. Find her speed in km/h and what flat means.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a5",
+     "start": 684.2,
+     "end": 691.475,
+     "cap": "**Mrs Tan:** 20 minutes = **⅓ hour**, so **6 ÷ ⅓ = 18 km/h**! Flat means **stationary**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "outro",
+     "start": 691.775,
+     "end": 695.551,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 695.851,
+     "end": 702.443,
+     "cap": "**Cal:** Minus, I reprinted my poster. **x = 3** is vertical now — and check out your downhill slope.",
+     "who": "cal"
+    },
+    {
+     "id": "sting2",
+     "start": 702.743,
+     "end": 707.308,
+     "cap": "**Minus:** 'Respect the Negative Gradient' in neon gold?! Cal, that is **peak slope**!",
+     "who": "minus"
+    }
+   ]
+  }
+ ],
+ "total": 708.508
+}

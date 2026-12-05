@@ -1,0 +1,573 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Bracket Handshake",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 43.005,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.211,
+     "cap": "Bukit Timah, Singapore. Wednesday morning. Three algebra blunders sit on the Room 8M whiteboard.",
+     "who": "narr"
+    },
+    {
+     "id": "nadia1",
+     "start": 6.511,
+     "end": 13.38,
+     "cap": "**Nadia:** Look: **4(x + 2) = 4x + 2**. Plug in **x = 0**! Left is **8**, right is **2**. Busted!",
+     "who": "nadia"
+    },
+    {
+     "id": "minus1",
+     "start": 13.68,
+     "end": 20.741,
+     "cap": "**Minus:** WORSE! **−2(x − 4) = −2x − 8**! Inside a bracket, **everyone gets a handshake**!",
+     "who": "minus"
+    },
+    {
+     "id": "indi1",
+     "start": 21.041,
+     "end": 25.884,
+     "cap": "**Indi:** Someone even added **x² + x** and got **x³**! My cushion is shaking!",
+     "who": "indi"
+    },
+    {
+     "id": "cal1",
+     "start": 26.184,
+     "end": 32.008,
+     "cap": "**Cal:** And someone typed **−3²** instead of **(−3)²**. I returned **−9**. Again.",
+     "who": "cal"
+    },
+    {
+     "id": "tan1",
+     "start": 32.308,
+     "end": 37.599,
+     "cap": "**Mrs Tan:** Algebra is arithmetic with numbers left blank. Whenever you're unsure, **test it with numbers**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 37.899,
+     "end": 41.205,
+     "cap": "**ZERO TO HERO** — Episode 9: The Bracket Handshake.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "title": "Expressions, equations & identities",
+   "short": "Algebra vocab",
+   "card": true,
+   "start": 43.005,
+   "end": 122.855,
+   "lines": [
+    {
+     "id": "four",
+     "start": 44.805,
+     "end": 54.128,
+     "cap": "**Mrs Tan:** Four lines: **4x + 3**, **4x + 3 = 23**, **4(x + 3) = 4x + 12**, and **P = 4s**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "types",
+     "start": 54.428,
+     "end": 63.409,
+     "cap": "**Nadia:** No equals sign? **Expression**. True only at **x = 5**? **Equation**. True for every x? **Identity**, with **≡**. Links real quantities? **Formula**!",
+     "who": "nadia"
+    },
+    {
+     "id": "anatomy",
+     "start": 63.709,
+     "end": 79.091,
+     "cap": "**Mrs Tan:** Dissect **5x² − 3x + 7**. **Terms** sit between + and − signs. **x** is a **variable** (a letter that can change), **5** and **−3** are **coefficients** (numbers multiplying letters), **7** is a **constant** (no letter), and **2** is the **index**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "signs",
+     "start": 79.391,
+     "end": 87.071,
+     "cap": "**Minus:** **The sign in front belongs to the term!** So **−3x** has coefficient **−3**, **x** has **1**, **−x** has **−1**!",
+     "who": "minus"
+    },
+    {
+     "id": "short",
+     "start": 87.371,
+     "end": 96.16,
+     "cap": "**Cal:** Shorthand: **3a**, **ab**, **a²**, **a/4**. Numbers first, letters alphabetical: **b × 5 × a = 5ab**.",
+     "who": "cal"
+    },
+    {
+     "id": "ex1",
+     "start": 96.46,
+     "end": 103.863,
+     "cap": "**Nadia:** In **6a² − a + 4b − 9**: **4 terms**, coefficient of **a** is **−1** (a² is separate), constant is **−9**!",
+     "who": "nadia"
+    },
+    {
+     "id": "ex2",
+     "start": 104.163,
+     "end": 121.955,
+     "cap": "**Mrs Tan:** **7y − 2** (expression), **7y − 2 = 19** (equation), **v = u + at** (formula), **5(y − 1) ≡ 5y − 5** (identity). One failing test — a **counter-example** like x = 0 — disproves **4(x + 2) = 4x + 2**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "simplify",
+   "title": "Simplifying & index laws",
+   "short": "Simplifying",
+   "card": true,
+   "start": 122.855,
+   "end": 212.069,
+   "lines": [
+    {
+     "id": "test10",
+     "start": 124.655,
+     "end": 139.332,
+     "cap": "**Nadia:** For **3x² + 2x − x²**, Priya gets **4x**, Marcus gets **2x² + 2x**, and Siti gets **4x³**. Test **x = 10**: **300 + 20 − 100 = 220** — only Marcus wins!",
+     "who": "nadia"
+    },
+    {
+     "id": "like",
+     "start": 139.632,
+     "end": 149.829,
+     "cap": "**Mrs Tan:** **Like terms** have identical letters and powers. **5ab** and **−2ba** match, but **4x** and **4x²** do not — and **3x + 2y** cannot simplify!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "collect",
+     "start": 150.129,
+     "end": 158.983,
+     "cap": "**Minus:** Keep each sign with its term: **3a² + 5a − a² + 2a − 4** simplifies to **2a² + 7a − 4**!",
+     "who": "minus"
+    },
+    {
+     "id": "area",
+     "start": 159.283,
+     "end": 172.168,
+     "cap": "**Mrs Tan:** Two lengths make **x + x = 2x**, while multiplying makes area: **x × x = x²**. A **3x** by **2x** rectangle holds six squares: **3x × 2x = 6x²**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "muldiv",
+     "start": 172.468,
+     "end": 183.177,
+     "cap": "**Nadia:** Multiply numbers then letters: **4a × 5ab = 20a²b**. Divide by cancelling common factors: **18a³b ÷ 6ab = 3a²**!",
+     "who": "nadia"
+    },
+    {
+     "id": "laws",
+     "start": 183.477,
+     "end": 199.413,
+     "cap": "**Indi:** **Index laws**! Multiply adds powers: **x⁴ × x³ = x⁷**. Divide subtracts: **y⁶ ÷ y² = y⁴**. Power of a power multiplies: **(p²)³ = p⁶**. Zero index: **a⁰ = 1**!",
+     "who": "indi"
+    },
+    {
+     "id": "powcoeff",
+     "start": 199.713,
+     "end": 211.169,
+     "cap": "**Cal:** Raise the coefficient as well! **(2x³)² = 4x⁶**, not 2x⁶ — and **(3p²)² ÷ p³ = 9p⁴ ÷ p³ = 9p**.",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "subst",
+   "title": "Substitution & BIDMAS",
+   "short": "Substitution",
+   "card": true,
+   "start": 212.069,
+   "end": 290.893,
+   "lines": [
+    {
+     "id": "clash",
+     "start": 213.869,
+     "end": 228.824,
+     "cap": "**Cal:** To **substitute**, replace letters with numbers and obey **BIDMAS** (Brackets, Indices, Division & Multiplication, Addition & Subtraction). At **x = −3**, Hana typed **−3² = −9**; Ravi typed **(−3)² = 9**.",
+     "who": "cal"
+    },
+    {
+     "id": "brack",
+     "start": 229.124,
+     "end": 238.852,
+     "cap": "**Minus:** Ravi wins! **x²** means **(−3) × (−3) = +9**; without brackets BIDMAS squares 3 first for **−9**. Always **bracket every value**!",
+     "who": "minus"
+    },
+    {
+     "id": "rules",
+     "start": 239.152,
+     "end": 253.189,
+     "cap": "**Mrs Tan:** In BIDMAS, indices beat multiplying: **2x²** at 3 is **2 × 9 = 18**, NOT 36! And at **x = −3**: **x² = 9**, **−x² = −9**, **x³ = −27**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "negex",
+     "start": 253.489,
+     "end": 263.9,
+     "cap": "**Nadia:** Evaluate **5 − 2x²** at **x = −3**: bracket first, **5 − 2(−3)²**. Indices give **9**, multiply gives **18**, subtract: **5 − 18 = −13**!",
+     "who": "nadia"
+    },
+    {
+     "id": "frac",
+     "start": 264.2,
+     "end": 277.0,
+     "cap": "**Cal:** Fractions work the same: at **x = 1/2**, **8x² = 8 × 1/4 = 2**. For **a = 4, b = −5, c = 1/2**, **b² − 4ac = 25 − 8 = 17**.",
+     "who": "cal"
+    },
+    {
+     "id": "freezer",
+     "start": 277.3,
+     "end": 289.993,
+     "cap": "**Mrs Tan:** Freezer at **−15 °C** in **F = (9/5)C + 32**: **(9/5)(−15) = −27**, plus 32 gives **5 °F**! Same for any formula like **v = u + at**.",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "title": "Expanding single & double brackets",
+   "short": "Expanding",
+   "card": true,
+   "start": 290.893,
+   "end": 386.444,
+   "lines": [
+    {
+     "id": "area1",
+     "start": 292.693,
+     "end": 306.261,
+     "cap": "**Nadia:** Split **7 × 23** into **7(20 + 3) = 161**! A **4** by **(x + 3)** rectangle splits into **4x + 12** — the **distributive law**: **a(b + c) = ab + ac**.",
+     "who": "nadia"
+    },
+    {
+     "id": "negs",
+     "start": 306.561,
+     "end": 319.916,
+     "cap": "**Minus:** To **expand** (multiply out a bracket), **everyone inside gets a handshake**! **5(2x − 3) = 10x − 15**, and a negative flips every sign: **−2(3x − 5) = −6x + 10**!",
+     "who": "minus"
+    },
+    {
+     "id": "letters",
+     "start": 320.216,
+     "end": 332.44,
+     "cap": "**Indi:** Letters outside use index laws: **x(x + 3) = x² + 3x**, and **2x(x² − 3x + 4) = 2x³ − 6x² + 8x**!",
+     "who": "indi"
+    },
+    {
+     "id": "expsimp",
+     "start": 332.74,
+     "end": 342.703,
+     "cap": "**Mrs Tan:** **Expand and simplify** **5(x + 2) − 3(2x − 1)**: **5x + 10 − 6x + 3** (watch **−3 × −1 = +3**!), giving **13 − x**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "dbl1",
+     "start": 343.003,
+     "end": 357.403,
+     "cap": "**Nadia:** **Stretch — double brackets!** Like **23 × 12 = 276**, multiply every pair — 4 products! **(x + 3)(x + 2) = x² + 5x + 6**, using a grid or **FOIL** (First, Outer, Inner, Last).",
+     "who": "nadia"
+    },
+    {
+     "id": "dbl2",
+     "start": 357.703,
+     "end": 373.063,
+     "cap": "**Cal:** Spot the pattern: **(x + a)(x + b) = x² + (a + b)x + ab** — sum in the middle, product last! So **(x − 7)(x + 3) = x² − 4x − 21**.",
+     "who": "cal"
+    },
+    {
+     "id": "sqbrk",
+     "start": 373.363,
+     "end": 385.544,
+     "cap": "**Minus:** Squaring multiplies a bracket by itself: **(x + 4)² = x² + 8x + 16** — never x² + 16! And **(x − 5)² = x² − 10x + 25**!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "factor",
+   "title": "Factorising into brackets",
+   "short": "Factorising",
+   "card": true,
+   "start": 386.444,
+   "end": 457.417,
+   "lines": [
+    {
+     "id": "three",
+     "start": 388.244,
+     "end": 401.897,
+     "cap": "**Mrs Tan:** **Factorising** puts brackets back in — the reverse of expanding! For **12x + 18**, Wei Ling writes **2(6x + 9)**, Jun **3(4x + 6)**, Mei **6(2x + 3)**. Who wins?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hcf",
+     "start": 402.197,
+     "end": 410.624,
+     "cap": "**Nadia:** Mei! Only she took out the **highest common factor** (**HCF**, **6**), so nothing except 1 divides every term left inside. That's **fully factorised**!",
+     "who": "nadia"
+    },
+    {
+     "id": "revarea",
+     "start": 410.924,
+     "end": 421.761,
+     "cap": "**Mrs Tan:** Reverse the area model! Areas **6x²** and **9x** share tallest height **3x** (the HCF). Dividing gives widths **2x** and **3**: **3x(2x + 3)**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "steps",
+     "start": 422.061,
+     "end": 432.451,
+     "cap": "**Indi:** Take the number HCF and **lowest power** of each shared letter, divide, then expand to check: **8x² + 20x = 4x(2x + 5)**!",
+     "who": "indi"
+    },
+    {
+     "id": "twolet",
+     "start": 432.751,
+     "end": 441.305,
+     "cap": "**Nadia:** Two letters? In **14a²b − 21ab²**, HCF is **7ab**, giving **7ab(2a − 3b)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "zara",
+     "start": 441.605,
+     "end": 456.517,
+     "cap": "**Minus:** Zara writes **12y² − 4y = 4y(3y)**, losing my **−4y**! Since **−4y ÷ 4y = −1**, leave a **1**: **4y(3y − 1)**, just like **5x + 5 = 5(x + 1)**!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "formulae",
+   "title": "Formulae & changing the subject",
+   "short": "Formulae",
+   "card": true,
+   "start": 457.417,
+   "end": 545.159,
+   "lines": [
+    {
+     "id": "order",
+     "start": 459.217,
+     "end": 474.172,
+     "cap": "**Nadia:** Aisha takes half of n then adds 5: **n/2 + 5**. Ethan adds 5 then halves: **(n + 5)/2** — **11** vs **8.5** at 12! And **5 less than n** is **n − 5**, while **n less than 5** is **5 − n**!",
+     "who": "nadia"
+    },
+    {
+     "id": "bar",
+     "start": 474.472,
+     "end": 484.797,
+     "cap": "**Mrs Tan:** Bar model! Siti has **n** stickers, Jun **2n + 3**, together **3n + 3**. And Priya spends a quarter of **p** dollars plus $3, leaving **(3/4)p − 3**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "build",
+     "start": 485.097,
+     "end": 498.089,
+     "cap": "**Cal:** Try a number first to write a formula! Taxi: **C = 4 + 0.7d**. School trip ($240 coach split by n, plus $15): **C = 240/n + 15**. Alone on one side, **C** is the **subject**.",
+     "who": "cal"
+    },
+    {
+     "id": "machine",
+     "start": 498.389,
+     "end": 514.069,
+     "cap": "**Mrs Tan:** **Changing the subject** rearranges for a new letter using **inverse operations** (opposites like + and −, × and ÷) in reverse — **socks and shoes**! **86 °F** becomes **30 °C**, giving **C = (5/9)(F − 32)**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "balance",
+     "start": 514.369,
+     "end": 528.065,
+     "cap": "**Nadia:** Balance view: **y = 4x − 7** → **x = (y + 7)/4**; **v = u + at** → **t = (v − u)/a**; **P = 2(l + w)** → **w = P/2 − l**!",
+     "who": "nadia"
+    },
+    {
+     "id": "stretch",
+     "start": 528.365,
+     "end": 544.259,
+     "cap": "**Indi:** Stretch: undo a square last! **A = πr²** → **r = √(A/π)** (50 cm² → **3.99 cm**). And for **y = 3x + 6**, subtract 6 first: **x = (y − 6)/3**, NOT y/3 − 6!",
+     "who": "indi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 545.159,
+   "end": 617.436,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 546.959,
+     "end": 551.332,
+     "cap": "**Mrs Tan:** Before the bell — three memory hooks and six Year 8 algebra exam traps!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 551.632,
+     "end": 558.245,
+     "cap": "**Nadia:** **BIDMAS** — bracket every negative! **Everyone inside gets a handshake** (plus **FOIL**)! **Socks and shoes** — undo in reverse order!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 558.545,
+     "end": 565.863,
+     "cap": "**Indi:** Trap 1: merging unlike terms! **2a + 3b ≠ 5ab** and **x² + x ≠ x³** — remember **x + x = 2x**, **x × x = x²**!",
+     "who": "indi"
+    },
+    {
+     "id": "t2",
+     "start": 566.163,
+     "end": 577.299,
+     "cap": "**Cal:** Trap 2: dropping brackets or squaring too late! At **x = −5**, **x² = 25**, not −25. And **2x²** when x = 3 is **18**, not 36!",
+     "who": "cal"
+    },
+    {
+     "id": "t3",
+     "start": 577.599,
+     "end": 586.857,
+     "cap": "**Minus:** Trap 3: snubbing the second term! **3(x + 4) = 3x + 12**, and **−3(x − 2) = −3x + 6**, not −3x − 6!",
+     "who": "minus"
+    },
+    {
+     "id": "t4",
+     "start": 587.157,
+     "end": 596.523,
+     "cap": "**Nadia:** Trap 4: not factorising fully or dropping a **1**! **12x + 8 = 4(3x + 2)**, and **5x + 5 = 5(x + 1)** — never 5(x)!",
+     "who": "nadia"
+    },
+    {
+     "id": "t5",
+     "start": 596.823,
+     "end": 606.465,
+     "cap": "**Mrs Tan:** Trap 5: flipping words or undo order! **n less than 10** is **10 − n**, and **y = 3x + 6** gives **x = (y − 6)/3**, not y/3 − 6!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "t6",
+     "start": 606.765,
+     "end": 616.536,
+     "cap": "**Cal:** Trap 6: squaring a bracket carelessly! **(x + 4)² = x² + 8x + 16** — NEVER **x² + 16**!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 617.436,
+   "end": 713.968,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 619.236,
+     "end": 623.78,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 624.08,
+     "end": 633.125,
+     "cap": "**Mrs Tan:** Question 1: Coefficient of **x** in **6x² − x + 5**, and simplify **3x² + 4x − x² + 2x**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 637.425,
+     "end": 641.863,
+     "cap": "**Nadia:** Coefficient is **−1** (invisible 1!), and **2x² + 6x**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 642.163,
+     "end": 647.155,
+     "cap": "**Cal:** Question 2: Find **5 − 2x²** when **x = −3**.",
+     "who": "cal"
+    },
+    {
+     "id": "a2",
+     "start": 651.455,
+     "end": 656.127,
+     "cap": "**Cal:** **−13**! **5 − 2(−3)² = 5 − 18 = −13**.",
+     "who": "cal"
+    },
+    {
+     "id": "q3",
+     "start": 656.427,
+     "end": 663.296,
+     "cap": "**Minus:** Question 3: Expand **−3(2x − 5)**, and stretch: **(x + 4)(x + 5)**!",
+     "who": "minus"
+    },
+    {
+     "id": "a3",
+     "start": 667.596,
+     "end": 672.332,
+     "cap": "**Minus:** **−6x + 15** (minus times minus is plus!), and **x² + 9x + 20**!",
+     "who": "minus"
+    },
+    {
+     "id": "q4",
+     "start": 672.632,
+     "end": 676.6,
+     "cap": "**Indi:** Question 4: Factorise fully **12y² − 4y**!",
+     "who": "indi"
+    },
+    {
+     "id": "a4",
+     "start": 680.9,
+     "end": 684.377,
+     "cap": "**Indi:** **4y(3y − 1)**! HCF is **4y** — never forget the **1**!",
+     "who": "indi"
+    },
+    {
+     "id": "q5",
+     "start": 684.677,
+     "end": 688.773,
+     "cap": "**Mrs Tan:** Question 5: Make **t** the subject of **v = u + at**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a5",
+     "start": 693.073,
+     "end": 697.191,
+     "cap": "**Nadia:** **t = (v − u) / a**! Subtract **u**, then divide by **a**!",
+     "who": "nadia"
+    },
+    {
+     "id": "outro",
+     "start": 697.491,
+     "end": 701.267,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 701.567,
+     "end": 706.388,
+     "cap": "**Minus:** Hang on — if everyone inside gets a handshake, why didn't anyone shake MY hand?",
+     "who": "minus"
+    },
+    {
+     "id": "sting2",
+     "start": 706.688,
+     "end": 712.768,
+     "cap": "**Cal:** Careful, Minus. A negative times a negative turns you **positive** — then you're out of a job!",
+     "who": "cal"
+    }
+   ]
+  }
+ ],
+ "total": 713.968
+}

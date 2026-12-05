@@ -1,0 +1,604 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Mirror-Line Mix-Up",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 39.443,
+   "lines": [
+    {
+     "id": "room",
+     "start": 0.6,
+     "end": 5.293,
+     "cap": "Bukit Timah, Singapore. Room 8M — where Nadia hung the swimming banner upside down.",
+     "who": "narr"
+    },
+    {
+     "id": "nadia1",
+     "start": 5.593,
+     "end": 9.22,
+     "cap": "**Nadia:** Turn **SWIMS** upside down and it STILL reads **SWIMS**! **NOON** works too!",
+     "who": "nadia"
+    },
+    {
+     "id": "cal1",
+     "start": 9.52,
+     "end": 15.472,
+     "cap": "**Cal:** Meanwhile, I rotated our triangle **90°**. Ignore the three places it might land.",
+     "who": "cal"
+    },
+    {
+     "id": "minus1",
+     "start": 15.772,
+     "end": 20.977,
+     "cap": "**Minus:** You gave no centre or direction! And a rectangle does NOT fold along its diagonal!",
+     "who": "minus"
+    },
+    {
+     "id": "indi1",
+     "start": 21.277,
+     "end": 25.267,
+     "cap": "**Indi:** Good news though — scale factor 2 only doubled my square's area, right?",
+     "who": "indi"
+    },
+    {
+     "id": "tan1",
+     "start": 25.567,
+     "end": 33.631,
+     "cap": "**Mrs Tan:** Markers down! Every transformation asks where each point goes. Today: symmetry, slides, flips, turns, enlargements, and Pythagoras.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 33.931,
+     "end": 37.643,
+     "cap": "**ZERO TO HERO** — Episode 17: The Mirror-Line Mix-Up.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "symmetry",
+   "title": "Line & rotational symmetry",
+   "short": "Symmetry",
+   "card": true,
+   "start": 39.443,
+   "end": 107.365,
+   "lines": [
+    {
+     "id": "def",
+     "start": 41.243,
+     "end": 51.056,
+     "cap": "**Mrs Tan:** **Line symmetry** folds a shape into matching mirror halves. **Rotational symmetry** means it fits its outline after turning less than **360°** about its centre.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "order",
+     "start": 51.356,
+     "end": 60.508,
+     "cap": "**Mrs Tan:** The **order** counts how many times it fits in one full turn. Every shape fits once at 360°, so no rotational symmetry is **order 1** — never zero.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "swims",
+     "start": 60.808,
+     "end": 68.744,
+     "cap": "**Nadia:** Plain capitals **H, I, N, O, S, Z** survive a half-turn — **order 2**! In **SWIMS**, W and M swap. **T** and **E** have 1 mirror line, but **order 1**.",
+     "who": "nadia"
+    },
+    {
+     "id": "quads",
+     "start": 69.044,
+     "end": 81.503,
+     "cap": "**Nadia:** Watch quadrilaterals! **Square**: 4 lines, order 4. **Rectangle** and **rhombus**: 2 lines, order 2 — diagonals fail on rectangles! **Parallelogram**: **0 lines**, yet **order 2**. **Kite** and **isosceles trapezium**: 1 and 1.",
+     "who": "nadia"
+    },
+    {
+     "id": "reg",
+     "start": 81.803,
+     "end": 94.581,
+     "cap": "**Cal:** A **regular n-sided polygon** has **n lines** and **order n**, smallest turn **360° ÷ n**. A regular hexagon has 6 lines, order 6, smallest turn **360 ÷ 6 = 60°**.",
+     "who": "cal"
+    },
+    {
+     "id": "back",
+     "start": 94.881,
+     "end": 106.465,
+     "cap": "**Mrs Tan:** Work backwards: smallest turn **40°** gives order **360 ÷ 40 = 9**! Singapore **Peranakan tiles** often have 4 lines and order 4; **snowflakes** have order 6.",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "translation",
+   "title": "Translations & column vectors",
+   "short": "Translations",
+   "card": true,
+   "start": 107.365,
+   "end": 178.019,
+   "lines": [
+    {
+     "id": "robot",
+     "start": 109.165,
+     "end": 119.128,
+     "cap": "**Nadia:** A delivery robot moves **3 right, 2 up**, then **1 left, 5 down**. Overall: **2 right, 3 down** — written **(2 over −3)**. Home reverses both signs: **(−2 over 3)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "def",
+     "start": 119.428,
+     "end": 130.201,
+     "cap": "**Mrs Tan:** A **translation** slides every point the same distance and direction. Nothing turns, flips, or resizes, so the **image** is **congruent** — identical in shape and size — to the **object**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "vec",
+     "start": 130.501,
+     "end": 140.763,
+     "cap": "**Minus:** A **column vector** stacks two numbers in tall brackets: top is **across** (right +, left −), bottom is **up or down** (up +, down −). Along the corridor, then up or down the stairs!",
+     "who": "minus"
+    },
+    {
+     "id": "move",
+     "start": 141.063,
+     "end": 151.665,
+     "cap": "**Nadia:** Translate triangle A by **(5 over −2)**: add 5 to each x and subtract 2 from each y. Vertex **(1, 3)** slides to **(6, 1)**, **(3, 3)** to **(8, 1)**, **(1, 5)** to **(6, 3)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "desc",
+     "start": 151.965,
+     "end": 165.981,
+     "cap": "**Cal:** To describe a translation, subtract **image minus object**. From **P(4, −1)** to **Q(−2, 3)**: across −2 − 4 = **−6**, up 3 − (−1) = **4**, giving **(−6 over 4)**. Reverse: **(6 over −4)**.",
+     "who": "cal"
+    },
+    {
+     "id": "comb",
+     "start": 166.281,
+     "end": 177.119,
+     "cap": "**Indi:** Combine vectors by adding part by part! **(2 over 5)** plus **(−7 over −1)** equals **(−5 over 4)**. Video games slide characters like this every frame!",
+     "who": "indi"
+    }
+   ]
+  },
+  {
+   "id": "reflection",
+   "title": "Reflections & mirror lines",
+   "short": "Reflections",
+   "card": true,
+   "start": 178.019,
+   "end": 249.504,
+   "lines": [
+    {
+     "id": "def",
+     "start": 179.819,
+     "end": 191.723,
+     "cap": "**Mrs Tan:** A **reflection** flips a shape across a **mirror line**. Point and image sit equal **perpendicular** distances on opposite sides at **90°**. The image is congruent, but **reversed** like left and right hands.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "lines",
+     "start": 192.023,
+     "end": 203.713,
+     "cap": "**Minus:** Know your mirrors! **x = a** stands up **vertically** (y-axis is **x = 0**). **y = b** lies down **horizontally** (x-axis is **y = 0**). Points ON the mirror line never move!",
+     "who": "minus"
+    },
+    {
+     "id": "vert",
+     "start": 204.013,
+     "end": 213.293,
+     "cap": "**Nadia:** Reflect triangle **(1, 1), (3, 1), (1, 4)** in **x = 4**. Count squares: (1, 1) is 3 left, so it lands 3 right at **(7, 1)**; (3, 1) → **(5, 1)**; (1, 4) → **(7, 4)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "diag",
+     "start": 213.593,
+     "end": 224.281,
+     "cap": "**Nadia:** Across **y = x**, count at **90°** to the mirror: **(3, 1)** flips to **(1, 3)** and **(5, 1)** to **(1, 5)**! Reflecting in **y = x** swaps coordinates: **(x, y) → (y, x)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "negdiag",
+     "start": 224.581,
+     "end": 237.403,
+     "cap": "**Cal:** Across **y = −x**, swap and change both signs: **(x, y) → (−y, −x)**. So **(1, 2) → (−2, −1)** and **(4, 3) → (−3, −4)**.",
+     "who": "cal"
+    },
+    {
+     "id": "find",
+     "start": 237.703,
+     "end": 248.604,
+     "cap": "**Mrs Tan:** To find a mirror line, find the **midpoints** — the **perpendicular bisector**. **(2, 5) → (2, −1)** has midpoint **(2, 2)**, and **(6, 4) → (6, 0)** gives **(6, 2)**: mirror **y = 2**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "rotation",
+   "title": "Rotations & turning points",
+   "short": "Rotations",
+   "card": true,
+   "start": 249.504,
+   "end": 325.171,
+   "lines": [
+    {
+     "id": "arm",
+     "start": 251.304,
+     "end": 262.781,
+     "cap": "**Nadia:** Hold a pencil at the **origin O(0, 0)** and swing an arm to **P(4, 1)** through **90° anticlockwise**. 'Across 4, up 1' turns into 'up 4, left 1' — landing on **P′(−1, 4)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "cad",
+     "start": 263.081,
+     "end": 275.625,
+     "cap": "**Mrs Tan:** A **rotation** turns every point about a **centre of rotation**, keeping distances equal so the image is **congruent**. Give **CAD**: **Centre, Angle, Direction**. A **180°** half-turn needs no direction!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "rules",
+     "start": 275.925,
+     "end": 291.776,
+     "cap": "**Cal:** Tracing paper always works — and about **(0, 0)**, check with three rules: **90° anticlockwise → (−y, x)**; **90° clockwise** (same as 270° anticlockwise) **→ (y, −x)**; **180° → (−x, −y)**.",
+     "who": "cal"
+    },
+    {
+     "id": "tri",
+     "start": 292.076,
+     "end": 303.041,
+     "cap": "**Nadia:** Rotate triangle **(1, 1), (4, 1), (1, 3)** by **90° anticlockwise** about the origin: it lands at **(−1, 1), (−1, 4), (−3, 1)**. Its bottom side pointed right; now it points straight up!",
+     "who": "nadia"
+    },
+    {
+     "id": "nonorig",
+     "start": 303.341,
+     "end": 315.16,
+     "cap": "**Mrs Tan:** Off the origin? Rotate **A(5, 2)** by **90° clockwise** about **C(2, 1)**. Step from C to A: **3 across, 1 up**. Turn clockwise to **1 right, 3 down**. Add onto C(2, 1): **A′(3, −2)**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "half",
+     "start": 315.46,
+     "end": 324.271,
+     "cap": "**Minus:** For a **180°** turn, the centre is simply the **midpoint**! **(1, 2)** to **(5, 4)** has midpoint **(3, 3)**! Never spin a shape on the spot — always orbit the centre!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "enlargement",
+   "title": "Enlargements & scale factor",
+   "short": "Enlargements",
+   "card": true,
+   "start": 325.171,
+   "end": 402.075,
+   "lines": [
+    {
+     "id": "torch",
+     "start": 326.971,
+     "end": 341.051,
+     "cap": "**Nadia:** A torch bulb shines past a **5 cm** square at **20 cm** onto a wall **60 cm** away. Since **60 ÷ 20 = 3**, the shadow is **3 × 5 = 15 cm** wide — and at 100 cm, **25 cm**!",
+     "who": "nadia"
+    },
+    {
+     "id": "def",
+     "start": 341.351,
+     "end": 354.087,
+     "cap": "**Mrs Tan:** An **enlargement** resizes a shape while keeping every angle equal, giving a **similar** image. It needs **SC**: **Scale factor k** (image ÷ object) and **Centre**. Even **k = 1/2** shrinks it and still counts as an enlargement!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "grid",
+     "start": 354.387,
+     "end": 366.888,
+     "cap": "**Cal:** Let's enlarge triangle A at **(3, 2), (5, 2), (3, 4)** by **scale factor 2**, centre **C(1, 1)**. Double every step from C! Step (2, 1) doubles to (4, 2), giving **(5, 3)**; then **(9, 3)** and **(5, 7)**.",
+     "who": "cal"
+    },
+    {
+     "id": "find",
+     "start": 367.188,
+     "end": 377.108,
+     "cap": "**Nadia:** To find a hidden centre, draw **ray lines** through matching vertices! From P to Q, the base triples from 1 to 3 — **scale factor 3** — and the ray lines trace back to **(0, 1)**!",
+     "who": "nadia"
+    },
+    {
+     "id": "area",
+     "start": 377.408,
+     "end": 391.125,
+     "cap": "**Indi:** MY cold-open trap! Take a **2 cm by 3 cm** rectangle and scale it up by **factor 4**: sides become **8 by 12 cm**, perimeter scales by 4 to **40 cm**, but area jumps from 6 to **96 cm²** — **4² = 16 times** bigger!",
+     "who": "indi"
+    },
+    {
+     "id": "centre",
+     "start": 391.425,
+     "end": 401.175,
+     "cap": "**Mrs Tan:** Centre position matters: outside pushes the image away; on a vertex fixes that corner; inside wraps around. Always measure from the **centre** — never the shape's edge!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "describe",
+   "title": "Describing moves, congruent & similar",
+   "short": "Describe & match",
+   "card": true,
+   "start": 402.075,
+   "end": 473.923,
+   "lines": [
+    {
+     "id": "mei",
+     "start": 403.875,
+     "end": 414.157,
+     "cap": "**Nadia:** When Mei told Arjun 'I rotated my triangle 90°', Arjun could draw **infinitely many** images! Describing **fully** means giving every detail so only ONE image fits.",
+     "who": "nadia"
+    },
+    {
+     "id": "table",
+     "start": 414.457,
+     "end": 425.508,
+     "cap": "**Mrs Tan:** Four checklists: **Translation** needs a column vector; **Reflection** needs a mirror line; **Rotation** needs **CAD**; **Enlargement** needs **SC**. Asked for a **single** transformation? Give ONE move only!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "match",
+     "start": 425.808,
+     "end": 440.123,
+     "cap": "**Cal:** Translations, reflections, and rotations preserve lengths and angles, producing **congruent** images — identical shape and size. Enlargements produce **similar** images — equal angles and sides in the same ratio.",
+     "who": "cal"
+    },
+    {
+     "id": "grid1",
+     "start": 440.423,
+     "end": 449.383,
+     "cap": "**Nadia:** Spot the moves from shape A! B faces the same way — **translation by (−6 over 2)**. C is mirrored across the x-axis — **reflection in y = 0**!",
+     "who": "nadia"
+    },
+    {
+     "id": "grid2",
+     "start": 449.683,
+     "end": 461.117,
+     "cap": "**Minus:** Shape D turns every point **(x, y) → (−x, −y)** — upside down, NOT mirrored! Its midpoint with A is **(0, 0)**, so A to D is a **rotation of 180° about (0, 0)**!",
+     "who": "minus"
+    },
+    {
+     "id": "combo",
+     "start": 461.417,
+     "end": 473.023,
+     "cap": "**Mrs Tan:** Stretch twist! Reflect A in the **x-axis** to C, then reflect C in the **y-axis** to **D**! Two flips cancel the mirror reversal — making ONE single **180° rotation** where the mirrors cross!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "pythagoras",
+   "title": "Pythagoras' theorem (Stretch)",
+   "short": "Pythagoras",
+   "card": true,
+   "start": 473.923,
+   "end": 555.051,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 475.723,
+     "end": 488.757,
+     "cap": "**Nadia:** Stretch bonus! A right triangle with sides **3 and 4** has longest side **5**: **3² + 4² = 9 + 16 = 25 = 5²**! And **5² + 12² = 169 = 13²** — the builders' 3-4-5 rule!",
+     "who": "nadia"
+    },
+    {
+     "id": "proof",
+     "start": 489.057,
+     "end": 500.001,
+     "cap": "**Mrs Tan:** Put four copies of a right triangle inside two identical squares of side **a + b**. Remove the four triangles: the leftover square **c²** MUST equal **a² + b²**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "form",
+     "start": 500.301,
+     "end": 513.528,
+     "cap": "**Indi:** **Pythagoras' theorem**: **a² + b² = c²**, for **right-angled triangles ONLY**! Side **c** is the **hypotenuse**, opposite 90°. **Longest side? Add.** **Shorter side? Subtract.** Then **square-root**!",
+     "who": "indi"
+    },
+    {
+     "id": "hyp",
+     "start": 513.828,
+     "end": 531.087,
+     "cap": "**Cal:** Shorter sides **9 cm** and **12 cm**: **c² = 81 + 144 = 225**, so **c = √225 = 15 cm**! Handy **Pythagorean triples**: 3-4-5, 5-12-13, 8-15-17, 7-24-25.",
+     "who": "cal"
+    },
+    {
+     "id": "short",
+     "start": 531.387,
+     "end": 542.395,
+     "cap": "**Minus:** Shorter side? Subtract! A **6.5 m** ladder on an HDB wall, foot **2.5 m** out: **h² = 6.5² − 2.5² = 42.25 − 6.25 = 36**, so **h = √36 = 6 m**!",
+     "who": "minus"
+    },
+    {
+     "id": "phone",
+     "start": 542.695,
+     "end": 554.151,
+     "cap": "**Nadia:** A **7 by 15 cm** phone screen has diagonal **d² = 49 + 225 = 274**. Between 16 and 17, **d = √274 ≈ 16.6 cm** to 1 d.p.!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 555.051,
+   "end": 631.979,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 556.851,
+     "end": 562.248,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six exam traps to protect easy geometry marks!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 562.548,
+     "end": 574.431,
+     "cap": "**Nadia:** **Along the corridor, up or down the stairs** for vectors. **y = b lies down; x = a stands up.** **Rotations need CAD; enlargements need SC.** And **Longest? Add. Shorter? Subtract — then square-root!**",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 574.731,
+     "end": 584.053,
+     "cap": "**Minus:** Trap 1: saying a rectangle has 4 mirror lines, or 'order 0'! A rectangle has **2 lines** (diagonals miss!), and no rotational symmetry is **order 1**!",
+     "who": "minus"
+    },
+    {
+     "id": "t2",
+     "start": 584.353,
+     "end": 592.247,
+     "cap": "**Minus:** Trap 2: swapping a column vector or dropping my minus! **(−3 over 4)** means **3 left, 4 up** — top across, bottom up or down!",
+     "who": "minus"
+    },
+    {
+     "id": "t3",
+     "start": 592.547,
+     "end": 604.707,
+     "cap": "**Cal:** Trap 3: mixing up **x = 3** (vertical) and **y = 3** (horizontal), or counting straight across **y = x**. Across y = x, count at **90°** — or swap **(x, y) → (y, x)**!",
+     "who": "cal"
+    },
+    {
+     "id": "t4",
+     "start": 605.007,
+     "end": 612.025,
+     "cap": "**Nadia:** Trap 4: writing just 'rotation 90°', or giving TWO moves for a **single** transformation! Give ONE move with EVERY detail!",
+     "who": "nadia"
+    },
+    {
+     "id": "t5",
+     "start": 612.325,
+     "end": 622.501,
+     "cap": "**Indi:** Trap 5: measuring from the edge, or thinking scale factor 2 doubles area! Measure from the **centre**, and scale area by **k²** — factor 2 means **4× area**!",
+     "who": "indi"
+    },
+    {
+     "id": "t6",
+     "start": 622.801,
+     "end": 631.079,
+     "cap": "**Mrs Tan:** Trap 6: adding squares for a shorter side in Pythagoras, or stopping at **c²**! Subtract for a shorter side — and always take the **square root**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 631.979,
+   "end": 749.14,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 633.779,
+     "end": 638.387,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 638.687,
+     "end": 645.001,
+     "cap": "**Mrs Tan:** Question 1: How many lines of symmetry and what order of rotational symmetry does a **parallelogram** have?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 649.301,
+     "end": 653.461,
+     "cap": "**Nadia:** **0 lines** and **order 2**! No fold works, but a half-turn fits cleanly!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 653.761,
+     "end": 660.503,
+     "cap": "**Minus:** Question 2: Translate **(−2, 4)** by **(3 over −5)** — and reflect **(5, 2)** in **y = x**.",
+     "who": "minus"
+    },
+    {
+     "id": "a2",
+     "start": 664.803,
+     "end": 670.499,
+     "cap": "**Cal:** **(1, −1)**! And reflecting **(5, 2)** in **y = x** swaps it to **(2, 5)**!",
+     "who": "cal"
+    },
+    {
+     "id": "q3",
+     "start": 670.799,
+     "end": 679.396,
+     "cap": "**Mrs Tan:** Question 3: Rotate **(5, 2)** by **90° anticlockwise** about **(0, 0)** — and name the three facts for a full rotation description.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a3",
+     "start": 683.696,
+     "end": 689.093,
+     "cap": "**Nadia:** **(−2, 5)** from (−y, x)! And **CAD**: **Centre, Angle, Direction**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q4",
+     "start": 689.393,
+     "end": 698.332,
+     "cap": "**Indi:** Question 4: Take a **2 cm by 3 cm** rectangle and enlarge it by **scale factor 3**. Find its new **area** — congruent or similar?",
+     "who": "indi"
+    },
+    {
+     "id": "a4",
+     "start": 702.632,
+     "end": 710.141,
+     "cap": "**Indi:** **6 by 9 cm**, so area is **54 cm²** (9 × 6)! And it is **similar**, not congruent!",
+     "who": "indi"
+    },
+    {
+     "id": "q5",
+     "start": 710.441,
+     "end": 720.212,
+     "cap": "**Cal:** Question 5: A right-angled triangle has hypotenuse **13 cm** and one shorter side **5 cm**. Find the other shorter side!",
+     "who": "cal"
+    },
+    {
+     "id": "a5",
+     "start": 724.512,
+     "end": 733.429,
+     "cap": "**Mrs Tan:** Subtract: **13² − 5² = 169 − 25 = 144**, so **√144 = 12 cm**! The 5-12-13 triple!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "outro",
+     "start": 733.729,
+     "end": 737.1,
+     "cap": "**Nadia:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 737.4,
+     "end": 742.328,
+     "cap": "**Cal:** Wait — Nadia, did you rotate that **SWIMS** poster 180° again?",
+     "who": "cal"
+    },
+    {
+     "id": "sting2",
+     "start": 742.628,
+     "end": 747.94,
+     "cap": "**Nadia:** Nope! I reflected it in the **x-axis** AND the **y-axis** — two flips, one half-turn, still **SWIMS**!",
+     "who": "nadia"
+    }
+   ]
+  }
+ ],
+ "total": 749.14
+}

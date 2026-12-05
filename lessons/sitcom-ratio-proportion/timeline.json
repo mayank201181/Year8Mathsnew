@@ -1,0 +1,608 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Mango Lassi Mix-Up",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 54.292,
+   "lines": [
+    {
+     "id": "carnival",
+     "start": 0.6,
+     "end": 6.168,
+     "cap": "Bukit Timah, Singapore. Carnival morning. Year 8's mango lassi stall has a recipe crisis.",
+     "who": "narr"
+    },
+    {
+     "id": "nadia1",
+     "start": 6.468,
+     "end": 14.041,
+     "cap": "**Nadia:** Our recipe for **4** uses **2 mangoes**, **500 ml** yoghurt, **200 ml** milk, and **40 g** sugar — and **6** customers just queued up!",
+     "who": "nadia"
+    },
+    {
+     "id": "minus1",
+     "start": 14.341,
+     "end": 21.061,
+     "cap": "**Minus:** Easy! Six is two more than four, so I **added 2**: **4 mangoes**, **502 ml** yoghurt, **202 ml** milk, **42 g** sugar!",
+     "who": "minus"
+    },
+    {
+     "id": "cal1",
+     "start": 21.361,
+     "end": 26.225,
+     "cap": "**Cal:** Verdict: thick yellow glue. You doubled the mangoes while barely nudging the yoghurt.",
+     "who": "cal"
+    },
+    {
+     "id": "indi1",
+     "start": 26.525,
+     "end": 36.936,
+     "cap": "**Indi:** Recipes use **proportion**, so **multiply**, never add! **6 ÷ 4 = 1.5**: **3 mangoes**, **750 ml** yoghurt, **300 ml** milk, **60 g** sugar!",
+     "who": "indi"
+    },
+    {
+     "id": "minus2",
+     "start": 37.236,
+     "end": 41.545,
+     "cap": "**Minus:** Adding the same number breaks a ratio?! What did addition ever do to you?",
+     "who": "minus"
+    },
+    {
+     "id": "tan1",
+     "start": 41.845,
+     "end": 48.544,
+     "cap": "**Mrs Tan:** Nothing personal! One golden move unlocks today's whole topic: **find one part — or one unit — then multiply**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 48.844,
+     "end": 52.492,
+     "cap": "**ZERO TO HERO** — Episode 7: The Mango Lassi Mix-Up.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "basics",
+   "title": "Ratio notation, simplifying & 1 : n",
+   "short": "Simplify & 1 : n",
+   "card": true,
+   "start": 54.292,
+   "end": 156.201,
+   "lines": [
+    {
+     "id": "paint",
+     "start": 56.092,
+     "end": 63.772,
+     "cap": "**Mrs Tan:** Paint test! Blue to yellow: Priya mixes **12 : 18**, Marcus mixes **10 : 15**, Ethan **14 : 20**. Which two match?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "def",
+     "start": 64.072,
+     "end": 74.312,
+     "cap": "**Nadia:** A **ratio** compares same-kind quantities, written **blue : yellow**. **Order matters** (**2 : 3 ≠ 3 : 2**). Multiply or divide every part by the same number for **equivalent** ratios.",
+     "who": "nadia"
+    },
+    {
+     "id": "hcf",
+     "start": 74.612,
+     "end": 85.407,
+     "cap": "**Nadia:** For **simplest form** — whole numbers with no common factor except 1 — divide by the **HCF** (highest common factor). **12 : 18 = 2 : 3**, **10 : 15 = 2 : 3**, **14 : 20 = 7 : 10**. Priya and Marcus match!",
+     "who": "nadia"
+    },
+    {
+     "id": "three",
+     "start": 85.707,
+     "end": 99.573,
+     "cap": "**Mrs Tan:** Picture **12 blue** and **18 yellow** counters in **6 equal groups** of **2 blue and 3 yellow** — dividing by 6 describes one group! Three parts work the same: **24 : 36 : 60** ÷ 12 = **2 : 3 : 5**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "units",
+     "start": 99.873,
+     "end": 114.871,
+     "cap": "**Cal:** Tidy-up Rule 1: **same units**, then drop them! **50 cm : 2 m** = **50 : 200 = 1 : 4**, NOT 50 : 2. And **45 cm : 1.2 m** = **45 : 120** ÷ 15 = **3 : 8**.",
+     "who": "cal"
+    },
+    {
+     "id": "decfrac",
+     "start": 115.171,
+     "end": 130.936,
+     "cap": "**Indi:** Rule 2: **no decimals** (× 10): **1.5 : 2.5 = 15 : 25 = 3 : 5**, **0.6 : 1.5 = 2 : 5**. Rule 3: **no fractions** (× **LCM** of denominators): **3/4 : 5/6** × 12 = **9 : 10**!",
+     "who": "indi"
+    },
+    {
+     "id": "onen",
+     "start": 131.236,
+     "end": 145.06,
+     "cap": "**Mrs Tan:** Compare fairly with **1 : n** — divide both by the first part; decimals are expected! **4 : 18 = 1 : 4.5**. Cordial A **3 : 20 = 1 : 6.67**; Cordial B **5 : 32 = 1 : 6.4** — less water, so **B is stronger**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "combine",
+     "start": 145.36,
+     "end": 155.301,
+     "cap": "**Nadia:** Stretch — combine ratios! **a : b = 2 : 3** and **b : c = 4 : 5**. Match **b** using LCM **12**: **8 : 12** and **12 : 15**, so **a : b : c = 8 : 12 : 15**!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "sharing",
+   "title": "Sharing in a ratio & fractions",
+   "short": "Sharing & fractions",
+   "card": true,
+   "start": 156.201,
+   "end": 249.364,
+   "lines": [
+    {
+     "id": "stall",
+     "start": 158.001,
+     "end": 167.26,
+     "cap": "**Mrs Tan:** Siti and Jun split **$72** profit in **5 : 3**. Jun says '$5 and $3'; Siti tries **72 ÷ 5** and **72 ÷ 3**. Both are wrong!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "bar",
+     "start": 167.56,
+     "end": 181.469,
+     "cap": "**Nadia:** Draw a **bar model** — equal boxes! **5 + 3 = 8 parts**. **Add, Divide, Multiply**: **$72 ÷ 8 = $9** each, so Siti gets **$45**, Jun **$27**. Check: **45 + 27 = 72**!",
+     "who": "nadia"
+    },
+    {
+     "id": "three",
+     "start": 181.769,
+     "end": 191.412,
+     "cap": "**Cal:** Three parts work the same. Share **84 stickers** in **2 : 5 : 7**: **14 parts**, one part = **84 ÷ 14 = 6**, shares **12, 30, 42**.",
+     "who": "cal"
+    },
+    {
+     "id": "clues",
+     "start": 191.712,
+     "end": 202.805,
+     "cap": "**Mrs Tan:** No total? Match your clue to boxes! **One share:** red : green = **4 : 7** with **28 red** → **4 parts = 28**, one part = **7**, all **11 parts = 77 beads**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "diff",
+     "start": 203.105,
+     "end": 214.135,
+     "cap": "**Minus:** **Difference clue!** Wei Ling and Marcus collect cans in **7 : 4**; Wei Ling has **45 more**. **7 − 4 = 3 parts = 45**, one part = **15**, total **11 × 15 = 165 cans**!",
+     "who": "minus"
+    },
+    {
+     "id": "class",
+     "start": 214.435,
+     "end": 223.032,
+     "cap": "**Nadia:** Biggest ratio trap! If **boys : girls = 2 : 3**, are **2/3** of the class boys? NO! Ratio is **part to part**; fraction of total is **part of whole**!",
+     "who": "nadia"
+    },
+    {
+     "id": "fracbar",
+     "start": 223.332,
+     "end": 234.489,
+     "cap": "**Mrs Tan:** **2 + 3 = 5** parts, so boys are **2/5** and girls **3/5** (**2/5 + 3/5 = 1**)! **2/3** compares boys with girls. For **a : b**, first part is **a / (a + b)** of total.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "rev",
+     "start": 234.789,
+     "end": 248.464,
+     "cap": "**Indi:** Backwards! **3/8** of 40 club students are Year 8 → rest **5/8** → **3 : 5** (**25** Year 7s). Ethan is **4/5** of dad, sum **324 cm**: **9 parts**, one = **36**, Ethan = **144 cm**!",
+     "who": "indi"
+    }
+   ]
+  },
+  {
+   "id": "direct",
+   "title": "Direct proportion & best buys",
+   "short": "Direct & best buys",
+   "card": true,
+   "start": 249.364,
+   "end": 337.533,
+   "lines": [
+    {
+     "id": "btea",
+     "start": 251.164,
+     "end": 259.356,
+     "cap": "**Nadia:** Bubble tea! **3 cups** cost **$10.50** — how much for **7**? **Direct proportion** means both quantities scale by the exact same multiplier!",
+     "who": "nadia"
+    },
+    {
+     "id": "unitary",
+     "start": 259.656,
+     "end": 273.864,
+     "cap": "**Mrs Tan:** **Unitary method** ('unit' = one): **Find ONE, then find ANY!** **1 cup = $10.50 ÷ 3 = $3.50** → **7 cups = $24.50**. Rice: **5 kg = $8.50** → **1 kg = $1.70** → **3 kg = $5.10**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "graph",
+     "start": 274.164,
+     "end": 287.775,
+     "cap": "**Cal:** In a table, **y ÷ x** stays constant (**k = 3.50**), giving **y = 3.5x**. On a graph, it is a **straight line through the origin**, since **0 cups = $0**.",
+     "who": "cal"
+    },
+    {
+     "id": "fee",
+     "start": 288.075,
+     "end": 298.72,
+     "cap": "**Minus:** Add a fixed **$4 delivery fee** and direct proportion dies! Zero cups cost **$4**, missing the origin, and **2 cups ($11)** ≠ twice **1 cup ($7.50)**!",
+     "who": "minus"
+    },
+    {
+     "id": "plumber",
+     "start": 299.02,
+     "end": 313.271,
+     "cap": "**Cal:** Plumber charges **$60** (1 h), **$100** (2 h), **$140** (3 h). **Charge ÷ hours** = **60, 50, 46.67** — not constant! Fixed **$20 call-out fee** breaks proportion.",
+     "who": "cal"
+    },
+    {
+     "id": "bestbuy",
+     "start": 313.571,
+     "end": 322.872,
+     "cap": "**Nadia:** **Best buys!** Compare **unit prices** (per item or per 100 g) — lowest wins! **8 cups for $27.20** is **$3.40/cup**, beating **$3.50**!",
+     "who": "nadia"
+    },
+    {
+     "id": "yoghurt",
+     "start": 323.172,
+     "end": 336.633,
+     "cap": "**Mrs Tan:** Biggest pack isn't always best! Per **100 g**: **150 g ($1.20) = $0.80**; **500 g ($3.75) = $0.75**; **1 kg ($7.90) = $0.79**. **Medium 500 g** wins!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "recipes",
+   "title": "Recipes & currency conversion",
+   "short": "Recipes & currency",
+   "card": true,
+   "start": 337.533,
+   "end": 420.177,
+   "lines": [
+    {
+     "id": "mult",
+     "start": 339.333,
+     "end": 354.245,
+     "cap": "**Indi:** Recipes! **Multiplier = new ÷ old**; multiply every ingredient! Fried rice **4 → 10** (**× 2.5**): **300 g → 750 g** rice, **120 g → 300 g** peas, **2 → 5** tbsp soy!",
+     "who": "indi"
+    },
+    {
+     "id": "awkward",
+     "start": 354.545,
+     "end": 361.799,
+     "cap": "**Mrs Tan:** Awkward scaling, like **3 people to 7**? Use the **unitary method**: find **1 person** first, then multiply by 7!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "limit",
+     "start": 362.099,
+     "end": 374.152,
+     "cap": "**Nadia:** Cupboard short? **8 pancakes** need **200 g** flour, **300 ml** milk, **2** bananas. Hana has **500 g** (**2.5** batches), **900 ml** (**3**), **4** bananas (**2**).",
+     "who": "nadia"
+    },
+    {
+     "id": "limit2",
+     "start": 374.452,
+     "end": 381.279,
+     "cap": "**Minus:** Bananas run out first — the **limiting ingredient**! Max **2 batches**, so **2 × 8 = 16 pancakes**!",
+     "who": "minus"
+    },
+    {
+     "id": "fx",
+     "start": 381.579,
+     "end": 391.285,
+     "cap": "**Mrs Tan:** Currency is direct proportion too! Each **exchange rate** gives what **1 unit** buys: suppose **$1 Singapore = RM 3.40** (Malaysian ringgit).",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "dnl",
+     "start": 391.585,
+     "end": 405.303,
+     "cap": "**Cal:** Double number line: **dollars → ringgit**, **multiply** (**$50 × 3.40 = RM 170**); **ringgit → dollars**, **divide** (**RM 85 ÷ 3.40 = $25**).",
+     "who": "cal"
+    },
+    {
+     "id": "yen",
+     "start": 405.603,
+     "end": 419.277,
+     "cap": "**Nadia:** **Sense-check** which number is bigger! At **$1 = ¥112**, **$250 × 112 = ¥28,000**, and **¥2800 ÷ 112 = $25** — yen is roughly 100× dollars!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "scales",
+   "title": "Scale factors, drawings & maps",
+   "short": "Scales & maps",
+   "card": true,
+   "start": 420.177,
+   "end": 509.435,
+   "lines": [
+    {
+     "id": "sentosa",
+     "start": 421.977,
+     "end": 431.001,
+     "cap": "**Nadia:** A Sentosa map has scale **1 : 25,000**. Siloso to Tanjong is **12 cm** on the map. Zara guesses **300 m** — right?",
+     "who": "nadia"
+    },
+    {
+     "id": "maprule",
+     "start": 431.301,
+     "end": 445.744,
+     "cap": "**Mrs Tan:** Ten times too small! **1 : 25,000** has **no units**: **1 cm** = **25,000 cm**. **12 × 25,000 = 300,000 cm** = **3,000 m** = **3 km**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "conv",
+     "start": 446.044,
+     "end": 456.967,
+     "cap": "**Cal:** Lifesaver: **1 m = 100 cm**, **1 km = 100,000 cm**! **Real world is huge: multiply. Map is tiny: divide!**",
+     "who": "cal"
+    },
+    {
+     "id": "both",
+     "start": 457.267,
+     "end": 474.035,
+     "cap": "**Cal:** **Map → real:** on **1 : 50,000**, **7 cm** = **350,000 cm = 3.5 km**. **Real → map:** **6 km = 600,000 cm**; on **1 : 40,000**, **÷ 40,000 = 15 cm**.",
+     "who": "cal"
+    },
+    {
+     "id": "words",
+     "start": 474.335,
+     "end": 485.108,
+     "cap": "**Indi:** Words? Match units! '1 cm = 2 km' is **1 : 200,000**. Enlarging: a **2 mm** ant drawn **6 cm** (**60 mm**) has scale **60 : 2 = 30 : 1**!",
+     "who": "indi"
+    },
+    {
+     "id": "similar",
+     "start": 485.408,
+     "end": 495.883,
+     "cap": "**Mrs Tan:** **Similar shapes**: **equal angles**, every length × **scale factor k = new ÷ original**. Double a **3-4-5** triangle (**k = 2**) → **6-8-10**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "rect",
+     "start": 496.183,
+     "end": 508.535,
+     "cap": "**Nadia:** Match **corresponding sides**! Similar rectangles: **4 × 6 cm** and large long side **15 cm**. **k = 15 ÷ 6 = 2.5**, so short side = **4 × 2.5 = 10 cm**!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "inverse",
+   "title": "Inverse proportion (stretch)",
+   "short": "Inverse proportion",
+   "card": true,
+   "start": 509.435,
+   "end": 566.072,
+   "lines": [
+    {
+     "id": "foodbank",
+     "start": 511.235,
+     "end": 517.528,
+     "cap": "**Mrs Tan:** Stretch! **4 volunteers** pack food-bank boxes in **6 hours**. Should **8 volunteers** take MORE or LESS time?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "product",
+     "start": 517.828,
+     "end": 525.913,
+     "cap": "**Nadia:** **Less!** Double volunteers, **cut time in half**! **Inverse proportion** keeps the **product constant**: **4 × 6 = 24 volunteer-hours**.",
+     "who": "nadia"
+    },
+    {
+     "id": "curve",
+     "start": 526.213,
+     "end": 536.368,
+     "cap": "**Indi:** **8 volunteers** take **24 ÷ 8 = 3 h**; **3** take **8 h**! On **y = 24 / x**, every point makes a rectangle of **area 24**, never touching the axes!",
+     "who": "indi"
+    },
+    {
+     "id": "compare",
+     "start": 536.668,
+     "end": 548.444,
+     "cap": "**Cal:** **Direct**: constant ratio **y ÷ x**, straight line **y = kx** through origin. **Inverse**: constant product **x × y**, curve **y = k / x**.",
+     "who": "cal"
+    },
+    {
+     "id": "workers",
+     "start": 548.744,
+     "end": 559.645,
+     "cap": "**Nadia:** Check direction first! **6 workers × 10 days = 60** → **4** take **15 days**. Coach to Melaka: **80 km/h × 3 h = 240 km** → at **60 km/h**, **4 hours**!",
+     "who": "nadia"
+    },
+    {
+     "id": "choir",
+     "start": 559.945,
+     "end": 565.172,
+     "cap": "**Minus:** Not every 'more' means 'less'! Doubling the singers in a choir does **NOT** cut the song length in half!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 566.072,
+   "end": 633.229,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 567.872,
+     "end": 572.629,
+     "cap": "**Mrs Tan:** Before the bell — three memory hooks and six exam traps that trip up Year 8 students!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 572.929,
+     "end": 580.396,
+     "cap": "**Nadia:** **Add, Divide, Multiply** (sharing). **Find ONE, then find ANY** (unitary). **Real world is huge: multiply; map is tiny: divide!**",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 580.696,
+     "end": 587.288,
+     "cap": "**Minus:** Trap 1: confusing **part-to-part** and **part-of-whole**! For **2 : 3**, the first part is **2/5** of the total — NEVER **2/3**!",
+     "who": "minus"
+    },
+    {
+     "id": "t2",
+     "start": 587.588,
+     "end": 597.103,
+     "cap": "**Cal:** Trap 2: skipping **same units** or flipping **order**! **50 cm : 2 m** = **50 : 200 = 1 : 4**, NOT 25 : 1!",
+     "who": "cal"
+    },
+    {
+     "id": "t3",
+     "start": 597.403,
+     "end": 606.533,
+     "cap": "**Nadia:** Trap 3: dividing by the wrong parts! **$72** in **5 : 3** divides by **8**, not 5 or 3; a **$18 difference** divides by **5 − 3 = 2**!",
+     "who": "nadia"
+    },
+    {
+     "id": "t4",
+     "start": 606.833,
+     "end": 613.873,
+     "cap": "**Indi:** Trap 4: **adding** instead of **multiplying**! Adding 1 to **1 : 2** makes **2 : 3** — a different mix! Always multiply!",
+     "who": "indi"
+    },
+    {
+     "id": "t5",
+     "start": 614.173,
+     "end": 623.539,
+     "cap": "**Cal:** Trap 5: assuming the **biggest pack** is best, or multiplying instead of dividing in **currency** — check unit prices and which number is bigger!",
+     "who": "cal"
+    },
+    {
+     "id": "t6",
+     "start": 623.839,
+     "end": 632.329,
+     "cap": "**Mrs Tan:** Trap 6: forgetting **1 km = 100,000 cm** on maps — dropping a zero makes you ten times wrong! Always estimate first!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 633.229,
+   "end": 740.641,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 635.029,
+     "end": 639.637,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 639.937,
+     "end": 644.993,
+     "cap": "**Mrs Tan:** Question 1: Write **40 cm : 1.5 m** in its simplest form.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 649.293,
+     "end": 655.437,
+     "cap": "**Nadia:** **4 : 15**! **1.5 m = 150 cm**, drop units for **40 : 150**, divide both by **10**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 655.737,
+     "end": 661.113,
+     "cap": "**Cal:** Question 2: Share **$120** in the ratio **3 : 4 : 5**.",
+     "who": "cal"
+    },
+    {
+     "id": "a2",
+     "start": 665.413,
+     "end": 673.435,
+     "cap": "**Cal:** **$30, $40, $50**! **12 parts**, one part = **$10**; check **30 + 40 + 50 = 120**!",
+     "who": "cal"
+    },
+    {
+     "id": "q3",
+     "start": 673.735,
+     "end": 678.663,
+     "cap": "**Mrs Tan:** Question 3: Red : blue pens = **5 : 3**. What fraction of ALL pens are red?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a3",
+     "start": 682.963,
+     "end": 686.952,
+     "cap": "**Nadia:** **5/8**! Add the parts (**5 + 3 = 8**) — part of whole, NOT 5/3!",
+     "who": "nadia"
+    },
+    {
+     "id": "q4",
+     "start": 687.252,
+     "end": 693.161,
+     "cap": "**Indi:** Question 4: On a **1 : 20,000** map, a path is **9 cm**. How long in **km**?",
+     "who": "indi"
+    },
+    {
+     "id": "a4",
+     "start": 697.461,
+     "end": 705.461,
+     "cap": "**Indi:** **1.8 km**! **9 × 20,000 = 180,000 cm** ÷ **100,000 = 1.8 km**!",
+     "who": "indi"
+    },
+    {
+     "id": "q5",
+     "start": 705.761,
+     "end": 711.543,
+     "cap": "**Minus:** Question 5: **5 identical taps** fill a tank in **12 minutes**. How long for **3 taps**?",
+     "who": "minus"
+    },
+    {
+     "id": "a5",
+     "start": 715.843,
+     "end": 722.563,
+     "cap": "**Mrs Tan:** **20 minutes**! Inverse proportion: **5 × 12 = 60 tap-minutes**, **60 ÷ 3 = 20 minutes**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "outro",
+     "start": 722.863,
+     "end": 726.639,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 726.939,
+     "end": 732.293,
+     "cap": "**Minus:** Truce! I scaled our mango lassi for **8 people** — multiplied by **2**, NOT added 4!",
+     "who": "minus"
+    },
+    {
+     "id": "sting2",
+     "start": 732.593,
+     "end": 739.441,
+     "cap": "**Cal:** Four mangoes, one litre yoghurt, delicious! Ratio of taste to chaos: **10 : 1** — simplest form!",
+     "who": "cal"
+    }
+   ]
+  }
+ ],
+ "total": 740.641
+}

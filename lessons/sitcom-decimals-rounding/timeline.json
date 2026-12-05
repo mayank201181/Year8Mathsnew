@@ -1,0 +1,545 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Missing Decimal Point",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 48.936,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 0.6,
+     "end": 5.571,
+     "cap": "Room 8M, Bukit Timah. Ten minutes into Maths, and Cal has a hardware emergency.",
+     "who": "narr"
+    },
+    {
+     "id": "cal1",
+     "start": 5.871,
+     "end": 13.295,
+     "cap": "**Cal:** Alert. My decimal-point key popped off. For 4.6 × 3.2, I present **1472**.",
+     "who": "cal"
+    },
+    {
+     "id": "nadia1",
+     "start": 13.595,
+     "end": 24.773,
+     "cap": "**Nadia:** Wait — is that **1.472**, **14.72**, or **147.2**? Without a dot, a $13.50 durian becomes **$1350**!",
+     "who": "nadia"
+    },
+    {
+     "id": "minus1",
+     "start": 25.073,
+     "end": 30.684,
+     "cap": "**Minus:** Welcome to my world! Nobody respects tiny symbols until the bill jumps a hundred times!",
+     "who": "minus"
+    },
+    {
+     "id": "cal2",
+     "start": 30.984,
+     "end": 36.616,
+     "cap": "**Cal:** My digits 1, 4, 7, 2 are exact. Placing the dot is now a human problem.",
+     "who": "cal"
+    },
+    {
+     "id": "tan1",
+     "start": 36.916,
+     "end": 43.316,
+     "cap": "**Mrs Tan:** Perfect timing! Today Room 8M learns how to place every point, round with purpose, and estimate fast.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 43.616,
+     "end": 47.136,
+     "cap": "**ZERO TO HERO** — Episode 5: The Missing Decimal Point.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "multdiv",
+   "title": "Multiplying & dividing decimals",
+   "short": "× & ÷ decimals",
+   "card": true,
+   "start": 48.936,
+   "end": 156.967,
+   "lines": [
+    {
+     "id": "two",
+     "start": 50.736,
+     "end": 61.531,
+     "cap": "**Nadia:** Two ways to fix **4.6 × 3.2**: estimate **5 × 3 = 15**, or count **decimal places** — digits after the point: 1 + 1 = 2, so **14.72**!",
+     "who": "nadia"
+    },
+    {
+     "id": "area",
+     "start": 61.831,
+     "end": 78.236,
+     "cap": "**Mrs Tan:** Look at **2.3 × 1.4** as an area: 2 + 0.8 + 0.3 + **0.12 = 3.22**. Tenths times tenths give hundredths, so **0.3 × 0.2 = 0.06**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "zeros",
+     "start": 78.536,
+     "end": 99.016,
+     "cap": "**Cal:** Integer method: multiply whole numbers, then place the point BEFORE dropping trailing zeros! **1.25 × 0.8** → 1000 → **1.000 = 1**. And **0.7 × 0.08 = 0.056**.",
+     "who": "cal"
+    },
+    {
+     "id": "small",
+     "start": 99.316,
+     "end": 111.561,
+     "cap": "**Nadia:** Multiplying by a number under 1 shrinks it: **8 × 0.4 = 3.2**. Hana's durian — **2.4 kg × $13.50 = $32.40** — keep two places for money!",
+     "who": "nadia"
+    },
+    {
+     "id": "ribbon",
+     "start": 111.861,
+     "end": 124.213,
+     "cap": "**Mrs Tan:** Now division. Siti cuts **6 m** of ribbon into **0.4 m** pieces. Scale **both** by 10 until the **divisor** — the number you divide by — is whole: **60 ÷ 4 = 15**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "scale",
+     "start": 124.513,
+     "end": 141.324,
+     "cap": "**Indi:** Scaling both builds an equivalent fraction, so the answer stays identical! **2.73 ÷ 0.3 = 27.3 ÷ 3 = 9.1**. Scale by 100 for **0.912 ÷ 0.08**: **91.2 ÷ 8 = 11.4**!",
+     "who": "indi"
+    },
+    {
+     "id": "bus",
+     "start": 141.624,
+     "end": 156.067,
+     "cap": "**Nadia:** In short division, align the point straight up: **7.36 ÷ 4 = 1.84**. Add trailing zeros to finish: **5.300 ÷ 4 = 1.325**. Dividing by under 1 makes it **bigger**!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "rounding",
+   "title": "Decimal places & significant figures",
+   "short": "d.p. & s.f.",
+   "card": true,
+   "start": 156.967,
+   "end": 258.021,
+   "lines": [
+    {
+     "id": "lap",
+     "start": 158.767,
+     "end": 172.313,
+     "cap": "**Mrs Tan:** Marcus clocks **10.4973 s**, to **2 decimal places** — nearest hundredth. Halfway between 10.49 and 10.50 is **10.495**, so it rounds up to **10.50**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "rule",
+     "start": 172.613,
+     "end": 182.576,
+     "cap": "**Nadia:** Draw a cut line, then check ONE digit — the **decider** right after it. Five or more? Raise the score. Four or less? Let it rest! **18.43 | 72 → 18.44**.",
+     "who": "nadia"
+    },
+    {
+     "id": "nines",
+     "start": 182.876,
+     "end": 199.025,
+     "cap": "**Cal:** Watch nines roll over: **2.996** to 2 d.p. is **3.00** — keep both zeros! Never **double round**: **1.23 | 49** has decider 4, so **1.23**!",
+     "who": "cal"
+    },
+    {
+     "id": "hawker",
+     "start": 199.325,
+     "end": 211.848,
+     "cap": "**Nadia:** Three friends split **$20**: **6.666…** rounds to **$6.67** each, yet 3 × $6.67 = **$20.01**! So two pay $6.67 and one pays $6.66.",
+     "who": "nadia"
+    },
+    {
+     "id": "stadium",
+     "start": 212.148,
+     "end": 225.055,
+     "cap": "**Mrs Tan:** Now **significant figures** (**s.f.**)! Start at the first **non-zero** digit from the left — it shows size. Crowd **54 718** to 2 s.f. is **55 000**, NEVER 55!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "smallsf",
+     "start": 225.355,
+     "end": 239.947,
+     "cap": "**Indi:** Those zeros are **placeholder zeros** keeping the size! For tiny **0.00456**, leading zeros aren't significant: 4 is first, 5 second, decider 6 gives **0.0046**!",
+     "who": "indi"
+    },
+    {
+     "id": "zrules",
+     "start": 240.247,
+     "end": 257.121,
+     "cap": "**Cal:** Trapped zeros count: **3.07** has **3 s.f.** Trailing zeros in rounded decimals count too: **3.0472 → 3.0** and **0.0996 → 0.10** to 2 s.f.!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "estimate",
+   "title": "Estimation & catching slips",
+   "short": "Estimation",
+   "card": true,
+   "start": 258.021,
+   "end": 335.031,
+   "lines": [
+    {
+     "id": "arjun",
+     "start": 259.821,
+     "end": 275.395,
+     "cap": "**Mrs Tan:** Arjun gets **29.03** for **(48.7 × 3.1) ÷ 0.52**. **Estimate** by rounding every number to **1 s.f.** and writing **≈**: **(50 × 3) ÷ 0.5 = 300**! Ten times off!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "divdec",
+     "start": 275.695,
+     "end": 291.481,
+     "cap": "**Nadia:** Dividing by **0.5** doubles; by **0.2** multiplies by 5; by **0.1** multiplies by 10. So **(6.12 × 39.6) ÷ 0.208 ≈ (6 × 40) ÷ 0.2 = 1200**!",
+     "who": "nadia"
+    },
+    {
+     "id": "over",
+     "start": 291.781,
+     "end": 304.901,
+     "cap": "**Mrs Tan:** Wei Ling buys 6 notebooks at **$3.85** and 4 pens at **$1.79**. Round UP: **6 × 4 + 4 × 2 = $32** — an **overestimate**, so $32 is definitely enough!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "divtwist",
+     "start": 305.201,
+     "end": 314.631,
+     "cap": "**Minus:** Rounding down in a product gives an **underestimate**. Yet in **a ÷ b**, rounding the **divisor** b UP gives an **underestimate**, and rounding b DOWN makes an **overestimate**!",
+     "who": "minus"
+    },
+    {
+     "id": "slip",
+     "start": 314.931,
+     "end": 334.131,
+     "cap": "**Cal:** Zara gets **233.7** for **0.38 × 61.5**, yet **0.4 × 60 = 24** — slipped dot, true answer **23.37**! For **58.3 ÷ 7.2**, use friendly numbers: **56 ÷ 7 = 8**.",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "recurring",
+   "title": "Terminating & recurring decimals",
+   "short": "Recurring",
+   "card": true,
+   "start": 335.031,
+   "end": 415.305,
+   "lines": [
+    {
+     "id": "split",
+     "start": 336.831,
+     "end": 346.985,
+     "cap": "**Mrs Tan:** Divide three fractions. **1/8 = 0.125** stops — a **terminating decimal**. **1/6 = 0.1666…** and **1/7 = 0.142857…** repeat forever — **recurring decimals**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "dots",
+     "start": 347.285,
+     "end": 356.736,
+     "cap": "**Nadia:** In **dot notation**, one dot marks a repeating digit (**1/3 = 0.3̇**, **1/6 = 0.16̇**, **5/12 = 0.416̇**), and first-and-last dots mark a block (**3/11 = 0.2̇7̇**, **1/7 = 0.1̇42857̇**)!",
+     "who": "nadia"
+    },
+    {
+     "id": "wheel",
+     "start": 357.036,
+     "end": 370.753,
+     "cap": "**Cal:** Why must **1 ÷ 7** loop? Dividing by 7 leaves only six remainders: **1 → 3 → 2 → 6 → 4 → 5 → back to 1**! Once a remainder repeats, **142857** cycles forever!",
+     "who": "cal"
+    },
+    {
+     "id": "test",
+     "start": 371.053,
+     "end": 385.112,
+     "cap": "**Indi:** **Only 2s and 5s make it stop** — because 10 = 2 × 5! Simplify first: **7/20** stops (0.35); **5/6** has a 3 so it recurs; **9/12 = 3/4** stops (0.75)!",
+     "who": "indi"
+    },
+    {
+     "id": "conv",
+     "start": 385.412,
+     "end": 398.916,
+     "cap": "**Nadia:** Terminating decimal to fraction: write over 10, 100, or 1000 and simplify — **0.65 = 13/20**, **0.375 = 3/8**. Going back: **7/25 = 28/100 = 0.28**.",
+     "who": "nadia"
+    },
+    {
+     "id": "stretch",
+     "start": 399.216,
+     "end": 414.405,
+     "cap": "**Mrs Tan:** Stretch: turn **0.2̇7̇** into a fraction! Let **x = 0.2727…**, so **100x = 27.2727…** Subtract to cancel the tail: **99x = 27**, so **x = 27/99 = 3/11**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "shortcuts",
+   "title": "Ordering & clever calculation",
+   "short": "Order & tricks",
+   "card": true,
+   "start": 415.305,
+   "end": 490.715,
+   "lines": [
+    {
+     "id": "pos",
+     "start": 417.105,
+     "end": 429.308,
+     "cap": "**Nadia:** Order positive decimals by lining up points, **padding zeros**, and comparing left to right: **0.700 > 0.680 > 0.609**. Longer is NOT bigger!",
+     "who": "nadia"
+    },
+    {
+     "id": "neg",
+     "start": 429.608,
+     "end": 442.301,
+     "cap": "**Minus:** For negatives, further left is **smaller**! Bigger size makes a smaller negative: **−0.4, −0.355, −0.35, 0.3, 0.305**!",
+     "who": "minus"
+    },
+    {
+     "id": "pairs",
+     "start": 442.601,
+     "end": 458.175,
+     "cap": "**Cal:** **Commutative** swaps order; **associative** regroups into friendly pairs making 1 (**0.25 × 4**, **0.5 × 2**, **0.2 × 5**, **0.125 × 8**): **0.25 × 7.3 × 4 = 7.3**!",
+     "who": "cal"
+    },
+    {
+     "id": "dist",
+     "start": 458.475,
+     "end": 472.235,
+     "cap": "**Mrs Tan:** Mental **4.7 × 9.9**! By the **distributive** law — multiplying each part — write 9.9 as **10 − 0.1**: **47 − 0.47 = 46.53**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "rev",
+     "start": 472.535,
+     "end": 489.815,
+     "cap": "**Nadia:** Reverse distributive: **3.6 × 7.2 + 3.6 × 2.8 = 3.6 × 10 = 36**! And round-and-compensate: **6.98 + 3.47 = 7 + 3.47 − 0.02 = 10.45**.",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "bounds",
+   "title": "Error intervals (stretch)",
+   "short": "Error intervals",
+   "card": true,
+   "start": 490.715,
+   "end": 559.831,
+   "lines": [
+    {
+     "id": "jun",
+     "start": 492.515,
+     "end": 503.779,
+     "cap": "**Mrs Tan:** Stretch! Jun's height is **1.6 m** to **1 d.p.** Could he be 1.64 m? Yes! 1.55 m? Yes! 1.65 m? No — halfway rounds up to 1.7!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "line",
+     "start": 504.079,
+     "end": 515.364,
+     "cap": "**Nadia:** That range is the **error interval**: **1.55 ≤ h < 1.65**. The **lower bound** (1.55) is included — filled circle, **≤**. The **upper bound** (1.65) is NOT — open circle, strict **<**!",
+     "who": "nadia"
+    },
+    {
+     "id": "half",
+     "start": 515.664,
+     "end": 531.365,
+     "cap": "**Mrs Tan:** Both bounds sit **half a unit** away. For 1 d.p. (±0.05), **5.2 kg** gives **5.15 ≤ m < 5.25**. Nearest 10 g (±5): **340 g** gives **335 ≤ m < 345**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "trunc",
+     "start": 531.665,
+     "end": 545.895,
+     "cap": "**Cal:** **Truncation** chops digits off without rounding! Truncating to 2 d.p. and showing **3.14** gives a full unit wide: **3.14 ≤ x < 3.15**!",
+     "who": "cal"
+    },
+    {
+     "id": "calc",
+     "start": 546.195,
+     "end": 558.931,
+     "cap": "**Indi:** Bounds work in calculations! Square tile side **8 cm** to nearest cm gives **7.5 ≤ s < 8.5**. Times 4 for perimeter: **30 ≤ P < 34 cm**!",
+     "who": "indi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 559.831,
+   "end": 640.321,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 561.631,
+     "end": 566.217,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six exam traps to protect every mark.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 566.517,
+     "end": 574.731,
+     "cap": "**Nadia:** **Places in = places out**. **Shift both, then divide**. **Five or more? Raise the score; four or less? Let it rest**. **Only 2s and 5s make it stop**!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 575.031,
+     "end": 585.185,
+     "cap": "**Cal:** Trap 1: **0.3 × 0.2 = 0.06**, NOT 0.6! Place the point BEFORE dropping trailing zeros!",
+     "who": "cal"
+    },
+    {
+     "id": "t2",
+     "start": 585.485,
+     "end": 594.061,
+     "cap": "**Mrs Tan:** Trap 2: scaling only one number! **6 ÷ 0.4** is **60 ÷ 4 = 15**, NEVER 6 ÷ 4!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "t3",
+     "start": 594.361,
+     "end": 604.409,
+     "cap": "**Nadia:** Trap 3: dropping zeros or double rounding! **2.996 → 3.00** (2 d.p.), and **1.2349 → 1.23**, never 1.24!",
+     "who": "nadia"
+    },
+    {
+     "id": "t4",
+     "start": 604.709,
+     "end": 618.256,
+     "cap": "**Indi:** Trap 4: losing size or counting leading zeros! **54 718 → 55 000** (2 s.f.), and **0.00456 → 0.0046**!",
+     "who": "indi"
+    },
+    {
+     "id": "t5",
+     "start": 618.556,
+     "end": 629.585,
+     "cap": "**Minus:** Trap 5: simplify before the 2-and-5 test (**9/12 = 3/4** stops!). And negatives flip: **−0.4 < −0.35**!",
+     "who": "minus"
+    },
+    {
+     "id": "t6",
+     "start": 629.885,
+     "end": 639.421,
+     "cap": "**Cal:** Trap 6: using **≤** at both ends of an error interval! Upper bound needs strict **<**: **1.55 ≤ h < 1.65**!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 640.321,
+   "end": 767.573,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 642.121,
+     "end": 646.665,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 646.965,
+     "end": 653.984,
+     "cap": "**Mrs Tan:** Question 1: Work out **0.7 × 0.08**, and **6 ÷ 0.4**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 658.284,
+     "end": 663.575,
+     "cap": "**Nadia:** **0.056** (three decimal places!) and **15** (60 ÷ 4)!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 663.875,
+     "end": 673.688,
+     "cap": "**Cal:** Question 2: Round **4.9963** to **2 d.p.**, and **48 650** to **2 s.f.**",
+     "who": "cal"
+    },
+    {
+     "id": "a2",
+     "start": 677.988,
+     "end": 683.492,
+     "cap": "**Cal:** **5.00** (keep both zeros!) and **49 000** (keep the size!).",
+     "who": "cal"
+    },
+    {
+     "id": "q3",
+     "start": 683.792,
+     "end": 694.693,
+     "cap": "**Nadia:** Question 3: Estimate **(48.7 × 3.1) ÷ 0.52** to 1 s.f., and pick the bigger: **0.609** or **0.7**.",
+     "who": "nadia"
+    },
+    {
+     "id": "a3",
+     "start": 698.993,
+     "end": 706.887,
+     "cap": "**Mrs Tan:** **(50 × 3) ÷ 0.5 = 300**! And **0.7** is bigger (**0.700 > 0.609**).",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "q4",
+     "start": 707.187,
+     "end": 714.184,
+     "cap": "**Indi:** Question 4: Does **9/12** terminate or recur? And work out **4.7 × 9.9** mentally!",
+     "who": "indi"
+    },
+    {
+     "id": "a4",
+     "start": 718.484,
+     "end": 728.041,
+     "cap": "**Indi:** **9/12 = 3/4**, so it **terminates** (0.75)! And **47 − 0.47 = 46.53**!",
+     "who": "indi"
+    },
+    {
+     "id": "q5",
+     "start": 728.341,
+     "end": 738.773,
+     "cap": "**Minus:** Question 5: Which is smaller — **−0.4** or **−0.35**? And write the error interval for **h = 1.6 m** (1 d.p.).",
+     "who": "minus"
+    },
+    {
+     "id": "a5",
+     "start": 743.073,
+     "end": 750.092,
+     "cap": "**Nadia:** **−0.4** is smaller! And **1.55 ≤ h < 1.65**!",
+     "who": "nadia"
+    },
+    {
+     "id": "outro",
+     "start": 750.392,
+     "end": 754.168,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 754.468,
+     "end": 758.223,
+     "cap": "**Nadia:** Good news, Cal — I found your decimal-point key under Mrs Tan's desk!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting2",
+     "start": 758.523,
+     "end": 766.373,
+     "cap": "**Cal:** Thank goodness. One more minute in integer mode and I was billing **$3,240** for that durian.",
+     "who": "cal"
+    }
+   ]
+  }
+ ],
+ "total": 767.573
+}

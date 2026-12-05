@@ -1,0 +1,573 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "A Slice of Pi",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 56.639,
+   "lines": [
+    {
+     "id": "room",
+     "start": 0.6,
+     "end": 8.771,
+     "cap": "Bukit Timah, Singapore. Room 8M — charity pizza sale: **30 cm for $24**, or **20 cm for $12**.",
+     "who": "narr"
+    },
+    {
+     "id": "minus1",
+     "start": 9.071,
+     "end": 15.855,
+     "cap": "**Minus:** Double the price for a pizza only one and a half times as wide?! Rip-off! Give me TWO 20 cm pizzas!",
+     "who": "minus"
+    },
+    {
+     "id": "cal1",
+     "start": 16.155,
+     "end": 25.904,
+     "cap": "**Cal:** Area grows with the **square** of the radius. The 30 cm pizza has **2.25 times** the area — beating two small ones combined.",
+     "who": "cal"
+    },
+    {
+     "id": "indi1",
+     "start": 26.204,
+     "end": 31.943,
+     "cap": "**Indi:** That's MY superscript two in **A = πr²** — squaring the radius, never the diameter!",
+     "who": "indi"
+    },
+    {
+     "id": "minus2",
+     "start": 32.243,
+     "end": 39.453,
+     "cap": "**Minus:** Fine! I'll buy a semicircle of pizza and fence the crust with garlic breadsticks. Half a circle, half the circumference!",
+     "who": "minus"
+    },
+    {
+     "id": "nadia1",
+     "start": 39.753,
+     "end": 43.828,
+     "cap": "**Nadia:** Wait, Minus — what about the **straight cut** across the middle?! You forgot the diameter!",
+     "who": "nadia"
+    },
+    {
+     "id": "tan1",
+     "start": 44.128,
+     "end": 51.168,
+     "cap": "**Mrs Tan:** Put the breadsticks down. Today Room 8M unlocks the remarkable number behind every coin, wheel, and pizza: **π**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 51.468,
+     "end": 54.839,
+     "cap": "**ZERO TO HERO** — Episode 16: A Slice of Pi.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "title": "Parts of a circle",
+   "short": "Circle parts",
+   "card": true,
+   "start": 56.639,
+   "end": 132.413,
+   "lines": [
+    {
+     "id": "dot",
+     "start": 58.439,
+     "end": 68.508,
+     "cap": "**Mrs Tan:** Put a dot **O** on your page and mark points **3 cm** away all round. They trace a **circle**: **O** is the **centre**, and 3 cm is the **radius** (plural: radii).",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "table",
+     "start": 68.808,
+     "end": 82.269,
+     "cap": "**Nadia:** Across the circle through **O** is the **diameter**: **d = 2r** and **r = d/2**. A hawker table with **r = 45 cm** has **d = 90 cm**; a **23 cm** clock has **r = 11.5 cm**.",
+     "who": "nadia"
+    },
+    {
+     "id": "lines",
+     "start": 82.569,
+     "end": 90.655,
+     "cap": "**Mrs Tan:** Around the rim is the **circumference**, **C**. A straight line joining any two points on the circle is a **chord**, and a curved piece of rim is an **arc**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "zara",
+     "start": 90.955,
+     "end": 104.245,
+     "cap": "**Cal:** Zara claims she drew a **13 cm** chord in a circle of radius **6 cm**. Impossible! The diameter is **12 cm**, and no chord beats **2r** because A→O→B is **2r**.",
+     "who": "cal"
+    },
+    {
+     "id": "regions",
+     "start": 104.545,
+     "end": 114.977,
+     "cap": "**Nadia:** Don't confuse **sector** and **segment**! A **sector** has two radii and an arc — a pizza slice reaching the **centre**. A **segment** is cut off by a chord. Smaller is **minor**; larger is **major**.",
+     "who": "nadia"
+    },
+    {
+     "id": "tangent",
+     "start": 115.277,
+     "end": 122.424,
+     "cap": "**Mrs Tan:** A **tangent** touches the circle at **exactly one point**, and always meets the radius there at a **right angle — 90°**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "families",
+     "start": 122.724,
+     "end": 131.513,
+     "cap": "**Minus:** Two families: **lengths** (radius, diameter, chord, tangent, arc, circumference) and **regions** with area (sector, segment, whole circle).",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "circ",
+   "title": "Discovering π & circumference",
+   "short": "π & circumference",
+   "card": true,
+   "start": 132.413,
+   "end": 234.28,
+   "lines": [
+    {
+     "id": "arjun",
+     "start": 134.213,
+     "end": 145.093,
+     "cap": "**Nadia:** Arjun measured a coin, mug, plate, and bike wheel, dividing **C ÷ d**: **3.12**, **3.15**, **3.14**, and **3.14**! Every ratio lands just over **3**!",
+     "who": "nadia"
+    },
+    {
+     "id": "def",
+     "start": 145.393,
+     "end": 154.375,
+     "cap": "**Mrs Tan:** Tiny gaps come from measuring errors. Every circle is a scaled copy of every other, so **π = C / d** is always the exact same constant.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "squeeze",
+     "start": 154.675,
+     "end": 166.28,
+     "cap": "**Nadia:** Why **3 < π < 4**? A regular hexagon inside has perimeter **6r = 3d**, and an outer square has perimeter **4d**! Archimedes even trapped π using **96-sided** polygons!",
+     "who": "nadia"
+    },
+    {
+     "id": "irrat",
+     "start": 166.58,
+     "end": 182.388,
+     "cap": "**Cal:** **π = 3.14159…** is **irrational**: digits never end or repeat, so it's never an exact fraction **a/b**. **3.14** and **22/7** are approximations — use my **π button**!",
+     "who": "cal"
+    },
+    {
+     "id": "wheel",
+     "start": 182.688,
+     "end": 196.512,
+     "cap": "**Mrs Tan:** Rearranging gives **C = πd = 2πr**. One full turn of a **70 cm** bike wheel rolls out three diameters plus a bit: **π × 70 ≈ 219.9 cm** — about **2.2 m**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "form",
+     "start": 196.812,
+     "end": 209.399,
+     "cap": "**Nadia:** **Cherry Pie Delicious** for **C = πd**! For **r = 4.5 cm**, exact **C = 9π cm**, or **28.3 cm** to 1 d.p. Check: 3 × 9 = 27!",
+     "who": "nadia"
+    },
+    {
+     "id": "flyer",
+     "start": 209.699,
+     "end": 221.859,
+     "cap": "**Cal:** The **Singapore Flyer** has diameter **150 m**: **C = 150π ≈ 471 m** to 3 significant figures. Round **once, at the end**.",
+     "who": "cal"
+    },
+    {
+     "id": "back",
+     "start": 222.159,
+     "end": 233.38,
+     "cap": "**Minus:** Backwards! Siti walks **40 m** round a pond. **2πr = 40**, so **r = 40 / (2π) ≈ 6.4 m**. Care: **C / π** gives **d**, NOT **r**!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "title": "Area of a circle",
+   "short": "Circle area",
+   "card": true,
+   "start": 234.28,
+   "end": 326.865,
+   "lines": [
+    {
+     "id": "squares",
+     "start": 236.08,
+     "end": 251.333,
+     "cap": "**Mrs Tan:** Now **area** — flat space inside. A circle of **r = 10 cm** sits inside a **400 cm²** square and outside a **200 cm²** square: between 2 and 4 radius squares — exactly **π** of them (**100π ≈ 314 cm²**).",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "slice",
+     "start": 251.633,
+     "end": 263.345,
+     "cap": "**Nadia:** Watch why! Cut a circle into equal wedges and interlock them top-to-tail: base is **πr**, height is **r**. Thinner slices form a rectangle: **A = πr × r = πr²**!",
+     "who": "nadia"
+    },
+    {
+     "id": "form",
+     "start": 263.645,
+     "end": 275.677,
+     "cap": "**Nadia:** **Apple Pies are too** — **A = πr²**, in square units (**cm²**, **m²**). For **r = 7 cm**, square 7 first: exact **49π cm²**, or **154 cm²** to 3 s.f.",
+     "who": "nadia"
+    },
+    {
+     "id": "dtrap",
+     "start": 275.977,
+     "end": 291.487,
+     "cap": "**Mrs Tan:** Diameter trap! A lawn has **d = 12 m**. Halve FIRST: **r = 6 m**, so **A = 36π ≈ 113 m²**. Using 12 gives **452 m²** — **4 times too big**, since **(2r)² = 4r²**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "bidmas",
+     "start": 291.787,
+     "end": 301.877,
+     "cap": "**Indi:** Obey BIDMAS! My 2 ONLY squares **r**! **πr²** means **π × r × r**, NEVER **(πr)²** — squaring π makes it over three times too big!",
+     "who": "indi"
+    },
+    {
+     "id": "back",
+     "start": 302.177,
+     "end": 317.388,
+     "cap": "**Cal:** Backwards! A pizza has area **450 cm²**. Divide by π, then square root: **r = √(450 / π) ≈ 11.97 cm**, so **d = 2r ≈ 24 cm**!",
+     "who": "cal"
+    },
+    {
+     "id": "cyl",
+     "start": 317.688,
+     "end": 325.965,
+     "cap": "**Mrs Tan:** Stretch link: a **cylinder** is a stack of identical circles, so its **volume** is circular area times height: **V = πr²h**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "semi",
+   "title": "Semicircles & quarter circles",
+   "short": "Part-circles",
+   "card": true,
+   "start": 326.865,
+   "end": 405.092,
+   "lines": [
+    {
+     "id": "priya",
+     "start": 328.665,
+     "end": 336.004,
+     "cap": "**Minus:** Priya and I made the same slip: a **semicircle** is half a circle, so we thought its perimeter was half the circumference. Why not?!",
+     "who": "minus"
+    },
+    {
+     "id": "semia",
+     "start": 336.304,
+     "end": 348.571,
+     "cap": "**Nadia:** For **area**, half really IS half! With **d = 10 cm** (**r = 5 cm**), the full circle is **25π**, so the semicircle is **12.5π ≈ 39.3 cm²**.",
+     "who": "nadia"
+    },
+    {
+     "id": "semip",
+     "start": 348.871,
+     "end": 362.951,
+     "cap": "**Mrs Tan:** For **perimeter**, trace the whole edge! Curved half is **5π ≈ 15.7 cm**, **PLUS** the straight **10 cm** diameter = **25.7 cm**. Formula: **P = πr + 2r**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "quad",
+     "start": 363.251,
+     "end": 376.861,
+     "cap": "**Nadia:** A **quarter circle** — or **quadrant** — with **r = 8 cm** has area **16π ≈ 50.3 cm²**, and perimeter **4π + 8 + 8 = 4π + 16 ≈ 28.6 cm**!",
+     "who": "nadia"
+    },
+    {
+     "id": "exact",
+     "start": 377.161,
+     "end": 390.473,
+     "cap": "**Cal:** Exact form: a semicircle of **r = 3 cm** has perimeter **3π + 6 cm**. Never merge **3π** and **6** into 9π — they are unlike terms, like **3x + 6**.",
+     "who": "cal"
+    },
+    {
+     "id": "back",
+     "start": 390.773,
+     "end": 404.192,
+     "cap": "**Mrs Tan:** Backwards! A quarter circle has area **25π cm²**. **1/4 πr² = 25π** → cancel π: **1/4 r² = 25** → **r² = 100** → **r = 10 cm**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "title": "Compound shapes with circles",
+   "short": "Compound shapes",
+   "card": true,
+   "start": 405.092,
+   "end": 476.896,
+   "lines": [
+    {
+     "id": "track",
+     "start": 406.892,
+     "end": 419.585,
+     "cap": "**Nadia:** A running track has two **100 m** straights plus two **60 m** semicircular ends. Push the ends together — **one whole circle**! One lap = **200 + 60π ≈ 388.5 m**!",
+     "who": "nadia"
+    },
+    {
+     "id": "moves",
+     "start": 419.885,
+     "end": 427.949,
+     "cap": "**Mrs Tan:** Every **compound shape** uses just two moves: **add** pieces side by side, or **subtract** cut-out holes. Sketch first and spot hidden radii!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "window",
+     "start": 428.249,
+     "end": 447.663,
+     "cap": "**Cal:** **ADD**: an **80 × 120 cm** window plus a semicircle (**r = 40 cm**). Area = **9600 + 800π ≈ 12 100 cm²**. Perimeter = **320 + 40π ≈ 446 cm** — skip the inside join line!",
+     "who": "cal"
+    },
+    {
+     "id": "corners",
+     "start": 447.963,
+     "end": 459.931,
+     "cap": "**Nadia:** **SUBTRACT**: a circle inside a **10 cm** square has **d = 10 cm**, so **r = 5 cm**. Shaded corners = **100 − 25π ≈ 21.5 cm²**!",
+     "who": "nadia"
+    },
+    {
+     "id": "ring",
+     "start": 460.231,
+     "end": 475.996,
+     "cap": "**Minus:** Watch the **ring** (an **annulus**)! A **3 m** pond with a **1 m** path has **R = 4 m**, **r = 3 m**. Area = **π(4² − 3²) = 7π ≈ 22.0 m²** — NEVER **π(R − r)²**!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "sectors",
+   "title": "Arc length & sector area",
+   "short": "Arcs & sectors",
+   "card": true,
+   "start": 476.896,
+   "end": 554.524,
+   "lines": [
+    {
+     "id": "pizza",
+     "start": 478.696,
+     "end": 495.485,
+     "cap": "**Nadia:** Stretch! Cut a **15 cm** radius pizza into **8 equal slices**. Each angle is **360° ÷ 8 = 45°** (**1/8**). One crust is **1/8 × 30π ≈ 11.8 cm**; one slice is **1/8 × 225π ≈ 88.4 cm²**!",
+     "who": "nadia"
+    },
+    {
+     "id": "form",
+     "start": 495.785,
+     "end": 512.319,
+     "cap": "**Mrs Tan:** Any sector of angle **θ** is **θ / 360** of the circle! **Arc = (θ / 360) × 2πr**, and **Area = (θ / 360) × πr²**. Check: 180° = 1/2, 90° = 1/4, 60° = 1/6!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "exarc",
+     "start": 512.619,
+     "end": 533.44,
+     "cap": "**Cal:** Example: **r = 9 cm**, angle **80°**. Fraction **80 / 360 = 2/9**. Arc = **2/9 × 18π = 4π ≈ 12.6 cm**. Area = **2/9 × 81π = 18π ≈ 56.5 cm²**.",
+     "who": "cal"
+    },
+    {
+     "id": "exper",
+     "start": 533.74,
+     "end": 542.956,
+     "cap": "**Minus:** Don't forget the two straight radii! That sector's **perimeter** is **4π + 9 + 9 = 4π + 18 ≈ 30.6 cm**!",
+     "who": "minus"
+    },
+    {
+     "id": "back",
+     "start": 543.256,
+     "end": 553.624,
+     "cap": "**Nadia:** Find the angle! Radius **10 cm**, arc **5π cm**. Full circumference is **20π cm**, so fraction = **5π / 20π = 1/4** — giving **1/4 × 360° = 90°**!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 554.524,
+   "end": 632.497,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 556.324,
+     "end": 561.444,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six Circles exam traps that cost easy marks.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 561.744,
+     "end": 571.344,
+     "cap": "**Nadia:** **Cherry Pie Delicious; Apple Pies are too** (**C = πd**, **A = πr²**). **seCtor reaches the Centre**. **Trace it with your finger**. And **D is for Double**!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 571.644,
+     "end": 583.377,
+     "cap": "**Mrs Tan:** Trap 1: using **diameter** in **A = πr²**! For **d = 10 cm**, halve first to **r = 5 cm**: **25π ≈ 78.5 cm²**, NOT 100π!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "t2",
+     "start": 583.677,
+     "end": 592.595,
+     "cap": "**Indi:** Trap 2: squaring **πr** instead of just **r**! Square the radius FIRST, then multiply by π — **πr² ≠ (πr)²**!",
+     "who": "indi"
+    },
+    {
+     "id": "t3",
+     "start": 592.895,
+     "end": 601.407,
+     "cap": "**Minus:** Trap 3: forgetting **straight edges** on a semicircle, quadrant, or sector perimeter! Always add **2r**: **πr + 2r**, never just πr!",
+     "who": "minus"
+    },
+    {
+     "id": "t4",
+     "start": 601.707,
+     "end": 610.731,
+     "cap": "**Cal:** Trap 4: dividing circumference by π and calling it **r**! **C / π** gives **d** — divide by **2π** for the radius.",
+     "who": "cal"
+    },
+    {
+     "id": "t5",
+     "start": 611.031,
+     "end": 619.799,
+     "cap": "**Nadia:** Trap 5: rounding early, wrong units, or ignoring **in terms of π**. Round **once at the end**, write **cm²** for area, and keep **π** exact when asked!",
+     "who": "nadia"
+    },
+    {
+     "id": "t6",
+     "start": 620.099,
+     "end": 631.597,
+     "cap": "**Mrs Tan:** Trap 6: counting an **internal join line** in a compound perimeter, or writing **π(R − r)²** instead of **π(R² − r²)** for a ring!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 632.497,
+   "end": 747.184,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 634.297,
+     "end": 638.905,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 639.205,
+     "end": 647.717,
+     "cap": "**Mrs Tan:** Question 1: Name the pizza-slice region bounded by two radii and an arc — AND the straight line touching a circle at one point at 90°.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 652.017,
+     "end": 655.132,
+     "cap": "**Nadia:** A **sector** (seCtor reaches the Centre!) and a **tangent**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 655.432,
+     "end": 662.323,
+     "cap": "**Cal:** Question 2: A circle has radius **6 cm**. Give its circumference AND area **in terms of π**.",
+     "who": "cal"
+    },
+    {
+     "id": "a2",
+     "start": 666.623,
+     "end": 672.041,
+     "cap": "**Cal:** **C = 12π cm** and **A = 36π cm²**!",
+     "who": "cal"
+    },
+    {
+     "id": "q3",
+     "start": 672.341,
+     "end": 678.485,
+     "cap": "**Mrs Tan:** Question 3: A circular pond has **diameter 10 m**. Find its area to 1 decimal place.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a3",
+     "start": 682.785,
+     "end": 688.759,
+     "cap": "**Nadia:** Halve first: **r = 5 m**! **A = 25π ≈ 78.5 m²**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q4",
+     "start": 689.059,
+     "end": 695.693,
+     "cap": "**Minus:** Question 4: A semicircle has **diameter 10 cm**. What is its **exact perimeter** in terms of π?",
+     "who": "minus"
+    },
+    {
+     "id": "a4",
+     "start": 699.993,
+     "end": 707.716,
+     "cap": "**Minus:** Curved half **5π cm** PLUS straight diameter **10 cm**: **5π + 10 cm** — never 15π!",
+     "who": "minus"
+    },
+    {
+     "id": "q5",
+     "start": 708.016,
+     "end": 716.848,
+     "cap": "**Indi:** Question 5: Stretch! A sector has **r = 6 cm** and angle **60°**. Find its exact **arc length** and **area** in terms of π!",
+     "who": "indi"
+    },
+    {
+     "id": "a5",
+     "start": 721.148,
+     "end": 728.636,
+     "cap": "**Mrs Tan:** **60 / 360 = 1/6**! Arc = **2π cm**, and area = **6π cm²**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "outro",
+     "start": 728.936,
+     "end": 732.712,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 733.012,
+     "end": 740.137,
+     "cap": "**Cal:** Delivery for Minus: one semicircle pizza, with garlic breadsticks along the arc AND the straight diameter.",
+     "who": "cal"
+    },
+    {
+     "id": "sting2",
+     "start": 740.437,
+     "end": 745.984,
+     "cap": "**Minus:** A closed boundary at last! Now nobody touch my sector until I measure it in terms of **π**!",
+     "who": "minus"
+    }
+   ]
+  }
+ ],
+ "total": 747.184
+}

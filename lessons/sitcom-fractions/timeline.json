@@ -1,0 +1,608 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Keep, Change, Panic!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 50.047,
+   "lines": [
+    {
+     "id": "hawker",
+     "start": 0.6,
+     "end": 3.544,
+     "cap": "Bukit Timah Hawker Centre, Singapore. Lunchtime.",
+     "who": "narr"
+    },
+    {
+     "id": "nadia1",
+     "start": 3.844,
+     "end": 13.167,
+     "cap": "**Nadia:** A fraction isn't just pizza slices — **3/4** is one point between 0 and 1. Spend **3/8** on lunch with **$15** left, and a bar model cracks it.",
+     "who": "nadia"
+    },
+    {
+     "id": "room",
+     "start": 13.467,
+     "end": 16.581,
+     "cap": "Back in Room 8M, a whiteboard crime is underway.",
+     "who": "narr"
+    },
+    {
+     "id": "indi1",
+     "start": 16.881,
+     "end": 23.644,
+     "cap": "**Indi:** Pure efficiency! **2/5 + 1/3 = 3/8**! Top plus top, bottom plus bottom!",
+     "who": "indi"
+    },
+    {
+     "id": "cal1",
+     "start": 23.944,
+     "end": 29.683,
+     "cap": "**Cal:** **3/8** (**15/40**) is smaller than **2/5** (**16/40**). You added two positive numbers and LOST value.",
+     "who": "cal"
+    },
+    {
+     "id": "minus1",
+     "start": 29.983,
+     "end": 36.852,
+     "cap": "**Minus:** Worse — I've been demoted! **3/4** beats **2/3**, so why is **−3/4** LESS than **−2/3**?!",
+     "who": "minus"
+    },
+    {
+     "id": "tan1",
+     "start": 37.152,
+     "end": 44.725,
+     "cap": "**Mrs Tan:** Marker down, Indi. One golden rule unlocks everything: **make the pieces the same size**, and fractions act like whole numbers.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 45.025,
+     "end": 48.247,
+     "cap": "**ZERO TO HERO** — Episode 4: Keep, Change, Panic!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "title": "Equivalent fractions & ordering",
+   "short": "Compare & order",
+   "card": true,
+   "start": 50.047,
+   "end": 142.889,
+   "lines": [
+    {
+     "id": "vocab",
+     "start": 51.847,
+     "end": 60.209,
+     "cap": "**Mrs Tan:** In **a/b**, the **numerator** (top) counts your pieces; the **denominator** (bottom) counts equal pieces in one whole — fixing piece size.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "equiv",
+     "start": 60.509,
+     "end": 72.435,
+     "cap": "**Nadia:** **Equivalent fractions** name the same number. Multiply or divide top and bottom by the same non-zero number: **2/5 = 6/15** — 3× as many pieces, each 3× smaller! Same cake!",
+     "who": "nadia"
+    },
+    {
+     "id": "hcf",
+     "start": 72.735,
+     "end": 83.828,
+     "cap": "**Mrs Tan:** To **simplify**, divide top and bottom by their **HCF** — highest common factor, the biggest divisor of both. **42/56** ÷ 14 = **3/4**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "disc",
+     "start": 84.128,
+     "end": 93.515,
+     "cap": "**Nadia:** No calculator: **7/8** or **8/9**? Both sit one piece short of 1! Ninths are smaller pieces, so **8/9** is closer: **8/9 > 7/8** (**64/72 > 63/72**).",
+     "who": "nadia"
+    },
+    {
+     "id": "order",
+     "start": 93.815,
+     "end": 105.676,
+     "cap": "**Cal:** To order fractions, use a **common denominator** — their **LCM** (lowest common multiple). Over 36, **5/6, 3/4, 7/9, 2/3** become **30, 27, 28, 24** thirty-sixths → **2/3, 3/4, 7/9, 5/6**.",
+     "who": "cal"
+    },
+    {
+     "id": "short",
+     "start": 105.976,
+     "end": 115.576,
+     "cap": "**Nadia:** Shortcuts! **Same numerator:** bigger bottom means smaller pieces, so **3/7 < 3/5**. **Benchmarks:** **4/9** sits below **1/2**, **5/9** sits above.",
+     "who": "nadia"
+    },
+    {
+     "id": "neg",
+     "start": 115.876,
+     "end": 126.095,
+     "cap": "**Minus:** For negatives, **mirror at zero** — the order flips! Further left means smaller: **3/4 > 2/3** becomes **−3/4 < −2/3**, and **−8/9 < −7/8**.",
+     "who": "minus"
+    },
+    {
+     "id": "ineq",
+     "start": 126.395,
+     "end": 141.989,
+     "cap": "**Mrs Tan:** Order **−1/2, 1/4, −3/5, 0, −2/5**. In tenths: **−3/5 < −1/2 < −2/5 < 0 < 1/4**. So **−1/2 ≥ −2/5** (greater than or equal to) is **false**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "addsub",
+   "title": "Adding & subtracting fractions",
+   "short": "Add & subtract",
+   "card": true,
+   "start": 142.889,
+   "end": 244.095,
+   "lines": [
+    {
+     "id": "unit",
+     "start": 144.689,
+     "end": 157.447,
+     "cap": "**Mrs Tan:** A denominator names a **unit**, like cm. **2/7 + 3/7 = 5/7** — never add denominators! Convert **2/5 + 1/3** to fifteenths: **6/15 + 5/15 = 11/15**, NOT 3/8!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "unlike",
+     "start": 157.747,
+     "end": 169.309,
+     "cap": "**Nadia:** Common denominator, add numerators, simplify! **5/6 + 3/8 = 20/24 + 9/24 = 29/24 = 1 5/24**, and **2/3 + 3/5 = 19/15 = 1 4/15**!",
+     "who": "nadia"
+    },
+    {
+     "id": "mad",
+     "start": 169.609,
+     "end": 182.132,
+     "cap": "**Indi:** A **mixed number** (**3 2/5**) pairs a whole with a **proper fraction** under 1; an **improper fraction** has top ≥ bottom. Use **MAD** — Multiply, Add, Denominator stays: **3 2/5 = 17/5**!",
+     "who": "indi"
+    },
+    {
+     "id": "ravi",
+     "start": 182.432,
+     "end": 194.891,
+     "cap": "**Cal:** Ravi tried **3 1/4 − 1 2/3**, did 3 − 1 = 2, then flipped to **2/3 − 1/4 = 5/12**, getting **2 5/12**. Estimate first! Over 3 minus nearly 2 MUST sit between 1 and 2!",
+     "who": "cal"
+    },
+    {
+     "id": "borrow",
+     "start": 195.191,
+     "end": 205.132,
+     "cap": "**Mrs Tan:** In twelfths: **3 3/12 − 1 8/12**. Since 3/12 < 8/12, **borrow** 1 whole as **12/12**: **2 15/12 − 1 8/12 = 1 7/12**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "count",
+     "start": 205.432,
+     "end": 219.256,
+     "cap": "**Nadia:** Or **count up** from **1 2/3** to **3 1/4**: hop **+1/3** to 2, **+1** to 3, **+1/4** — total **1 7/12**! Improper fractions also solve **5 1/6 − 2 3/4 = 29/12 = 2 5/12**.",
+     "who": "nadia"
+    },
+    {
+     "id": "simp",
+     "start": 219.556,
+     "end": 230.671,
+     "cap": "**Mrs Tan:** **Estimate first, simplify last!** **4 1/3 − 1 5/6** borrows to **3 8/6 − 1 5/6 = 2 3/6** — simplify to **2 1/2**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "plank",
+     "start": 230.971,
+     "end": 243.195,
+     "cap": "**Cal:** Two steps: Hana's **4 1/2** m plank loses **1 2/3** m and **1 3/4** m (**3 5/12** m cut), leaving **1 1/12** m. Add back to check: **4 1/2** m!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "multiply",
+   "title": "Multiplying fractions",
+   "short": "Multiply",
+   "card": true,
+   "start": 244.095,
+   "end": 323.517,
+   "lines": [
+    {
+     "id": "area",
+     "start": 245.895,
+     "end": 259.164,
+     "cap": "**Nadia:** A 1 m garden plot, **3/4** m × **2/3** m: 4 columns × 3 rows = **12 tiles**, garden covers **3 × 2 = 6 tiles**, so **6/12 = 1/2** m²! Rule: **a/b × c/d = (a × c)/(b × d)**.",
+     "who": "nadia"
+    },
+    {
+     "id": "cancel",
+     "start": 259.464,
+     "end": 272.413,
+     "cap": "**Mrs Tan:** **Cancel first** — divide any top and bottom by a common factor! **8/15 × 9/16** cancels 8 with 16 and 9 with 15 → **3/10**. Same for **5/6 × 9/10 = 3/4**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "of",
+     "start": 272.713,
+     "end": 282.719,
+     "cap": "**Indi:** **'Of' means ×!** **2/3 of 3/5** is **2/3 × 3/5 = 2/5**. Write integers over 1: **4 × 2/7 = 4/1 × 2/7 = 8/7 = 1 1/7**.",
+     "who": "indi"
+    },
+    {
+     "id": "size",
+     "start": 283.019,
+     "end": 291.744,
+     "cap": "**Cal:** Myth busted: multiplying by a proper fraction (< 1) makes positive numbers **smaller**: **20 × 3/4 = 15**.",
+     "who": "cal"
+    },
+    {
+     "id": "dist",
+     "start": 292.044,
+     "end": 302.54,
+     "cap": "**Mrs Tan:** Integer × mixed? Use the **distributive law** — multiply each part and add! **6 × 2 5/8 = 12 + 3 3/4 = 15 3/4** (estimate: 15).",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "mixed",
+     "start": 302.84,
+     "end": 312.973,
+     "cap": "**Minus:** WARNING for **mixed × mixed**: NEVER multiply wholes and parts separately! **1 1/2 × 1 1/2 = 3/2 × 3/2 = 9/4 = 2 1/4**, NOT 1 1/4!",
+     "who": "minus"
+    },
+    {
+     "id": "mixex",
+     "start": 313.273,
+     "end": 322.617,
+     "cap": "**Nadia:** Convert to improper first, then cancel! **2 2/5 × 1 7/8 = 12/5 × 15/8** cancels 12 with 8 and 15 with 5 → **9/2 = 4 1/2**!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "divide",
+   "title": "Dividing fractions & reciprocals",
+   "short": "Divide & flip",
+   "card": true,
+   "start": 323.517,
+   "end": 393.616,
+   "lines": [
+    {
+     "id": "ribbon",
+     "start": 325.317,
+     "end": 334.299,
+     "cap": "**Nadia:** Division asks **'how many fit?'** A 2 m ribbon holds three **2/3** m pieces (**2 ÷ 2/3 = 3**), or two **3/4** m pieces plus **2/3** of a piece (**2 2/3**)!",
+     "who": "nadia"
+    },
+    {
+     "id": "recip",
+     "start": 334.599,
+     "end": 345.479,
+     "cap": "**Mrs Tan:** A **reciprocal** multiplies a number to make 1 — flip it! **2/5 → 5/2**, **7 → 1/7**, **1 3/4 = 7/4 → 4/7**. **Zero** has NO reciprocal.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "why",
+     "start": 345.779,
+     "end": 357.811,
+     "cap": "**Cal:** Why flipping works: multiply both parts of **4/5 ÷ 2/3** by **3/2**. The divisor becomes **1**, leaving **4/5 × 3/2 = 12/10 = 1 1/5**!",
+     "who": "cal"
+    },
+    {
+     "id": "kcf",
+     "start": 358.111,
+     "end": 369.097,
+     "cap": "**Indi:** **Keep, Change, Flip**: keep the first, change ÷ to ×, flip ONLY the second — the **divisor**! **7/12 ÷ 14/15 = 7/12 × 15/14 = 5/8**!",
+     "who": "indi"
+    },
+    {
+     "id": "intdiv",
+     "start": 369.397,
+     "end": 383.605,
+     "cap": "**Mrs Tan:** Size check! Dividing by a proper fraction makes positive numbers **bigger**: **3 ÷ 1/4 = 12**, **5 ÷ 2/3 = 7 1/2**. Dividing by a whole shrinks it: **3/4 ÷ 6 = 1/8**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "lime",
+     "start": 383.905,
+     "end": 392.716,
+     "cap": "**Nadia:** Convert mixed numbers first! How many **3/8**-L cups fill from a **2 1/4**-L lime juice jug? **9/4 ÷ 3/8 = 9/4 × 8/3 = 6 cups**!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "amounts",
+   "title": "Fractions of amounts",
+   "short": "Amounts & bars",
+   "card": true,
+   "start": 393.616,
+   "end": 463.843,
+   "lines": [
+    {
+     "id": "weiling",
+     "start": 395.416,
+     "end": 407.469,
+     "cap": "**Nadia:** Back to Wei Ling's lunch! Draw a **bar model** — equal boxes matching the denominator. Spend **3/8** (3 boxes), leaving **5 boxes = $15**. **One box = $3**, so 8 boxes = **$24**!",
+     "who": "nadia"
+    },
+    {
+     "id": "ofamt",
+     "start": 407.769,
+     "end": 420.953,
+     "cap": "**Mrs Tan:** Three types, one rule — **find one part first**. Fraction of an amount: divide by bottom, multiply by top. **5/7 of 182 kg**: 182 ÷ 7 = **26**, × 5 = **130 kg**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "units",
+     "start": 421.253,
+     "end": 433.243,
+     "cap": "**Cal:** One quantity as a fraction of another: convert to the **same units** first! **45 min** of **2 hours** (120 min) is **45/120 = 3/8** — NEVER 45/2!",
+     "who": "cal"
+    },
+    {
+     "id": "over1",
+     "start": 433.543,
+     "end": 445.041,
+     "cap": "**Nadia:** Answers CAN exceed 1! **75 cm** of **2 m** (200 cm) is **3/8**, while **2 m** of **75 cm** is **200/75 = 8/3 = 2 2/3** — exact reciprocals!",
+     "who": "nadia"
+    },
+    {
+     "id": "back",
+     "start": 445.341,
+     "end": 452.659,
+     "cap": "**Mrs Tan:** Finding the **whole from a part**: if **3/5** is **72**, then 1/5 is 72 ÷ 3 = **24**, so 5/5 = **120** (same as **72 ÷ 3/5**).",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "marcus",
+     "start": 452.959,
+     "end": 462.943,
+     "cap": "**Nadia:** Marcus spends **2/5** on a CCA trip with **$57** left. 3 boxes = $57 → 1 box = **$19** → trip (2 boxes) = **$38**! Total was $95.",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "laws",
+   "title": "BIDMAS, laws & algebraic fractions",
+   "short": "Laws & algebra",
+   "card": true,
+   "start": 463.843,
+   "end": 571.683,
+   "lines": [
+    {
+     "id": "dist",
+     "start": 465.643,
+     "end": 474.667,
+     "cap": "**Nadia:** Spot structure! **7/9 × 13 + 7/9 × 5** merges two rectangles via the **distributive law**: **7/9 × (13 + 5) = 7/9 × 18 = 14**!",
+     "who": "nadia"
+    },
+    {
+     "id": "laws",
+     "start": 474.967,
+     "end": 489.687,
+     "cap": "**Mrs Tan:** **Commutative** (swap order) and **associative** (regroup) work for + and ×: **3/7 × 15 × 7/3 = 15**, **2/5 + 3/4 + 3/5 = 1 3/4**. Division is NOT commutative!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "bidmas",
+     "start": 489.987,
+     "end": 503.875,
+     "cap": "**Cal:** **BIDMAS** rules fractions! **1/2 + 1/3 × 3/4 = 3/4**, whereas **(1/2 + 1/3) × 3/4 = 5/8**. And **2/3 + 1/2 ÷ 3/4** divides first → **1 1/3**.",
+     "who": "cal"
+    },
+    {
+     "id": "pow",
+     "start": 504.175,
+     "end": 516.036,
+     "cap": "**Indi:** Powers hit TOP AND BOTTOM: **(2/3)² = 4/9**! In **(1 1/2)² − 3/4 × 2 2/3**, powers give **9/4**, multiplying gives **2**, leaving **1/4**!",
+     "who": "indi"
+    },
+    {
+     "id": "priya",
+     "start": 516.336,
+     "end": 528.987,
+     "cap": "**Nadia:** Watch **'of the remainder'**! Priya spends **1/3** on a book, then **1/4 of the remainder** on bubble tea, leaving **$18**. 6 boxes: 2 book, 1 tea, 3 left = $18 → $6 each → **$36**!",
+     "who": "nadia"
+    },
+    {
+     "id": "alg1",
+     "start": 529.287,
+     "end": 542.513,
+     "cap": "**Mrs Tan:** Stretch! **Algebraic fractions** put letters in fractions using the exact same rules. **x/3 × 6/x** cancels **x/x = 1** to give **2**, and **(2a)/5 × 15/(4a) = 3/2**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "alg2",
+     "start": 542.813,
+     "end": 555.208,
+     "cap": "**Cal:** Power left over: **x²/3 × 6/x = 2x**. Dividing? Keep, Change, Flip! **(4p)/9 ÷ (2p)/3 = (4p)/9 × 3/(2p) = 2/3**!",
+     "who": "cal"
+    },
+    {
+     "id": "factor",
+     "start": 555.508,
+     "end": 570.783,
+     "cap": "**Minus:** **ONLY cancel factors** multiplying the whole top and bottom! **(5x)/(7x) = 5/7**, but **(x + 5)/(x + 7)** has added **terms** — NOTHING cancels! Test x = 1: **6/8 ≠ 5/7**. Never divide by 0!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 571.683,
+   "end": 644.387,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 573.483,
+     "end": 577.792,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six classic Fractions exam traps.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 578.092,
+     "end": 586.327,
+     "cap": "**Nadia:** **Mirror at zero** (negatives flip). **MAD** (Multiply, Add, Denominator stays). **'Of' means ×**. **Keep, Change, Flip** (only the divisor flips)!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 586.627,
+     "end": 594.2,
+     "cap": "**Indi:** Trap 1: adding denominators! **2/5 + 1/3** is NOT 3/8 — make pieces equal first: **6/15 + 5/15 = 11/15**!",
+     "who": "indi"
+    },
+    {
+     "id": "t2",
+     "start": 594.5,
+     "end": 604.057,
+     "cap": "**Mrs Tan:** Trap 2: subtracting mixed fractions backwards! **3 1/4 − 1 2/3** is NOT 2 5/12 — borrow 1 whole to get **1 7/12**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "t3",
+     "start": 604.357,
+     "end": 613.381,
+     "cap": "**Minus:** Trap 3: multiplying mixed wholes and parts separately! **2 1/2 × 3 1/3** is NOT 6 1/6 — use improper fractions: **5/2 × 10/3 = 8 1/3**!",
+     "who": "minus"
+    },
+    {
+     "id": "t4",
+     "start": 613.681,
+     "end": 622.193,
+     "cap": "**Cal:** Trap 4: flipping the first fraction when dividing! Only the **second** flips: **2/3 ÷ 4/5 = 2/3 × 5/4 = 5/6**.",
+     "who": "cal"
+    },
+    {
+     "id": "t5",
+     "start": 622.493,
+     "end": 629.512,
+     "cap": "**Nadia:** Trap 5: mixing units or misreading **'of the remainder'**! **45 min** of **2 h** is **45/120 = 3/8**, NOT 45/2!",
+     "who": "nadia"
+    },
+    {
+     "id": "t6",
+     "start": 629.812,
+     "end": 643.487,
+     "cap": "**Cal:** Trap 6: ignoring **BIDMAS** or cancelling added terms! **1/2 + 1/3 × 3/4 = 3/4**, NOT 5/8. And **(x + 6)/(x + 3) ≠ 2**!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 644.387,
+   "end": 749.452,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 646.187,
+     "end": 650.795,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 651.095,
+     "end": 656.044,
+     "cap": "**Minus:** Question 1: Which fraction is SMALLER: **−3/4** or **−2/3**?",
+     "who": "minus"
+    },
+    {
+     "id": "a1",
+     "start": 660.344,
+     "end": 667.341,
+     "cap": "**Nadia:** **−3/4**! Mirror at zero: **3/4 > 2/3**, so **−9/12 < −8/12** — further left!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 667.641,
+     "end": 672.825,
+     "cap": "**Mrs Tan:** Question 2: Work out **4 1/4 − 1 3/4** in simplest form.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a2",
+     "start": 677.125,
+     "end": 684.293,
+     "cap": "**Mrs Tan:** **2 1/2**! Borrow 1 whole: **3 5/4 − 1 3/4 = 2 2/4 = 2 1/2**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "q3",
+     "start": 684.593,
+     "end": 687.708,
+     "cap": "**Indi:** Question 3: Work out **6 ÷ 2/3**.",
+     "who": "indi"
+    },
+    {
+     "id": "a3",
+     "start": 692.008,
+     "end": 695.656,
+     "cap": "**Indi:** **9**! Keep, Change, Flip: **6 × 3/2 = 9** — nine lots of 2/3 fit into 6!",
+     "who": "indi"
+    },
+    {
+     "id": "q4",
+     "start": 695.956,
+     "end": 699.753,
+     "cap": "**Nadia:** Question 4: **2/5** of a number is **30**. What is the whole number?",
+     "who": "nadia"
+    },
+    {
+     "id": "a4",
+     "start": 704.053,
+     "end": 710.091,
+     "cap": "**Nadia:** **75**! Two boxes = 30, so 1 box = **15**, and 5 boxes = **75**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q5",
+     "start": 710.391,
+     "end": 718.561,
+     "cap": "**Cal:** Question 5: Work out **3/4 − 1/2 × 1/3**, and simplify **x/2 × 10/x**.",
+     "who": "cal"
+    },
+    {
+     "id": "a5",
+     "start": 722.861,
+     "end": 733.656,
+     "cap": "**Cal:** Multiply first: **3/4 − 1/6 = 7/12**. And in **x/2 × 10/x**, the x's cancel and 10 ÷ 2 = **5**!",
+     "who": "cal"
+    },
+    {
+     "id": "outro",
+     "start": 733.956,
+     "end": 737.732,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 738.032,
+     "end": 741.829,
+     "cap": "**Cal:** Indi... why are you hovering completely upside down on your cushion?",
+     "who": "cal"
+    },
+    {
+     "id": "sting2",
+     "start": 742.129,
+     "end": 748.252,
+     "cap": "**Indi:** Mrs Tan yelled Keep, Change, Flip — and I was standing second in line! I'm being mathematically accurate!",
+     "who": "indi"
+    }
+   ]
+  }
+ ],
+ "total": 749.452
+}

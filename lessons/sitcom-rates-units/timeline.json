@@ -1,0 +1,608 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Great Unit Mix-Up",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 46.632,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 0.6,
+     "end": 5.016,
+     "cap": "Room 8M, Bukit Timah. Friday morning. Minus has planned the class trip.",
+     "who": "narr"
+    },
+    {
+     "id": "minus1",
+     "start": 5.316,
+     "end": 14.596,
+     "cap": "**Minus:** Sorted! Our 1 m² mat needs **100** centimetre tiles, the bus takes **1.5 hours** — 1 hour 50 — and 50 miles is shorter than 80 km!",
+     "who": "minus"
+    },
+    {
+     "id": "indi1",
+     "start": 14.896,
+     "end": 21.424,
+     "cap": "**Indi:** STOP! Area is **squared**! A hundred by a hundred is **10 000** tiles — you're short by 9,900!",
+     "who": "indi"
+    },
+    {
+     "id": "cal1",
+     "start": 21.724,
+     "end": 28.359,
+     "cap": "**Cal:** Also, 1.5 hours is **1 hour 30 minutes** — an hour has sixty minutes, not a hundred.",
+     "who": "cal"
+    },
+    {
+     "id": "nadia1",
+     "start": 28.659,
+     "end": 34.995,
+     "cap": "**Nadia:** And 5 miles ≈ 8 km, so **50 miles ≈ 80 km** — the exact same distance!",
+     "who": "nadia"
+    },
+    {
+     "id": "tan1",
+     "start": 35.295,
+     "end": 41.055,
+     "cap": "**Mrs Tan:** Every measurement is a **number and a unit**. Today Room 8M masters measures, units, and rates!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 41.355,
+     "end": 44.832,
+     "cap": "**ZERO TO HERO** — Episode 8: The Great Unit Mix-Up.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "metric",
+   "title": "Metric conversions",
+   "short": "Metric units",
+   "card": true,
+   "start": 46.632,
+   "end": 128.401,
+   "lines": [
+    {
+     "id": "base",
+     "start": 48.432,
+     "end": 59.781,
+     "cap": "**Mrs Tan:** Three metric **base units**: **metre** (length), **gram** (mass), **litre** (**capacity** — liquid a container holds). **Prefixes** scale by ten: **kilo-** × 1000, **centi-** 1/100, **milli-** 1/1000.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "ladder",
+     "start": 60.081,
+     "end": 67.164,
+     "cap": "**Nadia:** On the **conversion ladder**: to a **smaller** unit, **multiply**; to a **bigger** unit, **divide**. Hook: **King Henry Died By Drinking Chocolate Milk**!",
+     "who": "nadia"
+    },
+    {
+     "id": "rice",
+     "start": 67.464,
+     "end": 77.427,
+     "cap": "**Nadia:** A 1 kg rice bag holds 50 000 grains. First convert: **1 kg = 1 000 000 mg**. Share out: **1 000 000 ÷ 50 000 = 20 mg** per grain!",
+     "who": "nadia"
+    },
+    {
+     "id": "single",
+     "start": 77.727,
+     "end": 93.897,
+     "cap": "**Cal:** Smaller unit, multiply: **3.6 km = 3600 m**; **75 cl = 750 ml**. Bigger unit, divide: **450 g = 0.45 kg**; **680 ml = 0.68 l**.",
+     "who": "cal"
+    },
+    {
+     "id": "ribbon",
+     "start": 94.197,
+     "end": 105.632,
+     "cap": "**Nadia:** Siti cuts a **2.4 m** ribbon into **15 cm** bookmarks. Match units first: **2.4 m = 240 cm**, so **240 ÷ 15 = 16 bookmarks**!",
+     "who": "nadia"
+    },
+    {
+     "id": "order",
+     "start": 105.932,
+     "end": 118.22,
+     "cap": "**Minus:** Trap! **79 500 mm** looks huge, yet in metres it's **79.5 m** — shorter than **750 m**, **0.8 km** (800 m), and **81 000 cm** (810 m)!",
+     "who": "minus"
+    },
+    {
+     "id": "sensible",
+     "start": 118.52,
+     "end": 127.501,
+     "cap": "**Mrs Tan:** Pick **sensible units** — phone in **mm**, Jurong to Changi in **km**, durian in **kg**, syrup in **ml** — and match units before comparing!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "areavol",
+   "title": "Area & volume units",
+   "short": "Area & volume",
+   "card": true,
+   "start": 128.401,
+   "end": 211.643,
+   "lines": [
+    {
+     "id": "arjun",
+     "start": 130.201,
+     "end": 138.735,
+     "cap": "**Minus:** I copied Arjun! A 1 m square tiled with 1 cm squares — since 1 m = 100 cm, surely that's 100 tiles?",
+     "who": "minus"
+    },
+    {
+     "id": "grid",
+     "start": 139.035,
+     "end": 148.507,
+     "cap": "**Indi:** Picture **100 tiles** along one edge AND **100 rows**: **100 × 100 = 10 000**! So **1 m² = 10 000 cm²**!",
+     "who": "indi"
+    },
+    {
+     "id": "table",
+     "start": 148.807,
+     "end": 162.524,
+     "cap": "**Indi:** **Square for area, cube for volume!** **1 cm² = 100 mm²**, **1 km² = 1 000 000 m²**, **1 m³ = 1 000 000 cm³**. For land, **1 hectare (ha) = 10 000 m²**.",
+     "who": "indi"
+    },
+    {
+     "id": "cube",
+     "start": 162.824,
+     "end": 174.899,
+     "cap": "**Mrs Tan:** Link volume to capacity: **1 cm³ = 1 ml**, a 10 cm cube holds **1000 cm³ = 1 litre**, and **1 m³ = 1000 litres**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "rug",
+     "start": 175.199,
+     "end": 188.383,
+     "cap": "**Mrs Tan:** Safest method: convert **lengths first**! A 2 m by 1.5 m rug is **200 × 150 = 30 000 cm²**; and **3.5 m² = 35 000 cm²**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "tank",
+     "start": 188.683,
+     "end": 199.797,
+     "cap": "**Cal:** Tank **80 × 50 × 40 cm**: volume = **160 000 cm³**. Divide by 1000 → **160 litres**.",
+     "who": "cal"
+    },
+    {
+     "id": "bottles",
+     "start": 200.097,
+     "end": 210.743,
+     "cap": "**Nadia:** Cuboid tank **1.5 × 1 × 0.8 m = 1.2 m³ = 1200 litres**. Into 1.5-litre bottles: **1200 ÷ 1.5 = 800 bottles**!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "milestime",
+   "title": "Miles, km & time calculations",
+   "short": "Miles & time",
+   "card": true,
+   "start": 211.643,
+   "end": 318.224,
+   "lines": [
+    {
+     "id": "bridge",
+     "start": 213.443,
+     "end": 222.317,
+     "cap": "**Mrs Tan:** Metric uses tens. Now meet two rebels: **imperial units** — UK and US units like miles, inches, pounds, and pints — and base-sixty **clocks**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "miles",
+     "start": 222.617,
+     "end": 234.905,
+     "cap": "**Nadia:** Imperial conversions are approximate (**≈**). Know **5 miles ≈ 8 km**, or **1 mile ≈ 1.6 km** — the km number is always bigger. **Fibonacci friends:** 5 → 8 → 13 → 21!",
+     "who": "nadia"
+    },
+    {
+     "id": "mwork",
+     "start": 235.205,
+     "end": 251.44,
+     "cap": "**Cal:** Miles → km: **× 1.6** (**30 miles = 48 km**; **70 mph = 112 km/h**, faster than 90!). Km → miles: **÷ 1.6** (**350 km ≈ 220 miles**). Facts like **1 UK gal ≈ 4.5 l** are given.",
+     "who": "cal"
+    },
+    {
+     "id": "clock24",
+     "start": 251.74,
+     "end": 265.095,
+     "cap": "**Nadia:** The **24-hour clock** writes four digits, **00 to 23**, no a.m. or p.m. Midnight is **00:00**, noon **12:00**, and from 1 p.m. **add 12**: 3:15 p.m. = **15:15**!",
+     "who": "nadia"
+    },
+    {
+     "id": "bus",
+     "start": 265.395,
+     "end": 278.536,
+     "cap": "**Mrs Tan:** To find a **duration** — length of time — count on in jumps! Bus **22:45 → 07:20**: +15 min to 23:00, +1 h to midnight, +7 h, +20 min = **8 h 35 min**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "subtrap",
+     "start": 278.836,
+     "end": 290.42,
+     "cap": "**Minus:** Never subtract clock times like plain numbers! **14:10 − 13:45** is **25 min**, NOT 65! And **14:35 → 16:20** is **1 h 45 min**.",
+     "who": "minus"
+    },
+    {
+     "id": "dechour",
+     "start": 290.72,
+     "end": 303.883,
+     "cap": "**Mrs Tan:** **Minutes → hours: ÷ 60** (**3 h 48 min = 3.8 h**). **Decimal → minutes: × 60** (**2.4 h = 2 h 24 min**; **1.25 h = 1 h 15 min**, NOT 1 h 25)!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "flight",
+     "start": 304.183,
+     "end": 317.324,
+     "cap": "**Cal:** Flight leaves Singapore at **23:35** for **13 h 50 min**: lands **13:25 Singapore**. London is 7 h behind → **06:25 local time**.",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "speed",
+   "title": "Speed, distance & time",
+   "short": "Speed & graphs",
+   "card": true,
+   "start": 318.224,
+   "end": 410.681,
+   "lines": [
+    {
+     "id": "trains",
+     "start": 320.024,
+     "end": 330.989,
+     "cap": "**Nadia:** Train A covers **12 km in 15 min**; Train B covers **20 km in 24 min**. Scale to one hour: **48 km/h** vs **50 km/h** — Train B wins!",
+     "who": "nadia"
+    },
+    {
+     "id": "dst",
+     "start": 331.289,
+     "end": 343.812,
+     "cap": "**Mrs Tan:** **Speed** is a **compound unit** combining distance and time. Use the **DST triangle** with **D on top**: **S = D ÷ T**, **D = S × T**, **T = D ÷ S**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "match",
+     "start": 344.112,
+     "end": 357.936,
+     "cap": "**Mrs Tan:** **Match units!** **27 km in 1 h 30 min** uses 1.5 h: **27 ÷ 1.5 = 18 km/h**. Never use minutes directly: **30 km in 20 min** is **90 km/h**, NOT 1.5!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "ms",
+     "start": 358.236,
+     "end": 374.151,
+     "cap": "**Cal:** **km/h ↔ m/s:** **÷ 3.6** for m/s, **× 3.6** for km/h. **72 km/h = 20 m/s**. At **54 km/h** (= **15 m/s**), a car travels **120 m** in 8 s.",
+     "who": "cal"
+    },
+    {
+     "id": "avg",
+     "start": 374.451,
+     "end": 385.48,
+     "cap": "**Minus:** Drive 120 km at **60 km/h** there and **40 km/h** back — average 50? NO! It takes 2 h + 3 h = 5 h: **240 ÷ 5 = 48 km/h**!",
+     "who": "minus"
+    },
+    {
+     "id": "aisha",
+     "start": 385.78,
+     "end": 397.684,
+     "cap": "**Nadia:** Include stops! Aisha drives **150 km at 75 km/h** (2 h), stops **30 min** (0.5 h), then **90 km at 60 km/h** (1.5 h). Total: **240 ÷ 4 = 60 km/h**!",
+     "who": "nadia"
+    },
+    {
+     "id": "dtgraph",
+     "start": 397.984,
+     "end": 409.781,
+     "cap": "**Mrs Tan:** On a **distance–time graph**, the **gradient** (steepness) is speed! Wei Ling rides at **18 km/h**, rests (**flat line**), then **16 km/h**; dashed line: **21 ÷ 1.5 = 14 km/h** average!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "title": "Unit pricing & density",
+   "short": "Rates & density",
+   "card": true,
+   "start": 410.681,
+   "end": 507.94,
+   "lines": [
+    {
+     "id": "rate",
+     "start": 412.481,
+     "end": 425.452,
+     "cap": "**Mrs Tan:** A **rate** uses **per** — meaning divide! **24 l ÷ 4 min = 6 l/min** (45 l in 7.5 min); **450 km ÷ 30 l = 15 km/l**; **$72 ÷ 6 h = $12/h**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "ricebuy",
+     "start": 425.752,
+     "end": 436.76,
+     "cap": "**Nadia:** For best buys, find the **unit price** — cost of one unit! Rice: **2 kg for $6.80** is **$3.40/kg**; **5 kg for $16.50** is **$3.30/kg**. Lowest wins: **5 kg**!",
+     "who": "nadia"
+    },
+    {
+     "id": "juice",
+     "start": 437.06,
+     "end": 448.857,
+     "cap": "**Cal:** Bigger isn't always cheaper! Mango juice: **1.5 l for $3.90** is **$2.60/l**, beating **2 l for $5.40** (**$2.70/l**)! Match units first.",
+     "who": "cal"
+    },
+    {
+     "id": "feather",
+     "start": 449.157,
+     "end": 456.027,
+     "cap": "**Nadia:** Puzzle: **1 kg of feathers** and **1 kg of rice** have the same mass — why is the bag of feathers huge? Lower **density**!",
+     "who": "nadia"
+    },
+    {
+     "id": "mdv",
+     "start": 456.327,
+     "end": 468.316,
+     "cap": "**Mrs Tan:** **Density** is mass per unit volume: **density = mass ÷ volume** (**g/cm³**). Same triangle with **Mass on top**: **M = D × V**, **V = M ÷ D**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "bars",
+     "start": 468.616,
+     "end": 481.907,
+     "cap": "**Indi:** Water is **1 g/cm³**. Less dense floats — **cork (0.24)**, **ice (0.92)**. Denser sinks — **aluminium (2.7)**, **iron (7.9)**, **gold (19.3)**!",
+     "who": "indi"
+    },
+    {
+     "id": "alum",
+     "start": 482.207,
+     "end": 494.601,
+     "cap": "**Cal:** Aluminium block **5 × 4 × 2 cm** has volume **40 cm³**. Mass **108 g** → density = **108 ÷ 40 = 2.7 g/cm³**!",
+     "who": "cal"
+    },
+    {
+     "id": "ice",
+     "start": 494.901,
+     "end": 507.04,
+     "cap": "**Mrs Tan:** **Volume = mass ÷ density**: **460 g** of ice (0.92) takes **500 cm³**, versus **460 cm³** as water — water expands by **40 cm³** when freezing, so ice floats!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "title": "Conversion graphs & pressure",
+   "short": "Graphs & pressure",
+   "card": true,
+   "start": 507.94,
+   "end": 604.621,
+   "lines": [
+    {
+     "id": "priya",
+     "start": 509.74,
+     "end": 523.671,
+     "cap": "**Nadia:** A **conversion graph** switches units with a straight line. At **$1 = RM 3.20**, plot **(0, 0)**, **(10, 32)**, **(50, 160)**. **$40 → RM 128**; **RM 80 → $25**!",
+     "who": "nadia"
+    },
+    {
+     "id": "scale",
+     "start": 523.971,
+     "end": 536.984,
+     "cap": "**Mrs Tan:** Check the **scale** first, plot **three points** (**30 l ≈ 6.7 gal**), and scale up off the edge: **$350 = 7 × RM 160 = RM 1120**. A **steeper** line means a bigger rate!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "prop",
+     "start": 537.284,
+     "end": 549.252,
+     "cap": "**Cal:** Straight **through the origin** means **direct proportion**! **F = 1.8C + 32** starts at 32 °F: 10 °C = **50 °F**, 20 °C = **68 °F** — NOT double, so NOT proportional!",
+     "who": "cal"
+    },
+    {
+     "id": "elephant",
+     "start": 549.552,
+     "end": 563.568,
+     "cap": "**Nadia:** Stretch preview: **pressure**! A **50 000 N** elephant on **5000 cm²** gives **10 N/cm²**. A **600 N** person on a **1 cm²** stiletto heel gives **600 N/cm²** — sixty times more!",
+     "who": "nadia"
+    },
+    {
+     "id": "fpa",
+     "start": 563.868,
+     "end": 578.673,
+     "cap": "**Mrs Tan:** **Pressure = force ÷ area** (**P = F ÷ A**), in **newtons** (1 kg ≈ 10 N) and **N/m² = pascals (Pa)**. A **30 N** brick flat (**200 cm²**) gives **0.15 N/cm²**, on end (**50 cm²**) gives **0.6** — four times more!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "crate",
+     "start": 578.973,
+     "end": 591.197,
+     "cap": "**Cal:** **1200 N** crate on **0.8 × 0.5 = 0.4 m²**: **1200 ÷ 0.4 = 3000 Pa**. Watch units: **1 N/cm² = 10 000 N/m²**!",
+     "who": "cal"
+    },
+    {
+     "id": "snow",
+     "start": 591.497,
+     "end": 603.721,
+     "cap": "**Mrs Tan:** Rearranging **A = F ÷ P**: Ethan weighs **540 N**, snow holds **0.3 N/cm²**. Area = **540 ÷ 0.3 = 1800 cm²** — at least **900 cm²** per snowshoe!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 604.621,
+   "end": 663.715,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 606.421,
+     "end": 611.221,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six exam traps on Measures, Units & Rates.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 611.521,
+     "end": 621.74,
+     "cap": "**Nadia:** **King Henry** (smaller ×, bigger ÷); **Square area, cube volume**; **Fibonacci miles** (5 → 8 → 13 → 21); and **DST, MDV, FPA triangles**!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 622.04,
+     "end": 629.016,
+     "cap": "**Indi:** Trap 1: using length factors for area! **5 m² = 50 000 cm²**, NOT 500!",
+     "who": "indi"
+    },
+    {
+     "id": "t2",
+     "start": 629.316,
+     "end": 636.569,
+     "cap": "**Cal:** Trap 2: misreading decimal hours! **1.3 hours = 1 h 18 min** (0.3 × 60), NOT 1 h 30!",
+     "who": "cal"
+    },
+    {
+     "id": "t3",
+     "start": 636.869,
+     "end": 643.952,
+     "cap": "**Minus:** Trap 3: ordinary clock subtraction! **13:45 to 14:10** is **25 minutes**, NOT 65!",
+     "who": "minus"
+    },
+    {
+     "id": "t4",
+     "start": 644.252,
+     "end": 650.929,
+     "cap": "**Mrs Tan:** Trap 4: mixing minutes with km/h! **30 km in 20 min = 90 km/h**, NOT 1.5!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "t5",
+     "start": 651.229,
+     "end": 657.352,
+     "cap": "**Nadia:** Trap 5: averaging two speeds! Always use **total distance ÷ total time**, stops included!",
+     "who": "nadia"
+    },
+    {
+     "id": "t6",
+     "start": 657.652,
+     "end": 662.815,
+     "cap": "**Cal:** Trap 6: skipping a graph's **scale**, or comparing best buys in mismatched units!",
+     "who": "cal"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 663.715,
+   "end": 776.844,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 665.515,
+     "end": 670.059,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 670.359,
+     "end": 677.313,
+     "cap": "**Indi:** Question 1: Convert **3.5 m²** to cm², and **680 ml** to litres.",
+     "who": "indi"
+    },
+    {
+     "id": "a1",
+     "start": 681.613,
+     "end": 685.816,
+     "cap": "**Nadia:** **35 000 cm²** (3.5 × 10 000) and **0.68 litres** (680 ÷ 1000)!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 686.116,
+     "end": 692.665,
+     "cap": "**Mrs Tan:** Question 2: Convert **45 miles** to km (5 miles ≈ 8 km), and **1.25 hours** to h and min.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a2",
+     "start": 696.965,
+     "end": 700.4,
+     "cap": "**Cal:** **72 km** (9 × 8) and **1 h 15 min** (0.25 × 60 = 15)!",
+     "who": "cal"
+    },
+    {
+     "id": "q3",
+     "start": 700.7,
+     "end": 710.065,
+     "cap": "**Nadia:** Question 3: A bus travels **42 km in 1 h 45 min**. Find its speed in km/h — and convert **72 km/h** to m/s.",
+     "who": "nadia"
+    },
+    {
+     "id": "a3",
+     "start": 714.365,
+     "end": 717.885,
+     "cap": "**Mrs Tan:** **24 km/h** (42 ÷ 1.75) and **20 m/s** (72 ÷ 3.6)!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "q4",
+     "start": 718.185,
+     "end": 728.127,
+     "cap": "**Cal:** Question 4: Soy milk costs **$4.05 for 1.5 l**. Price per litre? And does **ice (0.92 g/cm³)** float or sink?",
+     "who": "cal"
+    },
+    {
+     "id": "a4",
+     "start": 732.427,
+     "end": 737.696,
+     "cap": "**Nadia:** **$2.70/l** (4.05 ÷ 1.5), and ice **floats** — less than water's **1 g/cm³**!",
+     "who": "nadia"
+    },
+    {
+     "id": "q5",
+     "start": 737.996,
+     "end": 747.511,
+     "cap": "**Mrs Tan:** Question 5: Why isn't **°C → °F** direct proportion? And pressure of **360 N** on **0.3 m²**?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a5",
+     "start": 751.811,
+     "end": 759.704,
+     "cap": "**Cal:** It **misses the origin** (0 °C = 32 °F)! And **360 ÷ 0.3 = 1200 N/m²** (**1200 Pa**)!",
+     "who": "cal"
+    },
+    {
+     "id": "outro",
+     "start": 760.004,
+     "end": 763.78,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 764.08,
+     "end": 770.544,
+     "cap": "**Minus:** Good news, Mrs Tan! I cancelled the 100 tiles and ordered all **10 000** centimetre tiles for our mat!",
+     "who": "minus"
+    },
+    {
+     "id": "sting2",
+     "start": 770.844,
+     "end": 775.644,
+     "cap": "**Mrs Tan:** Lovely, Minus — though a single **one-metre-square** rug would have saved three hours of gluing!",
+     "who": "mrs_tan"
+    }
+   ]
+  }
+ ],
+ "total": 776.844
+}

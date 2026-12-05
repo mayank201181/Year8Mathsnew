@@ -1,0 +1,573 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Bubble-Tea Chart Scandal",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 44.328,
+   "lines": [
+    {
+     "id": "canteen",
+     "start": 0.6,
+     "end": 6.339,
+     "cap": "Bukit Timah, Singapore. Saturday afternoon. Two rival bubble-tea shops are battling over a poster.",
+     "who": "narr"
+    },
+    {
+     "id": "nadia1",
+     "start": 6.639,
+     "end": 13.444,
+     "cap": "**Nadia:** Shop A's bar looks more than **twice as tall** as Shop B's — yet Shop A sold **102 cups** and Shop B sold **98**!",
+     "who": "nadia"
+    },
+    {
+     "id": "minus1",
+     "start": 13.744,
+     "end": 19.611,
+     "cap": "**Minus:** WHOA! They started the vertical axis at **95**! Someone chopped ninety-five cups off both bars!",
+     "who": "minus"
+    },
+    {
+     "id": "cal1",
+     "start": 19.911,
+     "end": 25.841,
+     "cap": "**Cal:** Technically, every digit is true. One hundred and two really is four cups above ninety-eight.",
+     "who": "cal"
+    },
+    {
+     "id": "indi1",
+     "start": 26.141,
+     "end": 31.475,
+     "cap": "**Indi:** True numbers can still mislead, Cal! Four cups is about **4%** more, not a landslide!",
+     "who": "indi"
+    },
+    {
+     "id": "tan1",
+     "start": 31.775,
+     "end": 38.388,
+     "cap": "**Mrs Tan:** Spot on, Indi! Statistics answers questions with evidence — fair **sampling**, clean **tables**, and honest **charts**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "title",
+     "start": 38.688,
+     "end": 42.528,
+     "cap": "**ZERO TO HERO** — Episode 18: The Bubble-Tea Chart Scandal.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "sampling",
+   "title": "Data, enquiries & sampling",
+   "short": "Data & sampling",
+   "card": true,
+   "start": 44.328,
+   "end": 144.893,
+   "lines": [
+    {
+     "id": "poll1",
+     "start": 46.128,
+     "end": 57.669,
+     "cap": "**Mrs Tan:** In 1936, a magazine collected **2.4 million** election replies predicting Alf Landon would win. George Gallup asked just **50,000** people — and picked Franklin Roosevelt.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "poll2",
+     "start": 57.969,
+     "end": 68.7,
+     "cap": "**Nadia:** Roosevelt won about **61%** of the vote! The magazine only polled phone and car owners — richer voters in 1936. A huge **biased** sample is just confidently wrong!",
+     "who": "nadia"
+    },
+    {
+     "id": "cycle",
+     "start": 69.0,
+     "end": 80.2,
+     "cap": "**Mrs Tan:** A **statistical enquiry** follows four stages: **1. Plan** your question and prediction (a **hypothesis**), **2. Collect**, **3. Process and represent**, and **4. Interpret** — then refine and loop round.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "types",
+     "start": 80.5,
+     "end": 94.644,
+     "cap": "**Indi:** Remember: **Name it, Count it, Measure it**! **Categorical** is labels like favourite CCA. **Discrete** is counted separate values — even **shoe size**, since shops skip 5.37! **Continuous** is measured, like height, walk time, or durian mass.",
+     "who": "indi"
+    },
+    {
+     "id": "prim",
+     "start": 94.944,
+     "end": 105.568,
+     "cap": "**Nadia:** **Primary data** is collected by you; **secondary data** comes from others, like a government website. Everyone you study is the **population** — asking them all is a **census**, usually too slow.",
+     "who": "nadia"
+    },
+    {
+     "id": "methods",
+     "start": 105.868,
+     "end": 119.969,
+     "cap": "**Mrs Tan:** Instead, pick a **representative sample**. **Simple random** uses chance; **systematic** picks at equal steps from a random start; **stratified** samples each group in proportion; **convenience** asks whoever is nearest — fast, but easily **biased**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "sys",
+     "start": 120.269,
+     "end": 131.32,
+     "cap": "**Cal:** Systematic example: **600** pupils, sample **30** → interval **600 ÷ 30 = 20**. Start at **7**: **7, 27, 47**, up to **7 + 29 × 20 = 587**.",
+     "who": "cal"
+    },
+    {
+     "id": "survey",
+     "start": 131.62,
+     "end": 143.993,
+     "cap": "**Minus:** Fix Marcus's boxes **$0–$2**, **$2–$4**, **$5+**: no **time frame**, **overlap** at $2, **gap** for $4.50! Add a time frame, skip **leading** questions, zero gaps or overlaps.",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "title": "Tables, polygons & two-way grids",
+   "short": "Tables & polygons",
+   "card": true,
+   "start": 144.893,
+   "end": 243.687,
+   "lines": [
+    {
+     "id": "tally",
+     "start": 146.693,
+     "end": 157.467,
+     "cap": "**Nadia:** A **frequency table** counts how often each value appears — that count is its **frequency**. Use **tallies** in fives, work through raw data once in order, and check frequencies sum to the total.",
+     "who": "nadia"
+    },
+    {
+     "id": "bounds",
+     "start": 157.767,
+     "end": 172.017,
+     "cap": "**Mrs Tan:** For continuous heights of **40** sunflower seedlings, group into equal **classes**: **0 ≤ h < 10** up to **40 ≤ h < 50**. Lower end in, upper end out — so exactly **20 cm** lands in **20 ≤ h < 30**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "modal",
+     "start": 172.317,
+     "end": 186.909,
+     "cap": "**Indi:** Frequencies are **4, 9, 15, 8, 4** — total **40**! The busiest class is the **modal class**: **20 ≤ h < 30**. Grouping loses exact values; for whole-number discrete counts, simple boxes like **0–4** and **5–9** work cleanly.",
+     "who": "indi"
+    },
+    {
+     "id": "freqdiag",
+     "start": 187.209,
+     "end": 195.572,
+     "cap": "**Mrs Tan:** Draw continuous groups as a **frequency diagram**: the horizontal axis is a continuous number line, so bars **must touch** with zero gaps!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "poly",
+     "start": 195.872,
+     "end": 213.216,
+     "cap": "**Cal:** For a **frequency polygon**, find each class **midpoint** — lower plus upper over two: **5, 15, 25, 35, 45**. Plot **(midpoint, frequency)** and join straight lines. Overlay a shade-grown polygon to compare both distributions on one grid!",
+     "who": "cal"
+    },
+    {
+     "id": "twoway1",
+     "start": 213.516,
+     "end": 226.209,
+     "cap": "**Nadia:** A **two-way table** shows two categorical variables at once with row, column, and **grand totals**. Out of **80** Year 8s in Robotics or Choir: **45** are girls, **38** chose Robotics, and **17** of those are girls.",
+     "who": "nadia"
+    },
+    {
+     "id": "twoway2",
+     "start": 226.509,
+     "end": 242.787,
+     "cap": "**Minus:** Find a line with **one gap** and subtract! Boys = **80 − 45 = 35**. Boys Robotics = **38 − 17 = 21**. Boys Choir = **35 − 21 = 14**, girls Choir **28**, Choir total **42** — check **38 + 42 = 80**!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "charts",
+   "title": "Bar charts, pie charts & line graphs",
+   "short": "Bars, pies & lines",
+   "card": true,
+   "start": 243.687,
+   "end": 339.408,
+   "lines": [
+    {
+     "id": "bars",
+     "start": 245.487,
+     "end": 261.145,
+     "cap": "**Mrs Tan:** Categories suit a **bar chart** — equal widths, equal gaps, axis starting at zero — or a **pictogram** using equal icons with a key. Comparing **8A** and **8B**? A **dual bar chart** puts bars side by side; a **compound bar chart** stacks them to show totals.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "pie1",
+     "start": 261.445,
+     "end": 274.885,
+     "cap": "**Nadia:** On a **pie chart**, the full **360°** circle stands for the total. Hook: **One first, then multiply!** For **40** pupils travelling to school, one pupil gets **360° ÷ 40 = 9°**!",
+     "who": "nadia"
+    },
+    {
+     "id": "pie2",
+     "start": 275.185,
+     "end": 291.719,
+     "cap": "**Cal:** Angle = **frequency ÷ total × 360°**. At **9°** each: MRT 10 → **90°**, Bus 14 → **126°**, Walk 7 → **63°**, Car 9 → **81°** — sum **360°**!",
+     "who": "cal"
+    },
+    {
+     "id": "hawker",
+     "start": 292.019,
+     "end": 303.155,
+     "cap": "**Indi:** For **72** hawker-drink votes, **360° ÷ 72 = 5°** each! Teh tarik 26 → **130°**, sugarcane 18 → **90°**, bandung 10 → **50°**, lime 18 → **90°** — sum **360°**!",
+     "who": "indi"
+    },
+    {
+     "id": "pieback",
+     "start": 303.455,
+     "end": 313.588,
+     "cap": "**Mrs Tan:** Backwards: **frequency = angle ÷ 360 × total**. For **180** Sentosa visitors, a **64°** cable-car slice is **64 ÷ 360 × 180 = 32** visitors!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "pietrap",
+     "start": 313.888,
+     "end": 324.384,
+     "cap": "**Minus:** Pie trap! Pies show **proportions**, not counts! **90°** of **600** pupils is **150** — MORE than **120°** of **300** pupils, which is just **100**!",
+     "who": "minus"
+    },
+    {
+     "id": "ts",
+     "start": 324.684,
+     "end": 338.508,
+     "cap": "**Nadia:** A **time-series graph** plots time along the bottom. Look for repeating **seasonal** patterns — like visits dipping in Apr–Jun and peaking in Jul–Sep — and the overall **trend**: Year 2 beat Year 1 by **4 to 5 thousand** every quarter!",
+     "who": "nadia"
+    }
+   ]
+  },
+  {
+   "id": "stemvenn",
+   "title": "Stem-and-leaf, Venn & Carroll",
+   "short": "Stems & Venns",
+   "card": true,
+   "start": 339.408,
+   "end": 428.515,
+   "lines": [
+    {
+     "id": "stem1",
+     "start": 341.208,
+     "end": 355.395,
+     "cap": "**Mrs Tan:** A **stem-and-leaf diagram** splits values into leading digits (**stem**) and one single last digit (**leaf**). Order leaves evenly, keep empty stems, and ALWAYS add a **key** — **3 | 4** could mean **34**, **3.4**, or **340**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "stemread",
+     "start": 355.695,
+     "end": 367.855,
+     "cap": "**Nadia:** No value is lost! On **15** quiz marks — key **3 | 4 = 34** — the **median** is the **(15 + 1) ÷ 2 = 8th** leaf: **34**. **Mode** (most common) = **31**, **range** = **48 − 22 = 26**!",
+     "who": "nadia"
+    },
+    {
+     "id": "stemdec",
+     "start": 368.155,
+     "end": 387.653,
+     "cap": "**Cal:** Decimals work too: key **8 | 2 = 8.2 s** gives sprint median **8.2 s** and range **9.6 − 7.4 = 2.2 s**. In a **back-to-back** diagram, left leaves read outwards! **8B** has higher median (**38** vs **33**) but wider range (**22** vs **18**), so less consistent.",
+     "who": "cal"
+    },
+    {
+     "id": "venn1",
+     "start": 387.953,
+     "end": 401.116,
+     "cap": "**Mrs Tan:** A **Venn diagram** sorts items into overlapping circles (**sets**) inside a rectangle (the **universal set**). The **overlap** is **both**; outside both circles is **neither**. Put those four yes-no groups in a grid for a **Carroll diagram**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "venntrap",
+     "start": 401.416,
+     "end": 414.579,
+     "cap": "**Minus:** Overlap trap! Out of **30** pupils, **18** play badminton, **12** swim, and **5** do both. Don't count those 5 twice! **Middle first, then outwards:** **5** both, **13** badminton-only, **7** swim-only → **25** inside, **5** neither!",
+     "who": "minus"
+    },
+    {
+     "id": "vennback",
+     "start": 414.879,
+     "end": 427.615,
+     "cap": "**Indi:** Working backwards: **32** pupils, **20** French, **15** Mandarin, **4** neither → **32 − 4 = 28** inside. Adding **20 + 15 = 35** overshoots by **35 − 28 = 7** — so **7** study both!",
+     "who": "indi"
+    }
+   ]
+  },
+  {
+   "id": "scatter",
+   "title": "Scatter graphs & correlation",
+   "short": "Scatter graphs",
+   "card": true,
+   "start": 428.515,
+   "end": 509.259,
+   "lines": [
+    {
+     "id": "plot",
+     "start": 430.315,
+     "end": 442.176,
+     "cap": "**Nadia:** A **scatter graph** plots pairs **(x, y)** to spot relationships. At an ice-kachang stall, as temperature climbs from **26 °C** to **34 °C**, bowls sold jump from **7** to **111**!",
+     "who": "nadia"
+    },
+    {
+     "id": "corr3",
+     "start": 442.476,
+     "end": 456.513,
+     "cap": "**Mrs Tan:** Read left to right: **uphill is positive, downhill is negative**! Positive: height and arm span rise together. Negative: older car, lower price. Scattered randomly: **no correlation**, like shoe size and maths score. Always state **strength** and **context**!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "lobf",
+     "start": 456.813,
+     "end": 468.611,
+     "cap": "**Cal:** Draw ONE straight **line of best fit** by eye: equal points each side, passing through the **mean point**. NEVER join the dots, ignore freak **outliers**, and do NOT force it through **(0, 0)**!",
+     "who": "cal"
+    },
+    {
+     "id": "interp",
+     "start": 468.911,
+     "end": 484.164,
+     "cap": "**Nadia:** Our line hits **(26, 12)** and **(34, 108)** — rising **12 bowls per degree**. At **33 °C**: **12 + 7 × 12 = 96 bowls**. Inside the data range, that's reliable **interpolation**!",
+     "who": "nadia"
+    },
+    {
+     "id": "extrap",
+     "start": 484.464,
+     "end": 497.712,
+     "cap": "**Indi:** Outside the range is risky **extrapolation**! Don't predict **45 °C**! Extending an age-height line for 11-to-14-year-olds to age **40** predicts a **318 cm** giant — over three metres tall!",
+     "who": "indi"
+    },
+    {
+     "id": "cause",
+     "start": 498.012,
+     "end": 508.359,
+     "cap": "**Minus:** **Correlation is NOT causation**! Ice-cream sales and drownings rise together — not because ice cream causes drowning, but because a hidden **third variable** — hot weather — drives both!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "misleading",
+   "title": "Choosing charts & misleading graphs",
+   "short": "Honest graphs",
+   "card": true,
+   "start": 509.259,
+   "end": 572.017,
+   "lines": [
+    {
+     "id": "choose",
+     "start": 511.059,
+     "end": 523.56,
+     "cap": "**Mrs Tan:** Match chart to data and justify why! Categories → **bar, pie, or pictogram**; time → **line graph**; continuous groups → **frequency diagram or polygon**; two numerical variables → **scatter graph**.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "trunc",
+     "start": 523.86,
+     "end": 533.652,
+     "cap": "**Nadia:** Back to that bubble-tea advert! Its **truncated axis** starts at **95**, not **0**. Drawn heights are **102 − 95 = 7** and **98 − 95 = 3** — **2.3 times** as tall, for just a **4%** lead!",
+     "who": "nadia"
+    },
+    {
+     "id": "exag",
+     "start": 533.952,
+     "end": 547.115,
+     "cap": "**Cal:** Same for **50** versus **45** starting at **40**: heights **10** and **5** look **twice** as tall, though 50 is only **11%** bigger. Bars MUST start at zero; line graphs need a clear zig-zag break.",
+     "who": "cal"
+    },
+    {
+     "id": "pic",
+     "start": 547.415,
+     "end": 560.065,
+     "cap": "**Indi:** Watch out for **picture scaling**! A tree drawn **twice as tall AND twice as wide** has **2 × 2 = 4 times** the area — looking like four times as many trees instead of double! Use equal pictogram icons instead.",
+     "who": "indi"
+    },
+    {
+     "id": "more",
+     "start": 560.365,
+     "end": 571.117,
+     "cap": "**Minus:** Also check for **uneven scales** like 0, 10, 20, 50, 100, **tilted 3D pies**, missing **titles or units**, **cherry-picking** one lucky week, and tiny hidden **samples**!",
+     "who": "minus"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 572.017,
+   "end": 631.153,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 573.817,
+     "end": 577.764,
+     "cap": "**Mrs Tan:** Before the bell — four memory hooks and six statistics exam traps.",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 578.064,
+     "end": 586.341,
+     "cap": "**Nadia:** **Name it, Count it, Measure it**. **One first, then multiply** for pies. **Middle first, then outwards** for Venns. **Uphill is positive, downhill is negative**!",
+     "who": "nadia"
+    },
+    {
+     "id": "t1",
+     "start": 586.641,
+     "end": 592.871,
+     "cap": "**Nadia:** Trap 1: calling a sample 'biased' without saying **who** is over- or under-represented — or assuming bigger means fairer!",
+     "who": "nadia"
+    },
+    {
+     "id": "t2",
+     "start": 593.171,
+     "end": 600.061,
+     "cap": "**Mrs Tan:** Trap 2: putting **20** in **10 ≤ h < 20** instead of **20 ≤ h < 30** — or leaving gaps between continuous bars!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "t3",
+     "start": 600.361,
+     "end": 608.127,
+     "cap": "**Cal:** Trap 3: forgetting pie angles total **360°**, or comparing two pie charts without their **totals**!",
+     "who": "cal"
+    },
+    {
+     "id": "t4",
+     "start": 608.427,
+     "end": 614.101,
+     "cap": "**Indi:** Trap 4: missing the **key**, leaving leaves unordered, or using two-digit leaves like **3 | 12**!",
+     "who": "indi"
+    },
+    {
+     "id": "t5",
+     "start": 614.401,
+     "end": 621.996,
+     "cap": "**Minus:** Trap 5: double-counting the overlap in a Venn diagram! **18 + 12 − 5 = 25**, NEVER 30!",
+     "who": "minus"
+    },
+    {
+     "id": "t6",
+     "start": 622.296,
+     "end": 630.253,
+     "cap": "**Mrs Tan:** Trap 6: drawing a line of best fit **dot-to-dot** or through **(0, 0)**, omitting **context**, or claiming correlation proves **causation**!",
+     "who": "mrs_tan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 631.153,
+   "end": 752.56,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 632.953,
+     "end": 637.497,
+     "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "nadia"
+    },
+    {
+     "id": "q1",
+     "start": 637.797,
+     "end": 645.157,
+     "cap": "**Mrs Tan:** Question 1: Is **shoe size** categorical, discrete, or continuous — and what interval samples **30** from **600** pupils?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a1",
+     "start": 649.457,
+     "end": 655.921,
+     "cap": "**Nadia:** **Discrete** (only set sizes exist!), and **600 ÷ 30 = 20** — every **20th** pupil!",
+     "who": "nadia"
+    },
+    {
+     "id": "q2",
+     "start": 656.221,
+     "end": 663.517,
+     "cap": "**Indi:** Question 2: Which class holds **exactly 20 cm** — **10 ≤ h < 20** or **20 ≤ h < 30** — and what is its **midpoint**?",
+     "who": "indi"
+    },
+    {
+     "id": "a2",
+     "start": 667.817,
+     "end": 674.559,
+     "cap": "**Indi:** **20 ≤ h < 30** (lower in, upper out!), and midpoint = **(20 + 30) ÷ 2 = 25 cm**!",
+     "who": "indi"
+    },
+    {
+     "id": "q3",
+     "start": 674.859,
+     "end": 681.643,
+     "cap": "**Cal:** Question 3: Out of **60** pupils, **14** chose performing arts. What pie-chart angle do they get?",
+     "who": "cal"
+    },
+    {
+     "id": "a3",
+     "start": 685.943,
+     "end": 692.876,
+     "cap": "**Cal:** **84°**! One pupil gets **360° ÷ 60 = 6°**, so **14 × 6° = 84°**!",
+     "who": "cal"
+    },
+    {
+     "id": "q4",
+     "start": 693.176,
+     "end": 706.061,
+     "cap": "**Minus:** Question 4: The key says **2 | 3 = 2.3 kg**, and leaves run **1 | 6** to **3 | 9** — find the **range**! And **22** like durian, **15** mangosteen, **6** both: how many like at least one?",
+     "who": "minus"
+    },
+    {
+     "id": "a4",
+     "start": 710.361,
+     "end": 718.489,
+     "cap": "**Nadia:** Range = **3.9 − 1.6 = 2.3 kg**, and **22 + 15 − 6 = 31** pupils!",
+     "who": "nadia"
+    },
+    {
+     "id": "q5",
+     "start": 718.789,
+     "end": 727.408,
+     "cap": "**Mrs Tan:** Question 5: Bars for **84** and **81** start at **80** — how many times taller does 84 look, and does correlation prove causation?",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "a5",
+     "start": 731.708,
+     "end": 736.231,
+     "cap": "**Mrs Tan:** **4 times** taller (**4** vs **1** unit)! And **no** — look for a third variable!",
+     "who": "mrs_tan"
+    },
+    {
+     "id": "outro",
+     "start": 736.531,
+     "end": 740.307,
+     "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "nadia"
+    },
+    {
+     "id": "sting1",
+     "start": 740.607,
+     "end": 746.452,
+     "cap": "**Cal:** One last chart! **99%** of Room 8M voted Cal the funniest character.",
+     "who": "cal"
+    },
+    {
+     "id": "sting2",
+     "start": 746.752,
+     "end": 751.36,
+     "cap": "**Nadia:** Hold on, Cal! Your sample size is **one**, and your axis starts at **98**! Nice try!",
+     "who": "nadia"
+    }
+   ]
+  }
+ ],
+ "total": 752.56
+}
