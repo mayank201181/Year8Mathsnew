@@ -265,7 +265,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
             {[
               { n: 1, title: "Choose a paper", text: "Calculator or non-calculator, timed or not." },
               { n: 2, title: "Answer everything", text: "Nothing is marked as you go — jump between questions freely." },
-              { n: 3, title: "Mark & review", text: "Get your score, mark written answers, and see which topics to revise." },
+              { n: 3, title: "Mark & review", text: "Get your score, have written answers AI-marked in review, and see which topics to revise." },
             ].map((s) => (
               <li key={s.n} className="flex gap-3 rounded-xl border border-line bg-surface-2 p-3">
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand text-sm font-black text-brand-ink" aria-hidden>
@@ -321,7 +321,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
                           <Bar value={st.pct} tone={st.pct >= 70 ? "good" : st.pct >= 40 ? "warn" : "bad"} label={`${paper.title}: score`} />
                           <p className="text-xs text-ink-2">
                             Scored {st.pct}%
-                            {st.toMark ? ` · ${st.toMark} written answer${st.toMark === 1 ? "" : "s"} still to self-mark` : ""}
+                            {st.toMark ? ` · ${st.toMark} written answer${st.toMark === 1 ? "" : "s"} still to mark in review` : ""}
                           </p>
                         </div>
                       ) : null}
@@ -345,7 +345,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
                           </div>
                           <ul className="mt-3 list-disc space-y-0.5 pl-5 text-sm text-ink-2">
                             <li>{paper.calculator ? "You may use a calculator." : "No calculator — have scrap paper and a pencil ready."}</li>
-                            <li>Answers are marked when you press “Finish & mark”. Written answers are marked by you against the mark scheme.</li>
+                            <li>MCQ and short answers are marked when you press “Finish & mark”. Written answers are AI-marked against the mark scheme when you review them.</li>
                           </ul>
                           <div className="mt-4 flex flex-wrap gap-2">
                             <button type="button" className="btn btn-primary" autoFocus onClick={() => launch(paper, useTimer && timerAvailable, open.restart)}>

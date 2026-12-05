@@ -39,8 +39,11 @@ export interface CheckResult {
 const EPS = 1e-9;
 
 function near(a: number, b: number, tol?: number): boolean {
-  const t = tol ?? EPS * Math.max(1, Math.abs(a), Math.abs(b));
-  return Math.abs(a - b) <= t + 1e-12;
+  const scale = Math.max(Math.abs(a), Math.abs(b));
+  const small = scale > 0 && scale < 1e-6;
+  const floor = small ? 1e-12 * scale : 1e-12;
+  const t = tol ?? EPS * (small ? scale : Math.max(1, scale));
+  return Math.abs(a - b) <= t + floor;
 }
 
 function fmt(n: number): string {
@@ -158,12 +161,22 @@ function checkNumber(spec: Extract<AnswerSpec, { type: "number" }>, input: strin
     }
     return { status: "incorrect" };
   }
-  if (spec.standardForm && near(p.value, spec.value, spec.tolerance ?? 1e-9 * Math.abs(spec.value))) {
-    const m = p.standardForm ? Math.abs(p.standardForm.mantissa) : NaN;
-    if (!(m >= 1 && m < 10)) {
-      return { status: "close", feedback: "Right value — now write it in standard form, A × 10^n with 1 ≤ A < 10." };
+  if (spec.standardForm) {
+    const tol = spec.tolerance ?? EPS * Math.abs(spec.value);
+    if (near(p.value, spec.value, tol)) {
+      const m = p.standardForm ? Math.abs(p.standardForm.mantissa) : NaN;
+      if (!(m >= 1 && m < 10)) {
+        return { status: "close", feedback: "Right value — now write it in standard form, A × 10^n with 1 ≤ A < 10." };
+      }
+      return { status: "correct" };
     }
-    return { status: "correct" };
+    if (spec.value !== 0 && near(p.value, -spec.value, tol)) {
+      return { status: "incorrect", feedback: "Check the sign (+ or −)." };
+    }
+    if (spec.value !== 0 && Math.abs(p.value - spec.value) <= 0.01 * Math.abs(spec.value)) {
+      return { status: "close", feedback: "Very close — check your rounding or the accuracy asked for." };
+    }
+    return { status: "incorrect" };
   }
   if (near(p.value, spec.value, spec.tolerance)) return { status: "correct" };
   if (spec.value !== 0 && near(p.value, -spec.value, spec.tolerance)) {

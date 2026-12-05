@@ -47,12 +47,29 @@ test("numbers: rounding near miss & tolerance", () => {
 
 test("numbers: standard form", () => {
   const s: AnswerSpec = { type: "number", value: 32000, standardForm: true };
-  assert.equal(st(s, "3.2 x 10^4"), "correct");
-  assert.equal(st(s, "3.2×10⁴"), "correct");
+  for (const ok of ["3.2 x 10^4", "3.2×10⁴", "3.2×10⁺⁴", "3.2*10^4", "3.2*10**4", "3.2e4", "3.2E+4"]) {
+    assert.equal(st(s, ok), "correct", ok);
+  }
   assert.equal(st(s, "32000"), "close");
   assert.equal(st(s, "32 x 10^3"), "close");
-  assert.equal(st({ type: "number", value: 0.0045, standardForm: true }, "4.5 × 10^-3"), "correct");
-  assert.equal(st({ type: "number", value: 0.0045, standardForm: true }, "4.5 × 10^(−3)"), "correct");
+  assert.equal(st(s, "32e3"), "close");
+  const small: AnswerSpec = { type: "number", value: 0.00048, standardForm: true };
+  for (const ok of ["4.8e-4", "4.8E-4", "4.8x10^-4", "4.8*10^-4", "4.8 × 10^-4", "4.8 × 10⁻⁴", "4.8 × 10^(-4)", "4.8 × 10^(−4)", "4.8*10**-4"]) {
+    assert.equal(st(small, ok), "correct", ok);
+  }
+  for (const nonStd of ["0.00048", "48e-5", "0.48e-3", "48 × 10^-5"]) {
+    assert.equal(st(small, nonStd), "close", nonStd);
+  }
+  for (const wrong of ["4.8e-3", "4.8e4", "4.9e-4", "-4.8e-4"]) {
+    assert.equal(st(small, wrong), "incorrect", wrong);
+  }
+  assert.equal(st(small, "4.8e-4.5"), "invalid");
+  const tiny: AnswerSpec = { type: "number", value: 1.6e-19, standardForm: true };
+  assert.equal(st(tiny, "1.6e-19"), "correct");
+  assert.equal(st(tiny, "1.6 × 10^-19"), "correct");
+  assert.equal(st(tiny, "9.9e-19"), "incorrect");
+  assert.equal(st(tiny, "1.6e-15"), "incorrect");
+  assert.equal(st({ type: "number", value: 4.8 }, "4.8 eV"), "correct");
 });
 
 test("fractions", () => {

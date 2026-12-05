@@ -12,7 +12,7 @@ const UNICODE_FRACTIONS: Record<string, string> = {
 
 const SUPERSCRIPTS: Record<string, string> = {
   "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6",
-  "⁷": "7", "⁸": "8", "⁹": "9", "⁻": "-",
+  "⁷": "7", "⁸": "8", "⁹": "9", "⁻": "-", "⁺": "+",
 };
 
 const SUBSCRIPTS: Record<string, string> = {
@@ -31,7 +31,7 @@ export function normalizeInput(raw: string): string {
     // ⁹⁄₁₀ style vulgar fractions → 9/10
     .replace(/([⁰¹²³⁴⁵⁶⁷⁸⁹]+)\s*[⁄∕/]\s*([₀₁₂₃₄₅₆₇₈₉]+)/g, (_m, a: string, b: string) =>
       " " + a.split("").map((c) => SUPERSCRIPTS[c]).join("") + "/" + b.split("").map((c) => SUBSCRIPTS[c]).join(""))
-    .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, (m) => "^" + m.split("").map((c) => SUPERSCRIPTS[c]).join(""))
+    .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g, (m) => "^" + m.split("").map((c) => SUPERSCRIPTS[c]).join(""))
     .replace(/[₀₁₂₃₄₅₆₇₈₉]/g, (c) => SUBSCRIPTS[c])
     .replace(/[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅐⅛⅜⅝⅞⅑⅒]/g, (c) => " " + UNICODE_FRACTIONS[c]);
   s = s.normalize("NFKC");
@@ -105,8 +105,14 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
   s = s.replace(/^(?:s\$|[£$€¥₹])\s*/i, ""); // "-£5"
   const sign = negative ? -1 : 1;
 
-  // Standard form: 3.2 * 10^4, 3.2x10^4, 3.2 × 10^(-3)
-  let m = s.match(/^(\d+(?:\.\d+)?)\s*(?:\*|x)\s*10\s*\^\s*\(?\s*(-?\d+)\s*\)?(.*)$/i);
+  // Standard form: 3.2 * 10^4, 3.2x10^4, 3.2 × 10^(-3), 3.2*10**-4, or E-notation 4.8e-4 / 1.6E-19
+  let m = s.match(/^(\d+(?:\.\d+)?)\s*(?:\*|x)\s*10\s*(?:\^|\*\*)\s*\(?\s*([+-]?\d+)\s*\)?(.*)$/i);
+  if (m && UNIT_TAIL.test(m[3])) {
+    const mant = parseFloat(m[1]);
+    const exp = parseInt(m[2], 10);
+    return { value: sign * mant * Math.pow(10, exp), standardForm: { mantissa: sign * mant, exponent: exp }, kind: "standard" };
+  }
+  m = s.match(/^(\d+(?:\.\d+)?)\s*e\s*([+-]?\d+)(.*)$/i);
   if (m && UNIT_TAIL.test(m[3])) {
     const mant = parseFloat(m[1]);
     const exp = parseInt(m[2], 10);
