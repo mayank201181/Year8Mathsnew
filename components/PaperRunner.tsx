@@ -218,7 +218,7 @@ function PaperRunnerInner(props: PaperRunnerProps) {
           <div className="mt-1 text-ink-2">
             {Math.round(summary.score * 10) / 10} out of {total}
             {bestPct !== undefined ? ` · Best: ${bestPct}%` : ""}
-            {pendingWritten.length ? ` · ${pendingWritten.length} written answer${pendingWritten.length === 1 ? "" : "s"} still to self-mark` : ""}
+            {pendingWritten.length ? ` · ${pendingWritten.length} written answer${pendingWritten.length === 1 ? "" : "s"} still to mark` : ""}
           </div>
           <p className="mx-auto mt-3 max-w-md text-sm">
             {summary.pct >= 90 ? "Superb — you really know this." : summary.pct >= 70 ? "Strong work. Fix the few you missed and you've got it." : summary.pct >= 40 ? "Good effort — the mistakes show exactly what to practise next." : "This one was tough. Re-read the lesson sections linked from the questions, then try again."}

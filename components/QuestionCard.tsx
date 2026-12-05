@@ -10,6 +10,7 @@ import { Diagram, Rich, RichInline } from "./Rich";
 import { AnswerInput } from "./AnswerInput";
 import { AskAI } from "./AskAI";
 import { useStore } from "@/lib/store";
+import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 
 function FlagButton({ qid }: { qid: string }) {
   const { data, flagQuestion } = useStore();
@@ -423,20 +424,23 @@ export function suggestMarks(q: WrittenQ, text: string): boolean[] {
 
 function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nextLabel }: QuestionCardProps & { q: WrittenQ }) {
   const [value, setValue] = useState(typeof restored?.answer === "string" ? restored.answer : "");
-  const [phase, setPhase] = useState<"answer" | "mark" | "done">(restored?.outcome ? "done" : "answer");
-  // A saved score doesn't record which points were ticked, so a restored answer has no ticks (null).
-  const [marks, setMarks] = useState<boolean[] | null>(() => (restored?.outcome ? null : q.markScheme.map(() => false)));
+  const [phase, setPhase] = useState<"answer" | "done">(restored?.outcome ? "done" : "answer");
+  const [marking, setMarking] = useState(false);
+  const [aiResult, setAiResult] = useState<AiMarkResult | null>(null);
+  const [kwMarks, setKwMarks] = useState<boolean[] | null>(null);
+  const [fallbackNote, setFallbackNote] = useState<string | null>(null);
   const [hints, setHints] = useState(restored?.outcome?.hints ?? 0);
   const [result, setResult] = useState<QuestionOutcome | null>(restored?.outcome ?? null);
+  const reqRef = useRef(0);
   const wait = useHintGate(0);
   const exam = mode === "exam";
   const enough = value.trim().length >= 3;
-  const ticked = marks ? marks.filter(Boolean).length : 0;
 
   if (exam) {
     return (
       <textarea
         className="input min-h-32"
+        maxLength={MAX_STUDENT_ANSWER_CHARS}
         value={value}
         placeholder="Write your answer and working here…"
         onChange={(e) => {
@@ -447,68 +451,191 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
     );
   }
 
+  async function submitWritten() {
+    if (phase !== "answer" || marking || !enough) return;
+    const trimmed = value.trim().slice(0, MAX_STUDENT_ANSWER_CHARS);
+    const reqId = ++reqRef.current;
+    setMarking(true);
+    const qLevel = 'Year 8 Maths';
+
+    const res = await requestAiMark({
+      questionId: q.id,
+      question: q.question,
+      marks: q.marks,
+      markScheme: q.markScheme,
+      modelAnswer: q.modelAnswer,
+      studentAnswer: trimmed,
+      level: qLevel,
+    });
+
+    if (reqRef.current !== reqId) return;
+    setMarking(false);
+
+    if (res.ok) {
+      const mr = res.result;
+      const score = mr.marks > 0 ? Math.max(0, Math.min(1, mr.awarded / mr.marks)) : 0;
+      const o: QuestionOutcome = {
+        score,
+        correct: mr.verdict === "full" || score >= 1,
+        hints,
+        tries: 1,
+        solutionShown: false,
+        answer: trimmed,
+      };
+      setAiResult(mr);
+      setKwMarks(null);
+      setFallbackNote(null);
+      setResult(o);
+      setPhase("done");
+      onDone?.(o);
+      return;
+    }
+
+    // Fallback when AI marking is unavailable or rate-limited: existing keyword matcher.
+    const matched = suggestMarks(q, trimmed);
+    const awarded = Math.min(q.marks, matched.filter(Boolean).length);
+    const score = q.marks ? awarded / q.marks : 0;
+    const o: QuestionOutcome = {
+      score,
+      correct: score >= 1,
+      hints,
+      tries: 1,
+      solutionShown: false,
+      answer: trimmed,
+    };
+    setAiResult(null);
+    setKwMarks(matched);
+    setFallbackNote(
+      res.code === "rate_limited"
+        ? "Marked automatically by keywords (daily AI marking limit reached)."
+        : "Marked automatically by keywords.",
+    );
+    setResult(o);
+    setPhase("done");
+    onDone?.(o);
+  }
+
+  const awardedCount = aiResult
+    ? aiResult.awarded
+    : result
+      ? Math.round(result.score * q.marks)
+      : 0;
+  const verdictStatus: "correct" | "partial" | "incorrect" = aiResult
+    ? aiResult.verdict === "full"
+      ? "correct"
+      : aiResult.verdict === "partial"
+        ? "partial"
+        : "incorrect"
+    : result?.correct
+      ? "correct"
+      : (result?.score ?? 0) > 0
+        ? "partial"
+        : "incorrect";
+
   return (
     <div>
       <textarea
         className="input min-h-32"
+        maxLength={MAX_STUDENT_ANSWER_CHARS}
         value={value}
-        disabled={phase !== "answer"}
+        disabled={phase !== "answer" || marking}
         placeholder="Write your answer and reasoning here…"
         onChange={(e) => setValue(e.target.value)}
         aria-label="Your written answer"
       />
+      {phase === "answer" && value.length > 1500 ? (
+        <p className="mt-1 text-right text-xs text-ink-2">
+          {value.length} / {MAX_STUDENT_ANSWER_CHARS}
+        </p>
+      ) : null}
       {phase === "answer" ? (
         <>
-          <HintLadder hints={q.hints} shown={hints} onReveal={() => setHints((h) => h + 1)} waitSeconds={wait} />
+          <HintLadder hints={q.hints} shown={hints} onReveal={() => setHints((h) => h + 1)} waitSeconds={wait} disabled={marking} />
           <div className="mt-4 flex flex-wrap items-center gap-2">
             <button
               type="button"
               className="btn btn-primary"
-              disabled={!enough}
-              onClick={() => {
-                setMarks(suggestMarks(q, value));
-                setPhase("mark");
-              }}
+              disabled={!enough || marking}
+              onClick={submitWritten}
             >
-              Compare with the model answer
+              {marking ? "Marking…" : "Mark my answer"}
             </button>
-            {!enough ? <span className="text-sm text-ink-2">Write your answer first.</span> : null}
+            {!enough && !marking ? <span className="text-sm text-ink-2">Write your answer first.</span> : null}
           </div>
+          {marking ? (
+            <div role="status" aria-live="polite" className="mt-3 flex items-center gap-2 rounded-xl border border-line bg-surface-2 px-3.5 py-2.5 text-sm font-semibold text-ink-2">
+              <span className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-line border-t-brand" />
+              <span>Marking…</span>
+            </div>
+          ) : null}
         </>
       ) : null}
-      {phase !== "answer" ? (
-        <div className="mt-4 space-y-3 rounded-xl border border-line bg-surface-2 p-4">
-          <div>
-            <div className="font-bold">Model answer</div>
-            <Rich text={q.modelAnswer} />
+      {phase === "done" && result ? (
+        <Verdict status={verdictStatus}>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="font-bold">
+              Score: <strong>{awardedCount} / {q.marks}</strong> {q.marks === 1 ? "mark" : "marks"}
+            </p>
+            <span className="chip text-xs">
+              {aiResult ? "AI marked" : fallbackNote ? "Keyword fallback" : "Saved score"}
+            </span>
           </div>
-          {marks ? (
-            <fieldset>
-              <legend className="font-bold">Mark it honestly — tick each point your answer made</legend>
-              <ul className="mt-2 space-y-2">
-                {q.markScheme.map((p, i) => (
-                  <li key={i}>
-                    <label className="flex cursor-pointer items-start gap-2">
-                      <input
-                        type="checkbox"
-                        className="mt-1 h-5 w-5 accent-[var(--brand)]"
-                        checked={marks[i]}
-                        disabled={phase === "done"}
-                        onChange={(e) => setMarks((m) => (m ? m.map((x, j) => (j === i ? e.target.checked : x)) : m))}
-                      />
-                      <span>
-                        <RichInline text={p.point} />
+          {fallbackNote ? <p className="text-xs font-semibold text-ink-2">{fallbackNote}</p> : null}
+          {aiResult ? (
+            <>
+              <div className="rounded-xl border border-line bg-surface p-3.5">
+                <div className="mb-2 text-sm font-bold">Mark scheme</div>
+                <ul className="space-y-2 text-sm">
+                  {aiResult.points.map((pt, i) => (
+                    <li key={i} className="flex items-start gap-2.5">
+                      <span
+                        aria-label={pt.awarded ? "Awarded" : "Not awarded"}
+                        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                          pt.awarded ? "bg-good-soft text-good" : "bg-surface-2 text-ink-2"
+                        }`}
+                      >
+                        {pt.awarded ? "✓" : "✕"}
                       </span>
-                    </label>
+                      <div className="min-w-0 flex-1">
+                        <div className={pt.awarded ? "font-semibold" : "text-ink-2"}>
+                          <RichInline text={pt.point} />
+                        </div>
+                        <p className="mt-0.5 text-xs text-ink-2">{pt.reason}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="rounded-xl border border-line bg-surface p-3.5 text-sm">
+                <div className="mb-1 text-xs font-extrabold uppercase tracking-wide text-brand">Feedback</div>
+                <p>{aiResult.feedback}</p>
+              </div>
+            </>
+          ) : kwMarks ? (
+            <div className="rounded-xl border border-line bg-surface p-3.5">
+              <div className="mb-2 text-sm font-bold">Mark scheme</div>
+              <ul className="space-y-2 text-sm">
+                {q.markScheme.map((p, i) => (
+                  <li key={i} className="flex items-start gap-2.5">
+                    <span
+                      aria-label={kwMarks[i] ? "Matched" : "Not matched"}
+                      className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                        kwMarks[i] ? "bg-good-soft text-good" : "bg-surface-2 text-ink-2"
+                      }`}
+                    >
+                      {kwMarks[i] ? "✓" : "✕"}
+                    </span>
+                    <span className={kwMarks[i] ? "font-semibold" : "text-ink-2"}>
+                      <RichInline text={p.point} />
+                    </span>
                   </li>
                 ))}
               </ul>
-              {phase === "mark" ? <p className="mt-2 text-xs text-ink-2">Ticks are suggested from words in your answer — change them if they&apos;re not fair.</p> : null}
-            </fieldset>
+            </div>
           ) : (
-            <div>
-              <div className="font-bold">Mark scheme</div>
-              <ul className="rich-ul mt-1">
+            <div className="rounded-xl border border-line bg-surface p-3.5">
+              <div className="mb-1 text-sm font-bold">Mark scheme</div>
+              <ul className="rich-ul text-sm">
                 {q.markScheme.map((p, i) => (
                   <li key={i}>
                     <RichInline text={p.point} />
@@ -517,28 +644,10 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
               </ul>
             </div>
           )}
-          {phase === "mark" ? (
-            <button
-              type="button"
-              className="btn btn-primary"
-              onClick={() => {
-                const score = q.marks ? ticked / q.marks : 0;
-                const o: QuestionOutcome = { score, correct: score >= 1, hints, tries: 1, solutionShown: false, answer: value };
-                setResult(o);
-                setPhase("done");
-                onDone?.(o);
-              }}
-            >
-              Save my marks ({ticked}/{q.marks})
-            </button>
-          ) : null}
-        </div>
-      ) : null}
-      {phase === "done" && result ? (
-        <Verdict status={result.correct ? "correct" : result.score > 0 ? "partial" : "incorrect"}>
-          <p>
-            You gave yourself <strong>{Math.round(result.score * q.marks)}</strong> out of {q.marks}.
-          </p>
+          <div className="rounded-xl border border-line bg-surface p-3.5">
+            <div className="mb-1 text-sm font-bold">Model answer</div>
+            <Rich text={q.modelAnswer} />
+          </div>
           <AfterPanel q={q} topicId={topicId} onNext={onNext} nextLabel={nextLabel} answerText={value} />
         </Verdict>
       ) : null}
