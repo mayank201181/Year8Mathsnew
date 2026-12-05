@@ -6,6 +6,7 @@ import type { Topic } from "@/lib/types";
 import { useStore } from "@/lib/store";
 import { sitcomEpisodeFor } from "@/lib/sitcom";
 import { EpisodePlayer, formatDuration, useWatchedEpisodes } from "./EpisodePlayer";
+import { ClaudeSitcomCard } from "./ClaudeSitcomCard";
 
 export type WatchMode = "episode" | "masterclass" | "sitcom";
 
@@ -113,6 +114,7 @@ export function WatchTab({
 
   return (
     <div className="space-y-4">
+      <ClaudeSitcomCard topic={topic} />
       <div className={`grid gap-3 ${episode ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
         {episode ? (
           <button
