@@ -93,7 +93,18 @@ function PaperRunnerInner(props: PaperRunnerProps) {
     const cur = stateRef.current;
     // One mark and one record per question per attempt.
     if (cur.results[question.id]) return;
-    const results = { ...cur.results, [question.id]: { r: o.score, h: o.hints, t: o.tries, ...(o.solutionShown ? { s: 1 as const } : {}) } };
+    const results = {
+      ...cur.results,
+      [question.id]: {
+        r: o.score,
+        h: o.hints,
+        t: o.tries,
+        ...(o.solutionShown ? { s: 1 as const } : {}),
+        ...(o.aiResult ? { ai: o.aiResult } : {}),
+        ...(o.kwMarks ? { kw: o.kwMarks } : {}),
+        ...(o.fallbackNote ? { fb: o.fallbackNote } : {}),
+      },
+    };
     const answers = { ...cur.answers, [question.id]: o.answer };
     // An exam only finishes through finishExam; self-marking a written answer afterwards must not reopen it.
     const completed = exam ? cur.completed : questions.every((x) => results[x.id]);
@@ -311,7 +322,17 @@ function PaperRunnerInner(props: PaperRunnerProps) {
             restored={{
               answer: state.answers[x.id],
               outcome: state.results[x.id]
-                ? { score: state.results[x.id].r, correct: state.results[x.id].r >= 1, hints: state.results[x.id].h, tries: state.results[x.id].t, solutionShown: !!state.results[x.id].s, answer: state.answers[x.id] ?? "" }
+                ? {
+                    score: state.results[x.id].r,
+                    correct: state.results[x.id].r >= 1,
+                    hints: state.results[x.id].h,
+                    tries: state.results[x.id].t,
+                    solutionShown: !!state.results[x.id].s,
+                    answer: state.answers[x.id] ?? "",
+                    ...(state.results[x.id].ai ? { aiResult: state.results[x.id].ai } : {}),
+                    ...(state.results[x.id].kw ? { kwMarks: state.results[x.id].kw } : {}),
+                    ...(state.results[x.id].fb ? { fallbackNote: state.results[x.id].fb } : {}),
+                  }
                 : undefined,
             }}
             onDone={(o) => onDone(x, o)}
@@ -410,7 +431,20 @@ function PaperRunnerInner(props: PaperRunnerProps) {
         total={total}
         restored={{
           answer: state.answers[q.id],
-          outcome: !exam && r ? { score: r.r, correct: r.r >= 1, hints: r.h, tries: r.t, solutionShown: !!r.s, answer: state.answers[q.id] ?? "" } : undefined,
+          outcome:
+            !exam && r
+              ? {
+                  score: r.r,
+                  correct: r.r >= 1,
+                  hints: r.h,
+                  tries: r.t,
+                  solutionShown: !!r.s,
+                  answer: state.answers[q.id] ?? "",
+                  ...(r.ai ? { aiResult: r.ai } : {}),
+                  ...(r.kw ? { kwMarks: r.kw } : {}),
+                  ...(r.fb ? { fallbackNote: r.fb } : {}),
+                }
+              : undefined,
         }}
         onDone={(o) => onDone(q, o)}
         onAnswer={(a) => persist({ ...stateRef.current, answers: { ...stateRef.current.answers, [q.id]: a } })}

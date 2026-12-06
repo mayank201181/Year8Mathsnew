@@ -32,6 +32,20 @@ export interface Account {
   createdAt: number;
 }
 
+export interface SavedAiMarkPoint {
+  point: string;
+  awarded: boolean;
+  reason: string;
+}
+
+export interface SavedAiMark {
+  awarded: number;
+  marks: number;
+  points: SavedAiMarkPoint[];
+  verdict: "full" | "partial" | "none";
+  feedback: string;
+}
+
 /** Result of one question inside a paper attempt. */
 export interface QResult {
   /** Score 0..1 (written answers can be partial). */
@@ -42,6 +56,12 @@ export interface QResult {
   t: number;
   /** 1 if the worked solution was revealed before a correct answer. */
   s?: 1;
+  /** Persisted AI marking breakdown (per-point decisions, reasons, feedback). */
+  ai?: SavedAiMark;
+  /** Persisted keyword-fallback per-point matches. */
+  kw?: boolean[];
+  /** Persisted fallback note when keyword fallback was used. */
+  fb?: string;
 }
 
 /** Autosaved state of a paper / quiz / exam attempt. */
@@ -269,10 +289,42 @@ function mapOf<T>(v: unknown, item: (value: unknown, key: string) => T | undefin
 const flag = (v: unknown): true | undefined => (v ? true : undefined);
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
 
+function savedAiMarkOf(v: unknown): SavedAiMark | undefined {
+  if (!isObj(v) || !Array.isArray(v.points)) return undefined;
+  const verdict = v.verdict === "full" || v.verdict === "partial" || v.verdict === "none" ? v.verdict : undefined;
+  const marks = Math.floor(num(v.marks));
+  if (!verdict || marks < 1 || marks > 30) return undefined;
+  const points: SavedAiMarkPoint[] = [];
+  for (const item of v.points.slice(0, 30)) {
+    if (!isObj(item) || typeof item.point !== "string" || typeof item.awarded !== "boolean") continue;
+    points.push({
+      point: item.point.slice(0, 400),
+      awarded: item.awarded,
+      reason: str(item.reason).slice(0, 240),
+    });
+  }
+  if (!points.length) return undefined;
+  return {
+    awarded: clamp(Math.floor(num(v.awarded)), 0, marks),
+    marks,
+    points,
+    verdict,
+    feedback: str(v.feedback).slice(0, 600),
+  };
+}
+
 function qresultOf(v: unknown): QResult | undefined {
   if (!isObj(v)) return undefined;
   const r: QResult = { r: clamp(num(v.r), 0, 1), h: clamp(Math.floor(num(v.h)), 0, 10), t: clamp(Math.floor(num(v.t)), 0, 99) };
   if (v.s === 1) r.s = 1;
+  const ai = savedAiMarkOf(v.ai);
+  if (ai) r.ai = ai;
+  if (Array.isArray(v.kw) && v.kw.length > 0) {
+    r.kw = v.kw.slice(0, 30).map((b) => Boolean(b));
+  }
+  if (typeof v.fb === "string" && v.fb.trim()) {
+    r.fb = v.fb.trim().slice(0, 200);
+  }
   return r;
 }
 
@@ -280,7 +332,7 @@ function attemptOf(v: unknown): AttemptState | undefined {
   if (!isObj(v)) return undefined;
   return {
     index: clamp(Math.floor(num(v.index)), 0, 999),
-    answers: mapOf(v.answers, (a) => (typeof a === "number" && Number.isFinite(a) ? a : typeof a === "string" ? a.slice(0, 2000) : undefined), 400),
+    answers: mapOf(v.answers, (a) => (typeof a === "number" && Number.isFinite(a) ? a : typeof a === "string" ? a.slice(0, 4000) : undefined), 400),
     results: mapOf(v.results, qresultOf, 400),
     completed: v.completed === true,
     updatedAt: num(v.updatedAt),
