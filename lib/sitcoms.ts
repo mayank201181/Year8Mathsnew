@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Minus Sign Incident",
     "dek": "A calculator refuses to square a minus sign, an index gets mistaken for a multiplier, and Room 8M derives every rule from patterns — nine scenes.",
     "minutes": 15,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "i3kUJonngFQ"
   },
   "factors-multiples": {
     "href": "/lessons/sitcom-factors-multiples.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Prime Suspect",
     "dek": "Twenty-three stubborn tiles, a sneaky composite suspect, and two buses racing to meet at 7:36 am: Room 8M cracks every number's prime DNA — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "0b6vf7GUqL0"
   },
   "standard-form": {
     "href": "/lessons/sitcom-standard-form.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Great Zero Panic",
     "dek": "Cal flashes E-08, someone tries to multiply 2.5 by 10 by sticking a zero on the end, and Room 8M tames numbers from atoms to Neptune — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "SUTyKaVRTnI"
   },
   "fractions": {
     "href": "/lessons/sitcom-fractions.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Keep, Change, Panic!",
     "dek": "Indi tries to add denominators, Minus gets flipped across zero, and Room 8M makes every piece the same size — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "wLEe44Uk-S8"
   },
   "decimals-rounding": {
     "href": "/lessons/sitcom-decimals-rounding.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Missing Decimal Point",
     "dek": "Cal's decimal-point key pops off mid-lesson, a durian bill goes ten times wild, and Room 8M tracks down every decimal, rounding, and estimation rule — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "e8C3NLaKtKw"
   },
   "percentages": {
     "href": "/lessons/sitcom-percentages.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Ten Per Cent Trap",
     "dek": "A mall sale sparks a till argument, a minus sign falls for plus ten then minus ten, and Room 8M conquers every percentage with one multiplier — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "feIDro2pzSE"
   },
   "ratio-proportion": {
     "href": "/lessons/sitcom-ratio-proportion.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Mango Lassi Mix-Up",
     "dek": "Minus tries to scale a mango lassi recipe by adding two, a carnival profit split sparks a bar-model rescue, and Room 8M finds one part to unlock ratios, best buys, maps, and proportion — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "I5XOpM4VVNU"
   },
   "rates-units": {
     "href": "/lessons/sitcom-rates-units.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Great Unit Mix-Up",
     "dek": "Minus orders 100 tiles for a square metre, misreads 1.5 hours as 1 hour 50, and Room 8M untangles every unit, rate, graph, and pressure formula — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "A3zwi1E4hqI"
   },
   "expressions": {
     "href": "/lessons/sitcom-expressions.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Bracket Handshake",
     "dek": "A rogue minus sign snubs half a bracket, Room 8M tests algebra with real numbers, and every rule from simplifying to rearranging clicks into place — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "cJ0xfG_Iq2M"
   },
   "equations": {
     "href": "/lessons/sitcom-equations.html",
@@ -89,7 +99,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Tipping the Balance",
     "dek": "Minus tips the classroom balance scale, Cal flags a bracket crime, and Room 8M unlocks equations, inequalities, and simultaneous pairs — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "oolyJpc1c4w"
   },
   "sequences-graphs": {
     "href": "/lessons/sitcom-sequences-graphs.html",
@@ -97,7 +108,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Backwards Machine",
     "dek": "Cal reverses a function machine in the wrong order, Minus demands respect in decreasing sequences, and Room 8M leaps straight to the 100th term — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "hmn5lUiRO-8"
   },
   "linear-graphs": {
     "href": "/lessons/sitcom-linear-graphs.html",
@@ -105,7 +117,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Off the Charts!",
     "dek": "Cal draws x = 3 sideways, Minus defends downhill gradients, and Room 8M turns straight lines into real-life stories — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "CcEySQZkIyo"
   },
   "angles-polygons": {
     "href": "/lessons/sitcom-angles-polygons.html",
@@ -113,7 +126,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Protractor Ban",
     "dek": "Minus gets caught measuring a not-drawn-to-scale sketch, Mrs Tan bans every protractor in Room 8M, and the class unlocks parallel lines, triangles, quadrilaterals, polygons, symmetry, and proofs using pure angle facts — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "oSP-XpRD4WY"
   },
   "constructions-bearings": {
     "href": "/lessons/sitcom-constructions-bearings.html",
@@ -121,7 +135,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The 045° Detour",
     "dek": "Mrs Tan lifts the protractor ban for an orienteering challenge, Minus sends Indi flying four ways at once, and Room 8M masters ruler-and-compass constructions, three-figure bearings, back bearings, scale maps, and loci — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "_-Z_6SMgvYw"
   },
   "perimeter-area-volume": {
     "href": "/lessons/sitcom-perimeter-area-volume.html",
@@ -129,7 +144,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Cardboard Crisis",
     "dek": "Minus uses a slanted side for area, cuts a corner expecting less skirting board, and orders 100 tiles for a square metre while Room 8M builds every 2D and 3D formula from scratch — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "0YChJ8D_pFE"
   },
   "circles": {
     "href": "/lessons/sitcom-circles.html",
@@ -137,7 +153,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "A Slice of Pi",
     "dek": "A charity pizza debate sparks a room-wide feud over radius versus diameter, Minus forgets the straight edge of a semicircle, and Room 8M derives pi, circumference, area, compound shapes, and sectors from scratch — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "krnBIVvZN-c"
   },
   "transformations-pythagoras": {
     "href": "/lessons/sitcom-transformations-pythagoras.html",
@@ -145,7 +162,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Mirror-Line Mix-Up",
     "dek": "A poster still reads SWIMS upside down, Cal rotates a triangle without naming a centre, and Room 8M masters symmetry, slides, flips, turns, enlargements, and Pythagoras — ten scenes.",
     "minutes": 12,
-    "chapters": 10
+    "chapters": 10,
+    "youtubeId": "IGxrTkwMKFI"
   },
   "statistics": {
     "href": "/lessons/sitcom-statistics.html",
@@ -153,7 +171,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Bubble-Tea Chart Scandal",
     "dek": "A bubble-tea advert chops ninety-five cups off its axis, Minus hunts down double-counted overlaps, and Room 8M turns raw data into honest tables, pies, stems, and scatter graphs — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "9XYhzfpqUgM"
   },
   "averages-spread": {
     "href": "/lessons/sitcom-averages-spread.html",
@@ -161,7 +180,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Bubble-Tea Pay Scandal",
     "dek": "Minus falls for a bubble-tea shop's four-thousand-dollar mean pay advert, Cal audits the payroll, and Room 8M learns how to make averages, tables, stem-and-leaf diagrams, and spread tell the truth — ten scenes.",
     "minutes": 12,
-    "chapters": 10
+    "chapters": 10,
+    "youtubeId": "H-zGYZxv_Ok"
   },
   "probability": {
     "href": "/lessons/sitcom-probability.html",
@@ -169,6 +189,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Five Heads in a Row",
     "dek": "Minus bets his lunch after five heads in a row, Indi grabs the wrong marble bag, and Room 8M puts numbers on chance with scales, sample spaces, Venn diagrams, relative frequency, expected outcomes, and tree diagrams — nine scenes.",
     "minutes": 12,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "giP22IqOms0"
   }
 };

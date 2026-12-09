@@ -125,6 +125,16 @@ export function ClaudeSitcomCard({ topic }: { topic: Topic }) {
           >
             Open in a new tab ↗
           </a>
+          {episode.youtubeId ? (
+            <a
+              href={`https://www.youtube.com/watch?v=${episode.youtubeId}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-secondary btn-sm min-h-11"
+            >
+              ▶ Watch on YouTube ↗
+            </a>
+          ) : null}
         </div>
       </div>
 
