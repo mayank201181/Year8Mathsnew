@@ -428,6 +428,19 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
         </div>
       ) : null}
 
+      {/* 3D Explorer */}
+      <a
+        href="/3d-explorer.html"
+        className="card flex flex-col gap-3 border-teal-300 bg-gradient-to-br from-teal-600 to-emerald-600 p-4 text-white no-underline sm:flex-row sm:items-center sm:justify-between sm:p-5"
+      >
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-teal-100">🧊 New · 3D</p>
+          <h2 className="mt-1 text-xl font-extrabold">3D Explorer</h2>
+          <p className="mt-1 text-sm text-teal-50">Area &amp; volume (unfold nets, fill with cubes), Circles and Pythagoras &amp; transformations, each with a narrated guided tour and a quick check.</p>
+        </div>
+        <span className="shrink-0 rounded-xl bg-white px-4 py-2 text-center font-bold text-teal-700">Open 3D Explorer →</span>
+      </a>
+
       {/* ------------------------------------------------ today */}
       <section aria-labelledby="today-h" className="card p-4 sm:p-5">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
