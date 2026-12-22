@@ -43,6 +43,14 @@ function mathToWords(m: string): string {
   s = s.replace(/\^\s*(-?[\w.]+)/g, " to the power $1 ");
   s = s.replace(/(\d+)\s+(\d+)\s*\/\s*(\d+)/g, " $1 and $2 over $3 ");
   s = s.replace(/\//g, " over ");
+  s = s.replace(/<=>|⇔/g, " if and only if ");
+  s = s.replace(/=>|⇒/g, ", so ");
+  s = s.replace(/<->|↔/g, " swaps with ");
+  s = s.replace(/->|→/g, " to ");
+  s = s.replace(/\+-/g, " plus or minus ");
+  s = s.replace(/ \| /g, " given ");
+  s = s.replace(/_/g, " ");
+  s = s.replace(/∩/g, " and ").replace(/∪/g, " or ").replace(/∞/g, " infinity ").replace(/Δ|\bDelta\b/g, " delta ");
   s = s.replace(/<=|≤/g, " is less than or equal to ");
   s = s.replace(/>=|≥/g, " is greater than or equal to ");
   s = s.replace(/!=|≠/g, " is not equal to ");
@@ -66,7 +74,7 @@ function mathToWords(m: string): string {
 /** Content text (markdown-lite + {{maths}}) → plain speakable text. */
 export function toSpeech(text: string): string {
   let s = String(text ?? "").replace(/\r\n/g, "\n");
-  s = s.replace(/\{\{([\s\S]+?)\}\}/g, (_, m: string) => ` ${mathToWords(m)} `);
+  s = s.replace(/\{\{([\s\S]+?)\}\}(?!\})/g, (_, m: string) => ` ${mathToWords(m)} `);
   s = s
     .replace(/^\s*\|?\s*:?-{2,}[-|:\s]*$/gm, "") // table separator rows
     .replace(/^\s*\|/gm, "")

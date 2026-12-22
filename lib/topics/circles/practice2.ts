@@ -327,11 +327,11 @@ export const morePapers: Paper[] = [
           "The cakes are the same height, so compare the areas of their tops.\n\nOne large cake: radius 12 cm, area {{pi * 12^2 = 144 pi ~= 452}} cm².\n\nTwo small cakes: radius 8 cm, total area {{2 * pi * 8^2 = 128 pi ~= 402}} cm².\n\n144π is more than 128π, so Siti is wrong: the one large cake gives more cake (about 50 cm² more top area). Adding diameters doesn't work, because area depends on the radius *squared*.",
         markScheme: [
           {
-            point: "Area of the large cake's top, using radius 12 cm: 144π or about 452 cm² (just 144 is fine if π is left out of both areas)",
+            point: "Area of the large cake's top, using radius 12 cm: 144π or about 452 cm² (just 144 is fine if π is left out of both areas; or: the large top is 1.5² = 2.25 times one small top)",
             keywords: ["144", "452", "radius 12", "r = 12"],
           },
           {
-            point: "Total area of the two small tops, using radius 8 cm: 128π or about 402 cm² (just 128 is fine if π is left out of both areas)",
+            point: "Total area of the two small tops, using radius 8 cm: 128π or about 402 cm² (just 128 is fine if π is left out of both areas; or: compares that 2.25 with 2, because there are two small tops)",
             keywords: ["128", "402", "64", "201"],
           },
           {

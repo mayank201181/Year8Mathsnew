@@ -24,7 +24,7 @@ export function checkText(where: string, s: unknown, issues: Issue[]) {
   const opens = (s.match(/\{\{/g) || []).length;
   const closes = (s.match(/\}\}/g) || []).length;
   if (opens !== closes) issues.push({ where, problem: `unbalanced {{ }} (${opens} vs ${closes})` });
-  for (const m of s.matchAll(/\{\{([\s\S]+?)\}\}/g)) {
+  for (const m of s.matchAll(/\{\{([\s\S]+?)\}\}(?!\})/g)) {
     if (toMathML(m[1]).includes("math-raw")) issues.push({ where, problem: `maths markup failed to parse: {{${m[1]}}}` });
   }
 }

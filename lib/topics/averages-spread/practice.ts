@@ -1098,7 +1098,7 @@ export const practice: TopicPractice = {
             { point: "Compares the averages in context: Year 7 slept longer on average (9.1 vs 8.4 hours)", keywords: ["on average", "9.1", "8.4", "longer", "more sleep", "mean"] },
             { point: "Compares the spread in context: Year 7 more consistent (range 1.2 vs 3.5 hours)", keywords: ["consistent", "1.2", "3.5", "range", "spread", "varied", "variable"] },
             { point: "One valid reason, e.g. sample size: only 6 Year 7 pupils is too small to be representative", keywords: ["6", "six", "small", "sample", "not representative"] },
-            { point: "A second, different valid reason, e.g. 'always' is too strong, because averages describe typical values and individual pupils' data overlap; or the difference in means (0.7 hours) is small compared with the spread; or only school nights were asked about", keywords: ["always","some","overlap","every","not all","individual","0.7","small difference","school night"] },
+            { point: "A second, different valid reason, e.g. 'always' is too strong, because averages describe typical values and individual pupils' times can still overlap; or the difference in means (0.7 hours) is small compared with the spread; or only school nights were asked about", keywords: ["always","some","overlap","every","not all","individual","0.7","small difference","school night"] },
           ],
           commonError: "Only quoting the numbers, or only criticising the conclusion without making the comparisons first.",
           difficulty: "core",

@@ -114,7 +114,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "expressions-quiz-q07",
       question:
-        "Marcus is m years old. His sister Zara is 3 years younger than half of Marcus's age. Write a simplified expression for the **sum** of their ages in 5 years' time. (Typing tip: type a mixed number such as {{2 1/2}} as the top-heavy fraction 5/2.)",
+        "Marcus is m years old. His sister Zara is 3 years younger than half of Marcus's age. Write a simplified expression for the **sum** of their ages in 5 years' time.",
       answer: { type: "expression", expr: "3m/2+7", display: "{{3/2 m + 7}} (or {{(3m + 14)/2}})" },
       traps: [
         { spec: { type: "expression", expr: "3m/2+2" }, feedback: "Both of them get 5 years older, so you need to add 5 twice: once for Marcus and once for Zara." },
@@ -307,7 +307,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "expressions-p1-q05",
           question: "In the expression {{x^2 - 6xy + 9y^2}}, what is the coefficient of xy?",
-          answer: {"type":"text","accept":["-6","(-6)","minus 6","negative 6"],"display":"−6"},
+          answer: {"type":"text","accept":["-6","(-6)","minus 6","negative 6","= -6","coefficient = -6","the coefficient is -6","minus six","negative six"],"display":"−6"},
           traps: [{"spec":{"type":"expression","expr":"-6xy"},"feedback":"−6xy is the whole term. The coefficient is just the number multiplying xy: −6."},{"spec":{"type":"number","value":6},"feedback":"The sign in front of a term belongs to it. The xy-term is −6xy, so its coefficient is −6."},{"spec":{"type":"number","value":9},"feedback":"9 is the coefficient of {{y^2}}. Look for the term whose letter part is exactly xy."}],
           solution: ["The terms are {{x^2}}, {{-6xy}} and {{9y^2}}.", "The xy-term is {{-6xy}}, so the number multiplying xy is −6."],
           difficulty: "warmup",
@@ -902,7 +902,7 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "expressions-p2-q11",
-          question: "Arjun's scores in three quizzes were x, x + 6 and 2x − 3. Write a simplified expression for his **mean** score. (Typing tip: type a mixed number such as {{2 1/2}} as the top-heavy fraction 5/2.)",
+          question: "Arjun's scores in three quizzes were x, x + 6 and 2x − 3. Write a simplified expression for his **mean** score.",
           answer: { type: "expression", expr: "(4x+3)/3", display: "{{(4x + 3)/3}} (or {{4/3 x + 1}})" },
           traps: [
             { spec: { type: "expression", expr: "4x+3" }, feedback: "That's the total. The mean is the total divided by how many scores there are (3)." },

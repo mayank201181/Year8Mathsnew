@@ -36,7 +36,7 @@ export const guide: TopicGuide = {
           answer: "(a) 4 terms (b) −1 (c) −9",
           yourTurn: {
             question: "Your turn: in {{2x^3 - 7x + x^2 - 5}}, what is the coefficient of x?",
-            answer: {"type":"text","accept":["-7","(-7)","minus 7","negative 7"],"display":"−7"},
+            answer: {"type":"text","accept":["-7","(-7)","minus 7","negative 7","= -7","coefficient = -7","the coefficient is -7","minus seven","negative seven"],"display":"−7"},
             solution: "The x-term is {{-7x}}. The sign belongs to the term, so the coefficient is −7: just the number, not the whole term −7x. (The {{x^2}} term is a different term; its coefficient is 1.)",
           },
         },
@@ -358,7 +358,7 @@ export const guide: TopicGuide = {
           ],
           answer: "{{(n - 4)/3}}",
           yourTurn: {
-            question: "Your turn: write an expression for: think of a number n, add 7, then multiply by 5. (Typing tip: leave out the × sign or type *, because an x is read as a letter.)",
+            question: "Your turn: write an expression for: think of a number n, add 7, then multiply by 5.",
             answer: { type: "expression", expr: "5(n+7)" },
             solution: "Add 7 first: n + 7. Then multiply the whole thing by 5: {{5(n + 7)}}, which expands to {{5n + 35}}.",
           },

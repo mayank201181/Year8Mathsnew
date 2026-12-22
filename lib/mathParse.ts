@@ -28,6 +28,7 @@ export function normalizeInput(raw: string): string {
   // NFKC turns "½" into "1⁄2" (fraction slash) and "²" into "2" — so handle
   // superscripts and unicode fractions BEFORE normalising.
   let s = (raw ?? "")
+    .replace(/[˚º]/g, "°") // the Mac keyboard's look-alikes
     // ⁹⁄₁₀ style vulgar fractions → 9/10
     .replace(/([⁰¹²³⁴⁵⁶⁷⁸⁹]+)\s*[⁄∕/]\s*([₀₁₂₃₄₅₆₇₈₉]+)/g, (_m, a: string, b: string) =>
       " " + a.split("").map((c) => SUPERSCRIPTS[c]).join("") + "/" + b.split("").map((c) => SUBSCRIPTS[c]).join(""))
@@ -42,6 +43,8 @@ export function normalizeInput(raw: string): string {
     .replace(/[⁄∕]/g, "/") // fraction slash, division slash
     .replace(/[∶]/g, ":")
     .replace(/√/g, "sqrt")
+    .replace(/(?<![a-z])cube\s*root\s*(?:of\s*)?(?=[\d(])/gi, "cbrt")
+    .replace(/(?<![a-z])(?:square\s*)?root\s*(?:of\s*)?(?=[\d(])/gi, "sqrt") // "7 root 2", "4root2"
     .replace(/π/g, "pi")
     .replace(/[∠∡]\s*/g, "") // "∠ABC = 72°" is read as "ABC = 72°"
     .replace(/[     ​]/g, " ")
@@ -102,11 +105,16 @@ function wordyTail(tail: string): boolean {
   );
 }
 
+/** One unit in a compound unit: m, s, kg, N, Ω, kΩ, °C, mol… with a power that is written ^-2, -2 or (after m, cm, s…) just 2. */
+const SI_UNIT = String.raw`(?:(?:[cdmk]?m|s)[234](?!\d)|(?:°\s*[cfk]?|%|[pnμmcdkg]?(?:m|g|s|n|j|w|v|a|c|f|t|k|l|pa|hz|wb|bq|ev|mol|Ω)|k?wh|ohms?|min|hr?s?|days?|yrs?|years?|rad|atm|bar|mmhg)(?![a-z])(?:\s*\^\s*\(?\s*[-+]?\s*[1-6]\s*\)?|-[1-6](?!\d))?)`;
+/** "m/s^2", "ms-2", "m s^-2", "m/s/s", "kg m/s", "J/(kg °C)", "kJ mol^-1", "W/m^2", "Ω m". */
+const COMPOUND_UNIT = new RegExp(String.raw`^\s*\(?\s*${SI_UNIT}(?:(?:\s*(?:[*/.]|per)\s*|\s+|(?=°))\(?\s*${SI_UNIT}\s*\)?)*\s*\)?\.?\s*$`, "i");
+
 /** Is what follows the number only a unit? */
 function isUnitTail(tail: string): boolean {
   const word = tail.trim().toLowerCase();
   if (NUMBER_WORDS.has(word) && /^(?:hal|third|quarter|fourth|fifth|sixth|seventh|eighth|ninth|tenth|hundredths|thousandths)/.test(word)) return false;
-  return UNIT_TAIL.test(tail) || wordyTail(tail);
+  return UNIT_TAIL.test(tail) || COMPOUND_UNIT.test(tail) || wordyTail(tail);
 }
 
 const MAGNITUDES: Record<string, number> = { hundred: 100, thousand: 1e3, million: 1e6, billion: 1e9, bn: 1e9, trillion: 1e12 };
@@ -119,6 +127,32 @@ export function readMagnitude(raw: string): { value: number; mult: number } | nu
   return Number.isFinite(value) ? { value, mult: MAGNITUDES[m[2].toLowerCase()] } : null;
 }
 
+/** "(3 s.f.)", "(1dp)", "to 2 decimal places" written after the number. */
+const ACCURACY_NOTE = /(?:\s+|\s*[([]\s*)(?:to\s+)?\d+\s*(?:d\.?\s?p|s\.?\s?f|decimal places?|sig(?:nificant)?\.?\s*fig(?:ure)?s?)\.?\s*[)\]]?\s*$/i;
+
+/**
+ * What a learner may write in front of a value: "x =", "angle x =", "S₂₀ =", "u_8 =", "fg(−3) =", "h⁻¹(5) =",
+ * "dy/dx =", "|AB| =", "P(M | P) =", "n(A ∩ B) =", "AB² =", "x − y =", "p² + q² =", "answer:".
+ */
+const VALUE_LABEL = new RegExp(
+  "^(?:" +
+    [
+      String.raw`[a-zθ][a-zθ0-9_ ]{0,14}?(?:\s*\^?\s*\(?\s*-\s*1\s*\)?)?(?:\s*\([^()=<>]{1,24}\))?\s*=`,
+      String.raw`d(?:\^2)?\s?[a-z]\s*\/\s*d[a-z](?:\^2)?\s*=`,
+      String.raw`\|[^|=<>]{1,14}\|\s*=`,
+      String.raw`[a-z]{2}\^2\s*=`,
+      String.raw`[a-z]{1,2}(?:\^?\d)?(?:\s*[-+]\s*[a-z]{1,2}(?:\^?\d)?)+\s*=`,
+      String.raw`answer\s*[:=]`,
+    ].join("|") +
+    ")\\s*",
+  "i",
+);
+
+/** The text after a leading label; unchanged when there isn't one. "x >= 5" is not a label. */
+export function stripValueLabel(s: string): string {
+  return s.replace(VALUE_LABEL, "");
+}
+
 /**
  * Parse a single number answer such as "-2.5", "3/4", "1 3/4", "1,200",
  * "£46", "12 cm", "x = 5", "3.2 × 10^4". Returns null if it is not one number.
@@ -127,7 +161,10 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
   let s = normalizeInput(raw);
   if (!s) return null;
   // Strip a leading label like "x =", "a=", "angle x =", "answer:".
-  s = s.replace(/^(?:[a-z][a-z ]{0,14}?\s*=|answer\s*[:=])\s*/i, "");
+  s = stripValueLabel(s).replace(ACCURACY_NOTE, "");
+  // "11/23." and "12 = x"; "-(29/3)" and "(-29)/3" are the same number as "-29/3".
+  s = s.replace(/(?<=\d\s*\/\s*\d+)\.$/, "").replace(/\s*=\s*[a-zθ]$/i, "");
+  s = s.replace(/^\(\s*(-?\d+)\s*\)\s*(?=\/)/, "$1").replace(/^-\s*\(\s*(\d+\s*\/\s*\d+)\s*\)$/, "-$1");
   // "= 11", "≈ 400", "about 400", "after 7 years", "year 7", "the 10th bounce" → the number itself.
   s = s.replace(/^=\s*/, "").replace(/^(?:≈|~|about|approx(?:imately)?\.?)\s*/i, "");
   s = s.replace(/^(?:the|after|in|on|at|day|week|month|year|hour|minute|term|question|(?:a\s+)?bearing(?:\s+of)?)\s+(?=(?:s\$|[£$€¥₹])?[-+]?[\d.])/i, "");
@@ -199,10 +236,14 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
  */
 export function extractNumbers(raw: string, thousands = false): number[] | null {
   let s = normalizeInput(raw)
-    .replace(/\b[a-z]+\s*=/gi, " ") // "x =", "HCF =" labels
+    .replace(/^\s*[a-z]?\s*\(\s*[a-z]\s*,\s*[a-z]\s*\)\s*=\s*/i, "") // "(x, y) = (3, 2)"
+    .replace(/\(\s*(?:to\s+)?\d+\s*(?:d\.?\s?p|s\.?\s?f)\.?\s*\)/gi, " ") // "2.91 (2dp)"
+    .replace(/\b[a-z]+_?\d*\s*\(\s*-?[\w.]+\s*\)\s*=/gi, " ") // "v(0) =" labels
+    .replace(/(?<![a-z])[a-zθ]+_?\d*\s*=/gi, " ") // "x =", "x₁ =", "HCF =" labels
+    .replace(/(?<=[\d ])m\s*s\s*\^?\s*\(?\s*-\s*[12]\s*\)?/gi, " ") // "8 ms^-1"
     .replace(/\b[a-z]['′’]*\s*(?=\()/gi, " ") // "P(8, 3)", "P′(8, 3)" → (8, 3)
     .replace(/(?:±|\+\s*\/?\s*-)\s*(\d+(?:\.\d+)?(?:\/\d+)?)/g, "$1, -$1") // "±12" → 12, -12
-    .replace(/\b(?:or|and)\b/gi, ",")
+    .replace(/\b(?:or|and)\b|&/gi, ",")
     .replace(/(^|[,;(\[{])\s*-\s+(?=\d)/g, "$1 -") // "(-½, 3)" became "(- 1/2, 3)"
     .replace(/[()\[\]{}]/g, " ")
     .replace(/(?:s\$|[£$€¥₹])/gi, "")
@@ -415,7 +456,8 @@ export function hasGroup(e: Expr): boolean {
   switch (e.t) {
     case "group": return true;
     case "num": case "var": return false;
-    case "neg": case "fn": return hasGroup(e.a);
+    case "neg": return hasGroup(e.a);
+    case "fn": return hasGroup(e.a.t === "group" ? e.a.a : e.a); // √(3)'s own bracket isn't a bracket to remove
     default: return hasGroup(e.a) || hasGroup(e.b);
   }
 }
@@ -480,7 +522,7 @@ function isCleanMonomial(e: Expr): boolean {
 
 function isNumberFraction(e: Expr): boolean {
   if (e.t === "neg") return isNumberFraction(e.a);
-  return e.t === "div" && e.a.t === "num" && e.b.t === "num";
+  return e.t === "div" && (e.a.t === "num" || (e.a.t === "neg" && e.a.a.t === "num")) && e.b.t === "num";
 }
 
 /**
@@ -492,9 +534,11 @@ export function hasLooseGroup(e: Expr): boolean {
   switch (e.t) {
     case "group": return true;
     case "num": case "var": return false;
-    case "neg": case "fn": return hasLooseGroup(e.a);
+    case "neg": return hasLooseGroup(e.a);
+    case "fn": return hasLooseGroup(e.a.t === "group" ? e.a.a : e.a);
     case "div": return [e.a, e.b].some((x) => { const b = bare(x); return !(b.t === "group" && isCleanMonomial(b.a)) && hasLooseGroup(x); });
     case "mul": return [e.a, e.b].some((x) => { const b = bare(x); return !(b.t === "group" && isNumberFraction(b.a)) && hasLooseGroup(x); });
+    case "pow": return hasLooseGroup(e.a) || hasLooseGroup(e.b.t === "group" ? e.b.a : e.b); // 12x^(-3)
     default: return hasLooseGroup(e.a) || hasLooseGroup(e.b);
   }
 }
@@ -511,6 +555,48 @@ export function isFactorised(e: Expr): boolean {
   };
   collect(x);
   return factors.some((f) => (f.t === "group" && isSumLike(f.a)) || (f.t === "pow" && isSumLike(f.a)));
+}
+
+/** Bracketed sums multiplied together, a square counting twice: 2(3x − 5y)(3x + 5y) → 2, (x + 3)² → 2, 2(9x² − 25y²) → 1. */
+export function bracketFactors(e: Expr): number {
+  if (e.t === "neg") return bracketFactors(e.a);
+  if (e.t === "group") return isSumLike(e.a) ? 1 : bracketFactors(e.a);
+  if (e.t === "mul") return bracketFactors(e.a) + bracketFactors(e.b);
+  if (e.t === "pow") return bracketFactors(e.a) * (e.b.t === "num" ? e.b.v : 1);
+  return 0;
+}
+
+/** √98, √49 or √(a/b) not simplified, or a surd left underneath: 12√3/√2. */
+export function hasUnsimplifiedSurd(e: Expr, under = false): boolean {
+  switch (e.t) {
+    case "num": case "var": return false;
+    case "neg": case "group": return hasUnsimplifiedSurd(e.a, under);
+    case "fn": {
+      if (e.name !== "sqrt" || exprVars(e.a).size > 0) return false;
+      const n = evalExpr(e.a, {});
+      if (under || !Number.isInteger(n)) return true;
+      for (let k = 2; k * k <= n; k++) if (n % (k * k) === 0) return true;
+      return false;
+    }
+    case "div": return hasUnsimplifiedSurd(e.a, under) || hasUnsimplifiedSurd(e.b, true);
+    default: return hasUnsimplifiedSurd(e.a, under) || hasUnsimplifiedSurd(e.b, under);
+  }
+}
+
+/** Degree of the top and of the bottom of one fraction: (x² + 7x + 12)/(x² − 9) → [2, 2]. Null while fractions are still being added. */
+export function fractionDegrees(e: Expr): [number, number] | null {
+  if (e.t === "num") return [0, 0];
+  if (e.t === "var") return [1, 0];
+  if (e.t === "neg" || e.t === "group") return fractionDegrees(e.a);
+  if (e.t === "fn") return null;
+  const a = fractionDegrees(e.a);
+  if (!a) return null;
+  if (e.t === "pow") return e.b.t === "num" && Number.isInteger(e.b.v) && e.b.v >= 0 ? [a[0] * e.b.v, a[1] * e.b.v] : null;
+  const b = fractionDegrees(e.b);
+  if (!b) return null;
+  if (e.t === "mul") return [a[0] + b[0], a[1] + b[1]];
+  if (e.t === "div") return [a[0] + b[1], a[1] + b[0]];
+  return a[1] > 0 || b[1] > 0 ? null : [Math.max(a[0], b[0]), 0];
 }
 
 type Mono = { c: number; vars: Record<string, number> };
@@ -577,7 +663,29 @@ export function hasCommonFactorInBracket(e: Expr): boolean {
   return false;
 }
 
-const SAMPLE_POINTS = [1.37, -0.73, 2.21, 0.46, -1.93, 3.17, 0.89, -2.41];
+/** The q of a finished a(x + p)² + q, or null if `e` isn't in that shape (the letter once only, inside one squared bracket). */
+export function completedSquareConstant(e: Expr): number | null {
+  let q = 0, squares = 0;
+  const visit = (t: Expr, sign: number): boolean => {
+    if (t.t === "group") return visit(t.a, sign);
+    if (t.t === "neg") return visit(t.a, -sign);
+    if (t.t === "add" || t.t === "sub") return visit(t.a, sign) && visit(t.b, t.t === "sub" ? -sign : sign);
+    if (exprVars(t).size === 0) { q += sign * evalExpr(t, {}); return true; }
+    const letters = termFactors(t).filter((x) => exprVars(x.f).size > 0);
+    const f = letters.length === 1 && !letters[0].under ? letters[0].f : null;
+    if (!f || f.t !== "pow" || f.b.t !== "num" || f.b.v !== 2 || !isSumLike(f.a)) return false;
+    const inside = sumTerms(f.a);
+    if (!inside || inside.length !== 2) return false;
+    const letter = inside.filter((m) => Object.keys(m.vars).length === 1 && Math.abs(m.c) === 1);
+    const number = inside.filter((m) => Object.keys(m.vars).length === 0);
+    if (letter.length !== 1 || number.length !== 1) return false;
+    squares++;
+    return true;
+  };
+  return visit(e, 1) && squares === 1 ? q : null;
+}
+
+const SAMPLE_POINTS = [1.37, -0.73, 2.21, 0.46, -1.93, 3.17, 0.89, -2.41, 4.13, 5.29, 6.41];
 
 /** Numeric equivalence by evaluation at several pseudo-random points. */
 export function exprEquivalent(a: Expr, b: Expr): boolean {

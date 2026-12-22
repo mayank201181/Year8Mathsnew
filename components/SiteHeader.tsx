@@ -71,7 +71,7 @@ export function SiteHeader() {
         </Link>
         <VisitorGreeting name={mode === "cloud" ? activeProfile?.name : undefined} changeable={mode !== "cloud"} className="max-w-[9rem] text-xs sm:text-sm" />
 
-        <nav className="ml-2 hidden items-center gap-1 md:flex" aria-label="Main">
+        <nav className="ml-2 hidden items-center gap-1 lg:flex" aria-label="Main">
           {DESKTOP_NAV.map((n) => (
             <Link key={n.href} href={n.href} className={`rounded-lg px-3 py-1.5 text-sm font-bold ${active(path, n.href) ? "bg-brand-soft text-brand" : "text-ink-2 hover:bg-surface-2"}`}>
               {n.label}
@@ -81,7 +81,7 @@ export function SiteHeader() {
 
         <div className="ml-auto flex shrink-0 items-center gap-2">
 
-          <Link href="/cram" className="chip border-bad/30 bg-bad-soft text-bad text-sm md:hidden" title="Custom Exam Cram Sheet">🚨 <span className="hidden sm:inline">Cram</span></Link>
+          <Link href="/cram" className="chip border-bad/30 bg-bad-soft text-bad text-sm lg:hidden" title="Custom Exam Cram Sheet">🚨 <span className="hidden sm:inline">Cram</span></Link>
           <Link href="/progress" className="chip text-sm" title={`${rank.name} · ${data.stars} stars`}>
             ⭐ {data.stars}
           </Link>

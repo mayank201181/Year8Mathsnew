@@ -1259,9 +1259,9 @@ export const practice: TopicPractice = {
         "Let {{AC = a}} and {{CB = b}}, so {{AB = a + b}}.\n\nThe curved edge of a semicircle with diameter {{x}} is half of {{pi x}}, which is {{1/2 pi x}}. So the three arcs have lengths {{1/2 pi a}}, {{1/2 pi b}} and {{1/2 pi (a + b)}}.\n\nThe shaded shape's perimeter is made of all three arcs:\n\n    {{1/2 pi a + 1/2 pi b + 1/2 pi (a + b) = 1/2 pi (a + b) + 1/2 pi (a + b) = pi (a + b)}}\n\nand {{pi (a + b) = pi * AB}} is the circumference of a circle with diameter AB. Nothing depended on the values of {{a}} and {{b}}, so this is true wherever C is.",
       markScheme: [
         { point: "Introduces letters, e.g. AC = a and CB = b, so AB = a + b (letters for the radii work just as well)", keywords: ["a + b", "a+b", "let"] },
-        { point: "Arc of a semicircle with diameter x is ½πx, giving ½πa, ½πb and ½π(a + b)", keywords: ["½π", "1/2 π", "1/2 pi", "πa/2", "half", "πa", "πb"] },
-        { point: "The two small arcs add to ½π(a + b), the same as the big arc, so the total is π(a + b)", keywords: ["π(a + b)", "π(a+b)", "pi(a+b)", "same as", "equal"] },
-        { point: "π(a + b) = π × AB is the circumference of the circle on AB, for any position of C", keywords: ["circumference", "πd", "any", "wherever", "always"] },
+        { point: "Each arc is half a circumference, ½ × π × diameter, giving ½πa, ½πb and ½π(a + b) (or πp, πq and π(p + q), if p and q are the radii)", keywords: ["½π", "1/2 π", "1/2 pi", "πa/2", "half", "πa", "πb"] },
+        { point: "The two small arcs add up to the same length as the big arc, so the total is π(a + b) (or 2π(p + q) with radii)", keywords: ["π(a + b)", "π(a+b)", "pi(a+b)", "same as", "equal"] },
+        { point: "Says this total is π × AB, the circumference of the circle with diameter AB, for any position of C", keywords: ["circumference", "πd", "any", "wherever", "always"] },
       ],
       commonError: "Checking one position of C with numbers. That shows it works once; a proof needs letters so it covers every position.",
       solutions: [

@@ -247,12 +247,34 @@ body {
 .rich-table th, .rich-table td { border: 1px solid var(--line); padding: 0.35rem 0.7rem; text-align: center; }
 .rich-table th { background: var(--surface-2); font-weight: 800; }
 
+.math {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+}
 .math math {
   font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "Times New Roman", serif;
   font-size: 1.12em;
 }
 .math mfrac { padding: 0 0.08em; }
 .math-raw { font-family: ui-monospace, monospace; }
+
+/* The dot of a recurring decimal, drawn centred above its digit (see dotted() in components/Rich.tsx). */
+.rdot { position: relative; display: inline-block; line-height: 1; }
+.rdot::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -0.15em;
+  width: 0.17em;
+  height: 0.17em;
+  margin-left: -0.085em;
+  border-radius: 50%;
+  background: currentColor;
+}
+.rich code:has(.rdot) { padding-top: 0.2rem; }
 
 /* Diagrams are authored with fixed light colours, so always sit them on paper. */
 .diagram { margin: 0.5rem 0; }

@@ -270,7 +270,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Names the angle fact used: the two angles are co-interior, between the shelves on the same side of the brace (or compares alternate or corresponding angles)", keywords: ["co-interior", "allied", "c-shape", "same side", "interior"] },
           { point: "Correct working: 72 + 106 = 178° (or 180 − 72 = 108°, not 106°; or 180 − 106 = 74°, not 72°)", keywords: ["178"] },
-          { point: "Concludes not parallel, because on parallel lines co-interior angles add to exactly 180° (or alternate and corresponding angles are equal) and these do not", keywords: ["not parallel", "180", "no"] },
+          { point: "Concludes not parallel, because on parallel lines co-interior angles add to exactly 180° (or alternate and corresponding angles are equal), which isn't true here", keywords: ["not parallel", "180", "no"] },
         ],
         commonError: "Saying 'they look parallel'. A 2° difference is invisible by eye — that is exactly why the angle fact is needed.",
         difficulty: "core",

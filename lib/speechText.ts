@@ -251,7 +251,7 @@ export function shouldHideVoiceAnswer(
   if (mode === "maths") {
     if (!MATHS_PROSE_PROMPT.test(qText)) return true;
     if (modelText) {
-      const plain = modelText.replace(/\{\{[^}]+\}\}/g, " ");
+      const plain = modelText.replace(/\{\{[^}]+\}\}(?!\})/g, " ");
       const words = (plain.match(/\b[a-zA-Z]{3,}\b/g) || []).length;
       if (words < 12) return true;
     }

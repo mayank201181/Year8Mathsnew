@@ -296,7 +296,7 @@ test("expressions: in terms of π", () => {
     assert.match(checkAnswer(circ, i).feedback ?? "", /π/);
   }
   for (const i of ["10π", "10pi", "10 π cm", "π × 10"]) assert.equal(st(circ, i), "correct", i);
-  assert.equal(st(circ, "31.4"), "incorrect");
+  assert.equal(st(circ, "31.4"), "close");
   assert.equal(st({ type: "expression", expr: "60+9pi" }, "88.27433388"), "close");
   // A rounded decimal still gets the trap's targeted feedback.
   const trap = [{ spec: { type: "number", value: 44, tolerance: 0.1 } as AnswerSpec, feedback: "Leave π as a symbol." }];

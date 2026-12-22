@@ -868,7 +868,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "constructions-bearings-p2-q12",
           question:
-            "Point X lies on the bisector of angle AOB, where OA = 2 cm and OB = 8 cm.\n\nSiti says: \"X is the same distance from A as from B.\"\n\nEthan says: \"X is the same distance from the line OA as from the line OB.\"\n\nWho is right? Explain, and name a point on the bisector that proves the other person wrong.",
+            "Point X lies on the bisector of angle AOB, where OA = 2 cm and OB = 8 cm.\n\nSiti says: \"X is the same distance from A as from B.\"\n\nEthan says: \"X is the same distance from the line OA as from the line OB.\"\n\nWho is right, and why? Name a point on the bisector that proves the other person wrong, and say which line that person is really describing.",
           marks: 3,
           modelAnswer:
             "Ethan is right. Every point on an angle bisector is the same distance from the two **arms** — the lines OA and OB — with distances measured at right angles to the lines.\n\nSiti is describing a different locus: the points equidistant from the two *points* A and B form the perpendicular bisector of AB.\n\nCounterexample: the vertex O itself lies on the bisector, but it is 2 cm from A and 8 cm from B — not equal. (Siti's statement would only hold all along the bisector if OA = OB.)",

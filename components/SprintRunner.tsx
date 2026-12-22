@@ -110,7 +110,7 @@ function draw(run: Run, rng: Rng): Current {
 
 /** Plain-text length of a prompt outside the maths spans (to size it). */
 function wordy(prompt: string): boolean {
-  return prompt.replace(/\{\{[\s\S]*?\}\}/g, "").trim().length > 6;
+  return prompt.replace(/\{\{[\s\S]*?\}\}(?!\})/g, "").trim().length > 6;
 }
 
 export function SprintRunner() {

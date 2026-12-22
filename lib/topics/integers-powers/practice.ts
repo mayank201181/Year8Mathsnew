@@ -1072,7 +1072,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "integers-powers-p2-q18",
           question:
-            "Ravi writes {{2^3 + 2^4 = 2^7}}. Hana says Ravi is wrong, but that {{2^3 + 2^3 = 2^4}} is correct.\n\n(a) Show that Ravi is wrong, and say which rule he has misused.\n\n(b) Explain why Hana's statement is correct.\n\n(c) Write {{2^3 + 2^4}} in the form {{k * 2^3}}, where k is a whole number.",
+            "Ravi writes {{2^3 + 2^4 = 2^7}}. Hana says Ravi is wrong, but that {{2^3 + 2^3 = 2^4}} is correct.\n\n(a) Show that Ravi is wrong, and explain why he can't just add the indices here.\n\n(b) Explain why Hana's statement is correct.\n\n(c) Write {{2^3 + 2^4}} in the form {{k * 2^3}}, where k is a whole number.",
           marks: 4,
           modelAnswer:
             "(a) {{2^3 + 2^4 = 8 + 16 = 24}}, but {{2^7 = 128}}, so Ravi is wrong. The 'add the indices' law is for **multiplying** powers of the same base, not adding them.\n\n(b) {{2^3 + 2^3}} is two lots of {{2^3}}: {{2 * 2^3 = 2^1 * 2^3 = 2^4}}. Check: 8 + 8 = 16 = {{2^4}} ✓\n\n(c) {{2^4 = 2 * 2^3}}, so {{2^3 + 2^4 = 1 * 2^3 + 2 * 2^3 = 3 * 2^3}}. Check: 3 × 8 = 24 ✓",
