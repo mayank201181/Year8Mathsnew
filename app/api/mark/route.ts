@@ -94,7 +94,7 @@ export async function POST(req: Request) {
   let marks: number;
   let markScheme: AiMarkSchemePoint[];
   let modelAnswer: string;
-  let extraContext = "";
+  const extraContext = "";
 
   if (indexed && indexed.question.kind === "written") {
     const wq = indexed.question as WrittenQ;
