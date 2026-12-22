@@ -45,7 +45,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Make a tally chart with rows for white, black, grey or silver, red, blue and other colours.",
-        "From your safe spot (never at the kerb or on the road), tally the colours of the next 36 cars you see, and stop at exactly 36.",
+        "From your safe spot (never at the kerb or on the road, and never leaning over a railing), tally the colours of the next 36 cars you see, and stop at exactly 36.",
         "Turn the tallies into a frequency table and check that the frequencies add up to 36.",
         "The 36 cars share 360°, so each car gets 360° ÷ 36 = 10°. Multiply each frequency by 10° to get its angle, and check that the angles add up to 360°.",
         "Draw a circle and one radius. Measure each angle round from the last line with your protractor, and label each slice.",

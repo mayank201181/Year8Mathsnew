@@ -24,6 +24,7 @@ Rules:
 - Evaluate EACH mark-scheme point independently and in order.
 - Award a point ONLY if the student's answer clearly makes that point.
 - Accept valid equivalent wording, valid synonyms, and minor spelling/grammar slips (unless spelling, grammar, or target-language accuracy is specifically tested by the point).
+- Mark points often show just ONE example of a right answer ("e.g.", "such as", or a single named case). When the question is open ("give two", "any three", "suggest", "describe a way"), award the point for ANY correct answer or valid method that does the same job, even if it is not the example listed. Each mark needs a different idea: never credit the same idea twice.
 - Give NO credit for vague, hand-waving, circular, off-topic, or contradictory answers. If a student states a point and then contradicts it, do NOT award that point.
 - Never award more marks than the question's maximum marks.
 - Keep each point's "reason" short (5–15 words) and specific to what the student wrote or missed.

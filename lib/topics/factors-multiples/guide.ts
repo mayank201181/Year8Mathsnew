@@ -17,7 +17,7 @@ export const guide: TopicGuide = {
         problem:
           "You have 24 identical square tiles. How many *different* rectangles can you make using all of them? (A 3 × 8 rectangle and an 8 × 3 rectangle count as the same.)\n\nNow try it with 23 tiles. What is special about 23?",
         idea:
-          "24 tiles make four rectangles: 1 × 24, 2 × 12, 3 × 8 and 4 × 6. Each side length is a **factor** of 24, and each rectangle is a **factor pair**. 23 tiles make only one rectangle, 1 × 23, which is just a single line. A number that can only be made as '1 × itself' is **prime**.",
+          "24 tiles make four rectangles: 1 × 24, 2 × 12, 3 × 8 and 4 × 6. Each side length is a **factor** of 24, and each rectangle is a **factor pair**. 23 tiles make only one rectangle, 1 × 23, which is just a single line. A number bigger than 1 that can only be made as '1 × itself' is **prime**.",
       },
       body:
         "A **factor** of a whole number divides into it exactly, leaving no remainder. A **multiple** of a number is that number multiplied by a whole number. They are two ways of describing the same fact:\n\n    3 × 8 = 24, so 3 and 8 are factors of 24, and 24 is a multiple of 3 and of 8.\n\n- The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24: a short list that stops at 24 itself.\n- The multiples of 24 are 24, 48, 72, 96, … and they go on for ever.\n\n**Finding every factor: work in pairs.** Two factors that multiply to give the number form a **factor pair**. Start at 1 and work upwards, writing each factor next to its partner. Stop when the pairs meet, because after that they only repeat in reverse. For 36:\n\n| Small factor | Partner |\n|---|---|\n| 1 | 36 |\n| 2 | 18 |\n| 3 | 12 |\n| 4 | 9 |\n| 6 | 6 |\n\n5 is skipped because it doesn't divide 36, and after 6 the partners just swap round. So the factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36.\n\n**Primes and composites.** A **prime number** has *exactly two* factors: 1 and itself. The primes below 50 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. A **composite number** has more than two factors, so its tiles make more than one rectangle.\n\n- **1 is not prime.** It has only one factor, so it is neither prime nor composite.\n- **2 is the only even prime.** Every other even number also has 2 as a factor.\n- **Is it prime?** Divide by the primes 2, 3, 5, 7, 11, … and stop once the next prime squared is bigger than the number. For 91: {{7^2 = 49}} is less than 91, and 91 = 7 × 13, so 91 is composite. (If a number had a factor bigger than its square root, that factor's partner would be smaller than the square root, so you would already have found the partner, or a smaller prime that divides it.)\n\n**Divisibility tests** let you spot factors without dividing:\n\n| Divisible by | Test | Example |\n|---|---|---|\n| 2 | last digit is even (0, 2, 4, 6 or 8) | 3586 |\n| 3 | digit sum is a multiple of 3 | 471: 4 + 7 + 1 = 12 |\n| 4 | last two digits make a multiple of 4 | 9316: 16 = 4 × 4 |\n| 5 | last digit is 0 or 5 | 2135 |\n| 6 | passes the tests for 2 **and** 3 | 522: even, and 5 + 2 + 2 = 9 |\n| 8 | last three digits make a multiple of 8 | 7104: 104 = 8 × 13 |\n| 9 | digit sum is a multiple of 9 | 6543: 6 + 5 + 4 + 3 = 18 |\n| 10 | last digit is 0 | 4870 |",
@@ -66,7 +66,7 @@ export const guide: TopicGuide = {
         },
       ],
       keyPoints: [
-        "A factor divides exactly; a multiple is the number times a whole number. A number has only a few factors but infinitely many multiples.",
+        "A factor divides exactly; a multiple is the number times a whole number. A number has a limited number of factors but infinitely many multiples.",
         "Find factors in pairs, working up from 1, and stop when the pairs meet.",
         "A prime has exactly two factors. 1 is not prime, and 2 is the only even prime.",
         "To test whether n is prime, only try primes p with {{p^2 <= n}}.",
@@ -521,7 +521,7 @@ export const guide: TopicGuide = {
       {
         title: "Periodical cicadas",
         detail:
-          "Some North American cicadas emerge only every 13 or 17 years, both primes. Biologists think a prime cycle rarely lines up with predators' shorter cycles, because the LCM is so large.",
+          "Some North American cicadas emerge only every 13 or 17 years, both primes. One idea biologists have suggested is that a prime cycle rarely lines up with predators' shorter cycles, because the LCM is so large.",
         emoji: "🦗",
       },
       {

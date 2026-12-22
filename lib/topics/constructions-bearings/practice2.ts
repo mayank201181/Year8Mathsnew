@@ -369,11 +369,11 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "The distance 500 m is correct (the scale drawing measures 5 cm)", keywords: ["500", "5 cm", "right", "correct"] },
           {
-            point: "315° is exactly north-west, which needs equal distances west and north",
+            point: "Justifies the bearing: 315° is exactly north-west, which needs equal distances west and north — or measures about 307° on a scale drawing",
             keywords: ["north-west", "45", "equal", "same distance", "halfway"],
           },
           {
-            point: "She needs more west (400 m) than north (300 m), so the bearing is less than 315° (about 307°): Marcus is wrong",
+            point: "Concludes that the bearing is less than 315° (closer to West, about 307°), so Marcus is wrong about it",
             keywords: ["307", "less than 315", "more west", "towards west", "wrong", "between 270"],
           },
         ],
@@ -467,7 +467,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "On a 1 : 10 000 map, 1 cm stands for 10 000 cm = 100 m. So the real park is 3 × 100 = 300 m long and 2 × 100 = 200 m wide.\n\nReal area = 300 × 200 = 60 000 m².\n\nArjun multiplied the area by 10 000 only once. But **both** the length and the width are multiplied by 10 000, so the area is multiplied by 10 000 × 10 000 = 100 000 000. His answer of 60 000 cm² is only 6 m² — about the size of a small bedroom, not a park.",
         markScheme: [
-          { point: "Converts lengths: 300 m by 200 m (1 cm represents 100 m)", keywords: ["300", "200", "100 m"] },
+          { point: "Converts lengths: 300 m by 200 m (1 cm represents 100 m) — or scales the area directly: 6 × 10 000 × 10 000 = 600 000 000 cm²", keywords: ["300", "200", "100 m"] },
           { point: "Real area 60 000 m²", keywords: ["60 000 m", "60000 m", "60 000", "60000"] },
           {
             point: "Explains that area is scaled by the scale factor twice (10 000 × 10 000), not once",
@@ -610,7 +610,7 @@ export const morePapers: Paper[] = [
             keywords: ["equidistant", "same distance", "isosceles", "ca = cb", "equal sides", "equilateral"],
           },
           {
-            point: "Gives a counterexample with unequal sides where it fails",
+            point: "Gives a correct example: a triangle with CA ≠ CB where it fails, or one with CA = CB where it works",
             keywords: ["scalene", "3, 4, 5", "not equal", "unequal", "counterexample", "different lengths"],
           },
         ],
@@ -798,7 +798,7 @@ export const morePapers: Paper[] = [
         id: "constructions-bearings-p4-q06",
         question:
           "AB is 10 cm long. Hana constructs the perpendicular bisector of AB with her compasses set to 6.5 cm. Her arcs cross at P and Q, and the line PQ meets AB at M.\n\nWithout measuring, find (a) the length AM and (b) the perimeter of the quadrilateral APBQ. Give your answers in cm, (a) first.",
-        diagram: `<svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line segment AB with construction arcs from A and B crossing at P above and Q below. The dashed sides AP, PB, BQ and QA form a quadrilateral. The line PQ crosses AB at M at right angles."><rect x="0" y="0" width="380" height="300" fill="#ffffff"/><polygon points="90,160 190,76.9 290,160 190,243.1" fill="#c7d2fe" fill-opacity="0.45" stroke="#334155" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="90" y1="160" x2="290" y2="160" stroke="#1f2937" stroke-width="2"/><line x1="190" y1="62" x2="190" y2="258" stroke="#1f2937" stroke-width="1.5"/><path d="M 173.6 60.4 A 130 130 0 0 1 202.6 95" fill="none" stroke="#2563eb" stroke-width="1.5"/><path d="M 202.6 225 A 130 130 0 0 1 173.6 259.6" fill="none" stroke="#2563eb" stroke-width="1.5"/><path d="M 206.4 60.4 A 130 130 0 0 0 177.4 95" fill="none" stroke="#b45309" stroke-width="1.5"/><path d="M 177.4 225 A 130 130 0 0 0 206.4 259.6" fill="none" stroke="#b45309" stroke-width="1.5"/><polyline points="190,150 200,150 200,160" fill="none" stroke="#1f2937" stroke-width="1"/><circle cx="90" cy="160" r="3" fill="#1f2937"/><circle cx="290" cy="160" r="3" fill="#1f2937"/><text x="72" y="165" font-size="13" font-family="sans-serif" fill="#1f2937">A</text><text x="298" y="165" font-size="13" font-family="sans-serif" fill="#1f2937">B</text><text x="166" y="72" font-size="13" font-family="sans-serif" fill="#1f2937">P</text><text x="166" y="256" font-size="13" font-family="sans-serif" fill="#1f2937">Q</text><text x="176" y="176" font-size="13" font-family="sans-serif" fill="#1f2937">M</text><text x="240" y="178" font-size="12" font-family="sans-serif" fill="#334155">AB = 10 cm</text><text x="20" y="290" font-size="12" font-family="sans-serif" fill="#334155">Compass width 6.5 cm</text></svg>`,
+        diagram: `<svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line segment AB with construction arcs from A and B crossing at P above and Q below. The dashed sides AP, PB, BQ and QA form a quadrilateral. The line PQ crosses AB at M at right angles."><rect x="0" y="0" width="380" height="300" fill="#ffffff"/><polygon points="90,160 190,76.9 290,160 190,243.1" fill="#c7d2fe" fill-opacity="0.45" stroke="#334155" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="90" y1="160" x2="290" y2="160" stroke="#1f2937" stroke-width="2"/><line x1="190" y1="62" x2="190" y2="258" stroke="#1f2937" stroke-width="1.5"/><path d="M 173.6 60.4 A 130 130 0 0 1 202.6 95" fill="none" stroke="#2563eb" stroke-width="1.5"/><path d="M 202.6 225 A 130 130 0 0 1 173.6 259.6" fill="none" stroke="#2563eb" stroke-width="1.5"/><path d="M 206.4 60.4 A 130 130 0 0 0 177.4 95" fill="none" stroke="#b45309" stroke-width="1.5"/><path d="M 177.4 225 A 130 130 0 0 0 206.4 259.6" fill="none" stroke="#b45309" stroke-width="1.5"/><polyline points="190,150 200,150 200,160" fill="none" stroke="#1f2937" stroke-width="1"/><circle cx="90" cy="160" r="3" fill="#1f2937"/><circle cx="290" cy="160" r="3" fill="#1f2937"/><text x="72" y="165" font-size="13" font-family="sans-serif" fill="#1f2937">A</text><text x="298" y="165" font-size="13" font-family="sans-serif" fill="#1f2937">B</text><text x="166" y="72" font-size="13" font-family="sans-serif" fill="#1f2937">P</text><text x="166" y="256" font-size="13" font-family="sans-serif" fill="#1f2937">Q</text><text x="176" y="176" font-size="13" font-family="sans-serif" fill="#1f2937">M</text><text x="20" y="272" font-size="12" font-family="sans-serif" fill="#334155">AB = 10 cm</text><text x="20" y="290" font-size="12" font-family="sans-serif" fill="#334155">Compass width 6.5 cm</text></svg>`,
         answer: { type: "list", values: [5, 26], ordered: true, display: "AM = 5 cm; perimeter = 26 cm" },
         traps: [
           {
@@ -1090,7 +1090,7 @@ export const morePapers: Paper[] = [
             keywords: ["parallel", "co-interior", "alternate", "180"],
           },
           {
-            point: "Angle at B is 50°, so the bearing is 360° − 50° = 310°; Siti's 360° − bearing reflects instead of reversing",
+            point: "Finishes the turn from North at B: 360° − 50° = 310° (co-interior angles) or 180° + 130° = 310° (alternate angles), so not Siti's 230°",
             keywords: ["50", "360 - 50", "360 − 50", "reflect", "half turn", "opposite"],
           },
         ],
@@ -1222,7 +1222,7 @@ export const morePapers: Paper[] = [
             keywords: ["ma = mb", "mb = mc", "equidistant", "same distance"],
           },
           {
-            point: "Concludes MA = MC, so M is automatically on the third bisector (of AC)",
+            point: "Concludes MA = MB = MC, so M is the right place (or: MA = MC, so M is automatically on the third bisector too)",
             keywords: ["ma = mc", "third", "ac", "automatically", "must pass", "also"],
           },
         ],

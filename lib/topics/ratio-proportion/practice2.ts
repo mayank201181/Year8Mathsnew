@@ -249,7 +249,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "There are 4 + 7 + 1 = 12 parts altogether, so paper is {{7/12}} of the total.\n\n**Priya is right.** Half of 12 parts is 6 parts, and paper has 7 parts, so paper is more than half. Plastic and cans together are 4 + 1 = 5 parts, which is less than paper's 7 parts.\n\n**Marcus is wrong.** {{4/7}} compares plastic with paper (4 parts against paper's 7), not with everything collected. Plastic is 4 parts out of 12, so it is {{4/12 = 1/3}} of the total.",
         markScheme: [
-          { point: "Total number of parts is 12, so paper is {{7/12}}", keywords: ["12", "7/12", "twelve"] },
+          { point: "Works out that there are 12 parts altogether (seen in {{7/12}} for paper or {{4/12}} for plastic)", keywords: ["12", "7/12", "twelve"] },
           { point: "Priya is right: 7 parts is more than half of 12 (or 7 parts against 5 parts)", keywords: ["right", "correct", "more than half", "6/12", "5 parts", "7 > 5"] },
           { point: "Marcus is wrong: {{4/7}} compares plastic with paper, not with the total", keywords: ["wrong", "not right", "paper", "not the total", "compares"] },
           { point: "Plastic is {{4/12}} = {{1/3}} of the total", keywords: ["4/12", "1/3", "third"] },
@@ -409,7 +409,7 @@ export const morePapers: Paper[] = [
           "(a) With scale factor 2.4 the height becomes 15 × 2.4 = 36 cm, which is taller than the 30 cm frame — so it does not fit. In fact no enlargement can fill this frame exactly: the photo's width : height is 10 : 15 = 2 : 3, but the frame's is 24 : 30 = 4 : 5, so the shapes are not similar.\n\n(b) The width allows a scale factor of up to 24 ÷ 10 = 2.4, and the height allows up to 30 ÷ 15 = 2. Both lengths must use the same scale factor, so the largest is the smaller one: **2**. The enlarged photo is **20 cm wide and 30 cm tall**, leaving a 4 cm gap across the width.",
         markScheme: [
           { point: "(a) Height at scale factor 2.4 is 36 cm, more than 30 cm, so it doesn't fit (or: the shapes are not similar, 2 : 3 is not 4 : 5)", keywords: ["36", "too tall", "does not fit", "doesn't fit", "taller", "not similar", "2 : 3", "4 : 5"] },
-          { point: "(b) Finds the limit set by each side: 24 ÷ 10 = 2.4 for the width and 30 ÷ 15 = 2 for the height", keywords: ["24 ÷ 10", "30 ÷ 15", "24/10", "30/15", "2.4", "height"] },
+          { point: "(b) Finds the limit set by each side: 24 ÷ 10 = 2.4 for the width and 30 ÷ 15 = 2 for the height (or uses 30 ÷ 15 = 2 and checks that the width, 20 cm, fits in 24 cm)", keywords: ["24 ÷ 10", "30 ÷ 15", "24/10", "30/15", "2.4", "height"] },
           { point: "Largest scale factor is 2 — the smaller of the two limits", keywords: ["scale factor 2", "scale factor of 2", "sf 2", "smaller", "= 2"] },
           { point: "Enlarged photo is 20 cm by 30 cm", keywords: ["20 cm", "20 by 30", "20 × 30", "20 x 30", "20"] },
         ],
@@ -508,8 +508,8 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Method 1: $6, $12 and $18 (from 1 : 2 : 3)", keywords: ["6, 12, 18", "$6", "$18", "1 : 2 : 3", "1:2:3", "18"] },
           { point: "Method 2: $4, $10 and $22", keywords: ["4, 10, 22", "$4", "$10", "$22", "22"] },
-          { point: "Explains the difference: shared sections are split between more people in Method 2", keywords: ["share", "shared", "split", "sections", "each section"] },
-          { point: "Gives a reasoned opinion on which method is fairer", keywords: ["fairer", "fair", "because", "only pay", "pays for"] },
+          { point: "Method 2 working: $4 each for the first section (3 people), $6 each for the second (2 people) and $12 for Siti alone at the end (correct final amounts show this too)", keywords: ["share","shared","split","section","÷ 3","÷ 2","12/3","12/2"] },
+          { point: "Gives a reasoned opinion on which method is fairer (either method, with a sensible reason)", keywords: ["fairer", "fair", "because", "only pay", "pays for"] },
         ],
         commonError: "In Method 2, forgetting that Jun and Siti also pay a share of the first section.",
         difficulty: "challenge",
@@ -766,7 +766,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "(a) The pack holds 6 × 250 ml = 1500 ml = 1.5 litres. It costs $3.30 ÷ 1.5 = $2.20 per litre, compared with $2.35 per litre for the big carton. So **yes, the pack is better value** — by 15 cents per litre.\n\n(b) Ravi's conclusion is right but his reason is not. The number of cartons doesn't matter — six tiny cartons could easily hold less milk than one big one. To compare value you must compare the price of the **same amount** of milk (for example, the cost per litre).",
         markScheme: [
-          { point: "Finds that the pack holds 1.5 litres (1500 ml)", keywords: ["1.5", "1500", "1500 ml", "1.5 litres"] },
+          { point: "Works out amounts that can be compared fairly: the pack holds 1.5 litres (1500 ml), or a 1-litre carton is the same as 4 small cartons", keywords: ["1.5", "1500", "1500 ml", "1.5 litres"] },
           { point: "Compares like with like, e.g. $2.20 per litre against $2.35 per litre", keywords: ["2.20", "2.2", "per litre", "2.35", "0.55", "0.59", "0.5875", "per 250 ml"] },
           { point: "Concludes the pack is better value", keywords: ["better value", "yes", "pack is better", "cheaper"] },
           { point: "Ravi's reason is wrong: the number of cartons doesn't matter; compare the price of the same amount", keywords: ["reason", "same amount", "number of cartons", "doesn't matter", "does not matter", "not because"] },
@@ -853,7 +853,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "States that Jun is wrong", keywords: ["wrong", "not right", "no", "is not", "isn't"] },
           { point: "Shows 2 : 3 and 4 : 5 are different, e.g. 0.67 against 0.8, or 10 : 15 against 12 : 15", keywords: ["0.67", "0.8", "2/3", "4/5", "10 : 15", "12 : 15", "10:15", "12:15", "different"] },
-          { point: "Equivalent ratios come from multiplying or dividing both parts by the same number, e.g. 4 : 6", keywords: ["multiply", "divide", "4 : 6", "4:6", "times", "×"] },
+          { point: "Gives a correct ratio equivalent to 2 : 3, such as 4 : 6, 6 : 9 or 10 : 15 (both parts multiplied by the same number)", keywords: ["multiply", "divide", "4 : 6", "4:6", "times", "×"] },
         ],
         commonError: "Thinking ratios work by adding. Ratios are multiplicative: 2 : 3 → 4 : 6 (× 2), not 4 : 5 (+ 2).",
         difficulty: "core",
@@ -955,8 +955,8 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "In 8B there are 5 + 4 = 9 parts, so {{5/9}} of the class are in a sports CCA.\n\nCompare {{3/5}} and {{5/9}} with a common denominator of 45: {{3/5 = 27/45}} and {{5/9 = 25/45}}. (As decimals: 0.6 and about 0.56.)\n\nSo 8A has the bigger proportion and **Aisha is wrong**. She compared the numbers 5 and 3 without first turning both facts into fractions of the whole class.",
         markScheme: [
-          { point: "Writes 8B's proportion as {{5/9}} (5 parts out of 9)", keywords: ["5/9", "9 parts", "0.56", "0.556", "56%"] },
-          { point: "Compares fairly: {{3/5}} = {{27/45}} = 0.6 against {{5/9}} = {{25/45}} ≈ 0.56", keywords: ["27/45", "25/45", "0.6", "60%", "common denominator"] },
+          { point: "Puts both classes in the same form: 8B's proportion is {{5/9}} (5 parts out of 9), or 8A's ratio of sports to non-sports is 3 : 2", keywords: ["5/9", "9 parts", "0.56", "0.556", "56%"] },
+          { point: "Compares fairly: {{3/5}} = {{27/45}} = 0.6 against {{5/9}} = {{25/45}} ≈ 0.56, or 3 : 2 = 6 : 4 against 5 : 4", keywords: ["27/45", "25/45", "0.6", "60%", "common denominator"] },
           { point: "Concludes Aisha is wrong — 8A has the bigger proportion", keywords: ["wrong", "not right", "8a", "no"] },
         ],
         commonError: "Comparing a number in a ratio with a number in a fraction directly. Turn the ratio 5 : 4 into the fraction {{5/9}} first.",

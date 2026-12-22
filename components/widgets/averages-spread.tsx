@@ -1056,7 +1056,7 @@ function CompareGroups() {
             {!hidden ? (
               <p className="text-xs text-ink-2">
                 Highlighted leaves are the middle values. {p.a.name}: {A.n} values, so the median is {medianPosText(A.n)} = {fmt(A.median)}.{" "}
-                {p.b.name}: {B.n} values, so the median is {medianPosText(B.n)} = {fmt(B.median)}. Range = last leaf − first leaf.
+                {p.b.name}: {B.n} values, so the median is {medianPosText(B.n)} = {fmt(B.median)}. Range = largest value − smallest value (join each leaf to its stem first).
               </p>
             ) : null}
           </div>

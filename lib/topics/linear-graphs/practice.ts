@@ -425,8 +425,8 @@ export const practice: TopicPractice = {
             "She is not right. The points do lie on a straight line (the cost goes up $4 for every 10 photos), but a direct proportion graph must also pass through the origin.\n\nWorking back from (10, 7) by one step of 10 photos and $4 gives n = 0, C = 3. So the line crosses the cost axis at $3, not at 0: there is a fixed charge of $3. Also C ÷ n is not constant: 7 ÷ 10 = 0.7 but 19 ÷ 40 = 0.475.\n\nSo C is linear in n (C = 0.4n + 3) but not directly proportional to it.",
           markScheme: [
             { point: "States she is wrong: it is not direct proportion", keywords: ["not", "wrong", "isn't", "no"] },
-            { point: "Direct proportion also needs the line to pass through the origin (0, 0)", keywords: ["origin", "(0, 0)", "0,0", "through zero", "through 0"] },
-            { point: "Shows it does not: at n = 0, C = 3 (a fixed charge), or C ÷ n is not constant (e.g. 0.7 and 0.475)", keywords: ["3", "fixed", "0.7", "0.475", "not constant", "different", "intercept"] },
+            { point: "Says what else direct proportion needs: the line must pass through the origin (0, 0), or C ÷ n must be the same for every pair, or doubling n must double C", keywords: ["origin","(0, 0)","0,0","through zero","through 0","same for every","constant","ratio","doubl"] },
+            { point: "Shows this fails here: at n = 0, C = 3 (a fixed charge), or C ÷ n is not constant (e.g. 0.7 and 0.475), or 20 photos cost $11, which is not double $7", keywords: ["3","fixed","0.7","0.55","0.475","not constant","different","intercept","not double","14"] },
           ],
           commonError: "Thinking that any straight-line graph shows direct proportion.",
           difficulty: "core",
@@ -475,8 +475,8 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "18 is the intercept (the fixed charge); 2 is the gradient (the cost per GB)", keywords: ["fixed", "intercept", "per gb", "gradient", "each gb", "starting"] },
             { point: "Crossing point: both plans cost the same, $30, for 6 GB", keywords: ["same", "equal", "30", "6 gb", "break-even", "break even"] },
-            { point: "Costs for 9 GB: Plan A $36 and Plan B $45", keywords: ["36", "45"] },
-            { point: "Chooses Plan A because it is cheaper (its line is lower beyond 6 GB)", keywords: ["plan a", "cheaper", "lower", "less"] },
+            { point: "Shows how she knows: for 9 GB, Plan A costs $36 and Plan B costs $45, or 9 GB is beyond the crossing point, where Plan A's line is lower", keywords: ["36","45","beyond","past 6","after 6","more than 6","lower","below"] },
+            { point: "Chooses Plan A because it is cheaper for 9 GB", keywords: ["plan a", "cheaper", "lower", "less"] },
           ],
           commonError: "Choosing Plan B because it is cheaper for small amounts of data, without checking 9 GB.",
           difficulty: "core",
@@ -628,7 +628,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "linear-graphs-p2-q02",
           question: "Write down the equation of the straight line that passes through (5, −3) and (−1, −3).",
-          answer: { type: "text", accept: ["y=-3", "-3=y"], display: "y = −3" },
+          answer: { type: "text", accept: ["y=-3","-3=y","y=0x-3","y+3=0"], display: "y = −3" },
           solution: ["Both points have y-coordinate −3.", "So the line is horizontal, and every point on it has y = −3.", "Equation: y = −3."],
           traps: [{ spec: { type: "text", accept: ["x=-3"] }, feedback: "x = −3 is a *vertical* line. Here the y-coordinate is fixed at −3, so the line is horizontal: y = −3." }],
           difficulty: "warmup",
@@ -848,7 +848,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Rearrange the second equation: 6x − 2y = 10 gives 2y = 6x − 10, so y = 3x − 5.\n\nBoth lines have gradient 3, so they are parallel. Their y-intercepts are different (−2 and −5), so they are not the same line: the second is the first moved down 3 units. Parallel lines that are not the same line never meet.",
           markScheme: [
-            { point: "Rearranges 6x − 2y = 10 to y = 3x − 5", keywords: ["y = 3x - 5", "3x - 5", "2y = 6x - 10", "y=3x-5"] },
+            { point: "Finds the gradient of 6x − 2y = 10, e.g. by rearranging it to y = 3x − 5 (or from two points on it)", keywords: ["y = 3x - 5", "3x - 5", "2y = 6x - 10", "y=3x-5"] },
             { point: "Both gradients are 3, so the lines are parallel", keywords: ["gradient 3", "same gradient", "both 3", "parallel", "m = 3"] },
             { point: "Different intercepts (−2 and −5), so they never meet", keywords: ["never meet", "-5", "different intercept", "don't meet", "do not meet", "not the same line"] },
           ],
@@ -892,7 +892,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Speed is shown by the gradient (distance ÷ time), not by how long the section looks.\n\n- 0 to 10 min: 2 km in 10 min = 12 km/h.\n- 10 to 15 min: flat, so she stopped.\n- 15 to 25 min: 3 km in 10 min = 18 km/h.\n- 25 to 45 min (the way back): 5 km in 20 min = 15 km/h.\n\nHer fastest part was from 15 to 25 minutes, at 18 km/h — the steepest section. So she is wrong: the way back is the longest section only because she covered the most distance and took the most time.",
           markScheme: [
-            { point: "Speed is shown by the gradient (steepness), not the length of the section", keywords: ["gradient", "steep", "steepness", "slope"] },
+            { point: "Compares speeds, not the lengths of the sections: speed is the gradient (steepness), or distance ÷ time", keywords: ["gradient","steep","steepness","slope","speed","÷ time","km/h"] },
             { point: "Way back: 5 km in 20 min = 15 km/h", keywords: ["15", "5 km in 20", "0.25"] },
             { point: "Finds a faster section: 3 km in 10 min = 18 km/h (from 15 to 25 min)", keywords: ["18", "3 km in 10", "0.3"] },
             { point: "Concludes she is wrong: she was fastest from 15 to 25 minutes", keywords: ["wrong", "not right", "isn't right", "15 to 25", "second"] },
@@ -1005,7 +1005,7 @@ export const practice: TopicPractice = {
             "(a) Always. Both x-coordinates are positive, so their mean is positive; both y-coordinates are positive, so their mean is positive too. The midpoint has a positive x and a positive y, so it is in the first quadrant.\n\n(b) Sometimes. (−1, 5) and (7, −1) have midpoint (3, 2), which is in the first quadrant. But (−7, 1) and (1, −5) have midpoint (−3, −2), which is in the third quadrant. (The midpoint can even land on an axis: (−2, 2) and (2, −2) give (0, 0).)",
           markScheme: [
             { point: "(a) Always", keywords: ["always"] },
-            { point: "(a) Reason: the mean of two positive numbers is positive, for both x and y", keywords: ["positive", "mean", "average", "both"] },
+            { point: "(a) Reason: the mean of two positive numbers is positive, for both x and y (or: the midpoint is between the two points, so it is still to the right of the y-axis and above the x-axis)", keywords: ["positive","mean","average","both","between"] },
             { point: "(b) Sometimes", keywords: ["sometimes"] },
             { point: "(b) An example in the first quadrant and an example that is not", keywords: ["(3, 2)", "third", "example", "(-3, -2)", "counterexample", "not always", "(0, 0)"] },
           ],
@@ -1209,9 +1209,9 @@ export const practice: TopicPractice = {
         "The gradient of AB is {{(9 - 3)/(5 - 2) = 6/3 = 2}}, so the line through A and B is y = 2x + c with 3 = 4 + c, giving c = −1: the line is y = 2x − 1. (Check: 2 × 5 − 1 = 9.)\n\nFor C(k, 2k) to be on this line we would need 2k = 2k − 1, which simplifies to 0 = −1. That is impossible, so no value of k works.\n\nThe reason: every point (k, 2k) lies on the line y = 2x. That line has the same gradient, 2, as AB but a different intercept (0 instead of −1), so it is parallel to AB and never meets it.",
       markScheme: [
         { point: "Gradient of AB is 2 (or the line is y = 2x − 1)", keywords: ["2", "y = 2x - 1", "2x - 1", "6/3"] },
-        { point: "Sets up the condition for C to be on the line, e.g. 2k = 2k − 1 or {{(2k - 3)/(k - 2) = 2}}", keywords: ["2k = 2k - 1", "2k - 1", "2k - 3", "substitute"] },
-        { point: "Shows this is impossible (it leads to a false statement such as 0 = −1)", keywords: ["impossible", "0 = -1", "-3 = -4", "contradiction", "no solution", "never"] },
-        { point: "Explains why: C always lies on y = 2x, which is parallel to AB", keywords: ["y = 2x", "parallel", "same gradient"] },
+        { point: "Says what must be true for C to be on line AB, e.g. 2k = 2k − 1 or {{(2k - 3)/(k - 2) = 2}}, or says that C is always on the line y = 2x", keywords: ["2k = 2k - 1","2k = 2k − 1","2k - 1","2k − 1","2k - 3","2k − 3","substitute","y = 2x"] },
+        { point: "Shows this can't happen: the equation gives a false statement such as 0 = −1, or y = 2x and y = 2x − 1 are parallel, so they never meet", keywords: ["impossible","0 = -1","0 = −1","-3 = -4","−3 = −4","contradiction","no solution","never","parallel"] },
+        { point: "Concludes that this is true whatever k is, so no value of k puts A, B and C on one line", keywords: ["no value","any value","every value","all values","whatever","any k","every k","no k"] },
       ],
       solutions: [
         {
@@ -1277,7 +1277,7 @@ export const practice: TopicPractice = {
       answer: { type: "number", value: 7 },
       solution: [
         "Mei is on the road from 07:00 to 08:00. Picture a distance–time graph: each A-to-B bus is a rising line, and Mei is one falling line from B at 07:00 to A at 08:00.",
-        "The 06:00 bus reaches B at exactly 07:00, as Mei leaves — they meet in the bus station, which doesn't count. Earlier buses have already arrived.",
+        "The 06:00 bus reaches B at exactly 07:00, as Mei leaves — they meet in the bus station, which doesn't count. It is the first bus of the day, so there are no earlier ones.",
         "The 08:00 bus leaves A at exactly 08:00, as Mei arrives — also in the station. Later buses leave after she has arrived.",
         "Every bus that leaves A strictly between 06:00 and 08:00 crosses her line on the road: 06:15, 06:30, 06:45, 07:00, 07:15, 07:30 and 07:45.",
         "That is 7 buses.",
@@ -1313,10 +1313,10 @@ export const practice: TopicPractice = {
       modelAnswer:
         "To get from one quadrant to another, a line must cross an axis (or pass through the origin, where both axes meet).\n\nA straight line that is not itself an axis crosses the x-axis at most once and the y-axis at most once. (If it met an axis at two points, it would *be* that axis — and then it lies in no quadrant at all.)\n\nSo travelling along the line from one end to the other, it can change quadrant at most twice, which means it visits at most three quadrants.\n\nFor example, y = x + 1 crosses the x-axis at (−1, 0) and the y-axis at (0, 1), and visits the third, second and first quadrants only. A line through the origin, such as y = 2x, crosses both axes at the same point and visits only two quadrants.",
       markScheme: [
-        { point: "Moving from one quadrant to another requires crossing an axis", keywords: ["cross", "axis", "axes"] },
-        { point: "A straight line crosses each axis at most once (unless it is that axis)", keywords: ["at most once", "only once", "once", "one point"] },
-        { point: "So at most two crossings, so at most three quadrants", keywords: ["three", "3", "two crossings", "twice", "at most"] },
-        { point: "A correct example, e.g. y = x + 1 visits three quadrants, or a line through the origin visits two", keywords: ["y = x + 1", "example", "origin", "two quadrants", "three quadrants"] },
+        { point: "Moving from one quadrant to another requires crossing an axis (or, for a proof by direction, splits lines into horizontal or vertical, uphill and downhill)", keywords: ["cross","axis","axes","uphill","horizontal"] },
+        { point: "A straight line crosses each axis at most once, unless it is that axis (or: an uphill line can't visit both the second and the fourth quadrant)", keywords: ["at most once","only once","once","one point","second","fourth"] },
+        { point: "So there are at most two crossings (or: a downhill line can't visit both the first and the third quadrant)", keywords: ["two crossings","twice","two times","at most two","two axes","2 crossings","2 times","downhill"] },
+        { point: "Concludes that any straight line visits at most three quadrants, so it can't pass through all four", keywords: ["three","3","at most","can't","cannot","not all four","at least one"] },
       ],
       solutions: [
         {

@@ -273,10 +273,10 @@ export const morePapers: Paper[] = [
             point: "A difference of 5 in the powers means × 10^5 (100 000), not × 5",
             keywords: ["100 000", "100000", "10^5", "times 10", "× 10", "x 10"],
           },
-          { point: "Takes account of the A values 1.7 and 7.4 (e.g. 1.7 ÷ 7.4 ≈ 0.23)", keywords: ["1.7", "7.4", "0.23", "0.2"] },
+          { point: "Uses the A values 1.7 and 7.4 as well, e.g. 1.7 ÷ 7.4 ≈ 0.23, or divides the full areas: 17 000 000 ÷ 740", keywords: ["1.7","7.4","0.23","0.2","740","17 000 000","17000000"] },
           {
-            point: "Estimate of about 20 000 to 25 000 times",
-            keywords: ["23 000", "23000", "20 000", "20000", "2.3 x 10^4", "2 x 10^4", "22 973", "22973"],
+            point: "Sensible estimate, from about 20 000 to 30 000 times (e.g. 23 000, or 20 000 000 ÷ 700 ≈ 29 000)",
+            keywords: ["23 000","23000","20 000","20000","2.3 x 10^4","2 x 10^4","22 973","22973","28 571","28571","29 000","29000","30 000","30000"],
           },
         ],
         commonError: "Treating the difference between the powers as the number of times bigger.",
@@ -381,15 +381,15 @@ export const morePapers: Paper[] = [
           "No. Dividing by 0.1 is the same as multiplying by 10 (there are 10 tenths in every 1). Multiplying by 0.01 is the same as dividing by 100. So overall the number is multiplied by 10 and then divided by 100, which is the same as dividing by 10. For example, 50 ÷ 0.1 = 500, and 500 × 0.01 = 5, not 50. To get back to the start she would need to multiply by 0.1 instead.",
         markScheme: [
           {
-            point: "Dividing by 0.1 is the same as multiplying by 10",
+            point: "Dividing by 0.1 is the same as multiplying by 10 (said in words, or shown in the example, e.g. 50 ÷ 0.1 = 500)",
             keywords: ["× 10", "x 10", "times 10", "multiply by 10", "multiplying by 10", "10 times bigger", "10 tenths"],
           },
           {
-            point: "Multiplying by 0.01 is the same as dividing by 100",
+            point: "Multiplying by 0.01 is the same as dividing by 100 (said in words, or shown in the example, e.g. 500 × 0.01 = 5)",
             keywords: ["÷ 100", "divide by 100", "dividing by 100", "100 times smaller", "hundredth"],
           },
           {
-            point: "Concludes Siti is wrong: overall the number is divided by 10, supported by a correct example",
+            point: "Concludes Siti is wrong: a correct example does not get back to its starting number (it ends up divided by 10)",
             keywords: ["no", "wrong", "not right", "divided by 10", "÷ 10", "10 times smaller", "50", "5"],
           },
         ],
@@ -501,15 +501,15 @@ export const morePapers: Paper[] = [
           "One day has 24 × 60 × 60 = 86 400 seconds. One year has about 86 400 × 365 seconds. Estimate this as 90 000 × 350 = 31 500 000 ≈ {{3.2 * 10^7}} seconds (rounding one number up and the other down keeps the estimate close; the exact value is 31 536 000). In 13 years: 13 × 31 500 000 = 409 500 000 ≈ {{4.1 * 10^8}} seconds. That is very close to {{4 * 10^8}}, so Jun's claim is reasonable.",
         markScheme: [
           {
-            point: "Seconds in a day: 24 × 60 × 60 = 86 400 (or about 90 000)",
-            keywords: ["86 400", "86400", "3600", "90 000", "90000", "24 x 60 x 60", "24 × 60 × 60"],
+            point: "Links seconds and days: 24 × 60 × 60 = 86 400 seconds in a day, or about 90 000 (working backwards is fine: {{4 * 10^8}} seconds is about 4600 days)",
+            keywords: ["86 400","86400","3600","90 000","90000","24 x 60 x 60","24 × 60 × 60","4600","4 600","4630","4 630"],
           },
           {
-            point: "Seconds in a year: about 3 × 10^7 (e.g. 31 500 000 or 31 536 000)",
-            keywords: ["31 536 000", "31536000", "31 500 000", "31500000", "3.2 x 10^7", "3 x 10^7", "10^7", "30 000 000"],
+            point: "Links days and years: about {{3 * 10^7}} seconds in a year, e.g. 31 500 000 or 31 536 000 (or, working backwards, divides the number of days by 365)",
+            keywords: ["31 536 000","31536000","31 500 000","31500000","3.2 x 10^7","3 x 10^7","10^7","30 000 000","÷ 365","/ 365","divide by 365","divided by 365"],
           },
           {
-            point: "13 years ≈ 4 × 10^8 seconds, so the claim is reasonable",
+            point: "13 years ≈ {{4 * 10^8}} seconds (or {{4 * 10^8}} seconds ≈ 13 years), so the claim is reasonable",
             keywords: ["4.1 x 10^8", "4.2 x 10^8", "4 x 10^8", "409 500 000", "410 000 000", "400 000 000", "reasonable", "yes", "10^8"],
           },
         ],
@@ -543,7 +543,7 @@ export const morePapers: Paper[] = [
           "Re-normalise: {{0.1625 * 10^12 = 1.625 * 10^11}}.",
           "To 2 significant figures: {{1.6 * 10^11}} litres each.",
         ],
-        commonError: "Forgetting to re-normalise {{0.1625 * 10^12}}, or rounding before re-normalising.",
+        commonError: "Forgetting to re-normalise {{0.1625 * 10^12}}, or counting the 0 in 0.1625 as a significant figure and rounding to {{0.2 * 10^12}} (the first significant figure is the 1).",
         difficulty: "challenge",
         guideRef: "calculating-standard-form",
         hints: [
@@ -657,7 +657,7 @@ export const morePapers: Paper[] = [
       {
         kind: "written",
         id: "standard-form-p4-q05",
-        question: "Ravi says: \"{{9 * 10^(-4)}} is bigger than {{4.1 * 10^(-3)}}, because 9 is bigger than 4.1.\"\n\nIs Ravi right? Explain your answer.",
+        question: "Ravi says: \"{{9 * 10^(-4)}} is bigger than {{4.1 * 10^(-3)}}, because 9 is bigger than 4.1.\"\n\nIs Ravi right? Explain using the powers of 10, then check by writing both numbers as ordinary numbers.",
         marks: 2,
         modelAnswer:
           "No. To compare numbers in standard form you compare the powers of 10 first, and only compare A when the powers are equal. −3 is greater than −4, so {{4.1 * 10^(-3)}} is the bigger number. As ordinary numbers, {{4.1 * 10^(-3)}} = 0.0041 and {{9 * 10^(-4)}} = 0.0009, and 0.0041 > 0.0009.",
@@ -707,13 +707,13 @@ export const morePapers: Paper[] = [
           "Hana is asked to write {{4.07 * 10^(-4)}} as an ordinary number. She writes 0.000 047, but that is wrong.\n\nWrite {{4.07 * 10^(-4)}} correctly as an ordinary number.",
         answer: { type: "number", value: 0.000407, allowFraction: false, display: "0.000407" },
         traps: [
-          { spec: { type: "number", value: 0.000047 }, feedback: "That's Hana's answer — she lost the 0 in the middle of 4.07. A zero between other digits is a real digit and must stay." },
+          { spec: { type: "number", value: 0.000047 }, feedback: "That's Hana's answer, {{4.7 * 10^(-5)}} — she lost the 0 in the middle of 4.07 and also went one place too far. A zero between other digits is a real digit and must stay." },
           { spec: { type: "number", value: 0.0000407 }, feedback: "One place too far. In {{4.07 * 10^(-4)}} the 4 lands in the ten-thousandths column (4th place after the point): 0.000 407." },
         ],
         solution: [
           "{{10^(-4)}} means divide by 10 four times, so move the point 4 places to the left.",
           "4.07 → 0.407 → 0.0407 → 0.004 07 → 0.000 407.",
-          "Hana dropped the zero between the 4 and the 7. The correct answer is 0.000 407.",
+          "Hana dropped the zero between the 4 and the 7 and also went one place too far: 0.000 047 = {{4.7 * 10^(-5)}}. The correct answer is 0.000 407.",
         ],
         commonError: "Losing a zero that sits between non-zero digits, or moving the point one place too many.",
         difficulty: "core",
@@ -1055,9 +1055,9 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "{{2^10}} = 1024, which is bigger than 1000 = {{10^3}}. Now {{2^30 = 2^10 * 2^10 * 2^10}} = 1024 × 1024 × 1024, and {{10^9 = 10^3 * 10^3 * 10^3}} = 1000 × 1000 × 1000. Each factor 1024 is bigger than 1000, so {{2^30}} > {{10^9}} and Priya is wrong — the bigger power more than makes up for the smaller base. In fact {{2^30 = (1.024 * 10^3)^3}}, and 1.024 × 1.024 × 1.024 ≈ 1.07, so {{2^30}} ≈ {{1.07 * 10^9}} ≈ {{1.1 * 10^9}} to 2 significant figures (exactly 1 073 741 824).",
         markScheme: [
-          { point: "Uses 2^10 = 1024, which is more than 1000 = 10^3", keywords: ["1024", "2^10", "1000", "10^3"] },
+          { point: "Uses {{2^10}} = 1024, which is more than 1000 = {{10^3}} (or keeps doubling to reach {{2^30}} = 1 073 741 824)", keywords: ["1024","2^10","1000","10^3","1 073 741 824","1073741824"] },
           {
-            point: "Cubes both: 2^30 = 1024 × 1024 × 1024 > 1000 × 1000 × 1000 = 10^9, so Priya is wrong",
+            point: "Shows {{2^30}} is bigger than {{10^9}}: 1024 × 1024 × 1024 > 1000 × 1000 × 1000 (or 1 073 741 824 > 1 000 000 000), so Priya is wrong",
             keywords: ["1024 x 1024 x 1024", "1024 × 1024 × 1024", "1024^3", "(2^10)^3", "cube", "cubed", "wrong", "bigger", "greater"],
           },
           { point: "2^30 ≈ 1.1 × 10^9 (2 s.f.)", keywords: ["1.1 x 10^9", "1.1 × 10^9", "1.07", "1 073 741 824", "1073741824"] },

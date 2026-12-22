@@ -207,8 +207,8 @@ export const morePapers: Paper[] = [
           "Build 17.5% from easy pieces:\n\n    10% of 1240 = 124\n    5% of 1240 = 62   (half of 10%)\n    2.5% of 1240 = 31   (half of 5%)\n    17.5% = 124 + 62 + 31 = 217\n\nSo 217 passengers get off, and 1240 − 217 = **1023** passengers are still on the train.",
         markScheme: [
           { point: "Finds 10% = 124 and halves it to get 5% = 62 (or other correct building blocks)", keywords: ["124", "62", "10%", "5%"] },
-          { point: "Finds 2.5% = 31 and adds to get 17.5% = 217", keywords: ["31", "2.5%", "217"] },
-          { point: "Subtracts to get 1023 passengers still on the train", keywords: ["1023"] },
+          { point: "Combines the pieces to get 17.5% = 217, e.g. 124 + 62 + 31 (or gets 82.5% = 1023 straight away)", keywords: ["31", "2.5%", "217"] },
+          { point: "Reaches 1023 passengers still on the train", keywords: ["1023"] },
         ],
         solutions: [
           { label: "Work with what's left", steps: ["82.5% of the passengers stay on.", "82.5% = 50% + 25% + 5% + 2.5% = 620 + 310 + 62 + 31 = 1023."] },
@@ -279,7 +279,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Shop A sale price $96.75", keywords: ["96.75"] },
           { point: "Shop B sale price $93.50", keywords: ["93.50", "93.5"] },
-          { point: "Concludes Mei is wrong — Shop B is cheaper — because the discounts are taken off different prices", keywords: ["wrong", "shop b", "cheaper", "3.25", "different"] },
+          { point: "Concludes Mei is wrong: Shop B is cheaper ($93.50 is less than $96.75)", keywords: ["wrong", "shop b", "cheaper", "3.25", "different"] },
         ],
         commonError: "Comparing the percentages instead of the final prices.",
         difficulty: "core",
@@ -357,12 +357,12 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "percentages-p3-q19",
         question:
-          "**Always, sometimes or never true?**\n\n\"If you increase an amount by a percentage and then decrease the result by the *same* percentage, you get back to where you started.\"\n\nDecide, and explain your reasoning. (Assume the amount and the percentage are both positive.)",
+          "**Always, sometimes or never true?**\n\n\"If you increase an amount by a percentage and then decrease the result by the *same* percentage, you get back to where you started.\"\n\nDecide, test it with an example (or use algebra), and explain your reasoning. (Assume the amount and the percentage are both positive.)",
         marks: 3,
         modelAnswer:
           "**Never true.**\n\nExample: $100 increased by 10% is $110. Decreasing $110 by 10% takes off $11, giving $99 — less than $100.\n\nThis always happens: the decrease is a percentage of a **bigger** amount than the increase was, so more is taken off than was added on. With multipliers, a change of p% up then p% down gives {{(1 + p/100)(1 - p/100) = 1 - (p/100)^2}}, which is always less than 1. So you always end up **below** where you started.",
         markScheme: [
-          { point: "Gives a correct numerical example showing you end lower (e.g. 100 → 110 → 99)", keywords: ["99", "110", "example", "lower", "less"] },
+          { point: "Shows you end lower with a correct example (e.g. 100 → 110 → 99) or with algebra ({{(1 + x)(1 - x) = 1 - x^2}}, which is less than 1)", keywords: ["99", "110", "example", "lower", "less"] },
           { point: "Explains the decrease is taken from a bigger amount, so more is removed than was added (or the multipliers multiply to less than 1)", keywords: ["bigger", "larger", "more", "multiplier", "less than 1"] },
           { point: "Concludes 'never true' — you always finish below the start", keywords: ["never", "always lower", "always less", "below"] },
         ],
@@ -458,7 +458,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "percentages-p4-q04",
         question:
-          "Write down the single multiplier that:\n\n(a) increases an amount by 7%\n(b) decreases an amount by 7%\n(c) increases an amount by 150%\n\nGive your three answers in order, separated by commas.",
+          "Write down the single decimal multiplier that:\n\n(a) increases an amount by 7%\n(b) decreases an amount by 7%\n(c) increases an amount by 150%\n\nGive your three answers in order, separated by commas. Type just the numbers, without × signs.",
         answer: { type: "list", values: [1.07, 0.93, 2.5], ordered: true, display: "(a) 1.07, (b) 0.93, (c) 2.5" },
         traps: [
           { spec: { type: "list", values: [1.07, 0.93, 1.5], ordered: true }, feedback: "Check (c): increasing by 150% gives 100% + 150% = 250% of the amount, so the multiplier is 2.5." },
@@ -551,7 +551,7 @@ export const morePapers: Paper[] = [
           "(a) 80 × 0.15 = $12. That is 15% **of** $80 — the size of the decrease, not the new amount.\n\n(b) After a 15% decrease, 100% − 15% = 85% is left, so the multiplier is **0.85**. 80 × 0.85 = **$68**.",
         markScheme: [
           { point: "Explains that × 0.15 finds 15% of the amount (the decrease, $12), not the new value", keywords: ["15% of", "12", "the decrease", "taken off", "not the new"] },
-          { point: "Correct multiplier 0.85, because 100% − 15% = 85%", keywords: ["0.85", "85%"] },
+          { point: "Correct multiplier: 0.85", keywords: ["0.85", "85%"] },
           { point: "Correct answer $68", keywords: ["68"] },
         ],
         commonError: "Using 0.15 (the decrease) or 1.15 (an increase) instead of 0.85.",
@@ -621,7 +621,7 @@ export const morePapers: Paper[] = [
           "(a) The 15% increase was 15% of **last month's** bill, not 15% of $46. Ethan has taken 15% of the new, bigger amount, so he has taken off too much.\n\n(b) This month's bill is 115% of last month's, so last month's bill × 1.15 = 46. Last month's bill = 46 ÷ 1.15 = **$40**.\n\nCheck: 15% of $40 is $6, and $40 + $6 = $46 ✓",
         markScheme: [
           { point: "Explains the 15% is of last month's (original) bill, not of $46", keywords: ["original", "last month", "not of 46", "new amount", "bigger amount"] },
-          { point: "Uses 115% — divides $46 by 1.15", keywords: ["115%", "1.15", "divide"] },
+          { point: "Treats $46 as 115% of last month's bill: 46 ÷ 1.15, or 46 ÷ 115 × 100", keywords: ["115","1.15","divide"] },
           { point: "Correct answer $40", keywords: ["40"] },
         ],
         commonError: "Taking 15% of the new amount off, instead of dividing by 1.15.",
@@ -748,7 +748,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "percentages-p4-q19",
         question:
-          "Priya has $1000 to save for 3 years. She can choose:\n\n- **Option A:** 5% **simple** interest per year\n- **Option B:** 4.8% **compound** interest per year\n\nRavi says, \"Option A is obviously better, because 5% is more than 4.8%.\" Is Ravi right? Show working to support your answer.",
+          "Priya has $1000 to save for 3 years. She can choose:\n\n- **Option A:** 5% **simple** interest per year\n- **Option B:** 4.8% **compound** interest per year\n\nRavi says, \"Option A is obviously better, because 5% is more than 4.8%.\" Is Ravi right? Show working to support your answer, and explain how compound interest grows differently from simple interest.",
         marks: 4,
         modelAnswer:
           "**Option A:** interest = 5% of $1000 = $50 each year, so 3 × $50 = $150. Total = **$1150**.\n\n**Option B:** 1000 × {{1.048^3}} = 1000 × 1.151022… = **$1151.02** (to the nearest cent). Year by year: $1048 → $1098.30 → $1151.02.\n\nOption B gives $1.02 more, so **Ravi is wrong**. With compound interest, each year's interest is also earned on the interest from earlier years, so the total grows faster than with simple interest — here, fast enough to beat the higher simple rate.",

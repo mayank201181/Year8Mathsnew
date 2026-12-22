@@ -75,7 +75,7 @@ export const paper: ExamPaper = {
       solution: [
         "Thickness of one sheet = 63 ÷ 1800 = 0.035 mm.",
         "Change to metres (÷ 1000): 0.035 mm = 0.000 035 m.",
-        "Move the decimal point 5 places to the right to get 3.5, so the answer is **{{3.5 * 10^(-5)}} m**.",
+        "Move the decimal point 5 places to the right to get 3.5, so the answer is {{3.5 * 10^(-5)}} m.",
       ],
       commonError: "Forgetting to change millimetres to metres, giving {{3.5 * 10^(-2)}}.",
       hints: [
@@ -201,7 +201,7 @@ export const paper: ExamPaper = {
       solution: [
         "Number of batches: {{8 1/2}} ÷ {{1 3/4}} = {{17/2 * 4/7 = 34/7 = 4 6/7}}, so she can make 4 full batches.",
         "4 batches use 4 × {{1 3/4}} = 7 cups.",
-        "Left over: {{8 1/2 - 7 = 1 1/2}} cups. Answer: **{{1 1/2}} cups**.",
+        "Left over: {{8 1/2 - 7 = 1 1/2}} cups. Answer: {{1 1/2}} cups.",
       ],
       solutions: [
         {
@@ -259,7 +259,7 @@ export const paper: ExamPaper = {
         { point: "Rounds each number to 1 s.f.: 40, 0.5 and 0.2", keywords: ["40", "0.5", "0.2"] },
         { point: "Estimate of 100 (20 ÷ 0.2)", keywords: ["100", "20"] },
         {
-          point: "Says 9.9 is about 10 times too small, with a likely slip (decimal point / typed 1.92) or the correct value 99",
+          point: "Says 9.9 is far too small compared with the estimate of 100 (about 10 times too small), and suggests a likely slip such as a misplaced decimal point, e.g. typing 1.92 (or gives the correct value 99)",
           keywords: ["10 times", "too small", "1.92", "99", "decimal point", "not sensible"],
         },
       ],
@@ -388,7 +388,7 @@ export const paper: ExamPaper = {
       options: ["1.15 g/cm³", "1.12 g/cm³", "1.18 g/cm³", "2.3 g/cm³"],
       answerIndex: 2,
       explanation:
-        "Find each mass: syrup 600 × 1.3 = 780 g, water 400 × 1.0 = 400 g. Total mass = 1180 g in 1000 cm³, so density = 1180 ÷ 1000 = 1.18 g/cm³.\n\n1.15 g/cm³ is the mean of the two densities — it ignores the fact that there is more syrup than water. 1.12 g/cm³ pairs the 1.3 with the 400 cm³ by mistake. 2.3 g/cm³ adds the densities, but a mixture can never be denser than its densest ingredient.",
+        "Find each mass: syrup 600 × 1.3 = 780 g, water 400 × 1.0 = 400 g. Total mass = 1180 g in 1000 cm³, so density = 1180 ÷ 1000 = 1.18 g/cm³.\n\n1.15 g/cm³ is the mean of the two densities — it ignores the fact that there is more syrup than water. 1.12 g/cm³ pairs the 1.3 with the 400 cm³ by mistake. 2.3 g/cm³ adds the densities, but when the volumes simply add up, as they do here, a mixture can't be denser than its densest ingredient.",
       hints: [
         "Density = mass ÷ volume. Find the **mass** of the syrup and of the water.",
         "Mass = density × volume: 600 × 1.3 and 400 × 1.0.",
@@ -452,7 +452,7 @@ export const paper: ExamPaper = {
       guideRef: "special-sequences",
       difficulty: "core",
       question:
-        "Zara drops a rubber ball from a height of 2.5 m. After each bounce, the ball rises to 80% of the height it has just fallen from.\n\nAfter which bounce does the ball **first** rise to a height of less than 30 cm? Give the number of the bounce.",
+        "Zara drops a rubber ball from a height of 2.5 m. After each bounce, the ball rises to 80% of the height it has just fallen from.\n\nAfter which bounce does the ball **first** rise to a height of less than 30 cm? Type just the number of the bounce (for example, 3).",
       answer: { type: "number", value: 10, display: "the 10th bounce" },
       traps: [
         {
@@ -684,7 +684,7 @@ export const paper: ExamPaper = {
         "Year 7 bus = 120 − 46 − 17 = 57.",
         "Year 8 bus = 81 − 57 = 24.",
         "The student is chosen from the 81 bus users, so P(Year 8) = {{24/81}}.",
-        "Divide top and bottom by 3: **{{8/27}}**.",
+        "Divide top and bottom by 3: {{8/27}}.",
       ],
       commonError: "Dividing by 240 (all the students) instead of 81 (only the bus users).",
       hints: [
@@ -709,7 +709,7 @@ export const paper: ExamPaper = {
       markScheme: [
         { point: "The vertical axis does not start at 0 (it starts at 400) — a truncated axis", keywords: ["400", "zero", "start", "truncated", "axis"] },
         {
-          point: "So the bar heights are not in proportion: March looks about 3.5 times January, but 470 is not 3 × 420",
+          point: "So the bars exaggerate the increase (their heights are not in proportion), e.g. March looks about 3.5 times January, but 470 is nowhere near 3 × 420",
           keywords: ["height", "proportion", "taller", "420", "470", "times"],
         },
         { point: "Percentage increase = 50 ÷ 420 × 100 ≈ 12%", keywords: ["12", "11.9", "50"] },
@@ -817,8 +817,8 @@ export const paper: ExamPaper = {
         "(a) Let the smallest number be 2n + 1, where n is a whole number. The five numbers are 2n + 1, 2n + 3, 2n + 5, 2n + 7 and 2n + 9.\n\n    Sum = 10n + 25 = 5(2n + 5)\n\nSo the sum is 5 × (2n + 5), which is a multiple of 5. Also 2n is even, so 2n + 5 is odd, and 5 × an odd number is odd. So the sum is always an odd multiple of 5.\n\n(b) 3 + 5 + 7 + 9 + 11 = 35, which is not a multiple of 25. One counterexample is enough to show that Ethan's claim is not always true.",
       markScheme: [
         { point: "Writes five consecutive odd numbers algebraically, e.g. 2n + 1, 2n + 3, …, 2n + 9 (or m − 4, m − 2, m, m + 2, m + 4)", keywords: ["2n+1", "2n + 1", "2n+3", "2n + 3", "m-4", "m+4"] },
-        { point: "Adds them to get 10n + 25 (or 5m)", keywords: ["10n+25", "10n + 25", "5m"] },
-        { point: "Factorises to 5(2n + 5) and explains 2n + 5 is odd, so the sum is an odd multiple of 5", keywords: ["5(2n+5)", "5(2n + 5)", "odd", "multiple of 5", "even"] },
+        { point: "Adds them correctly, e.g. 10n + 25 (or 5m, or 10n + 15 if the first number is 2n − 1)", keywords: ["10n+25", "10n + 25", "5m"] },
+        { point: "Shows the sum is 5 × an odd number, e.g. 5(2n + 5) where 2n + 5 is odd (or 5m where m is odd), so it is an odd multiple of 5", keywords: ["5(2n+5)", "5(2n + 5)", "odd", "multiple of 5", "even"] },
         { point: "Gives a counterexample for Ethan, e.g. 3 + 5 + 7 + 9 + 11 = 35", keywords: ["35", "counterexample", "not a multiple of 25", "45", "55", "65"] },
       ],
       solutions: [
@@ -854,11 +854,11 @@ export const paper: ExamPaper = {
       markScheme: [
         { point: "12% in 2023 and 14% in 2025", keywords: ["12%", "14%", "12", "14"] },
         {
-          point: "Newsletter compares raw numbers; the school is smaller, so a bigger proportion cycle and cycling is more popular",
+          point: "Newsletter's conclusion is wrong: a bigger proportion of students cycle now (14%, up from 12%), so cycling is more popular (raw numbers mislead because the school got smaller)",
           keywords: ["proportion", "smaller", "fewer students", "more popular", "number"],
         },
         { point: "Ethan's rise is 2 percentage points, not 2%", keywords: ["percentage points", "points", "not 2%"] },
-        { point: "Percentage increase = 2 ÷ 12 × 100 ≈ 16.7%", keywords: ["16.7", "16.6", "17", "2/12"] },
+        { point: "Uses a correct percentage change, e.g. the percentage who cycle went up by 2 ÷ 12 × 100 ≈ 16.7% (or the number of cyclists fell by only about 6.7% while the school shrank by 20%)", keywords: ["16.7", "16.6", "17", "2/12"] },
       ],
       commonError: "Calling a change from 12% to 14% 'an increase of 2%'. It is 2 percentage points — a relative increase of about 16.7%.",
       hints: [

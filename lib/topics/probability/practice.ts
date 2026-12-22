@@ -151,7 +151,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 2,
       explanation:
-        "Relative frequency settles down towards the true probability as the number of trials grows, so more trials usually give a better estimate. It almost never hits the probability *exactly*, however many trials you do — it just gets close. 10 trials are far less reliable than 1000, because luck has a big effect on a short run. And a fair coin has no memory: after 5 heads, P(tails) is still {{1/2}}.",
+        "Relative frequency settles down towards the true probability as the number of trials grows, so more trials usually give a better estimate. But no number of trials guarantees that it will equal the probability *exactly* — it just tends to get closer. 10 trials are far less reliable than 1000, because luck has a big effect on a short run. And a fair coin has no memory: after 5 heads, P(tails) is still {{1/2}}.",
       difficulty: "core",
       guideRef: "relative-frequency",
       hints: [
@@ -208,7 +208,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "States that Ravi's three possibilities are not equally likely", keywords: ["not equally likely", "equally likely", "not equal", "different chances"] },
         {
-          point: "Uses an equally likely sample space: EE, EO, OE, OO (or the 36-cell grid with 9, 9 and 18)",
+          point: "Correct working: the equally likely results EE, EO, OE, OO (or the 36-cell grid with 9, 9 and 18), or another valid method such as {{1/4 + 1/4}}",
           keywords: ["eo", "oe", "ee", "oo", "36", "18", "order"],
         },
         { point: "Correct probability {{1/2}}", keywords: ["1/2", "0.5", "18/36", "2/4", "half"] },
@@ -776,7 +776,7 @@ export const practice: TopicPractice = {
               keywords: ["60/330", "2/11", "0.18", "18%", "wrong", "unlikely"],
             },
             {
-              point: "Explains the mix-up: '60% of robotics members are Year 8' is not the same as 'the chance a Year 8 student is in robotics'; the club is small",
+              point: "Explains the mix-up: '60% of robotics members are Year 8' is not the same as 'the chance a Year 8 student is in robotics' (or explains that the club is too small to hold most of Year 8)",
               keywords: ["mixed up", "not the same", "different", "small", "only 10%", "other way round", "reversed", "wrong way"],
             },
           ],
@@ -990,7 +990,7 @@ export const practice: TopicPractice = {
               point: "Identifies the mistake: digits can't repeat, so there are fewer choices for the later digits",
               keywords: ["repeat", "different", "8", "fewer", "can't be used", "cannot be used", "already used"],
             },
-            { point: "Correct number of codes: 9 × 8 × 7 = 504", keywords: ["504", "9 × 8 × 7", "9x8x7"] },
+            { point: "Correct method: 9 × 8 × 7 = 504 possible codes (or {{1/9 * 1/8 * 1/7}})", keywords: ["504", "9 × 8 × 7", "9x8x7"] },
             { point: "P(correct) = {{1/504}}", keywords: ["1/504"] },
           ],
           commonError: "Using 9 choices for every digit when repeats aren't allowed.",
@@ -1100,7 +1100,7 @@ export const practice: TopicPractice = {
             { point: "Year 7 total 55 and Year 8 pet owners 52 − 20 = 32", keywords: ["55", "32"] },
             { point: "Rest of the table correct: Year 7 no pet 35, Year 8 no pet 13, no-pet total 48", keywords: ["35", "13", "48"] },
             {
-              point: "Chooses from the 52 pet owners: P(Year 8) = {{32/52 = 8/13}} and P(Year 7) = {{20/52 = 5/13}}",
+              point: "Chooses from the 52 pet owners: P(Year 8) = {{32/52 = 8/13}} and P(Year 7) = {{20/52 = 5/13}} (or shows that {{32/52}} is more than {{1/2}})",
               keywords: ["32/52", "8/13", "20/52", "5/13", "52"],
             },
             { point: "Concludes that Priya is right ({{8/13}} is bigger than {{5/13}})", keywords: ["right", "correct", "agree", "more likely", "yes"] },
@@ -1218,7 +1218,7 @@ export const practice: TopicPractice = {
             { point: "Arjun: {{4/10 * 3/9 = 2/15}} (about 0.13)", keywords: ["3/9", "2/15", "12/90", "0.13", "0.133"] },
             { point: "Concludes that Hana is more likely", keywords: ["hana", "more likely", "greater", "higher"] },
             {
-              point: "Explains: without replacement there are fewer reds left for the second pick (dependent); with replacement the bag resets (independent)",
+              point: "Explains: Arjun's first red isn't put back, so fewer reds are left for his second pick (or: Hana's bag goes back to 4 reds out of 10, so her chance doesn't drop)",
               keywords: ["fewer", "3 reds", "dependent", "independent", "back", "changes", "resets"],
             },
           ],
@@ -1586,7 +1586,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "probability-ch-q05",
       question:
-        "A bag holds 3 red and 4 blue counters. Zara repeats this move: she takes out two counters at random. If they are the **same** colour, she puts one blue counter into the bag (from a big spare pile). If they are **different** colours, she puts one red counter into the bag. Each move leaves one fewer counter in the bag, so in the end only one counter is left.\n\nWhat is the probability that the last counter is red? Give your answer as a number.",
+        "A bag holds 3 red and 4 blue counters. Zara repeats this move: she takes out two counters at random. If they are the **same** colour, she puts one blue counter into the bag (from a big spare pile). If they are **different** colours, she puts one red counter into the bag. Each move leaves one fewer counter in the bag, so in the end only one counter is left.\n\nWhat is the probability that the last counter is red? Give your answer as a number from 0 to 1.",
       answer: { type: "number", value: 1, display: "1 (certain)" },
       solution: [
         "Track the number of **red** counters through each kind of move.",
@@ -1749,10 +1749,10 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "probability-ch-q09",
       question:
-        "Bag A holds 2 red counters out of 5, and bag B holds 6 red counters out of 10. Zara tips both bags into one big bag.\n\n(a) Find P(red) for bag A, for bag B and for the big bag.\n\n(b) Is this statement **always**, **sometimes** or **never** true? Explain.\n\n> When two bags are combined, P(red) for the big bag lies between P(red) for the two separate bags (or equals them, if they are the same).\n\n(c) Is P(red) for the big bag always the mean of the two separate probabilities?",
+        "Bag A holds 2 red counters out of 5, and bag B holds 6 red counters out of 10. Zara tips both bags into one big bag.\n\n(a) Find P(red) for bag A, for bag B and for the big bag.\n\n(b) Is this statement **always**, **sometimes** or **never** true? Explain.\n\n> When two bags are combined, P(red) for the big bag lies between P(red) for the two separate bags (or equals them, if they are the same).\n\n(c) Is P(red) for the big bag always the mean of the two separate probabilities? Give an example or a reason.",
       marks: 4,
       modelAnswer:
-        "(a) Bag A: P(red) = {{2/5}} = 0.4. Bag B: P(red) = {{6/10}} = 0.6. Big bag: 2 + 6 = 8 red out of 5 + 10 = 15, so P(red) = {{8/15}} ≈ 0.533 — between 0.4 and 0.6.\n\n(b) **Always** true. Say bag A has {{a}} counters and bag B has {{b}} counters, and bag B has the higher (or equal) probability of red. The number of reds in the big bag is P(A) × {{a}} + P(B) × {{b}}. If we replaced P(A) by the bigger P(B), we would get at least as many: P(B) × ({{a + b}}). So the big bag has at most P(B) × ({{a + b}}) reds, which means its P(red) is at most P(B). In the same way, replacing P(B) by the smaller P(A) shows that its P(red) is at least P(A). So it always lies between them. (In words: every counter from bag A comes in at bag A's rate and every counter from bag B at bag B's rate, so the mixture can't be redder than the redder bag, or less red than the less red bag.)\n\n(c) No. It is the mean only when the two bags are the same size. Here the mean is 0.5, but the big bag gives {{8/15}} ≈ 0.533, closer to bag B's 0.6 because bag B has more counters.",
+        "(a) Bag A: P(red) = {{2/5}} = 0.4. Bag B: P(red) = {{6/10}} = 0.6. Big bag: 2 + 6 = 8 red out of 5 + 10 = 15, so P(red) = {{8/15}} ≈ 0.533 — between 0.4 and 0.6.\n\n(b) **Always** true. Say bag A has {{a}} counters and bag B has {{b}} counters, and bag B has the higher (or equal) probability of red. The number of reds in the big bag is P(A) × {{a}} + P(B) × {{b}}. If we replaced P(A) by the bigger P(B), we would get at least as many: P(B) × ({{a + b}}). So the big bag has at most P(B) × ({{a + b}}) reds, which means its P(red) is at most P(B). In the same way, replacing P(B) by the smaller P(A) shows that its P(red) is at least P(A). So it always lies between them. (In words: every counter from bag A comes in at bag A's rate and every counter from bag B at bag B's rate, so the mixture can't be redder than the redder bag, or less red than the less red bag.)\n\n(c) No. It is the mean only when the two bags are the same size, or when they already have the same P(red). Here the mean is 0.5, but the big bag gives {{8/15}} ≈ 0.533, closer to bag B's 0.6 because bag B has more counters.",
       markScheme: [
         { point: "(a) {{2/5}} = 0.4, {{6/10}} = 0.6 and the big bag {{8/15}} ≈ 0.53", keywords: ["8/15", "0.53", "0.533", "0.4", "0.6"] },
         { point: "(b) Always true", keywords: ["always"] },
@@ -1761,7 +1761,7 @@ export const practice: TopicPractice = {
           keywords: ["between", "total", "at most", "at least", "each counter", "rate", "mix", "weighted", "size"],
         },
         {
-          point: "(c) No — only when the bags are the same size; here {{8/15}} is not 0.5 because bag B is bigger",
+          point: "(c) No, with an example or reason — e.g. here the big bag is {{8/15}}, not the mean 0.5, because bag B has more counters (it is the mean only when the bags are the same size or already have the same P(red))",
           keywords: ["no", "not the mean", "0.5", "same size", "bigger", "weighted", "more counters"],
         },
       ],
@@ -1770,7 +1770,7 @@ export const practice: TopicPractice = {
           label: "A picture: the balance point",
           steps: [
             "Mark 0.4 and 0.6 on a number line. The big bag's P(red) is a balance point between them, weighted by how many counters each bag has.",
-            "Bag B has twice as many counters, so the balance point is twice as close to 0.6 as to 0.4: it splits the gap of 0.2 in the ratio 2 : 1, giving 0.4 + {{2/3}} × 0.2 ≈ 0.533 = {{8/15}} ✓.",
+            "Bag B has twice as many counters, so the balance point is twice as close to 0.6 as to 0.4: it splits the gap of 0.2 in the ratio 2 : 1, giving 0.4 + {{2/3}} × 0.2 = {{8/15}} ≈ 0.533 ✓.",
             "A balance point always lies between the two ends, which is why the statement is always true — and it's only in the middle when the two weights are equal.",
           ],
         },

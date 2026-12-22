@@ -520,7 +520,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Each score must be counted as many times as it happened. Total = 2 × 1 + 3 × 4 + 4 × 7 + 5 × 8 = 2 + 12 + 28 + 40 = 82 from 20 results, so the mean is 82 ÷ 20 = 4.1. Wei Ling's 3.5 treats every score as if it happened once. 0.7 divides 2 + 3 + 4 + 5 = 14 by 20, which still ignores the frequencies. The median is 4, but the question asks for the mean. Sense check: most results are 4s and 5s, so the mean should be above 4.",
+          "Each score must be counted as many times as it happened. Total = 2 × 1 + 3 × 4 + 4 × 7 + 5 × 8 = 2 + 12 + 28 + 40 = 82 from 20 results, so the mean is 82 ÷ 20 = 4.1. Wei Ling's 3.5 treats every score as if it happened once. 0.7 divides 2 + 3 + 4 + 5 = 14 by 20, which still ignores the frequencies. The median is 4, but the question asks for the mean. Sense check: most results are 4s and 5s, so the mean should be well above 3.5.",
         difficulty: "core",
         guideRef: "frequency-tables",
         hints: [
@@ -718,7 +718,7 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Which class has the highest frequency?",
           "For the mean, use each class's midpoint: 145, 155, 165, 175.",
-          "Can a mean worked out from midpoints ever be exact?",
+          "Can you be sure that a mean worked out from midpoints is exact?",
         ],
         strategy: "Use midpoints",
       },
@@ -1442,7 +1442,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "averages-spread-m4-q19",
         question:
-          "Always, sometimes or never true? 'Moving one person from Group A to Group B can make the mean of BOTH groups go up.'",
+          "Always, sometimes or never true? 'Moving one person from Group A to Group B makes the mean of BOTH groups go up.'",
         options: [
           "Sometimes true",
           "Always true",
@@ -1583,7 +1583,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "averages-spread-m5-q07",
         question:
-          "Seven pupils ran a 4 km charity jog and collected these sponsorships: $45, $50, $48, $52, $46, $49 and $4 (Dev was away all week and only had time to ask one neighbour). Which statement is most sensible?",
+          "Seven pupils ran a 4 km charity jog and collected these sponsorships: $45, $50, $48, $52, $46, $49 and $4 (Dev was away all week and only had time to ask one neighbour). The organiser wants one number to describe what a typical pupil collected. Which statement is most sensible?",
         options: [
           "Delete $4 as a mistake so the mean rises to about $48.33",
           "Use the mean ($42), because it includes every pupil's amount",
@@ -1639,7 +1639,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "averages-spread-m5-q10",
         question:
-          "In an archery club, 20 arrows hit the target. The table shows the points scored for each arrow.\n\n| Points | 0 | 2 | 5 | 10 |\n|---|---|---|---|---|\n| Arrows | 4 | 5 | 8 | 3 |\n\nWhat is the mean number of points per arrow?",
+          "In an archery club, 20 arrows were shot at the target. The table shows the points scored for each arrow.\n\n| Points | 0 | 2 | 5 | 10 |\n|---|---|---|---|---|\n| Arrows | 4 | 5 | 8 | 3 |\n\nWhat is the mean number of points per arrow?",
         options: ["4.25", "5", "4", "20"],
         answerIndex: 2,
         explanation:
@@ -1735,7 +1735,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "averages-spread-m5-q15",
         question:
-          "A small café has 8 staff. The owner raises only her own monthly pay (already the highest) by $1,600, while everyone else's pay stays the same. How do the mean and the median monthly pay of the 8 staff change?",
+          "A small café has 8 staff, including the owner. The owner raises only her own monthly pay (already the highest) by $1,600, while everyone else's pay stays the same. How do the mean and the median monthly pay of the 8 staff change?",
         options: [
           "Both the mean and the median rise by $200",
           "The mean rises by $1,600 and the median stays the same",
@@ -1757,7 +1757,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "averages-spread-m5-q16",
         question:
-          "The table shows the daily electricity use, in units, of 20 flats during one week.\n\n| Electricity, e (units) | Frequency |\n|---|---|\n| 10 ≤ e < 30 | 3 |\n| 30 ≤ e < 50 | 7 |\n| 50 ≤ e < 70 | 6 |\n| 70 ≤ e < 90 | 4 |\n\nEstimate the mean daily electricity use.",
+          "The table shows how much electricity, in units, each of 20 flats used in one week.\n\n| Electricity, e (units) | Frequency |\n|---|---|\n| 10 ≤ e < 30 | 3 |\n| 30 ≤ e < 50 | 7 |\n| 50 ≤ e < 70 | 6 |\n| 70 ≤ e < 90 | 4 |\n\nEstimate the mean amount of electricity used per flat.",
         options: ["50 units", "51 units", "61 units", "41 units"],
         answerIndex: 1,
         explanation:

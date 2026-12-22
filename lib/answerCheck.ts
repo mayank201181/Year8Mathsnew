@@ -25,6 +25,7 @@ import {
   normalizeInput,
   parseExpr,
   parseNumberAnswer,
+  readMagnitude,
   type Expr,
 } from "./mathParse.ts";
 
@@ -83,7 +84,7 @@ export function normText(s: string): string {
     .toLowerCase()
     .replace(/\s+/g, "")
     .replace(/\.$/, "")
-    .replace(/[“”"']/g, "");
+    .replace(/[“”"'‘’′]/g, "");
 }
 
 export function checkAnswer(spec: AnswerSpec, raw: string): CheckResult {
@@ -141,7 +142,33 @@ function roundsTo(v: number, target: number): boolean {
   return Math.abs(v - target) <= 0.5 * 10 ** -dp + 1e-9;
 }
 
+/**
+ * Answers with a size word. "68 thousand" is right for 68 000. An answer kept in the unit it is shown in
+ * (4.8, shown as "4.8 billion") is "close" written out in full, and wrong as "4.8 million".
+ */
+function checkMagnitude(spec: Extract<AnswerSpec, { type: "number" }>, input: string): CheckResult | null {
+  const typed = readMagnitude(input);
+  const shown = spec.display ? readMagnitude(spec.display) : null;
+  const unit = shown && near(shown.value, spec.value, Math.max(spec.tolerance ?? 0, 0.05 * Math.abs(spec.value))) ? shown.mult : 1;
+  if (!typed) {
+    const p = unit === 1 ? null : parseNumberAnswer(input);
+    if (!p || !near(p.value / unit, spec.value, spec.tolerance)) return null;
+    const word = unit === 1e3 ? "thousands" : unit === 1e6 ? "millions" : unit === 1e9 ? "billions" : "the unit asked for";
+    return { status: "close", feedback: `Right value — now write it in ${word}.` };
+  }
+  if (near((typed.value * typed.mult) / unit, spec.value, spec.tolerance)) return { status: "correct" };
+  if (unit !== 1 && typed.mult !== unit && near(typed.value, spec.value, spec.tolerance)) {
+    return { status: "incorrect", feedback: "Right digits, wrong size — is it thousands, millions or billions?" };
+  }
+  return null;
+}
+
+/** An answer shown as a three-figure bearing with a leading zero: "057°". */
+const BEARING_WITH_ZERO = /^0\d{1,2}(?:\.\d+)?°/;
+
 function checkNumber(spec: Extract<AnswerSpec, { type: "number" }>, input: string): CheckResult {
+  const sized = checkMagnitude(spec, input);
+  if (sized) return sized;
   const pi = piNumberValues(input);
   if (pi !== null) {
     if (pi.some((v) => near(v, spec.value, spec.tolerance) || roundsTo(v, spec.value))) {
@@ -178,7 +205,15 @@ function checkNumber(spec: Extract<AnswerSpec, { type: "number" }>, input: strin
     }
     return { status: "incorrect" };
   }
-  if (near(p.value, spec.value, spec.tolerance)) return { status: "correct" };
+  if (near(p.value, spec.value, spec.tolerance)) {
+    if (BEARING_WITH_ZERO.test(spec.display ?? "") && !/^\D*0/.test(input)) {
+      return { status: "close", feedback: "Right direction — but a bearing needs three figures, so put a zero in front." };
+    }
+    return { status: "correct" };
+  }
+  if (/%\s*$/.test(input) && Math.abs(spec.value) <= 1 && near(p.value / 100, spec.value, spec.tolerance)) {
+    return { status: "close", feedback: "Right value — now write it as a decimal or a fraction, not a percentage." };
+  }
   if (spec.value !== 0 && near(p.value, -spec.value, spec.tolerance)) {
     return { status: "incorrect", feedback: "Check the sign (+ or −)." };
   }
@@ -200,6 +235,9 @@ function checkFraction(spec: Extract<AnswerSpec, { type: "fraction" }>, input: s
     if (p.kind === "integer" && Number.isInteger(target) && near(p.value, target)) return { status: "correct" };
     if (near(p.value, target, 1e-9)) {
       if (spec.allowDecimal) return { status: "correct" };
+      return { status: "close", feedback: "Right value — now write it as a fraction." };
+    }
+    if (/%\s*$/.test(input) && near(p.value / 100, target, 1e-9)) {
       return { status: "close", feedback: "Right value — now write it as a fraction." };
     }
     return { status: "incorrect" };
@@ -282,7 +320,14 @@ function checkList(spec: Extract<AnswerSpec, { type: "list" }>, input: string): 
     if (ok) return { status: "correct" };
     const reversed = spec.values.every((v, i) => near(got[got.length - 1 - i], v, spec.tolerance));
     if (reversed && spec.values.length === 2) {
-      return { status: "incorrect", feedback: "Right numbers, wrong order — (x, y): across first, then up/down." };
+      // "(3, −2)" is a coordinate pair; "(a) 12, (b) 5" is two separate answers.
+      const coords = /^[\s{]*\((?!\s*[a-z]\s*\))/i.test(spec.display ?? "");
+      return {
+        status: "incorrect",
+        feedback: coords
+          ? "Right numbers, wrong order — (x, y): across first, then up/down."
+          : "Right numbers, wrong order. Give them in the order the question asks for.",
+      };
     }
     return { status: "incorrect" };
   }
@@ -332,9 +377,14 @@ function stripEquation(input: string): string {
 
 /** "60 + 9π m²" → "60 + 9π" when the unit's letters aren't variables of the answer. */
 function stripTrailingUnit(input: string, vars: Set<string>): string | null {
-  const m = normalizeInput(input).match(/^(.*?\S)\s*(mm|cm|km|m|ml|l|kg|g|units?|degrees|°)(\s*\^?\s*[23])?\.?$/i);
-  if (!m) return null;
-  for (const ch of m[2].toLowerCase()) if (vars.has(ch)) return null;
+  const text = normalizeInput(input);
+  const m = text.match(/^(.*?\S)\s*(?:\b(?:square|sq|cubic)\.?\s+)?(mm|cms?|km|m|ml|l|kg|g|units?|(?:centi|milli|kilo)?met(?:re|er)s?|degrees|°)(\s*\^?\s*[23]|\s+squared|\s+cubed)?\.?$/i);
+  if (!m) {
+    // "4n + 2 seats": a plain word after the answer isn't part of the algebra.
+    const w = text.match(/^(.*[^a-z\s])\s*\s([a-z]{3,}(?:\s+[a-z]{2,}){0,2})\.?$/i) ?? text.match(/^(.*\S)\s([a-z]{4,}(?:\s+[a-z]{2,}){0,2})\.?$/i);
+    return w ? w[1] : null;
+  }
+  if (m[2].length <= 2) for (const ch of m[2].toLowerCase()) if (vars.has(ch)) return null;
   return m[1];
 }
 
@@ -348,10 +398,26 @@ function checkExpression(spec: Extract<AnswerSpec, { type: "expression" }>, inpu
     const retry = unitless === null ? null : parseExpr(stripEquation(unitless));
     if (retry && exprEquivalent(expected, retry)) got = retry;
   }
+  // "5 x (n + 7)": the letter x typed for × when the answer has no x in it.
+  if (got && !exprEquivalent(expected, got) && !exprVars(expected).has("x") && exprVars(got).has("x")) {
+    const times = parseExpr(stripEquation(input).replace(/x/gi, "*"));
+    if (times && exprEquivalent(expected, times)) got = times;
+  }
   if (!got) {
     return { status: "invalid", feedback: "I couldn't read that expression. Use * or nothing for ×, ^ for powers, e.g. 3x^2 + 2(x − 1)." };
   }
-  if (!exprEquivalent(expected, got)) return { status: "incorrect" };
+  if (!exprEquivalent(expected, got)) {
+    // "10a5" typed for 10a⁵: if reading the digits as powers is right, ask for the ^ instead of marking it wrong.
+    const typed = normalizeInput(input);
+    const powered = typed.replace(/([a-z])\s?(\d+)/gi, "$1^$2");
+    if (powered !== typed && normalizeInput(spec.expr).includes("^")) {
+      const p = parseExpr(stripEquation(powered));
+      if (p && exprEquivalent(expected, p)) {
+        return { status: "close", feedback: "That looks right — but type powers with ^, so a⁵ is a^5." };
+      }
+    }
+    return { status: "incorrect" };
+  }
   // "In terms of π": a calculator decimal has the right value but not the asked-for form.
   if (/pi/i.test(normalizeInput(spec.expr)) && !/pi/i.test(normalizeInput(input))) {
     return { status: "close", feedback: "Right value — but leave your answer in terms of π (keep π as a symbol)." };
@@ -380,15 +446,40 @@ function checkExpression(spec: Extract<AnswerSpec, { type: "expression" }>, inpu
   return { status: "correct" };
 }
 
+/** Number of single-letter changes between two words (stops counting at 3). */
+function letterSlips(a: string, b: string): number {
+  if (Math.abs(a.length - b.length) > 2) return 3;
+  let before: number[] = [];
+  let row = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++) {
+      next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      // Two letters swapped ("paralell") count once.
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) next[j] = Math.min(next[j], before[j - 2] + 1);
+    }
+    before = row;
+    row = next;
+  }
+  return Math.min(row[b.length], 3);
+}
+
 function checkText(spec: Extract<AnswerSpec, { type: "text" }>, input: string): CheckResult {
   const n = normText(input);
   if (spec.accept.some((a) => normText(a) === n)) return { status: "correct" };
+  // A slip in spelling a word ("isoceles") isn't a maths mistake: ask for another look, don't take a try.
+  if (/^[a-z]{5,}$/.test(n)) {
+    const slip = spec.accept.map(normText).some((a) => /^[a-z]{5,}$/.test(a) && letterSlips(n, a) <= (a.length >= 10 ? 2 : 1));
+    if (slip) return { status: "close", feedback: "Very nearly — check your spelling." };
+  }
   return { status: "incorrect" };
 }
 
 /** Check an answer, then (if wrong) look for a matching trap to give targeted feedback. */
 export function checkWithTraps(spec: AnswerSpec, raw: string, traps?: { spec: AnswerSpec; feedback: string }[]): CheckResult {
-  const r = checkAnswer(spec, raw);
+  let r = checkAnswer(spec, raw);
+  // "sector" typed for "vector" is a different word, not a slip, when a trap expects it.
+  if (r.status === "close" && spec.type === "text" && traps?.some((t) => checkAnswer(t.spec, raw).status === "correct")) r = { status: "incorrect" };
   if (r.status !== "incorrect" || !traps?.length) return r;
   for (const t of traps) {
     try {
@@ -408,6 +499,7 @@ export function specSample(spec: AnswerSpec): string {
         const e = Math.floor(Math.log10(Math.abs(spec.value)));
         return `${parseFloat((spec.value / Math.pow(10, e)).toPrecision(12))} x 10^${e}`;
       }
+      if (BEARING_WITH_ZERO.test(spec.display ?? "")) return spec.display!;
       return String(spec.value);
     }
     case "fraction": {

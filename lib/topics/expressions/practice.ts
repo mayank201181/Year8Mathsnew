@@ -114,7 +114,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "expressions-quiz-q07",
       question:
-        "Marcus is m years old. His sister Zara is 3 years younger than half of Marcus's age. Write a simplified expression for the **sum** of their ages in 5 years' time.",
+        "Marcus is m years old. His sister Zara is 3 years younger than half of Marcus's age. Write a simplified expression for the **sum** of their ages in 5 years' time. (Typing tip: type a mixed number such as {{2 1/2}} as the top-heavy fraction 5/2.)",
       answer: { type: "expression", expr: "3m/2+7", display: "{{3/2 m + 7}} (or {{(3m + 14)/2}})" },
       traps: [
         { spec: { type: "expression", expr: "3m/2+2" }, feedback: "Both of them get 5 years older, so you need to add 5 twice: once for Marcus and once for Zara." },
@@ -180,8 +180,8 @@ export const practice: TopicPractice = {
         "3x and 4y are **unlike terms**: one counts x's and the other counts y's, so they cannot be added together.\n\nTesting with x = 2 and y = 1: {{3x + 4y = 6 + 4 = 10}}, but {{7xy = 7 * 2 * 1 = 14}}. The results are different, so the expressions are not equal. (Careful: x = 1, y = 1 happens to give 7 both times, and one matching example proves nothing.)\n\n7xy means 7 × x × y, which is a different thing altogether. {{3x + 4y}} is already in its simplest form.",
       markScheme: [
         { point: "3x and 4y are not like terms (different letters), so they cannot be combined", keywords: ["like terms", "unlike", "different letters", "cannot be combined", "can't be added", "not like"] },
-        { point: "Tests values and shows different results, e.g. x = 2, y = 1 gives 10 and 14", keywords: ["10", "14", "x = 2", "substitute", "different", "not equal"] },
-        { point: "States 7xy means 7 × x × y and 3x + 4y is already simplest", keywords: ["7 × x × y", "multiply", "already", "simplest", "cannot be simplified"] },
+        { point: "Chooses values for x and y and works out {{3x + 4y}} correctly, e.g. x = 2, y = 1 gives 10", keywords: ["10","6 + 4","x = 2","y = 1","substitute"] },
+        { point: "Works out 7xy for the same values and says the results are different, so Ravi is wrong, e.g. 14, not 10 (accept instead: 7xy means 7 × x × y, or {{3x + 4y}} is already in its simplest form)", keywords: ["14","different","not equal","not the same","7 × x × y","simplest","cannot be simplified"] },
       ],
       commonError: "Saying 'you can't do that' without explaining why or testing with numbers.",
       difficulty: "core",
@@ -307,11 +307,8 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "expressions-p1-q05",
           question: "In the expression {{x^2 - 6xy + 9y^2}}, what is the coefficient of xy?",
-          answer: { type: "number", value: -6, display: "−6" },
-          traps: [
-            { spec: { type: "number", value: 6 }, feedback: "The sign in front of a term belongs to it. The xy-term is −6xy, so its coefficient is −6." },
-            { spec: { type: "number", value: 9 }, feedback: "9 is the coefficient of {{y^2}}. Look for the term whose letter part is exactly xy." },
-          ],
+          answer: {"type":"text","accept":["-6","(-6)","minus 6","negative 6"],"display":"−6"},
+          traps: [{"spec":{"type":"expression","expr":"-6xy"},"feedback":"−6xy is the whole term. The coefficient is just the number multiplying xy: −6."},{"spec":{"type":"number","value":6},"feedback":"The sign in front of a term belongs to it. The xy-term is −6xy, so its coefficient is −6."},{"spec":{"type":"number","value":9},"feedback":"9 is the coefficient of {{y^2}}. Look for the term whose letter part is exactly xy."}],
           solution: ["The terms are {{x^2}}, {{-6xy}} and {{9y^2}}.", "The xy-term is {{-6xy}}, so the number multiplying xy is −6."],
           difficulty: "warmup",
           guideRef: "language-of-algebra",
@@ -550,7 +547,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Both sides are the same after expanding, so it is true for every value of x (8 = 8 is always true)", keywords: ["same", "every value", "any value", "all values", "always true", "8 = 8"] },
             { point: "Names it as an identity, not an equation", keywords: ["identity"] },
-            { point: "Uses the ≡ sign", keywords: ["≡", "identically equal", "three lines"] },
+            { point: "Says it can be written with the identity sign, ≡ (describing the sign in words, e.g. 'equals sign with three lines', is fine)", keywords: ["≡", "identically equal", "three lines"] },
           ],
           commonError: "Thinking every statement with an equals sign is an equation with one answer.",
           difficulty: "core",
@@ -570,9 +567,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Let the smallest number be n. Then the three consecutive numbers are n, n + 1 and n + 2.\n\n    {{n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)}}\n\n{{3(n + 1)}} is 3 × a whole number, so the sum is always a multiple of 3. (In fact it is 3 times the middle number.) Checking examples like 4 + 5 + 6 = 15 is a good start, but only the algebra covers every case.",
           markScheme: [
-            { point: "Writes the three numbers using one letter, e.g. n, n + 1, n + 2", keywords: ["n + 1", "n + 2", "n+1", "n+2"] },
-            { point: "Adds them to get 3n + 3", keywords: ["3n + 3", "3n+3"] },
-            { point: "Factorises as 3(n + 1) and concludes it is a multiple of 3 for every n", keywords: ["3(n + 1)", "3(n+1)", "multiple of 3", "divisible by 3", "factor of 3"] },
+            { point: "Writes the three numbers using one letter, e.g. n, n + 1, n + 2 (or n − 1, n, n + 1)", keywords: ["n + 1","n + 2","n+1","n+2","n - 1","n-1"] },
+            { point: "Adds them and simplifies correctly, e.g. 3n + 3 (or 3n, if the numbers are n − 1, n and n + 1)", keywords: ["3n + 3","3n+3","3n"] },
+            { point: "Shows that 3 divides the total, e.g. 3(n + 1), or 3 × n, or 3n and 3 are both multiples of 3, and concludes that this works for every n", keywords: ["3(n + 1)","3(n+1)","3 × n","multiple of 3","multiples of 3","divisible by 3","factor of 3"] },
           ],
           commonError: "Checking a few examples and calling it a proof.",
           difficulty: "core",
@@ -680,9 +677,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "**Sometimes true.**\n\nExpanding with a grid: {{(a + b)^2 = (a + b)(a + b) = a^2 + ab + ab + b^2 = a^2 + 2ab + b^2}}.\n\nSo Hana's statement is only true when the extra 2ab is zero, which happens when a = 0 or b = 0. For example, a = 0 and b = 5: {{(0 + 5)^2 = 25}} and {{0^2 + 5^2 = 25}}. ✓\n\nBut it is usually false: a = 1 and b = 2 give {{(1 + 2)^2 = 9}}, while {{1^2 + 2^2 = 5}}.",
           markScheme: [
-            { point: "Correct expansion {{(a + b)^2 = a^2 + 2ab + b^2}}", keywords: ["2ab", "a^2 + 2ab + b^2", "a² + 2ab + b²"] },
-            { point: "A counter-example showing it can be false, e.g. a = 1, b = 2 gives 9 and 5", keywords: ["9", "5", "counter", "not equal", "false"] },
-            { point: "An example showing it can be true (a = 0 or b = 0), so the answer is 'sometimes'", keywords: ["sometimes", "a = 0", "b = 0", "zero"] },
+            { point: "Concludes that the statement is sometimes true", keywords: ["sometimes"] },
+            { point: "Shows it can be false: a counter-example (e.g. a = 1, b = 2 gives 9 and 5), or the correct expansion {{(a + b)^2 = a^2 + 2ab + b^2}}, which has an extra 2ab", keywords: ["2ab","9","5","counter","not equal","false"] },
+            { point: "Shows when it is true: a = 0 or b = 0 (an example such as a = 0, b = 5, where both sides are 25, is enough)", keywords: ["a = 0","b = 0","a=0","b=0","zero","25"] },
           ],
           commonError: "'Squaring each term': the square of a sum is not the sum of the squares.",
           difficulty: "challenge",
@@ -905,7 +902,7 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "expressions-p2-q11",
-          question: "Arjun's scores in three quizzes were x, x + 6 and 2x − 3. Write a simplified expression for his **mean** score.",
+          question: "Arjun's scores in three quizzes were x, x + 6 and 2x − 3. Write a simplified expression for his **mean** score. (Typing tip: type a mixed number such as {{2 1/2}} as the top-heavy fraction 5/2.)",
           answer: { type: "expression", expr: "(4x+3)/3", display: "{{(4x + 3)/3}} (or {{4/3 x + 1}})" },
           traps: [
             { spec: { type: "expression", expr: "4x+3" }, feedback: "That's the total. The mean is the total divided by how many scores there are (3)." },
@@ -1131,9 +1128,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Factorise: {{n^2 + n = n(n + 1)}}.\n\nn and n + 1 are **consecutive** whole numbers, so one of them must be even.\n\nAn even number multiplied by any whole number is even, so {{n(n + 1)}} is always even.\n\n(Checking examples such as n = 3, where 9 + 3 = 12, is a good start, but only an argument like this covers every n.)",
           markScheme: [
-            { point: "Factorises {{n^2 + n = n(n + 1)}}", keywords: ["n(n + 1)", "n(n+1)", "factorise"] },
-            { point: "Notes that n and n + 1 are consecutive, so one of them is even", keywords: ["consecutive", "one of them", "one is even", "next to each other"] },
-            { point: "Concludes the product is even for every n (even × whole number = even)", keywords: ["even times", "even ×", "product", "always even", "multiple of 2"] },
+            { point: "Starts a method that covers every n: factorises {{n^2 + n = n(n + 1)}}, or splits into two cases, n even and n odd", keywords: ["n(n + 1)","n(n+1)","factorise","n is even","n is odd","even or odd","odd or even"] },
+            { point: "Gives the key step: n and n + 1 are consecutive, so one of them is even (or, by cases: even + even is even, and odd + odd is even)", keywords: ["consecutive","one of them","one is even","next to each other","even + even","odd + odd"] },
+            { point: "Concludes that {{n^2 + n}} is even for every n (an even number × a whole number is even, or both cases come out even)", keywords: ["even times","even ×","product","always even","multiple of 2","both cases"] },
           ],
           solutions: [
             {
@@ -1284,9 +1281,9 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Let the number have tens digit a and units digit b, with a bigger than b. Its value is {{10a + b}} (not ab, which would mean a × b). Reversed, it is {{10b + a}}.\n\n    {{(10a + b) - (10b + a) = 10a + b - 10b - a = 9a - 9b = 9(a - b)}}\n\nSince a − b is a whole number, {{9(a - b)}} is a multiple of 9. (If b is the bigger digit, swap the roles: the answer is {{9(b - a)}}.) Bonus: the answer is always 9 times the difference of the digits, e.g. 72 − 27 = 9 × 5 = 45.",
       markScheme: [
-        { point: "Writes the number as 10a + b and its reverse as 10b + a", keywords: ["10a + b", "10a+b", "10b + a", "10b+a", "place value"] },
-        { point: "Subtracts and simplifies to 9a − 9b", keywords: ["9a - 9b", "9a-9b", "9a − 9b"] },
-        { point: "Factorises to 9(a − b) and concludes it is a multiple of 9 for every such number", keywords: ["9(a - b)", "9(a-b)", "9(a − b)", "multiple of 9", "divisible by 9"] },
+        { point: "Uses place value: the number is 10a + b and its reverse is 10b + a (or explains that swapping changes a's value from 10a to a, and b's value from b to 10b)", keywords: ["10a + b", "10a+b", "10b + a", "10b+a", "place value"] },
+        { point: "Subtracts and simplifies to 9a − 9b (or finds a loss of 9a and a gain of 9b)", keywords: ["9a - 9b", "9a-9b", "9a − 9b"] },
+        { point: "Shows the answer is a multiple of 9 for every such number, e.g. 9(a − b), or 9a and 9b are both multiples of 9", keywords: ["9(a - b)", "9(a-b)", "9(a − b)", "multiple of 9", "divisible by 9"] },
       ],
       solutions: [
         {
@@ -1355,7 +1352,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Chooses a suitable value, e.g. n = 41 (or n = 40)", keywords: ["41", "40", "n = 41", "n = 40"] },
         { point: "Shows the value has a factor of 41 by factorising, e.g. 41(41 + 1 + 1) = 41 × 43", keywords: ["41 × 43", "41 x 43", "41 × 41", "factor", "factorise", "41("] },
-        { point: "States it is therefore not prime, and that one counter-example disproves 'always'", keywords: ["not prime", "counter", "one example", "disprove", "composite"] },
+        { point: "Concludes that the value is not prime, so the claim 'always prime' is false (one counter-example is enough)", keywords: ["not prime", "counter", "one example", "disprove", "composite"] },
       ],
       solutions: [
         {
@@ -1501,12 +1498,12 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "expressions-ch-q10",
       question:
-        "Spot the flaw. Here is a 'proof' that 2 = 1.\n\n1. Let a = b, where a and b are not zero.\n2. Multiply both sides by a: {{a^2 = ab}}.\n3. Subtract {{b^2}} from both sides: {{a^2 - b^2 = ab - b^2}}.\n4. Factorise both sides: {{(a + b)(a - b) = b(a - b)}}.\n5. Divide both sides by {{(a - b)}}: {{a + b = b}}.\n6. Since a = b, this says {{2b = b}}, so 2 = 1.\n\nWhich line is wrong, and why? Check line 4 carefully first.",
+        "Spot the flaw. Here is a 'proof' that 2 = 1.\n\n1. Let a = b, where a and b are not zero.\n2. Multiply both sides by a: {{a^2 = ab}}.\n3. Subtract {{b^2}} from both sides: {{a^2 - b^2 = ab - b^2}}.\n4. Factorise both sides: {{(a + b)(a - b) = b(a - b)}}.\n5. Divide both sides by {{(a - b)}}: {{a + b = b}}.\n6. Since a = b, this says {{2b = b}}, so 2 = 1.\n\nFirst check line 4 and write down whether it is correct. Then say which line is wrong, and why.",
       marks: 3,
       modelAnswer:
         "Lines 1 to 4 are fine. Line 4 is correct factorising: expanding {{(a + b)(a - b)}} gives {{a^2 - ab + ab - b^2 = a^2 - b^2}}, and {{b(a - b) = ab - b^2}}.\n\n**Line 5 is the flaw.** Because a = b, the bracket {{a - b}} equals **0**, so line 5 divides both sides by zero, which is never allowed.\n\nLine 4 really says 0 = 0, which is true. But 0 = 0 can be written as {{2 * 0 = 1 * 0}} too, and you cannot 'cancel' the zeros to conclude 2 = 1.",
       markScheme: [
-        { point: "Checks that line 4 is correct, e.g. by expanding both sides", keywords: ["line 4", "expand", "a^2 - b^2", "correct", "fine"] },
+        { point: "Says that line 4 is correct, e.g. after expanding both sides", keywords: ["line 4", "expand", "a^2 - b^2", "correct", "fine"] },
         { point: "Identifies line 5 as the error", keywords: ["line 5", "step 5", "divide"] },
         { point: "Explains that a − b = 0 because a = b, so line 5 divides by zero", keywords: ["zero", "0", "a - b = 0", "divide by zero", "dividing by 0"] },
       ],

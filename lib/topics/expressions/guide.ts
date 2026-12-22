@@ -36,8 +36,8 @@ export const guide: TopicGuide = {
           answer: "(a) 4 terms (b) −1 (c) −9",
           yourTurn: {
             question: "Your turn: in {{2x^3 - 7x + x^2 - 5}}, what is the coefficient of x?",
-            answer: { type: "number", value: -7 },
-            solution: "The x-term is {{-7x}}. The sign belongs to the term, so the coefficient is −7. (The {{x^2}} term is a different term; its coefficient is 1.)",
+            answer: {"type":"text","accept":["-7","(-7)","minus 7","negative 7"],"display":"−7"},
+            solution: "The x-term is {{-7x}}. The sign belongs to the term, so the coefficient is −7: just the number, not the whole term −7x. (The {{x^2}} term is a different term; its coefficient is 1.)",
           },
         },
         {
@@ -358,7 +358,7 @@ export const guide: TopicGuide = {
           ],
           answer: "{{(n - 4)/3}}",
           yourTurn: {
-            question: "Your turn: write an expression for: think of a number n, add 7, then multiply by 5.",
+            question: "Your turn: write an expression for: think of a number n, add 7, then multiply by 5. (Typing tip: leave out the × sign or type *, because an x is read as a letter.)",
             answer: { type: "expression", expr: "5(n+7)" },
             solution: "Add 7 first: n + 7. Then multiply the whole thing by 5: {{5(n + 7)}}, which expands to {{5n + 35}}.",
           },
@@ -606,7 +606,7 @@ export const guide: TopicGuide = {
       { emoji: "🌡️", title: "Weather around the world", detail: "{{F = 9/5 C + 32}} converts Celsius to Fahrenheit; rearranged, {{C = 5/9 (F - 32)}} goes the other way." },
       { emoji: "❤️", title: "Fitness trackers", detail: "A common estimate of maximum heart rate is {{H = 220 - a}}, where a is your age in years. Trackers use formulas like this to set training zones." },
       { emoji: "🏠", title: "Renovating an HDB flat", detail: "Flooring needs the area {{A = l w}}; skirting board needs the perimeter {{P = 2(l + w)}}. The same formulas work for every room." },
-      { emoji: "💻", title: "Coding", detail: "Programs are full of variables and expressions: `score = 10*hits - 5*misses` is an expression evaluated by substitution, thousands of times a second." },
+      { emoji: "💻", title: "Coding", detail: "Programs are full of variables and expressions: in `score = 10*hits - 5*misses`, the part after the = sign is an expression, worked out by substitution thousands of times a second. The whole line works like a formula for the score." },
     ],
     videos: [
       { title: "Simplifying expressions (collecting like terms)", channel: "Corbettmaths", url: "https://www.youtube.com/results?search_query=corbettmaths+simplifying+expressions" },

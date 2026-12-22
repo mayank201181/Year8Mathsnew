@@ -1101,7 +1101,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "integers-powers-m4-q01",
         question:
-          "Siti parks on level −3 (B3) of a basement car park. She takes the lift up 8 levels to a shop. Which level is the shop on?",
+          "Siti parks on level −3 (B3) of a basement car park. In this building the ground floor is level 0. She takes the lift up 8 levels to a shop. Which level is the shop on?",
         options: ["11", "−11", "5", "−5"],
         answerIndex: 2,
         explanation:
@@ -1463,7 +1463,7 @@ export const mcqPapers: Paper[] = [
         options: ["−4", "4", "−14", "14"],
         answerIndex: 2,
         explanation:
-          "Adding a negative number is the same as subtracting: −9 + (−5) = −9 − 5 = −14 (start at −9 and move 5 steps left). 14 comes from applying the 'two negatives make a positive' rule to addition, which only works for multiplication and division; −4 comes from moving 5 steps right instead of left.",
+          "Adding a negative number is the same as subtracting: −9 + (−5) = −9 − 5 = −14 (start at −9 and move 5 steps left). 14 comes from applying the 'two negatives make a positive' rule to addition, where it doesn't work; −4 comes from moving 5 steps right instead of left.",
         difficulty: "warmup",
         guideRef: "adding-subtracting-negatives",
         hints: ["Adding a negative number moves you to the left on a number line: −9 + (−5) is the same as −9 − 5."],
@@ -1801,7 +1801,7 @@ export const mcqPapers: Paper[] = [
         options: ["−7", "−21", "7", "21"],
         answerIndex: 1,
         explanation:
-          "Start at −14 on the number line and move 7 steps further left to reach −21. −7 comes from moving 7 steps right (−14 + 7) instead of left; 21 wrongly uses 'two negatives make a positive', which applies to × and ÷, not subtraction.",
+          "Start at −14 on the number line and move 7 steps further left to reach −21. −7 comes from moving 7 steps right (−14 + 7) instead of left; 21 wrongly uses 'two negatives make a positive', which works for × and ÷ and for subtracting a *negative* number, but here you are subtracting a positive 7.",
         difficulty: "warmup",
         guideRef: "adding-subtracting-negatives",
         hints: ["Start at −14 on a number line. Subtracting a positive number moves you further to the left."],

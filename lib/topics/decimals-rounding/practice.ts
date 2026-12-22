@@ -178,7 +178,7 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "decimals-rounding-quiz-q09",
       question:
-        "Without doing any division, explain which of {{11/40}} and {{11/60}} is equal to a terminating decimal and which is equal to a recurring decimal.",
+        "Without doing any division, explain which of {{11/40}} and {{11/60}} is equal to a terminating decimal and which is equal to a recurring decimal. Start by checking whether either fraction can be simplified.",
       marks: 3,
       modelAnswer:
         "Both fractions are already in their simplest form, because 11 is prime and doesn't divide 40 or 60. 40 = 2 × 2 × 2 × 5 has only 2s and 5s as prime factors, so {{11/40}} terminates (it equals {{275/1000}} = 0.275). 60 = 2 × 2 × 3 × 5 has a prime factor 3, which can never be part of a power of 10, so {{11/60}} recurs (it is 0.18333… = 0.183̇).",
@@ -407,7 +407,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "decimals-rounding-p1-q08",
           question:
-            "Siti writes: *7.2 ÷ 0.4 = 1.8, because 72 ÷ 4 = 18.*\n\nExplain what is wrong with her working, and give the correct answer.",
+            "Siti writes: *7.2 ÷ 0.4 = 1.8, because 72 ÷ 4 = 18.*\n\nExplain what is wrong with her working, give the correct answer, and show a quick check that proves 1.8 can't be right.",
           marks: 3,
           modelAnswer:
             "To make the divisor whole, Siti multiplied *both* numbers by 10, and that doesn't change the answer: 7.2 ÷ 0.4 = 72 ÷ 4 = 18 exactly. She shouldn't move the point back afterwards — that only happens in multiplication. Her answer can't be right anyway: dividing by 0.4, a number less than 1, must give an answer bigger than 7.2, and checking by multiplying back gives 0.4 × 1.8 = 0.72, not 7.2. The correct answer is 18.",
@@ -842,7 +842,7 @@ export const practice: TopicPractice = {
           traps: [
             {
               spec: { type: "number", value: 0.3 },
-              feedback: "That's 1 decimal place. For 2 d.p. keep two digits after the point: 0.30 | 86 rounds up to 0.31.",
+              feedback: "0.3 has only 1 decimal place, and 0.30 is chopped, not rounded. Cut after two digits: 0.30 | 86. The decider is 8, so round up to 0.31.",
             },
           ],
           difficulty: "warmup",
@@ -1060,8 +1060,8 @@ export const practice: TopicPractice = {
               keywords: ["5.7 × 0.1", "5.7 x 0.1", "0.57", "only 0.1", "lots of 0.1", "should subtract"],
             },
             {
-              point: "Uses the distributive law: 5.7 × (10 − 0.1) = 5.7 × 10 − 5.7 × 0.1",
-              keywords: ["distributive", "10 − 0.1", "10 - 0.1", "each part", "both parts", "multiply both"],
+              point: "Shows a correct method, e.g. 57 − 0.57, which is the distributive law 5.7 × 10 − 5.7 × 0.1 (or 57 × 99 = 5643 with 2 decimal places)",
+              keywords: ["distributive","10 − 0.1","10 - 0.1","57 − 0.57","57 - 0.57","5643","each part","both parts","multiply both"],
             },
             { point: "Correct answer 56.43", keywords: ["56.43"] },
           ],

@@ -157,7 +157,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{12 3/4}}", "15", "{{66/24}}", "{{16 1/2}}"],
         answerIndex: 3,
         explanation:
-          "Multiply each part: 6 × 2 = 12 and {{6 × 3/4 = 18/4 = 4 1/2}}, so the total is {{12 + 4 1/2 = 16 1/2}} cups. Or: {{6 × 11/4 = 66/4 = 16 1/2}}. {{12 3/4}} multiplies the whole number but forgets the {{3/4}}. 15 comes from writing {{2 3/4}} wrongly as {{10/4}}. {{66/24}} multiplies the denominator by 6 as well — that's still just {{2 3/4}}, one cake's worth.",
+          "Multiply each part: 6 × 2 = 12 and {{6 × 3/4 = 18/4 = 4 1/2}}, so the total is {{12 + 4 1/2 = 16 1/2}} cups. Or: {{6 × 11/4 = 66/4 = 16 1/2}}. {{12 3/4}} multiplies only the whole number by 6 and leaves the {{3/4}} as it is. 15 comes from writing {{2 3/4}} wrongly as {{10/4}}. {{66/24}} multiplies the denominator by 6 as well — that's still just {{2 3/4}}, one cake's worth.",
         difficulty: "core",
         guideRef: "multiplying",
         hints: [
@@ -422,7 +422,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{4/6}}", "{{4/9}}", "{{2/9}}", "{{4/3}}"],
         answerIndex: 1,
         explanation:
-          "Squaring means multiplying by itself: {{2/3 × 2/3 = 4/9}}. Both the top and the bottom get squared. {{4/6}} squares only the top, {{2/9}} squares only the bottom, and {{4/3}} doubles instead of squaring.",
+          "Squaring means multiplying by itself: {{2/3 × 2/3 = 4/9}}. Both the top and the bottom get squared. {{4/6}} doubles the top and the bottom instead of squaring them (that's still {{2/3}}), {{2/9}} squares only the bottom, and {{4/3}} doubles the whole fraction instead of squaring it.",
         difficulty: "warmup",
         guideRef: "calculating-with-fractions",
         hints: ["{{(2/3)^2}} means {{2/3 × 2/3}}."],
@@ -574,7 +574,7 @@ export const mcqPapers: Paper[] = [
         options: ["$30", "$70", "$128", "$50"],
         answerIndex: 3,
         explanation:
-          "{{1/8}} of $80 is $10, so the reduction is {{3/8}} = $30 and the sale price is 80 − 30 = $50. Quicker: you now pay {{5/8}} of the price, and {{5/8 × 80 = 50}}. $30 is the *reduction*, not the new price. $70 takes off only {{1/8}}. $128 divides by {{5/8}} instead of multiplying.",
+          "{{1/8}} of $80 is $10, so the reduction ({{3/8}} of $80) is $30 and the sale price is 80 − 30 = $50. Quicker: you now pay {{5/8}} of the price, and {{5/8 × 80 = 50}}. $30 is the *reduction*, not the new price. $70 takes off only {{1/8}}. $128 divides by {{5/8}} instead of multiplying.",
         difficulty: "core",
         guideRef: "fractions-of-amounts",
         hints: [
@@ -1754,7 +1754,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{6/5}}", "{{8/5}}", "{{6/125}}", "{{8/125}}"],
         answerIndex: 3,
         explanation:
-          "Cubing means multiplying by itself three times: {{(2/5)^3 = 2/5 × 2/5 × 2/5 = 8/125}}. Both the numerator and the denominator are cubed. {{6/5}} multiplies {{2/5}} by 3 instead of raising it to the power 3. {{8/5}} cubes only the numerator and forgets the denominator, and {{6/125}} computes 2 × 3 = 6 on top instead of {{2^3 = 8}}.",
+          "Cubing means multiplying three copies together: {{(2/5)^3 = 2/5 × 2/5 × 2/5 = 8/125}}. Both the numerator and the denominator are cubed. {{6/5}} multiplies {{2/5}} by 3 instead of raising it to the power 3. {{8/5}} cubes only the numerator and forgets the denominator, and {{6/125}} computes 2 × 3 = 6 on top instead of {{2^3 = 8}}.",
         difficulty: "warmup",
         guideRef: "multiplying",
         hints: ["{{(2/5)^3}} means {{2/5 × 2/5 × 2/5}} — cube both the numerator and the denominator."],
@@ -1864,7 +1864,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "fractions-m6-q10",
         question: "This rectangle has an area of {{5 5/6}} m² and a width of {{2 1/3}} m. What is its length?",
-        diagram: `<svg viewBox="0 0 330 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A rectangle with area 5 and five sixths square metres, width 2 and one third metres, and unknown length labelled with a question mark."><rect x="0" y="0" width="330" height="185" fill="#ffffff"/><rect x="40" y="25" width="200" height="120" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><g font-size="14" font-family="sans-serif" fill="#1f2937"><text x="140" y="90" text-anchor="middle">Area = 5 5/6 m²</text><text x="140" y="168" text-anchor="middle">?</text><text x="252" y="90">2 1/3 m</text></g></svg>`,
+        diagram: `<svg viewBox="0 0 330 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A rectangle with area 5 and five sixths square metres, width 2 and one third metres, and unknown length labelled with a question mark."><rect x="0" y="0" width="330" height="185" fill="#ffffff"/><rect x="70.4" y="18" width="139.3" height="130" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><g font-size="14" font-family="sans-serif" fill="#1f2937"><text x="140" y="90" text-anchor="middle">Area = 5 5/6 m²</text><text x="140" y="168" text-anchor="middle">?</text><text x="221" y="88">2 1/3 m</text></g></svg>`,
         options: ["{{2 1/2}} m", "{{3 1/2}} m", "{{13 11/18}} m", "{{2/5}} m"],
         answerIndex: 0,
         explanation:

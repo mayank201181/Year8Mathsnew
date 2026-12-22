@@ -324,7 +324,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Forms {{44 + t = 2(11 + t)}} or equivalent", keywords: ["44 + t", "2(11 + t)", "22 + 2t", "2(11+t)"] },
           { point: "Solves t = 22: ages 33 and 66, so the first part is true", keywords: ["22", "33", "66"] },
-          { point: "Explains they are never the same age: the equation has no solution because the difference always stays 33", keywords: ["never", "33", "difference", "no solution", "impossible"] },
+          { point: "Explains they are never the same age: {{44 + t = 11 + t}} gives 44 = 11, so it has no solution; OR the age difference is always 33 years", keywords: ["never","33","difference","no solution","impossible","44 = 11"] },
         ],
         commonError: "Putting the 2 on the wrong side: {{2(44 + t) = 11 + t}}. Dad's age is twice Ethan's, so the 2 multiplies Ethan's age.",
         difficulty: "core",
@@ -711,7 +711,7 @@ export const morePapers: Paper[] = [
           "A bus route only runs if **more than** 12 passengers book. The bus has 40 seats, so **at most** 40 passengers can travel. Write a two-sided inequality for the number of passengers, p, on a bus that runs. (You can type ≤ as <=.)",
         answer: {
           type: "text",
-          accept: ["12<p<=40", "40>=p>12", "p>12andp<=40", "p<=40andp>12", "p>12,p<=40", "p<=40,p>12", "13<=p<=40", "40>=p>=13", "p>=13andp<=40", "p<=40andp>=13", "p>=13,p<=40", "p<=40,p>=13"],
+          accept: ["12<p<=40","40>=p>12","p>12andp<=40","p<=40andp>12","p>12,p<=40","p<=40,p>12","13<=p<=40","40>=p>=13","p>=13andp<=40","p<=40andp>=13","p>=13,p<=40","p<=40,p>=13","12<p=<40","40=>p>12"],
           display: "{{12 < p <= 40}}",
         },
         traps: [
@@ -810,8 +810,8 @@ export const morePapers: Paper[] = [
           "**Statement 1 is correct.** x must be bigger than 2 *and* smaller than 5 at the same time, so x lies between 2 and 5. On a number line this is one piece, with open circles at 2 and 5.\n\n**Statement 2 is wrong.** {{5 < x < 2}} means x is greater than 5 *and* less than 2 at the same time. No number can do both (it would also say 5 < 2, which is false). The values x < 2 or x > 5 form **two separate pieces** on the number line, pointing away from each other, so they cannot be written as one two-sided inequality. They must stay as \"x < 2 or x > 5\".",
         markScheme: [
           { point: "Statement 1 is correct: x lies between 2 and 5 (both conditions at once)", keywords: ["correct", "right", "between", "2 < x < 5", "true"] },
-          { point: "Statement 2 is wrong: {{5 < x < 2}} needs x > 5 and x < 2 at the same time, which is impossible", keywords: ["impossible", "5 < 2", "no number", "same time", "wrong", "false"] },
-          { point: "The 'or' solution is two separate pieces, so it must stay as two inequalities", keywords: ["two", "separate", "or", "two parts", "two pieces"] },
+          { point: "Says Statement 2 is wrong", keywords: ["wrong","incorrect","not correct","false","impossible","no number","5 < 2"] },
+          { point: "Gives a valid reason for Statement 2: {{5 < x < 2}} needs x > 5 and x < 2 at the same time, which no number can do; OR the values form two separate pieces on the number line, so they must stay as two inequalities", keywords: ["impossible","5 < 2","no number","same time","both","separate","two parts","two pieces"] },
         ],
         commonError: "Thinking any two inequalities can be squashed into one 'a < x < b' statement. That only works for 'and' (one piece between two numbers).",
         difficulty: "core",
@@ -889,7 +889,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Clears the fractions correctly to get {{7x = 6x}} (or {{7/12 x = 1/2 x}})", keywords: ["12", "7x = 6x", "4x + 3x", "7x/12", "7/12"] },
           { point: "Solves to x = 0", keywords: ["x = 0", "x=0", "0"] },
-          { point: "Concludes Arjun is wrong: x = 0 is a solution (the only one), with a check", keywords: ["wrong", "not right", "one solution", "zero", "both sides are 0", "both sides 0"] },
+          { point: "Concludes that Arjun is wrong, because the equation does have a solution: x = 0", keywords: ["wrong", "not right", "one solution", "zero", "both sides are 0", "both sides 0"] },
         ],
         commonError: "Dividing both sides of {{7x = 6x}} by x to get 7 = 6. Dividing by x throws away the solution x = 0.",
         difficulty: "core",
@@ -1076,7 +1076,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Solves both inequalities: x < 4 and x > 1", keywords: ["x < 4", "x > 1", "2x < 8", "3x > 3"] },
           { point: "Combines them to {{1 < x < 4}}", keywords: ["1 < x < 4", "between 1 and 4"] },
-          { point: "Explains Ravi is only right if x is an integer; non-integers such as 2.5 also work, so there are infinitely many solutions", keywords: ["integer", "whole number", "2.5", "1.5", "decimal", "infinitely many", "fraction"] },
+          { point: "Explains that x does not have to be a whole number, so other values between 1 and 4 also work, e.g. x = 2.5 (Ravi is right only if x must be an integer)", keywords: ["integer", "whole number", "2.5", "1.5", "decimal", "infinitely many", "fraction"] },
         ],
         commonError: "Assuming the solutions of an inequality must be whole numbers.",
         difficulty: "core",

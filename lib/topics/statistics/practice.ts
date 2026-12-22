@@ -260,7 +260,7 @@ export const practice: TopicPractice = {
           id: "statistics-p1-q01",
           question:
             "Is *the number of goals scored in a football match* categorical, discrete or continuous data? Type one word.",
-          answer: { type: "text", accept: ["discrete", "discrete data"], display: "discrete" },
+          answer: { type: "text", accept: ["discrete","discrete data","discrete numerical","numerical discrete","discrete numerical data","quantitative discrete","discrete quantitative","discreet","discreet data"], display: "discrete" },
           traps: [
             {
               spec: { type: "text", accept: ["continuous"] },
@@ -425,10 +425,10 @@ export const practice: TopicPractice = {
           modelAnswer:
             "1. The first sentence is a **leading** question. It pushes people to agree, so the answers will be biased.\n2. The response boxes **overlap**: someone who uses their phone for exactly 1 hour, or exactly 3 hours, could tick two boxes.\n3. The boxes **don't cover every answer**: there is no box for more than 5 hours. (There's also no time frame: a school day and a weekend day are very different.)\n\nA better version: *On a typical school day, how many hours do you use your phone?* ☐ less than 1 ☐ at least 1 but less than 3 ☐ at least 3 but less than 5 ☐ 5 or more.",
           markScheme: [
-            { point: "Leading (biased) question that pushes people to agree", keywords: ["leading", "biased", "bias", "agree", "pushes", "opinion"] },
-            { point: "Overlapping boxes: 1 and 3 each appear in two boxes", keywords: ["overlap", "two boxes", "both boxes", "1 hour", "3 hours", "twice"] },
+            { point: "One valid criticism, e.g. the first sentence is a leading (biased) question that pushes people to agree", keywords: ["leading", "biased", "bias", "agree", "pushes", "opinion"] },
+            { point: "A second, different criticism, e.g. the boxes overlap: 1 and 3 each appear in two boxes", keywords: ["overlap", "two boxes", "both boxes", "1 hour", "3 hours", "twice"] },
             {
-              point: "Boxes don't cover every answer (no box above 5 hours), or no time frame",
+              point: "A third, different criticism, e.g. there is no box above 5 hours, there is no clear time frame (school day or weekend?), or it asks two questions at once",
               keywords: ["more than 5", "over 5", "no box", "missing", "gap", "every answer", "time frame", "weekend", "school day"],
             },
           ],
@@ -539,7 +539,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "(a) Strong **positive** correlation: pupils who revised for longer tended to get higher scores.\n\n(b) 20 hours is far outside the data, which only goes from 1 to 8 hours. This is **extrapolation**, so the prediction is unreliable: we have no evidence that the pattern carries on. In fact the line would predict about 75 + 12 × 5 = 135 marks, which is impossible on a test out of 100. Scores must level off before they reach 100.",
           markScheme: [
-            { point: "Positive correlation (strong)", keywords: ["positive"] },
+            { point: "Positive correlation (no need to say 'strong')", keywords: ["positive"] },
             {
               point: "In context: more revision tends to go with higher scores",
               keywords: ["more revision", "higher score", "longer", "increase", "tend", "more hours"],
@@ -661,12 +661,12 @@ export const practice: TopicPractice = {
             "1. The vertical axis starts at 40, not 0, so the difference is exaggerated. Kopi Corner's bar looks twice as tall as Bean Bar's, but 80 is only 1.6 times 50.\n2. The scale is uneven: equal gaps stand for 5, then 5, then 10, then 20.\n3. The vertical axis has no label or units, and there is no time period or source, so we can't tell what is being compared (cups? dollars? per day? per year?).",
           markScheme: [
             {
-              point: "The axis doesn't start at 0 (it is truncated at 40), which exaggerates the difference",
+              point: "One valid reason, e.g. the axis starts at 40, not 0 (it is truncated), which exaggerates the difference",
               keywords: ["zero", "start", "40", "truncated", "exaggerate", "doesn't start", "does not start"],
             },
-            { point: "Uneven scale: equal gaps stand for different amounts", keywords: ["uneven", "scale", "not equal", "gaps", "different amounts", "irregular"] },
+            { point: "A second, different reason, e.g. the scale is uneven: equal gaps stand for different amounts", keywords: ["uneven", "scale", "not equal", "gaps", "different amounts", "irregular"] },
             {
-              point: "Missing axis label, units, time period or source",
+              point: "A third, different reason, e.g. no axis label or units (more of what?), no time period, or no source",
               keywords: ["label", "units", "no label", "time period", "source", "what is being", "per day"],
             },
           ],
@@ -818,17 +818,7 @@ export const practice: TopicPractice = {
             "Hana is investigating whether Year 8 pupils who sleep more get better test scores. She has collected her data and has just drawn a scatter graph of it. Which stage of the statistical enquiry cycle is she at? Choose from: *plan*, *collect*, *process and represent*, *interpret*.",
           answer: {
             type: "text",
-            accept: [
-              "process and represent",
-              "process & represent",
-              "processing and representing",
-              "process and represent data",
-              "process and represent the data",
-              "process",
-              "represent",
-              "processing",
-              "representing",
-            ],
+            accept: ["process and represent","process & represent","processing and representing","process and represent data","process and represent the data","process","represent","processing","representing","represent data","represent the data","representing data","representing the data","representing it","process/represent","process, represent","process and representing"],
             display: "process and represent",
           },
           traps: [
@@ -1142,12 +1132,12 @@ export const practice: TopicPractice = {
             "Arjun has the number of boys and the number of girls in each of four CCAs.\n\n(a) He wants a chart that shows clearly which CCA has the most members **in total**.\n\n(b) He wants a chart that makes it easy to compare **boys with girls** in each CCA.\n\nWhich type of bar chart should he use for each, and why? Hana suggests a single pie chart instead. Explain why that is a poor choice.",
           marks: 3,
           modelAnswer:
-            "(a) A **compound (stacked) bar chart**. The boys and girls are stacked in one bar, so the height of the whole bar is the CCA's total membership, and the tallest bar is the biggest CCA.\n\n(b) A **dual bar chart**. The boys' and girls' bars stand side by side for each CCA, both starting from 0, so you can compare their heights directly.\n\nA single pie chart only shows how *one* whole is split into parts. It can't show boys and girls for each CCA at the same time, and it shows proportions rather than the actual numbers.",
+            "(a) A **compound (stacked) bar chart**. The boys and girls are stacked in one bar, so the height of the whole bar is the CCA's total membership, and the tallest bar is the biggest CCA.\n\n(b) A **dual bar chart**. The boys' and girls' bars stand side by side for each CCA, both starting from 0, so you can compare their heights directly.\n\nA single pie chart only shows how *one* whole is split into parts. To show boys and girls in four CCAs it would need eight slices, which are hard to compare, and it shows proportions rather than the actual numbers.",
           markScheme: [
             { point: "(a) Compound (stacked) bar chart, because the height of each bar shows the total", keywords: ["compound", "stacked", "total", "height"] },
             { point: "(b) Dual bar chart, because the bars side by side make boys and girls easy to compare", keywords: ["dual", "side by side", "side-by-side", "next to"] },
             {
-              point: "A pie chart shows only one whole split into parts (proportions), not two groups or actual numbers",
+              point: "Gives a good reason against the pie chart, e.g. it shows proportions of one whole, not actual numbers, or it would need eight slices, which are hard to compare",
               keywords: ["one whole", "proportion", "parts", "two groups", "only one", "actual numbers", "fraction"],
             },
           ],
@@ -1157,7 +1147,7 @@ export const practice: TopicPractice = {
           hints: [
             "In which kind of bar chart does the height of the whole bar show a total?",
             "In which kind do the two groups' bars stand next to each other?",
-            "What does one pie chart show? Can it show boys *and* girls for each CCA?",
+            "What does one pie chart show? How many slices would it need to show boys *and* girls for each CCA?",
           ],
           strategy: "Ask what the reader needs to see",
         },
@@ -1312,14 +1302,14 @@ export const practice: TopicPractice = {
             "Jun wants to know how adults in Singapore travel to work. At 8 am on a Monday he stands at an exit of Raffles Place MRT station and asks 500 people how they got there. 90% say MRT. Jun says, \"My sample is big, so I'm confident that 90% of Singapore's workers travel by MRT.\"\n\nGive **two** reasons why his conclusion is unreliable, explain why the size of his sample doesn't fix the problem, and describe a better way to choose his sample.",
           marks: 4,
           modelAnswer:
-            "1. **Place bias:** everyone he asks is at an MRT station, so MRT users are hugely over-represented. People who drive, cycle, take the bus or walk to work never pass that exit.\n2. **Time bias:** he only asks people at 8 am on one weekday in the city centre, so he misses shift workers, people who work from home, people who start at other times and people who work in other parts of Singapore.\n3. A bigger sample chosen the same way is just as biased: 500 people leaving an MRT station still only tell you about people leaving an MRT station. Size helps only once the method is fair.\n4. **Better:** give every worker in Singapore a chance of being chosen, for example by randomly selecting households from a list of addresses across every area (or a stratified sample by region), and asking each worker how they usually travel to work.",
+            "1. **Place bias:** everyone he asks is at an MRT station, so MRT users are hugely over-represented. People who drive, cycle, take the bus or walk to work are much less likely to be at that exit.\n2. **Time bias:** he only asks people at 8 am on one weekday in the city centre, so he misses shift workers, people who work from home, people who start at other times and people who work in other parts of Singapore.\n3. A bigger sample chosen the same way is just as biased: 500 people leaving an MRT station still only tell you about people leaving an MRT station. Size helps only once the method is fair.\n4. **Better:** give every worker in Singapore a chance of being chosen, for example by randomly selecting households from a list of addresses across every area (or a stratified sample by region), and asking each worker how they usually travel to work.",
           markScheme: [
             {
-              point: "Place bias: he only asks people at an MRT station, so MRT users are over-represented",
+              point: "One valid reason, e.g. place: he only asks people at an MRT station, so MRT users are over-represented",
               keywords: ["station", "location", "place", "over-represented", "only mrt", "mrt users"],
             },
             {
-              point: "Time or area bias: one time, one day, one city-centre place misses many workers",
+              point: "A second, different reason, e.g. time (only 8 am on one Monday, so shift workers are missed) or area (only the city centre)",
               keywords: ["8 am", "time", "monday", "one day", "shift", "city", "raffles place", "other times"],
             },
             {
@@ -1327,7 +1317,7 @@ export const practice: TopicPractice = {
               keywords: ["still biased", "size", "big", "large", "doesn't fix", "does not fix", "method"],
             },
             {
-              point: "Better: a random (or stratified) sample of workers across all of Singapore",
+              point: "Better method, e.g. a random (or stratified) sample of workers across all of Singapore, or asking in many different places and at different times",
               keywords: ["random", "stratified", "across singapore", "whole population", "different places", "different times", "list"],
             },
           ],
@@ -1505,7 +1495,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "States that it is always true", keywords: ["always"] },
         {
-          point: "Writes the combined fraction as total football fans ÷ total pupils (a weighted average of the two fractions)",
+          point: "Writes the combined fraction as total football fans ÷ total pupils (a weighted average), or explains that combining the classes is like mixing two strengths",
           keywords: ["weighted", "combined", "total", "m + n", "pm + qn", "average"],
         },
         {
@@ -1667,7 +1657,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "statistics-ch-q08",
       question:
-        "A newspaper infographic shows rice imports as two cubes. The 2015 cube has edges 2 cm long and stands for 16 thousand tonnes. The 2025 cube has edges 3 cm long. The newspaper says the **volumes** of the cubes are in proportion to the imports. How many thousand tonnes does the 2025 cube stand for?",
+        "A newspaper infographic shows rice imports as two cubes. The 2015 cube has edges 2 cm long and stands for 16 thousand tonnes. The 2025 cube has edges 3 cm long. The newspaper says the **volumes** of the cubes are in proportion to the imports. How many thousand tonnes does the 2025 cube stand for? (For 16 thousand tonnes you would type 16.)",
       answer: { type: "number", value: 54, display: "54 thousand tonnes" },
       traps: [
         {
@@ -1756,7 +1746,7 @@ export const practice: TopicPractice = {
         "An infographic says: \"80% of car accidents happen within 8 km of home. So it's safer to drive long distances!\"\n\nSpot the flaw in this argument. Explain what extra information you would need to decide whether driving near home really is more dangerous.",
       marks: 3,
       modelAnswer:
-        "The flaw: most driving happens close to home. Almost every journey starts or ends near home, so most of the kilometres driven are within 8 km of home. You would expect most accidents to happen there even if those roads were no more dangerous at all.\n\nThe 80% counts accidents, but ignores how much driving happens in each zone. To compare fairly you need a **rate**: for example, the number of accidents per million kilometres driven (or per journey) near home and far from home.\n\nExample: if 90% of all driving is within 8 km of home but only 80% of accidents are, then driving near home is actually *safer* per kilometre than driving far away.",
+        "The flaw: a lot of driving happens close to home. Almost every journey starts or ends near home, so a very large share of all driving is within 8 km of home. You would expect a very large share of accidents there too, even if those roads were no more dangerous at all.\n\nThe 80% counts accidents, but ignores how much driving happens in each zone. To compare fairly you need a **rate**: for example, the number of accidents per million kilometres driven (or per journey) near home and far from home.\n\nExample: if 90% of all driving is within 8 km of home but only 80% of accidents are, then driving near home is actually *safer* per kilometre than driving far away.",
       markScheme: [
         {
           point: "Most driving (or most journeys) happens near home, so most accidents would happen there anyway",
@@ -1767,7 +1757,7 @@ export const practice: TopicPractice = {
           keywords: ["rate", "per km", "per kilometre", "per journey", "per hour", "amount of driving", "how much driving", "proportion"],
         },
         {
-          point: "Shows with an example or reasoning that the claim doesn't follow (e.g. 90% of driving but 80% of accidents)",
+          point: "Says to compare that rate near home with the rate far from home, or shows with an example or reasoning that the claim doesn't follow (e.g. 90% of driving but 80% of accidents)",
           keywords: ["90%", "compare", "doesn't follow", "does not mean", "safer", "more dangerous", "example"],
         },
       ],

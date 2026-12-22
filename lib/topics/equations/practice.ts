@@ -161,7 +161,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "equations-quiz-q08",
       question: "Solve {{5x - 4 >= 2x + 11}}. Type your answer as an inequality, such as x < 2 (type ≥ as >=).",
-      answer: { type: "text", accept: ["x>=5", "5<=x"], display: "{{x >= 5}}" },
+      answer: { type: "text", accept: ["x>=5","5<=x","x=>5","5=<x"], display: "{{x >= 5}}" },
       solution: [
         "Subtract 2x from both sides: {{3x - 4 >= 11}}.",
         "Add 4 to both sides: {{3x >= 15}}.",
@@ -228,12 +228,12 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Says Arjun is wrong / it is only sometimes true", keywords: ["not always", "sometimes", "wrong", "not true", "not right", "incorrect"] },
         {
-          point: "Gives an example with no solution (same x-coefficient, different numbers, e.g. 2x + 1 = 2x + 5)",
-          keywords: ["no solution", "impossible", "1 = 5", "never", "false"],
+          point: "Gives an example that does not have exactly one solution: no solution (e.g. 2x + 1 = 2x + 5) OR infinitely many solutions (e.g. 2(x + 3) = 2x + 6)",
+          keywords: ["no solution","impossible","1 = 5","never","false","infinitely many","every","identity","any value"],
         },
         {
-          point: "Gives an example with infinitely many solutions (an identity), or explains that this happens when the x-coefficients are equal",
-          keywords: ["infinitely many", "every", "identity", "any value", "same coefficient", "cancel"],
+          point: "Explains why: the x-terms are the same on both sides, so they cancel and leave something never true or always true; OR gives an example of the other kind as well",
+          keywords: ["cancel","same coefficient","same x-coefficient","coefficients are equal","coefficients are the same","infinitely many","every","identity","any value"],
         },
       ],
       commonError: "Only trying equations with different x-coefficients — those always do have exactly one solution.",
@@ -763,14 +763,14 @@ export const practice: TopicPractice = {
           modelAnswer:
             "(a) Let the smallest integer be n. The next two are n + 1 and n + 2. Their sum is {{n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)}}. Since n + 1 is an integer, the sum is 3 times an integer — a multiple of 3.\n\n(b) 100 is not a multiple of 3 (100 ÷ 3 = 33 remainder 1), so by part (a) it can't be the sum. Using algebra: {{3n + 3 = 100}} gives {{3n = 97}} and {{n = 97/3}}, which is not an integer — so no three consecutive integers work.",
           markScheme: [
-            { point: "Writes the integers as n, n + 1, n + 2 and the sum as 3n + 3", keywords: ["n + 1", "n+1", "n + 2", "3n + 3", "3n+3"] },
+            { point: "Writes the three consecutive integers with a letter (n, n + 1, n + 2, or m − 1, m, m + 1) and adds them to get 3n + 3 (or 3m)", keywords: ["n + 1","n+1","n + 2","3n + 3","3n+3","m + 1","m+1","3m"] },
             {
-              point: "Shows 3n + 3 = 3(n + 1), so the sum is a multiple of 3",
-              keywords: ["3(n + 1)", "3(n+1)", "factor", "multiple of 3", "divisible by 3"],
+              point: "Shows the sum is 3 × an integer, e.g. 3n + 3 = 3(n + 1) (or 3m), so it is a multiple of 3",
+              keywords: ["3(n + 1)","3(n+1)","factor","multiple of 3","divisible by 3","3m"],
             },
             {
-              point: "Explains 100 is not a multiple of 3 (or 3n + 3 = 100 gives {{n = 97/3}}, not an integer)",
-              keywords: ["97/3", "not a multiple", "not divisible", "not an integer", "remainder", "32.3"],
+              point: "Explains 100 is not a multiple of 3 (or 3n + 3 = 100 gives {{n = 97/3}}, or 3m = 100 gives {{m = 100/3}}, which is not an integer)",
+              keywords: ["97/3","100/3","not a multiple","not divisible","not an integer","remainder","32.3","33.3"],
             },
           ],
           solutions: [
@@ -833,8 +833,8 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "equations-p2-q03",
-          question: "A lift can safely carry a load of at most 900 kg. Write an inequality for the load, L kg, that the lift can carry. (Type ≤ as <=.)",
-          answer: { type: "text", accept: ["L<=900", "900>=L", "L<=900kg", "900kg>=L", "0<=L<=900", "0<L<=900"], display: "{{L <= 900}}" },
+          question: "A lift can safely carry a load of at most 900 kg. Write an inequality for the load, L kg, that the lift can carry. (You can type ≤ as <= and ≥ as >=.)",
+          answer: { type: "text", accept: ["L<=900","900>=L","L<=900kg","900kg>=L","0<=L<=900","0<L<=900","L=<900","900=>L"], display: "{{L <= 900}}" },
           solution: ["'At most 900' means 900 or less — exactly 900 kg is allowed.", "So use 'less than or equal to': {{L <= 900}}."],
           traps: [
             { spec: { type: "text", accept: ["L<900", "900>L"] }, feedback: "'At most 900' means 900 kg itself is allowed, so use ≤ (type <=)." },
@@ -1283,7 +1283,7 @@ export const practice: TopicPractice = {
             },
             { point: "Solves to m < 150 (or m = 150), e.g. via 0.08m < 12", keywords: ["0.08m", "0.08", "150"] },
             {
-              point: "Concludes: A is cheaper below 150 minutes, both cost $36 at exactly 150, B is cheaper above 150",
+              point: "Concludes that Plan A is cheaper for fewer than 150 minutes, and that at the boundary (exactly 150 minutes) both plans cost the same",
               keywords: ["fewer than 150", "less than 150", "36", "same", "equal", "more than 150"],
             },
           ],
@@ -1560,7 +1560,7 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "equations-ch-q07",
       question:
-        "Ethan writes:\n\n    {{3(x - 2) = 5(x - 2)}}\n    Divide both sides by (x − 2):\n    {{3 = 5}}\n\n'That's impossible, so this equation has no solution.'\n\nFind the flaw in Ethan's argument, then solve the equation correctly.",
+        "Ethan writes:\n\n    {{3(x - 2) = 5(x - 2)}}\n    Divide both sides by (x − 2):\n    {{3 = 5}}\n\n'That's impossible, so this equation has no solution.'\n\nFind the flaw in Ethan's argument, then solve the equation correctly and check your answer.",
       marks: 3,
       modelAnswer:
         "Ethan divided both sides by {{x - 2}}. That is only allowed if {{x - 2}} is not zero — you can never divide by 0. If x = 2, then {{x - 2 = 0}}, so his step throws away exactly the solution.\n\nCorrect method: expand both sides: {{3x - 6 = 5x - 10}}. Subtract 3x and add 10: {{4 = 2x}}, so {{x = 2}}.\n\nCheck: 3 × (2 − 2) = 0 and 5 × (2 − 2) = 0 ✓. In fact Ethan's working shows that for any x ≠ 2 the equation would need 3 = 5, which is false — so x = 2 is the **only** solution.",
@@ -1569,8 +1569,8 @@ export const practice: TopicPractice = {
           point: "Identifies that dividing by (x − 2) is not allowed when x − 2 = 0 (you cannot divide by zero)",
           keywords: ["zero", "divide by 0", "dividing by 0", "divide by zero", "dividing by zero", "x - 2 = 0", "x − 2 = 0"],
         },
-        { point: "Solves correctly: 3x − 6 = 5x − 10, so 4 = 2x and x = 2", keywords: ["3x - 6", "3x − 6", "5x - 10", "5x − 10", "x = 2", "x=2"] },
-        { point: "Checks: both sides are 0 when x = 2 (and it is the only solution)", keywords: ["both sides", "0 = 0", "only solution", "check"] },
+        { point: "Solves correctly to get x = 2, by expanding (3x − 6 = 5x − 10, so 4 = 2x) or another valid method, e.g. 0 = 2(x − 2)", keywords: ["3x - 6", "3x − 6", "5x - 10", "5x − 10", "x = 2", "x=2"] },
+        { point: "Checks the answer: when x = 2, both sides equal 0", keywords: ["both sides", "0 = 0", "only solution", "check"] },
       ],
       solutions: [
         {

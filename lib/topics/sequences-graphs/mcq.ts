@@ -780,7 +780,7 @@ export const mcqPapers: Paper[] = [
         options: ["About 4900", "About 60", "About 490", "About 49"],
         answerIndex: 2,
         explanation:
-          "Round 9.8 to 10: 10 × 50 = 500, and taking off about 4 gives roughly 490 (the exact value is 485.9). About 4900 is a place-value slip — it uses 98 × 50. About 60 adds 9.8 and 50 instead of multiplying. About 49 multiplies by 5 instead of 50.",
+          "Round 9.8 to 10: 10 × 50 = 500, and taking off about 4 gives 496. That is a little too big, because 9.8 was rounded up, so the best choice is about 490 (the exact value is 485.9). About 4900 is a place-value slip — it uses 98 × 50. About 60 adds 9.8 and 50 instead of multiplying. About 49 multiplies by 5 instead of 50.",
         difficulty: "core",
         guideRef: "using-nth-term",
         hints: ["Round 9.8 to a friendly number.", "10 × 50 = 500.", "Now take off about 4 and pick the closest option."],
@@ -912,7 +912,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Hana is wrong. Multiplying by a number between 0 and 1, such as {{1/2}}, makes each term smaller: 64, 32, 16, 8, … (and multiplying by −2 makes the terms flip between positive and negative). 'Multiplying always makes numbers bigger' is only true for positive numbers multiplied by something greater than 1. 'Always get smaller' is wrong too: 3, 6, 12, 24 grows. Whether terms grow has nothing to do with a sequence being arithmetic or geometric.",
+          "Hana is wrong. Multiplying by a number between 0 and 1, such as {{1/2}}, makes each term smaller: 64, 32, 16, 8, … (and multiplying by −2 makes the terms flip between positive and negative). 'Multiplying always makes numbers bigger' is not true: a positive number gets bigger only when you multiply it by something greater than 1. 'Always get smaller' is wrong too: 3, 6, 12, 24 grows. Whether terms grow has nothing to do with a sequence being arithmetic or geometric.",
         difficulty: "core",
         guideRef: "special-sequences",
         hints: [
@@ -1472,7 +1472,7 @@ export const mcqPapers: Paper[] = [
         options: ["120", "105", "15", "128"],
         answerIndex: 0,
         explanation:
-          "Each step adds 8 (the coefficient of n), and from the 35th term to the 50th term is 50 − 35 = 15 steps, so the increase is 15 × 8 = 120. Check by working out both terms: (8 × 50 − 15) − (8 × 35 − 15) = 385 − 265 = 120 ✓. 105 works out 15 × 8 − 15, mistakenly subtracting the −15 even though it cancels out when taking the difference. 15 is the gap in positions rather than terms. 128 counts 16 steps instead of 15.",
+          "Each step adds 8 (the coefficient of n), and from the 35th term to the 50th term is 50 − 35 = 15 steps, so the increase is 15 × 8 = 120. Check by working out both terms: (8 × 50 − 15) − (8 × 35 − 15) = 385 − 265 = 120 ✓. 105 works out 15 × 8 − 15, wrongly bringing in the '− 15' from the rule even though it cancels out when you take the difference. 15 is the gap in positions rather than terms. 128 counts 16 steps instead of 15.",
         difficulty: "core",
         guideRef: "using-nth-term",
         hints: [

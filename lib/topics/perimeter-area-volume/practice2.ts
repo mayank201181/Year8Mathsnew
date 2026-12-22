@@ -409,11 +409,11 @@ export const morePapers: Paper[] = [
             keywords: ["9000", "1000", "litre"],
           },
           {
-            point: "Finds the rise of 6 cm, or the empty space of 7500 cm³ (7.5 litres)",
-            keywords: ["6 cm", "rise", "7500", "7.5", "space"],
+            point: "Finds the rise of 6 cm, or the empty space of 7500 cm³ (7.5 litres), or the total of 45 + 9 = 54 litres to compare with a full tank of 52.5 litres",
+            keywords: ["6 cm","rise","7500","7.5","space","54","52.5","52 500","52500"],
           },
           {
-            point: "Correct conclusion: 36 cm is more than 35 cm (or 9 L > 7.5 L), so it overflows and Ravi is wrong",
+            point: "Correct conclusion: 36 cm is more than 35 cm (or 9 L > 7.5 L, or 54 L > 52.5 L), so it overflows and Ravi is wrong",
             keywords: ["36", "overflow", "spill", "wrong", "more than", "1.5"],
           },
         ],
@@ -480,7 +480,7 @@ export const morePapers: Paper[] = [
         id: "perimeter-area-volume-p3-q15",
         question:
           "A community garden collects rainwater in a cylindrical tank with radius 0.5 m and height 1.2 m. How many litres does the tank hold when full? Use the π button on your calculator, and remember that 1 m³ = 1000 litres. Give your answer to the nearest litre.",
-        answer: { type: "number", value: 942, tolerance: 1, display: "942 litres" },
+        answer: { type: "number", value: 942, tolerance: 0.5, display: "942 litres" },
         traps: [
           {
             spec: { type: "number", value: 3770, tolerance: 2 },
@@ -668,14 +668,14 @@ export const morePapers: Paper[] = [
         diagram: `<svg viewBox="0 0 420 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="End view of a trough: an upside-down isosceles triangle 40 cm wide across the top and 30 cm deep. Water fills the bottom of the triangle to a depth of 15 cm."><rect x="0" y="0" width="420" height="250" fill="#ffffff"/><polygon points="90,40 330,40 210,220" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><polygon points="150,130 270,130 210,220" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/><text x="210" y="30" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2937">40 cm</text><text x="210" y="162" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2937">water</text><line x1="350" y1="40" x2="350" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="344" y1="40" x2="356" y2="40" stroke="#334155" stroke-width="1.5"/><line x1="344" y1="220" x2="356" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="333" y1="40" x2="344" y2="40" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/><line x1="216" y1="220" x2="344" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/><text x="360" y="134" font-size="13" font-family="sans-serif" fill="#1f2937">30 cm</text><line x1="100" y1="130" x2="100" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="94" y1="130" x2="106" y2="130" stroke="#334155" stroke-width="1.5"/><line x1="94" y1="220" x2="106" y2="220" stroke="#334155" stroke-width="1.5"/><line x1="106" y1="130" x2="147" y2="130" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/><line x1="106" y1="220" x2="204" y2="220" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/><text x="92" y="180" font-size="13" font-family="sans-serif" text-anchor="end" fill="#1f2937">15 cm</text><text x="210" y="243" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#334155">end view of the trough</text></svg>`,
         marks: 4,
         modelAnswer:
-          "Arjun is wrong: the trough is only a quarter full.\n\nThe sloping sides are straight, so halfway up from the bottom point the trough is half as wide as it is at the top. The water's surface is therefore half of 40 cm = 20 cm wide.\n\nTrough cross-section: {{1/2 * 40 * 30 = 600}} cm². Water cross-section: {{1/2 * 20 * 15 = 150}} cm², which is {{1/4}} of 600.\n\nThe water runs the whole 200 cm length of the trough, so its volume is 150 × 200 = 30 000 cm³ = **30 litres**. The full trough holds 600 × 200 = 120 000 cm³ = 120 litres, so it is a quarter full, not half full.\n\nHalving the depth also halves the width, so the cross-section's area is multiplied by {{1/2 * 1/2 = 1/4}}. Arjun's idea only works when the sides are vertical, as in a cuboid tank.",
+          "Arjun is wrong: the trough is only a quarter full.\n\nThe sloping sides are straight, so halfway up from the bottom point the trough is half as wide as it is at the top. The water's surface is therefore half of 40 cm = 20 cm wide.\n\nTrough cross-section: {{1/2 * 40 * 30 = 600}} cm². Water cross-section: {{1/2 * 20 * 15 = 150}} cm², which is {{1/4}} of 600.\n\nThe water runs the whole 200 cm length of the trough, so its volume is 150 × 200 = 30 000 cm³ = **30 litres**. The full trough holds 600 × 200 = 120 000 cm³ = 120 litres, so it is a quarter full, not half full.\n\nHalving the depth also halves the width, so the cross-section's area is multiplied by {{1/2 * 1/2 = 1/4}}. Arjun's idea works when the sides are vertical, as in a cuboid tank, but not when they slope inwards like this.",
         markScheme: [
           {
-            point: "The water's surface is 20 cm wide (half of 40 cm), because the sides are straight",
+            point: "The water's surface is 20 cm wide (half of 40 cm), because the sides are straight — or: the end can be cut into 4 identical triangles and the water fills one",
             keywords: ["20", "half as wide", "halfway", "width", "half of 40"],
           },
           {
-            point: "Cross-section areas: 600 cm² for the trough and 150 cm² for the water",
+            point: "Cross-section areas: 600 cm² for the trough and 150 cm² for the water — or: the water is a quarter of the 600 cm²",
             keywords: ["600", "150"],
           },
           {
@@ -683,7 +683,7 @@ export const morePapers: Paper[] = [
             keywords: ["30000", "30 000", "30 litres", "30 l", "120"],
           },
           {
-            point: "Conclusion: only a quarter full, not half, so Arjun is wrong — the depth and the width are both halved",
+            point: "Conclusion: the trough is only a quarter full (30 of 120 litres), not half full, so Arjun is wrong",
             keywords: ["quarter", "1/4", "wrong", "not half", "both", "width"],
           },
         ],
@@ -706,7 +706,7 @@ export const morePapers: Paper[] = [
             ],
           },
         ],
-        commonError: "Assuming half the depth means half the volume. That only works when the sides are vertical, like a cuboid tank — here the water is narrower as well as shallower.",
+        commonError: "Assuming half the depth means half the volume. That works when the sides are vertical, like a cuboid tank, but here the water is narrower as well as shallower.",
         difficulty: "challenge",
         guideRef: "volume",
         hints: [
@@ -824,15 +824,7 @@ export const morePapers: Paper[] = [
           "A solid has these three views:\n\n- **Plan** (from above): a rectangle with a line along its middle.\n- **Front elevation**: a rectangle.\n- **Side elevation**: an isosceles triangle.\n\nName the solid.",
         answer: {
           type: "text",
-          accept: [
-            "triangular prism",
-            "a triangular prism",
-            "triangle prism",
-            "triangular-based prism",
-            "triangular based prism",
-            "isosceles triangular prism",
-            "an isosceles triangular prism",
-          ],
+          accept: ["triangular prism","a triangular prism","the triangular prism","triangular-prism","triangle prism","a triangle prism","triangle-prism","triangular-based prism","triangular based prism","triangle-based prism","triangle based prism","a triangular-based prism","a triangle-based prism","isosceles triangular prism","an isosceles triangular prism"],
           display: "triangular prism",
         },
         traps: [
@@ -845,7 +837,7 @@ export const morePapers: Paper[] = [
           },
           {
             spec: { type: "text", accept: ["cuboid", "a cuboid"] },
-            feedback: "A cuboid looks like a rectangle from every direction. The triangle in the side view rules it out.",
+            feedback: "A cuboid's plan and elevations are all rectangles. The triangle in the side view rules it out.",
           },
         ],
         solution: [
@@ -1058,11 +1050,11 @@ export const morePapers: Paper[] = [
             keywords: ["2n", "each end", "always even", "double"],
           },
           {
-            point: "E = 3n (n + n + n)",
-            keywords: ["3n", "n + n + n", "joining"],
+            point: "Counts edges correctly: E = 3n (n + n + n), or finds them for one prism, e.g. 3 + 3 + 3 = 9 for a triangular prism",
+            keywords: ["3n","n + n + n","joining","9","15"],
           },
           {
-            point: "Counterexample: a triangular prism has 9 edges (odd), so Priya is wrong about edges",
+            point: "Shows that the number of edges can be odd (e.g. 9 for a triangular prism, or 3n when n is odd), so Priya is wrong about edges",
             keywords: ["9", "15", "triangular", "pentagonal", "odd", "wrong"],
           },
         ],
@@ -1155,7 +1147,7 @@ export const morePapers: Paper[] = [
             keywords: ["150", "1350"],
           },
           {
-            point: "9 times as much (3 × 3), because both lengths are scaled, so Marcus is wrong",
+            point: "It needs 9 times as much paper (1350 ÷ 150 = 9, or 3 × 3 = 9), not 3 times, so Marcus is wrong",
             keywords: ["9", "nine", "3 × 3", "3 x 3", "squared", "both", "wrong"],
           },
         ],
@@ -1175,7 +1167,7 @@ export const morePapers: Paper[] = [
         id: "perimeter-area-volume-p4-q15",
         question:
           "A tin of chickpeas is a cylinder with a diameter of 8 cm and a height of 12 cm. Use the π button on your calculator.\n\n1. Find the volume of the tin, in cm³.\n2. A paper label covers the whole curved surface, with no overlap. Find the area of the label, in cm².\n\nGive the volume, then the label area, both to the nearest whole number.",
-        answer: { type: "list", values: [603, 302], ordered: true, tolerance: 1, display: "603 cm³, 302 cm²" },
+        answer: { type: "list", values: [603, 302], ordered: true, tolerance: 0.5, display: "603 cm³, 302 cm²" },
         traps: [
           {
             spec: { type: "list", values: [2413, 603], ordered: true, tolerance: 1 },
@@ -1191,7 +1183,7 @@ export const morePapers: Paper[] = [
           "Volume = {{pi * 4^2 * 12 = 192 pi}} = 603.18… ≈ 603 cm³.",
           "Unrolled, the label is a rectangle {{2 pi r}} wide and 12 cm tall: {{2 * pi * 4 * 12 = 96 pi}} = 301.59… ≈ 302 cm².",
         ],
-        commonError: "Using the diameter as the radius.",
+        commonError: "Using the diameter as the radius, or rounding 301.59… down to 301. It is nearer to 302.",
         difficulty: "core",
         guideRef: "cylinders",
         hints: [

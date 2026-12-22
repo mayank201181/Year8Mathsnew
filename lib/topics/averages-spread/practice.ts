@@ -203,11 +203,11 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "States that it is always true", keywords: ["always"] },
         {
-          point: "Uses totals: the new total is the old total plus the new value, now shared between one more value (or the 'extra above the mean gets shared out' idea)",
-          keywords: ["total", "n + 1", "n+1", "shared", "share", "extra", "above the mean"],
+          point: "Uses totals: the new total is the old total plus the new value, now shared between one more value (or the 'extra above the mean gets shared out' idea, or a balance-point argument)",
+          keywords: ["total","n + 1","n+1","shared","share","extra","above the mean","balance"],
         },
         {
-          point: "Concludes with a general reason that the new mean is the old mean plus a positive amount (such as {{m + d/(n+1)}}), so it goes up",
+          point: "Concludes with a general reason why the mean must go up, e.g. the new mean is the old mean plus a positive amount (such as {{m + d/(n+1)}})",
           keywords: ["d/(n+1)", "bigger", "increases", "goes up", "greater", "positive"],
         },
       ],
@@ -559,7 +559,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "averages-spread-p1-q15",
           question:
-            "Seven friends spent these amounts at a book fair:\n\n$20, $25, $22, $18, $25, $24, $150\n\nWhich average best represents what a typical friend spent: the mean, the median or the mode? Explain your choice, using the numbers.",
+            "Seven friends spent these amounts at a book fair:\n\n$20, $25, $22, $18, $25, $24, $150\n\nWhich average best represents what a typical friend spent: the mean, the median or the mode? Explain your choice, using the numbers, and say why each of the other two is less suitable.",
           marks: 3,
           modelAnswer:
             "The **median** is best. In order the amounts are $18, $20, $22, $24, $25, $25, $150, so the median is $24.\n\nThe $150 is an outlier. It drags the mean up to 284 ÷ 7 ≈ $40.57, which is more than six of the seven friends spent, so the mean is not typical.\n\nThe mode, $25, only comes from two friends and sits at the top end of the normal amounts, so it is less representative than the median.",
@@ -569,7 +569,7 @@ export const practice: TopicPractice = {
               point: "Explains that $150 is an outlier that drags the mean up (to about $40.57, more than six of the seven spent)",
               keywords: ["outlier", "150", "40.57", "40.6", "drags", "pulls", "higher than", "more than"],
             },
-            { point: "Comments on the mode ($25 comes from only two friends, at the top of the typical values)", keywords: ["mode", "25", "only two", "twice"] },
+            { point: "Gives a reason why the mode, $25, is less suitable, e.g. only two friends spent it, or it is at the top end of the usual amounts", keywords: ["mode", "25", "only two", "twice"] },
           ],
           commonError: "Choosing the mean 'because it uses all the values'. Here, using every value is exactly the problem.",
           difficulty: "core",
@@ -642,7 +642,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Total for 8A = 30 × 70 = 2100. Total for 8B = 10 × 80 = 800. Total for all 40 pupils = 2900, so the true mean is 2900 ÷ 40 = **72.5**.\n\nSiti averaged the two averages, which treats the classes as if they were the same size. 8A has three times as many pupils, so its mean of 70 should count three times as much, pulling the combined mean towards 70.\n\nHer method only works when the two classes have the same number of pupils.",
           markScheme: [
-            { point: "Finds the class totals 2100 and 800 (combined total 2900)", keywords: ["2100", "800", "2900"] },
+            { point: "Uses a valid method: finds the class totals 2100 and 800 (combined total 2900), or weights the two means (e.g. the mean is a quarter of the way from 70 to 80, because 8A has three times as many pupils)", keywords: ["2100","800","2900","quarter","three times","1 : 3","3 : 1","balance"] },
             { point: "Correct combined mean 72.5", keywords: ["72.5"] },
             {
               point: "Explains the flaw: the classes are different sizes, so you can't just average the averages; it works only when the classes are the same size",
@@ -779,7 +779,7 @@ export const practice: TopicPractice = {
           id: "averages-spread-p2-q03",
           question:
             "Siti asks 30 classmates for their favourite hawker dessert: chendol, ice kacang, tau huay or pulut hitam. Which average (mean, median or mode) is the only one she can find for this data? Type its name.",
-          answer: { type: "text", accept: ["mode", "the mode"], display: "the mode" },
+          answer: { type: "text", accept: ["mode","the mode","modal","mode average","the mode average","modal average"], display: "the mode" },
           solution: [
             "The data are names of desserts, not numbers.",
             "You can't add names (so no mean) and they have no natural order (so no median).",
@@ -904,7 +904,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "frequency-tables",
           hints: [
-            "How many people live on this floor altogether?",
+            "How many people live in this block altogether?",
             "Multiply each value by its frequency and add.",
             "Divide by 40, then round to 1 decimal place.",
           ],
@@ -1075,7 +1075,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "1: mode, because sizes are categories / it gives the most popular size", keywords: ["mode", "most common", "most popular", "categories"] },
             { point: "2: median, because the mansion is an outlier that would distort the mean", keywords: ["median", "outlier", "mansion", "distort", "pull", "drag"] },
-            { point: "3: mean, because there are no outliers and it uses all the values", keywords: ["mean", "all the values", "every value", "no outliers"] },
+            { point: "3: mean, because there are no outliers, or because it uses all the values", keywords: ["mean", "all the values", "every value", "no outliers"] },
           ],
           commonError: "Choosing the mean every time 'because it's the most accurate'. It is only reliable when there are no outliers.",
           difficulty: "core",
@@ -1097,8 +1097,8 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Compares the averages in context: Year 7 slept longer on average (9.1 vs 8.4 hours)", keywords: ["on average", "9.1", "8.4", "longer", "more sleep", "mean"] },
             { point: "Compares the spread in context: Year 7 more consistent (range 1.2 vs 3.5 hours)", keywords: ["consistent", "1.2", "3.5", "range", "spread", "varied", "variable"] },
-            { point: "Sample size: only 6 Year 7 pupils is too small to be representative", keywords: ["6", "six", "small", "sample", "not representative"] },
-            { point: "'Always' is too strong: averages describe typical values; individual pupils' data overlap", keywords: ["always", "some", "overlap", "every", "not all", "individual"] },
+            { point: "One valid reason, e.g. sample size: only 6 Year 7 pupils is too small to be representative", keywords: ["6", "six", "small", "sample", "not representative"] },
+            { point: "A second, different valid reason, e.g. 'always' is too strong, because averages describe typical values and individual pupils' data overlap; or the difference in means (0.7 hours) is small compared with the spread; or only school nights were asked about", keywords: ["always","some","overlap","every","not all","individual","0.7","small difference","school night"] },
           ],
           commonError: "Only quoting the numbers, or only criticising the conclusion without making the comparisons first.",
           difficulty: "core",
@@ -1210,7 +1210,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "A valid set with mean, median and mode 10 and range 4, checked", keywords: ["8, 10, 10, 10, 12", "range 4", "50"] },
             { point: "A valid set with mean, median and mode 10 and range 20, checked", keywords: ["0, 10, 10, 10, 20", "range 20", "1, 8, 10, 10, 21"] },
-            { point: "Explains that the same averages can hide very different spread, so a measure of spread is also needed", keywords: ["spread", "consistent", "range", "variation", "different"] },
+            { point: "Explains that data sets with the same averages can have very different spreads (which is why a measure of spread is needed too)", keywords: ["spread", "consistent", "range", "variation", "different"] },
           ],
           commonError: "Making a set with range 20 but forgetting to check that the total is still 50.",
           difficulty: "challenge",
@@ -1381,7 +1381,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "averages-spread-ch-q05",
       question:
-        "Nine quiz scores are shown, but three leaves have been smudged and replaced by the letters a, b and c. The leaves on each row are still in order. Key: 2 | 4 means 24.\n\n| Stem | Leaves |\n|---|---|\n| 1 | 3 7 a |\n| 2 | 2 b 6 |\n| 3 | 0 c 9 |\n\nThe median is 25, the mean is 25 and the mode is 17. Find the three hidden scores.",
+        "Nine quiz scores are shown, but three leaves have been smudged and replaced by the letters a, b and c. The leaves on each row are still in order. Key: 2 | 4 means 24.\n\n| Stem | Leaves |\n|---|---|\n| 1 | 3 7 a |\n| 2 | 2 b 6 |\n| 3 | 0 c 9 |\n\nThe median is 25, the mean is 25 and the mode is 17. Find the three hidden scores. (Give each whole score, not just its leaf.)",
       answer: { type: "list", values: [17, 25, 36], display: "17, 25, 36" },
       solution: [
         "Median: with 9 values the median is the 5th, which is the middle leaf of stem 2. So 2 | b = 25 and b = 5 (which fits between 2 and 6 ✓).",
@@ -1533,8 +1533,8 @@ export const practice: TopicPractice = {
         "(a) Nine pupils score 10 and one pupil scores 0. The total is 90, so the mean is 90 ÷ 10 = 9. The nine pupils who scored 10 are all above the mean of 9. One very low score drags the mean below everyone else.\n\n(b) Let the mean be m. By the definition of the mean, the total of the 10 scores is exactly 10 × m. If every score were bigger than m, the total would be bigger than 10 × m. That contradicts the total being exactly 10 × m, so at least one pupil must score at or below the mean.",
       markScheme: [
         { point: "A valid example with 9 of the 10 scores above the mean, with the mean worked out", keywords: ["example", "mean", "nine", "9", "above the mean"] },
-        { point: "Uses the fact that the total of the scores is exactly 10 × the mean", keywords: ["total", "10 × mean", "10m", "mean × 10", "sum"] },
-        { point: "Concludes by contradiction: if all were above the mean, the total would be more than 10 × the mean, which is impossible", keywords: ["contradiction", "impossible", "more than", "cannot", "can't"] },
+        { point: "Uses a correct fact about the mean: the total of the scores is exactly 10 × the mean, or the amounts above the mean exactly balance the amounts below it", keywords: ["total","10 × mean","10m","mean × 10","sum","balance","cancel"] },
+        { point: "Concludes correctly: if all were above the mean, the total would be more than 10 × the mean (or there would be nothing below the mean to balance the amounts above it), which is impossible", keywords: ["contradiction","impossible","more than","cannot","can't","nothing below"] },
       ],
       solutions: [
         {
@@ -1566,7 +1566,7 @@ export const practice: TopicPractice = {
       modelAnswer:
         "(a) In the ordered list, the median sits in the middle: there are the same number of values on each side of it. Removing the smallest value takes one value off the bottom end, and removing the largest takes one value off the top end. Each side loses exactly one value, so the middle value (or the middle pair, for an even count) is still in the middle, and the median does not change.\n\n(b) Down: 1, 4, 5, 10 has mean 5; removing 1 and 10 leaves 4, 5 with mean 4.5.\nUp: 0, 5, 6, 9 has mean 5; removing 0 and 9 leaves 5, 6 with mean 5.5.\nSame: 1, 5, 9 has mean 5; removing 1 and 9 leaves 5, with mean 5.\n\nThe mean goes down if the two removed values have a mean above the overall mean, up if it is below, and stays the same if it is equal.",
       markScheme: [
-        { point: "The median has the same number of values on each side of it", keywords: ["middle", "each side", "either side", "same number", "halfway"] },
+        { point: "Says the median is the middle of the ordered list (the same number of values on each side of it, or the {{(n+1)/2}}th value)", keywords: ["middle","each side","either side","same number","halfway","position","(n+1)/2"] },
         { point: "Removing one value from each end keeps the middle value (or pair) in the middle, so the median is unchanged", keywords: ["each end", "both ends", "one from each", "still in the middle", "unchanged", "doesn't change"] },
         { point: "Correct examples where the mean goes up and where it goes down", keywords: ["up", "down", "increase", "decrease"] },
         { point: "Correct example where the mean stays the same (or explains using the mean of the removed pair)", keywords: ["same", "stays", "equal", "pair", "above", "below"] },

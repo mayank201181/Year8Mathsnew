@@ -12,7 +12,7 @@ export const extras: TopicExtras = {
     "The word **googol** means {{10^100}}: a 1 followed by a hundred zeros. It was named by Milton Sirotta, the 9-year-old nephew of the American mathematician Edward Kasner — and the name Google is a play on it.",
     "Light travels at exactly 299 792 458 metres per second, about {{3 * 10^8}} m/s. Even at that speed, sunlight takes about 8 minutes 20 seconds to cover the {{1.5 * 10^11}} m to Earth.",
     "Metric prefixes are powers of 10 in disguise: kilo = {{10^3}}, mega = {{10^6}}, giga = {{10^9}}, milli = {{10^(-3)}}, micro = {{10^(-6)}} and nano = {{10^(-9)}}. In 2022 four new ones were added: ronna ({{10^27}}), quetta ({{10^30}}), ronto ({{10^(-27)}}) and quecto ({{10^(-30)}}).",
-    "Scientists estimate that your body is made of roughly 30 to 40 trillion cells — between {{3 * 10^13}} and {{4 * 10^13}} — and that most of them are red blood cells.",
+    "Scientists estimate that an adult's body is made of roughly 30 to 40 trillion cells — between {{3 * 10^13}} and {{4 * 10^13}} — and that most of them are red blood cells.",
     "On a scientific calculator, `6.02E23` means {{6.02 * 10^23}}: roughly the number of atoms in 12 grams of carbon. The E stands for *exponent*, the power of 10.",
     "The Earth's mass is about {{5.97 * 10^24}} kg. Written out in full, that is 5 970 000 000 000 000 000 000 000 kg — which is exactly why scientists use standard form.",
   ],

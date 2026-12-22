@@ -238,7 +238,7 @@ const TARGETS: Target[] = [
   { pre: "About", post: "people live on Earth (2025 estimate).", sig: "82", n: 9 },
   { pre: "Sound travels through air at about", post: "m/s.", sig: "343", n: 2 },
   { pre: "Green light has a wavelength of about", post: "m.", sig: "55", n: -7 },
-  { pre: "Singapore’s land area is about", post: "m².", sig: "735", n: 8 },
+  { pre: "Singapore’s land area is about", post: "m².", sig: "745", n: 8 },
   { pre: "A flu virus is about", post: "m across.", sig: "1", n: -7 },
   { pre: "A 4 GB download is", post: "bytes.", sig: "4", n: 9 },
 ];

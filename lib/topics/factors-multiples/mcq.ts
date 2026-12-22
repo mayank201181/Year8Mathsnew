@@ -332,7 +332,7 @@ export const mcqPapers: Paper[] = [
         options: ["Sometimes true", "Always true", "Never true", "True only when the two primes are the same"],
         answerIndex: 0,
         explanation:
-          "Sometimes: 3 + 5 = 8 is even, but 2 + 3 = 5 is odd. Every prime except 2 is odd, and odd + odd is even, so the statement fails exactly when one of the primes is 2. \"Always true\" forgets that 2 is prime. \"True only when the two primes are the same\" is wrong because 3 + 5 = 8 already works with different primes.",
+          "Sometimes: 3 + 5 = 8 is even, but 2 + 3 = 5 is odd. Every prime except 2 is odd, and odd + odd is even, so the statement fails exactly when one prime is 2 and the other is not (2 + 2 = 4 is still even). \"Always true\" forgets that 2 is prime. \"True only when the two primes are the same\" is wrong because 3 + 5 = 8 already works with different primes.",
         difficulty: "challenge",
         guideRef: "factors-multiples-primes",
         hints: [

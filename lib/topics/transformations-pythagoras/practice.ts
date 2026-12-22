@@ -110,7 +110,7 @@ export const practice: TopicPractice = {
       id: "transformations-pythagoras-quiz-q06",
       question:
         "A reflection maps the point (4, 1) onto (−1, −4), and maps the point (2, 0) onto (0, −2). Give the equation of the mirror line.",
-      answer: { type: "text", accept: ["y = −x", "y=-x", "x+y=0", "y+x=0", "x=-y", "-x=y", "-y=x", "y=-1x"], display: "y = −x" },
+      answer: { type: "text", accept: ["y = −x","y=-x","x+y=0","y+x=0","x=-y","-x=y","-y=x","y=-1x","y=0-x","y=-1*x","y=(-1)x","x=-1y","-1x=y","0=x+y","0=y+x","-x-y=0","the line y=-x","line y=-x","the mirror line is y=-x","mirror line y=-x"], display: "y = −x" },
       solution: [
         "The mirror line passes through the midpoint of each point and its image.",
         "Midpoint of (4, 1) and (−1, −4): ({{(4 + (-1))/2}}, {{(1 + (-4))/2}}) = (1.5, −1.5).",
@@ -232,9 +232,9 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Use the horizontal and vertical gaps between the points as the shorter sides of right-angled triangles:\n\n    AB² = 3² + 1² = 9 + 1 = 10\n    BC² = 1² + 3² = 1 + 9 = 10\n    AC² = 2² + 4² = 4 + 16 = 20\n\nAB² = BC², so AB = BC and the triangle is **isosceles**.\n\nAlso AB² + BC² = 10 + 10 = 20 = AC², so the sides fit Pythagoras' theorem with AC as the hypotenuse. That only happens in a right-angled triangle, and the right angle is opposite the hypotenuse — so the **right angle is at B**.",
       markScheme: [
-        { point: "Finds the squared lengths 10, 10 and 20 (or the lengths √10, √10, √20) from the coordinate gaps", keywords: ["10", "20", "3^2", "3²", "squared"] },
+        { point: "Finds the squared lengths 10, 10 and 20 (or the lengths √10, √10, √20) from the coordinate gaps — or gives the steps from B: (−3, −1) to A and (−1, 3) to C", keywords: ["10", "20", "3^2", "3²", "squared"] },
         { point: "AB = BC, so the triangle is isosceles", keywords: ["ab = bc", "equal", "isosceles", "same length"] },
-        { point: "AB² + BC² = AC² (10 + 10 = 20), so the right angle is at B", keywords: ["10 + 10 = 20", "right angle", "angle b", "at b", "90"] },
+        { point: "AB² + BC² = AC² (10 + 10 = 20), so the right angle is at B — or shows another way that AB and BC meet at 90°, e.g. one step from B is the other turned through a quarter-turn", keywords: ["10 + 10 = 20", "right angle", "angle b", "at b", "90"] },
       ],
       solutions: [
         {
@@ -418,7 +418,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "transformations-pythagoras-p1-q08",
           question: "A reflection maps the point (2, 7) onto (2, −2). Give the equation of the mirror line.",
-          answer: { type: "text", accept: ["y = 2.5", "y=2.5", "y = 5/2", "y=5/2", "2.5 = y", "5/2 = y", "y = 2 1/2"], display: "y = 2.5" },
+          answer: { type: "text", accept: ["y = 2.5","y=2.5","y=2.50","y = 5/2","y=5/2","2.5 = y","5/2 = y","y = 2 1/2","2 1/2 = y","2y=5","the line y=2.5","line y=2.5","the line y=5/2","line y=5/2","the line y=2 1/2","line y=2 1/2","the mirror line is y=2.5","mirror line y=2.5"], display: "y = 2.5" },
           solution: [
             "The segment from (2, 7) to (2, −2) is vertical, so the mirror line, which crosses it at right angles, is horizontal: y = something.",
             "The mirror passes through the midpoint: y = {{(7 + (-2))/2}} = {{5/2}} = 2.5.",
@@ -447,11 +447,11 @@ export const practice: TopicPractice = {
             "Ravi says: 'If a shape fits exactly onto its outline after a turn of 120° about its centre, it must be an equilateral triangle.' Is Ravi right? Explain your answer.",
           marks: 3,
           modelAnswer:
-            "Ravi is **wrong**. Fitting after a 120° turn means the shape fits 3 times in every full turn (360 ÷ 120 = 3), so its order of rotational symmetry is 3 or a multiple of 3 — and lots of shapes besides the equilateral triangle do that.\n\nCounterexamples:\n- A **regular hexagon** fits after every 60° turn, so it also fits after 120° (two steps of 60°).\n- A three-bladed fan or propeller fits after 120°, but it isn't a triangle at all.\n\nAll Ravi can say is that the order of rotational symmetry is a multiple of 3.",
+            "Ravi is **wrong**. Fitting after a 120° turn means the shape fits at least 3 times in every full turn (360 ÷ 120 = 3), so its order of rotational symmetry is 3 or a multiple of 3 — and lots of shapes besides the equilateral triangle do that.\n\nCounterexamples:\n- A **regular hexagon** fits after every 60° turn, so it also fits after 120° (two steps of 60°).\n- A three-bladed fan or propeller fits after 120°, but it isn't a triangle at all.\n\nAll Ravi can say is that the order of rotational symmetry is a multiple of 3.",
           markScheme: [
             { point: "Says Ravi is wrong", keywords: ["wrong", "no", "not", "incorrect", "isn't"] },
             { point: "Gives a valid counterexample (e.g. regular hexagon, three-bladed fan or logo)", keywords: ["hexagon", "fan", "propeller", "blade", "logo", "nonagon"] },
-            { point: "Explains that 360 ÷ 120 = 3, so the order must be 3 or a multiple of 3", keywords: ["360 ÷ 120", "360/120", "3 times", "multiple of 3", "order 3", "order 6"] },
+            { point: "Explains why, e.g. 360 ÷ 120 = 3, so the order must be 3 or a multiple of 3 — or shows why the counterexample fits after 120° (a hexagon fits every 60°, and 2 × 60° = 120°)", keywords: ["360 ÷ 120", "360/120", "3 times", "multiple of 3", "order 3", "order 6"] },
           ],
           commonError: "Agreeing because an equilateral triangle does work. One example that works doesn't show it *must* be that shape.",
           difficulty: "core",
@@ -609,7 +609,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Says Hana is wrong: not all rectangles are similar", keywords: ["wrong", "not", "no", "isn't", "incorrect"] },
             { point: "Similar shapes need matching sides in the same ratio (one scale factor), not just equal angles", keywords: ["ratio", "scale factor", "proportion", "enlargement", "same shape"] },
-            { point: "Gives a valid counterexample with numbers (e.g. 2 by 2 and 1 by 4)", keywords: ["2 by 2", "1 by 4", "square", "long", "thin", "example"] },
+            { point: "Gives a valid counterexample, e.g. a 2 by 2 square and a 1 by 4 rectangle (a square and a long, thin rectangle described in words also counts)", keywords: ["2 by 2", "1 by 4", "square", "long", "thin", "example"] },
           ],
           commonError: "Saying 'no, because they can be different sizes' — similar shapes are *allowed* to be different sizes.",
           difficulty: "core",
@@ -696,7 +696,7 @@ export const practice: TopicPractice = {
               label: "Rearrange into a rectangle",
               steps: [
                 "Cut along the line of symmetry. Each half is a 5, 12, 13 right-angled triangle.",
-                "Turn one half round and fit the two halves together along their 13 cm sides: they make a rectangle 5 cm by 12 cm.",
+                "Flip one half over and fit the two halves together along their 13 cm sides: they make a rectangle 5 cm by 12 cm.",
                 "Area = 5 × 12 = 60 cm². A nice picture — but you still needed Pythagoras for the 12.",
               ],
             },
@@ -762,9 +762,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Let the side of the square be s cm. The diagonal splits the square into two right-angled triangles, each with shorter sides s and s and hypotenuse 10 cm.\n\nBy Pythagoras' theorem: {{s^2 + s^2 = 10^2}}, so {{2s^2 = 100}} and {{s^2 = 50}}.\n\nThe area of the square is {{s * s = s^2}}, so the area is exactly **50 cm²**. (We never needed s itself, which is {{sqrt(50)}} ≈ 7.07 cm.)",
           markScheme: [
-            { point: "Uses Pythagoras with two equal shorter sides: s² + s² = 10²", keywords: ["s^2 + s^2", "s² + s²", "2s^2", "2s²", "pythagoras", "100"] },
-            { point: "Deduces s² = 50", keywords: ["s^2 = 50", "s² = 50", "= 50"] },
-            { point: "Links the area of the square to s², so the area is 50 cm²", keywords: ["area = s", "area is s", "s squared", "area = 50", "area is 50", "50 cm"] },
+            { point: "Uses Pythagoras with two equal shorter sides: s² + s² = 10² — or cuts the square along its diagonals into right-angled triangles with 5 cm sides", keywords: ["s^2 + s^2", "s² + s²", "2s^2", "2s²", "pythagoras", "100"] },
+            { point: "Deduces s² = 50 — or finds the area of each piece, e.g. 4 triangles of {{1/2}} × 5 × 5 = 12.5 cm²", keywords: ["s^2 = 50", "s² = 50", "= 50"] },
+            { point: "Links the area of the square to s², so the area is 50 cm² — or adds the pieces: 4 × 12.5 = 50 cm²", keywords: ["area = s", "area is s", "s squared", "area = 50", "area is 50", "50 cm"] },
           ],
           solutions: [
             {
@@ -959,7 +959,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "States that it is a reflection", keywords: ["reflection", "reflect", "reflected"] },
             { point: "Gives the mirror line as y = x", keywords: ["y = x", "y=x"] },
-            { point: "Justifies: the coordinates swap, or a midpoint lies on y = x", keywords: ["swap", "swapped", "switch", "midpoint", "2.5"] },
+            { point: "Justifies, e.g. the coordinates swap, or a midpoint lies on y = x, or matching vertices are the same distance from y = x on opposite sides", keywords: ["swap", "swapped", "switch", "midpoint", "2.5"] },
           ],
           commonError: "Writing 'reflection in the diagonal' instead of giving the equation of the mirror line, y = x.",
           difficulty: "core",
@@ -1058,7 +1058,7 @@ export const practice: TopicPractice = {
             "Siti has doubled the coordinates of each vertex. That only works when the centre of enlargement is the origin (0, 0) — she has ignored the centre (1, 0).\n\nThe correct method measures every step from the centre:\n\n    (3, 1): step from (1, 0) is (2, 1); doubled (4, 2); image (5, 2)\n    (5, 1): step (4, 1); doubled (8, 2); image (9, 2)\n    (3, 4): step (2, 4); doubled (4, 8); image (5, 8)\n\nThe image vertices are **(5, 2), (9, 2) and (5, 8)**. Siti's triangle is the right size and shape, but it is in the wrong place — 1 square too far right.",
           markScheme: [
             { point: "Explains that doubling the coordinates uses the origin as the centre, not (1, 0)", keywords: ["origin", "(0, 0)", "ignored the centre", "doubled the coordinates", "centre"] },
-            { point: "Uses steps from the centre (1, 0), multiplied by 2", keywords: ["step", "from the centre", "(2, 1)", "(4, 1)", "(2, 4)"] },
+            { point: "Uses steps from the centre (1, 0), multiplied by 2 — shown by working, by ray lines or by correct image vertices", keywords: ["step", "from the centre", "(2, 1)", "(4, 1)", "(2, 4)"] },
             { point: "Correct image vertices (5, 2), (9, 2) and (5, 8)", keywords: ["(5, 2)", "(9, 2)", "(5, 8)", "5, 2", "9, 2", "5, 8", "5,2", "9,2", "5,8"] },
           ],
           commonError: "Saying 'she used the wrong scale factor'. Her image is the right size — it's the position that is wrong.",
@@ -1116,7 +1116,7 @@ export const practice: TopicPractice = {
           hints: [
             "Same size and not a mirror image — which transformation is it, and which three details does it need?",
             "Compare the side from (2, 1) to (4, 1) with its image. Which way has it turned?",
-            "The centre is equally far from each point and its image. Test grid points between the triangles: turn the step to (2, 1) clockwise and see whether you land on (3, −2).",
+            "The centre is equally far from each point and its image, but it doesn't have to lie between the triangles. Test grid points around the gap, including to the left of both triangles: turn the step to (2, 1) clockwise and see whether you land on (3, −2).",
           ],
           strategy: "Check by substituting",
         },
@@ -1189,7 +1189,7 @@ export const practice: TopicPractice = {
             "A shape is rotated 90° anticlockwise about the origin, and then the image is reflected in the x-axis. This combination has the same effect as a single reflection. Give the equation of its mirror line.",
           answer: {
             type: "text",
-            accept: ["y = −x", "y=-x", "x+y=0", "y+x=0", "x=-y", "-x=y", "-y=x", "y=-1x"],
+            accept: ["y = −x","y=-x","x+y=0","y+x=0","x=-y","-x=y","-y=x","y=-1x","y=0-x","y=-1*x","y=(-1)x","x=-1y","-1x=y","0=x+y","0=y+x","-x-y=0","the line y=-x","line y=-x","the mirror line is y=-x","mirror line y=-x"],
             display: "y = −x",
           },
           solution: [
@@ -1263,8 +1263,8 @@ export const practice: TopicPractice = {
             "(a) Multiply every side by 3: **15, 36, 39**. Check: {{15^2 + 36^2 = 225 + 1296 = 1521 = 39^2}} ✓.\n\n(b) Let the original triangle have shorter sides a and b and hypotenuse c, so {{a^2 + b^2 = c^2}}. After an enlargement by scale factor k, the sides are ka, kb and kc. Then\n\n    {{(ka)^2 + (kb)^2 = k^2 a^2 + k^2 b^2 = k^2(a^2 + b^2) = k^2 c^2 = (kc)^2}}\n\nso the new sides fit Pythagoras' theorem too, for every value of k.\n\nA quicker reason: an enlargement never changes angles, so the image still has a right angle — and Pythagoras' theorem holds in every right-angled triangle.",
           markScheme: [
             { point: "(a) 15, 36, 39", keywords: ["15", "36", "39"] },
-            { point: "(b) Writes the enlarged sides as ka, kb and kc (every side multiplied by k)", keywords: ["ka", "kb", "kc", "multiplied by k", "times k"] },
-            { point: "(b) Shows (ka)² + (kb)² = k²(a² + b²) = k²c² = (kc)², or argues that the right angle is unchanged by an enlargement", keywords: ["k^2", "k²", "factor", "right angle", "angles", "same angles"] },
+            { point: "(b) Writes the enlarged sides as ka, kb and kc (every side multiplied by k) — or says that an enlargement keeps every angle the same", keywords: ["ka", "kb", "kc", "multiplied by k", "times k"] },
+            { point: "(b) Shows (ka)² + (kb)² = k²(a² + b²) = k²c² = (kc)², or concludes that the image still has a right angle, so Pythagoras' theorem still holds", keywords: ["k^2", "k²", "factor", "right angle", "angles", "same angles"] },
           ],
           commonError: "Checking one example (such as 15, 36, 39) and calling it a proof. An example shows it works once; a proof shows it works for every k.",
           difficulty: "challenge",
@@ -1557,7 +1557,7 @@ export const practice: TopicPractice = {
         { point: "Answer: sometimes", keywords: ["sometimes"] },
         { point: "Correct example where it is true: parallel mirror lines give a translation (e.g. x = 1 then x = 4 gives (6 over 0))", keywords: ["parallel", "translation", "6 right", "twice"] },
         { point: "Correct example where it is false: crossing mirror lines give a rotation (e.g. x-axis then y-axis gives a 180° rotation)", keywords: ["rotation", "180", "cross", "intersect", "half-turn", "perpendicular"] },
-        { point: "Justifies with coordinates, e.g. shows that different points move by different vectors in the crossing case", keywords: ["(x, y)", "different", "every point", "same vector", "coordinates"] },
+        { point: "Justifies the decision, e.g. tracks points with coordinates, or explains why a rotation can't be a translation (the shape turns, so different points move by different vectors)", keywords: ["(x, y)", "different", "every point", "same vector", "coordinates"] },
       ],
       commonError: "Testing just one pair of mirror lines and then answering 'always' or 'never'.",
       difficulty: "challenge",
@@ -1600,23 +1600,7 @@ export const practice: TopicPractice = {
         "A shape is reflected in the line y = x, and then the image is translated by the column vector (2 over −2). The combined effect is a single reflection. Find the equation of its mirror line.",
       answer: {
         type: "text",
-        accept: [
-          "y = x − 2",
-          "y=x-2",
-          "y=-2+x",
-          "x-y=2",
-          "-y+x=2",
-          "x=y+2",
-          "x=2+y",
-          "y+2=x",
-          "2+y=x",
-          "x-2=y",
-          "-2+x=y",
-          "y-x=-2",
-          "-x+y=-2",
-          "x-y-2=0",
-          "y-x+2=0",
-        ],
+        accept: ["y = x − 2","y=x-2","y=-2+x","x-y=2","-y+x=2","x=y+2","x=2+y","y+2=x","2+y=x","x-2=y","-2+x=y","y-x=-2","-x+y=-2","x-y-2=0","y-x+2=0","y=1x-2","y=x+-2","y=x+(-2)","2=x-y","-2=y-x","0=x-y-2","the line y=x-2","line y=x-2","the mirror line is y=x-2","mirror line y=x-2"],
         display: "y = x − 2",
       },
       solution: [

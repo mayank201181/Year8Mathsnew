@@ -230,7 +230,7 @@ export const morePapers: Paper[] = [
           "Mean = (45 + 60 + 50 + 55 + 40 + 65 + 50 + 395) ÷ 8 = 760 ÷ 8 = 95 minutes.\n\nIn order: 40, 45, 50, 50, 55, 60, 65, 395. The median is halfway between the 4th and 5th values: {{(50 + 55)/2 = 52.5}} minutes.\n\nZara is not right. 395 minutes is an outlier, far above everyone else. It drags the mean up to 95 minutes, which is more than 7 of the 8 pupils actually spent, so the mean is not typical. The median, 52.5 minutes, depends only on the middle values and is not affected by how big the outlier is, so it describes a typical pupil much better.",
         markScheme: [
           { point: "Mean = 760 ÷ 8 = 95 minutes", keywords: ["95", "760"] },
-          { point: "Median = 52.5 minutes, found from the ordered data", keywords: ["52.5"] },
+          { point: "Median = 52.5 minutes (halfway between 50 and 55 once the data are in order)", keywords: ["52.5"] },
           {
             point: "Zara is wrong: the outlier 395 drags the mean above almost every value, so the median is more typical",
             keywords: ["outlier", "395", "median", "not typical", "drags", "pulled", "higher than"],
@@ -286,7 +286,7 @@ export const morePapers: Paper[] = [
           { point: "Compares an average for both routes in context, e.g. medians 24 and 18 (Route B usually quicker), or both means 24", keywords: ["24", "18", "median", "mean", "quicker", "faster"] },
           { point: "Compares ranges 4 and 22: Route A more consistent / Route B more variable", keywords: ["4", "22", "range", "consistent", "reliable", "variable", "spread"] },
           { point: "Uses the 28-minute limit: Route B would make her late on 3 of the 7 mornings, Route A never", keywords: ["late", "28", "3", "three", "never", "on time"] },
-          { point: "Recommends Route A, with a reason based on reliability or consistency", keywords: ["route a", "recommend", "reliable", "consistent", "on time"] },
+          { point: "Recommends Route A, with a reason linked to the context, e.g. it is reliable, or it always gets her there on time", keywords: ["route a", "recommend", "reliable", "consistent", "on time"] },
         ],
         commonError: "Choosing Route B just because its median is lower, without using the range or the 28-minute limit.",
         difficulty: "core",
@@ -303,12 +303,12 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "averages-spread-p3-q12",
         question:
-          "The school newsletter claims: 'On average, our Year 8 pupils spend at least 3 hours a week on CCAs.' Wei Ling surveyed 41 Year 8 pupils.\n\n| Hours of CCA per week | Number of pupils |\n|---|---|\n| 0 | 3 |\n| 1 | 7 |\n| 2 | 12 |\n| 3 | 10 |\n| 4 | 6 |\n| 5 | 3 |\n\nFind the median, and use it to decide whether Wei Ling's data support the newsletter's claim. Explain your answer.",
+          "The school newsletter claims: 'On average, our Year 8 pupils spend at least 3 hours a week on CCAs.' Wei Ling surveyed 41 Year 8 pupils.\n\n| Hours of CCA per week | Number of pupils |\n|---|---|\n| 0 | 3 |\n| 1 | 7 |\n| 2 | 12 |\n| 3 | 10 |\n| 4 | 6 |\n| 5 | 3 |\n\nFind the median, showing how you found it, and use it to decide whether Wei Ling's data support the newsletter's claim. Explain your answer.",
         marks: 3,
         modelAnswer:
           "There are 41 pupils, so the median is the {{(41+1)/2 = 21}}st value. The running totals are 3, 10, 22, … so pupils 11 to 22 all do 2 hours. The 21st pupil does 2 hours, so the median is 2 hours.\n\nOnly 10 + 6 + 3 = 19 of the 41 pupils do 3 or more hours, which is less than half. (The mean, 100 ÷ 41 ≈ 2.4 hours, is also below 3.) So the data do **not** support the claim: a typical Year 8 pupil in this survey does about 2 hours of CCA a week.",
         markScheme: [
-          { point: "Finds the median position (21st) using running totals", keywords: ["21st", "21", "running total", "cumulative", "22"] },
+          { point: "Shows a correct method for the median, e.g. it is the 21st of the 41 pupils, found with running totals", keywords: ["21st", "21", "running total", "cumulative", "22"] },
           { point: "Median = 2 hours", keywords: ["2 hours", "median is 2", "median = 2", "2"] },
           { point: "Concludes the claim is not supported, e.g. only 19 of 41 do 3 or more hours, or the median (or mean ≈ 2.4) is below 3", keywords: ["not", "19", "less than half", "below 3", "2.4", "false", "wrong"] },
         ],
@@ -355,7 +355,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "averages-spread-p3-q14",
         question:
-          "A cricketer's mean score over her first 9 innings was 32 runs. After her 10th innings, her mean rose to 35 runs. After her 11th innings, her mean fell to 33 runs.\n\nHow many runs did she score in her 10th innings and in her 11th innings? Give the 10th innings first.",
+          "A cricketer's mean score over her first 9 innings was 32 runs. After her 10th innings, her mean rose to 35 runs. After her 11th innings, her mean fell to 33 runs.\n\nHow many runs did she score in her 10th innings and in her 11th innings? Type just the two scores, with the 10th innings first.",
         answer: { type: "list", values: [62, 13], ordered: true, display: "62 runs, then 13 runs" },
         solution: [
           "Turn each mean into a total.",
@@ -411,7 +411,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "averages-spread-p3-q16",
         question:
-          "Nine flats in an HDB block were sold this year. The prices, in thousands of dollars, were:\n\n480, 510, 495, 520, 505, 490, 515, 500, 1250\n\n(The $1.25 million flat is a large maisonette on the top floors.)\n\nAn estate agent wants prices in the block to sound as high as possible. A buyer wants a fair idea of what a typical flat sold for. Each of them quotes an average. Work out the value each of them would quote, in thousands of dollars. Give the agent's value first.",
+          "Nine flats in an HDB block were sold this year. The prices, in thousands of dollars, were:\n\n480, 510, 495, 520, 505, 490, 515, 500, 1250\n\n(The $1.25 million flat is a large maisonette on the top floors.)\n\nAn estate agent wants prices in the block to sound as high as possible. A buyer wants a fair idea of what a typical flat sold for. Each of them quotes an average. Work out the value each of them would quote, in thousands of dollars (so for $600 000 you would type 600). Give the agent's value first.",
         answer: { type: "list", values: [585, 505], ordered: true, display: "Agent: mean $585 000; buyer: median $505 000" },
         solution: [
           "Mean = (480 + 510 + 495 + 520 + 505 + 490 + 515 + 500 + 1250) ÷ 9 = 5265 ÷ 9 = 585.",
@@ -512,8 +512,8 @@ export const morePapers: Paper[] = [
           "(a) Yes, it is always true. Pair the smallest number with the largest, the second smallest with the second largest, and so on. Because the numbers go up in equal steps, every pair has the same total: first + last. (In 3, 4, 5, 6, 7: 3 + 7 = 4 + 6 = 10, and the middle 5 is half of 10.) So the mean is the mean of one pair: (first + last) ÷ 2.\n\nThe median sits in the middle of the list. By the same symmetry, the middle number (odd length) or the halfway point between the two middle numbers (even length) is also (first + last) ÷ 2. For example, 3, 4, 5, 6 has mean 18 ÷ 4 = 4.5 and median {{(4 + 5)/2 = 4.5}}.\n\n(b) Yes for 5, 8, 11, 14: equal steps give exactly the same symmetry. Mean = 38 ÷ 4 = 9.5 and median = {{(8 + 11)/2 = 9.5}}. No for 1, 2, 4, 8, 16: the gaps grow, so the list is not symmetric. The median is 4 but the mean is 31 ÷ 5 = 6.2, because the large value 16 pulls the mean up.",
         markScheme: [
           { point: "States it is always true for consecutive whole numbers", keywords: ["always", "yes"] },
-          { point: "Pairing or symmetry argument: pairs from the ends have equal totals, so the mean is (first + last) ÷ 2", keywords: ["pair", "symmetric", "symmetry", "first + last", "same total", "balance"] },
-          { point: "Shows the median is also (first + last) ÷ 2, including for an even-length list (e.g. 3, 4, 5, 6: both 4.5)", keywords: ["middle", "even", "4.5", "halfway", "two middle"] },
+          { point: "Pairing, symmetry or balance argument, e.g. pairs from the ends have equal totals, so the mean is the middle of the list, (first + last) ÷ 2", keywords: ["pair", "symmetric", "symmetry", "first + last", "same total", "balance"] },
+          { point: "Shows the median is also the middle of the list, (first + last) ÷ 2, including for an even-length list (e.g. 3, 4, 5, 6: both 4.5)", keywords: ["middle", "even", "4.5", "halfway", "two middle"] },
           { point: "Part (b): equal steps also work (both 9.5); 1, 2, 4, 8, 16 does not (mean 6.2, median 4)", keywords: ["9.5", "6.2", "not symmetric", "does not", "doesn't"] },
         ],
         commonError: "Checking one or two examples and calling that a proof. Examples can disprove a claim, but proving 'always' needs a reason that works for every list.",
@@ -750,7 +750,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "States that Ravi is wrong: the mean of 2.4 is correct (12 ÷ 5)", keywords: ["not right", "wrong", "correct", "12", "2.4", "no"] },
           {
-            point: "Explains that the mean is a fair-share value, so it need not be one of the data values and can be a decimal",
+            point: "Explains that the mean need not be one of the data values, so it can be a decimal (e.g. because it is a fair-share value, not the number in a real family)",
             keywords: ["shared", "equally", "fair share", "decimal", "does not have to", "doesn't have to", "need not", "not a data value"],
           },
         ],
@@ -830,7 +830,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "averages-spread-p4-q11",
         question:
-          "Two Year 8 classes did the 2.4 km run in their fitness test. The table summarises their times.\n\n| Class | Number of pupils | Median time (minutes) | Range (minutes) |\n|---|---|---|---|\n| 8R | 30 | 14.2 | 7.5 |\n| 8T | 32 | 12.9 | 3.6 |\n\nHana is in 8R. She says, 'Our class is fitter, because the fastest runner in the whole year group is in 8R.'\n\n(a) Compare the times of the two classes.\n\n(b) Is Hana's argument convincing? Explain your answer.",
+          "Two Year 8 classes did the 2.4 km run in their fitness test. The table summarises their times.\n\n| Class | Number of pupils | Median time (minutes) | Range (minutes) |\n|---|---|---|---|\n| 8R | 30 | 14.2 | 7.5 |\n| 8T | 32 | 12.9 | 3.6 |\n\nHana is in 8R. She says, 'Our class is fitter, because the fastest runner in the whole year group is in 8R.'\n\n(a) Compare the times of the two classes.\n\n(b) Is Hana's argument convincing? Explain your answer, using the data in the table.",
         marks: 4,
         modelAnswer:
           "(a) On average, 8T ran faster: their median time was 12.9 minutes compared with 14.2 minutes for 8R. (In a race a lower time is better.) 8T's times were also more consistent: their range was 3.6 minutes compared with 7.5 minutes for 8R, so 8R's times were much more spread out.\n\n(b) No. The fastest runner tells you about just one pupil, not the whole class. 8R's large range shows its times were very spread out: its slowest runner took 7.5 minutes longer than its fastest. A typical pupil in 8T ran faster (lower median), so the data suggest that 8T is fitter overall.",
@@ -913,7 +913,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "(a) The median is the middle *pupil*, not the middle of the hours column. With 25 pupils the median is the {{(25+1)/2 = 13}}th value. The running totals are 3, 7, 16, … so pupils 8 to 16 all spent 2 hours. The 13th pupil spent 2 hours, so the median is 2 hours.\n\n(b) Aisha has found the mean of the five different values 0 to 4 and ignored the frequencies, as if there were one pupil in each row. Each value must be multiplied by its frequency: total hours = 0 × 3 + 1 × 4 + 2 × 9 + 3 × 6 + 4 × 3 = 0 + 4 + 18 + 18 + 12 = 52. Mean = 52 ÷ 25 = 2.08 hours.",
         markScheme: [
-          { point: "Correct reason for the median: the 13th of the 25 pupils, found with running totals, is in the 2-hour row", keywords: ["13th", "13", "running total", "cumulative", "middle pupil", "16"] },
+          { point: "Correct reason for the median: the middle (13th) of the 25 pupils is in the 2-hour row, e.g. from the running totals 3, 7, 16", keywords: ["13th", "13", "running total", "cumulative", "middle pupil", "16"] },
           { point: "Identifies the mistake in the mean: she ignored the frequencies / divided by the number of rows instead of 25 pupils", keywords: ["frequencies", "frequency", "ignored", "rows", "25 pupils", "multiply"] },
           { point: "Correct mean: 52 ÷ 25 = 2.08 hours", keywords: ["2.08", "52"] },
         ],
@@ -932,7 +932,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "averages-spread-p4-q15",
         question:
-          "The dot plots show the scores of 9 pupils from class 8P and 9 pupils from class 8Q in a mental-maths quiz marked out of 10.\n\nFind the median and the range for each class. Give your answers in this order: 8P median, 8Q median, 8P range, 8Q range.",
+          "The dot plots show the scores of 9 pupils from class 8P and 9 pupils from class 8Q in a mental-maths quiz marked out of 10.\n\nFind the median and the range for each class. Type just the four numbers, separated by commas, in this order: 8P median, 8Q median, 8P range, 8Q range.",
         diagram: `<svg viewBox="0 0 420 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two dot plots of quiz scores on a scale from 0 to 10. Class 8P: one dot at 7, two dots at 8, four dots at 9 and two dots at 10. Class 8Q: one dot at 4, one at 5, two at 6, two at 7, two at 8 and one at 10."><rect width="420" height="280" fill="#ffffff"/><g font-family="sans-serif" font-size="13" font-weight="bold" fill="#1f2937"><text x="20" y="24">Class 8P</text><text x="20" y="160">Class 8Q</text></g><g stroke="#1f2937" stroke-width="1.5"><line x1="40" y1="120" x2="380" y2="120"/><line x1="40" y1="235" x2="380" y2="235"/></g><g stroke="#1f2937"><line x1="40" y1="120" x2="40" y2="125"/><line x1="74" y1="120" x2="74" y2="125"/><line x1="108" y1="120" x2="108" y2="125"/><line x1="142" y1="120" x2="142" y2="125"/><line x1="176" y1="120" x2="176" y2="125"/><line x1="210" y1="120" x2="210" y2="125"/><line x1="244" y1="120" x2="244" y2="125"/><line x1="278" y1="120" x2="278" y2="125"/><line x1="312" y1="120" x2="312" y2="125"/><line x1="346" y1="120" x2="346" y2="125"/><line x1="380" y1="120" x2="380" y2="125"/><line x1="40" y1="235" x2="40" y2="240"/><line x1="74" y1="235" x2="74" y2="240"/><line x1="108" y1="235" x2="108" y2="240"/><line x1="142" y1="235" x2="142" y2="240"/><line x1="176" y1="235" x2="176" y2="240"/><line x1="210" y1="235" x2="210" y2="240"/><line x1="244" y1="235" x2="244" y2="240"/><line x1="278" y1="235" x2="278" y2="240"/><line x1="312" y1="235" x2="312" y2="240"/><line x1="346" y1="235" x2="346" y2="240"/><line x1="380" y1="235" x2="380" y2="240"/></g><g font-family="sans-serif" font-size="11" fill="#1f2937" text-anchor="middle"><text x="40" y="139">0</text><text x="74" y="139">1</text><text x="108" y="139">2</text><text x="142" y="139">3</text><text x="176" y="139">4</text><text x="210" y="139">5</text><text x="244" y="139">6</text><text x="278" y="139">7</text><text x="312" y="139">8</text><text x="346" y="139">9</text><text x="380" y="139">10</text><text x="40" y="254">0</text><text x="74" y="254">1</text><text x="108" y="254">2</text><text x="142" y="254">3</text><text x="176" y="254">4</text><text x="210" y="254">5</text><text x="244" y="254">6</text><text x="278" y="254">7</text><text x="312" y="254">8</text><text x="346" y="254">9</text><text x="380" y="254">10</text><text x="210" y="274" font-size="12">Score (out of 10)</text></g><g fill="#c7d2fe" stroke="#334155"><circle cx="278" cy="110" r="7"/><circle cx="312" cy="110" r="7"/><circle cx="312" cy="94" r="7"/><circle cx="346" cy="110" r="7"/><circle cx="346" cy="94" r="7"/><circle cx="346" cy="78" r="7"/><circle cx="346" cy="62" r="7"/><circle cx="380" cy="110" r="7"/><circle cx="380" cy="94" r="7"/></g><g fill="#fde68a" stroke="#334155"><circle cx="176" cy="225" r="7"/><circle cx="210" cy="225" r="7"/><circle cx="244" cy="225" r="7"/><circle cx="244" cy="209" r="7"/><circle cx="278" cy="225" r="7"/><circle cx="278" cy="209" r="7"/><circle cx="312" cy="225" r="7"/><circle cx="312" cy="209" r="7"/><circle cx="380" cy="225" r="7"/></g></svg>`,
         answer: { type: "list", values: [9, 7, 3, 6], ordered: true, display: "8P median 9, 8Q median 7, 8P range 3, 8Q range 6" },
         solution: [
@@ -1048,12 +1048,12 @@ export const morePapers: Paper[] = [
           "(a) Sports drink: (12.4 + 13.0 + 13.9) ÷ 3 = 39.3 ÷ 3 = 13.1 s. Water: (12.3 + 13.5 + 14.4) ÷ 3 = 40.2 ÷ 3 = 13.4 s. So the drink group was 0.3 s faster on average.\n\n(b) First, the samples are tiny: only 3 runners in each group, so one unusually fast or slow runner changes the mean a lot. Second, the difference of 0.3 s is small compared with the variation within each group (ranges 1.5 s and 2.1 s), and the fastest runner of all (12.3 s) drank water. The two groups were different people, so the difference could just be because the drink group happened to contain faster runners, or chance.\n\n(c) Test many more runners, and have each runner run twice under the same conditions, once after the drink and once after water (on different days, in a random order). Then compare each runner's two times.",
         markScheme: [
           { point: "Correct means: sports drink 13.1 s, water 13.4 s", keywords: ["13.1", "13.4"] },
-          { point: "Sample size: only 3 pupils in each group is far too few to be reliable", keywords: ["sample", "small", "only 3", "three", "too few", "more people"] },
+          { point: "One valid reason, e.g. sample size: only 3 pupils in each group is far too few to be reliable", keywords: ["sample", "small", "only 3", "three", "too few", "more people"] },
           {
-            point: "Variation: the 0.3 s difference is small compared with the spread of times (ranges 1.5 s and 2.1 s), the fastest runner drank water, and different runners have different abilities, so it could be chance",
+            point: "A second, different valid reason, e.g. the 0.3 s difference is small compared with the spread of times (ranges 1.5 s and 2.1 s), so it could be chance; or the fastest runner of all drank water; or the groups were different runners, who may have different abilities",
             keywords: ["0.3", "range", "1.5", "2.1", "variation", "chance", "fastest", "12.3", "different people", "ability"],
           },
-          { point: "A fairer test: many more runners, the same runners trying both drinks (or random groups), same conditions", keywords: ["more runners", "same runners", "same people", "both", "random", "same conditions", "larger sample"] },
+          { point: "Describes a fairer test, e.g. many more runners, or the same runners trying both drinks (or random groups), under the same conditions", keywords: ["more runners", "same runners", "same people", "both", "random", "same conditions", "larger sample"] },
         ],
         commonError: "Accepting the claim because the drink group's mean is lower, without asking whether the difference is bigger than the natural variation.",
         difficulty: "core",

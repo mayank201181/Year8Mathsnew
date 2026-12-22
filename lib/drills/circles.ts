@@ -2216,7 +2216,12 @@ function withCalcHint(d: Drill): Drill {
     generate(rng, tier) {
       const it = d.generate(rng, tier);
       const usesCalcPi = it.solution.some((s) => s.includes("…")) && !/3\.14|22\/7/.test(it.prompt);
-      return usesCalcPi ? { ...it, hint: `${it.hint ?? ""} Use the π button on your calculator, not 3.14.`.trim() } : it;
+      if (!usesCalcPi) return it;
+      return {
+        ...it,
+        prompt: `${it.prompt} Use the π button on your calculator.`,
+        hint: `${it.hint ?? ""} Use the π button on your calculator, not 3.14.`.trim(),
+      };
     },
   };
 }

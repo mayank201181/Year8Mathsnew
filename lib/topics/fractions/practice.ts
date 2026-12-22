@@ -507,7 +507,7 @@ export const practice: TopicPractice = {
             { point: "Estimates about 2 (e.g. 4 − 2), so {{3 27/40}} is too big.", keywords: ["estimate", "about 2", "4 - 2", "too big", "too large"] },
             { point: "Identifies the error: the fraction parts were subtracted the wrong way round (borrowing was needed).", keywords: ["wrong way", "borrow", "backwards", "smaller", "35/40 - 8/40"] },
             {
-              point: "Writes both over 40 and borrows, {{3 48/40 - 1 35/40}} (or uses improper fractions {{168/40 - 75/40}}).",
+              point: "Shows a correct method: writes both over 40 and borrows, {{3 48/40 - 1 35/40}}, or uses improper fractions {{168/40 - 75/40}}, or counts up {{1/8 + 2 + 1/5}}.",
               keywords: ["48/40", "168/40", "75/40", "40"],
             },
             { point: "Correct answer {{2 13/40}}.", keywords: ["2 13/40", "93/40", "2.325"] },
@@ -708,7 +708,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Recognises that 24 litres is the difference {{3/5 - 1/3}} of the tank.", keywords: ["3/5 - 1/3", "difference", "subtract"] },
             { point: "Uses a common denominator: {{3/5 - 1/3 = 4/15}}.", keywords: ["4/15", "9/15", "5/15", "15"] },
-            { point: "Finds {{1/15}} of the tank = 6 litres (24 ÷ 4).", keywords: ["6", "24 ÷ 4", "24/4", "1/15"] },
+            { point: "Finds {{1/15}} of the tank = 6 litres (24 ÷ 4), or divides by the fraction instead: {{24 ÷ 4/15 = 24 × 15/4}}.", keywords: ["6", "24 ÷ 4", "24/4", "1/15"] },
             { point: "Full tank = 15 × 6 = 90 litres (or a full check, e.g. 54 − 24 = 30).", keywords: ["90", "15 × 6", "15 x 6", "54", "30"] },
           ],
           solutions: [
@@ -781,10 +781,10 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Arjun is wrong. Division and multiplication are worked **left to right**, so first {{1/2 ÷ 1/4 = 2}} (two quarters fit into a half), then {{2 ÷ 1/2 = 4}}. The correct value is 4.\n\nArjun worked out {{1/2 ÷ (1/4 ÷ 1/2)}} instead — he did the right-hand division first. That changes the answer because division is not associative: regrouping a division changes its value.\n\nFor multiplication the grouping doesn't matter: {{(1/2 × 1/4) × 1/2 = 1/2 × (1/4 × 1/2) = 1/16}}, because multiplication is associative.",
           markScheme: [
-            { point: "Works left to right: {{1/2 ÷ 1/4 = 2}}.", keywords: ["left to right", "= 2", "first"] },
+            { point: "Works left to right: {{1/2 ÷ 1/4 = 2}} (or flips both divisors: {{1/2 × 4 × 2}}).", keywords: ["left to right", "= 2", "first"] },
             { point: "Correct value 4 ({{2 ÷ 1/2 = 4}}).", keywords: ["= 4", "4"] },
             {
-              point: "Explains that Arjun did the right-hand division first, i.e. {{1/2 ÷ (1/4 ÷ 1/2)}}, and that for division the grouping (the order) matters — it is not associative.",
+              point: "Explains Arjun's mistake: he did the right-hand division first, i.e. {{1/2 ÷ (1/4 ÷ 1/2)}}, instead of working left to right (for division, the grouping matters).",
               keywords: ["right", "brackets", "not associative", "order matters", "grouping"],
             },
             { point: "States that for multiplication the grouping doesn't matter (associative), e.g. both ways give {{1/16}}.", keywords: ["associative", "1/16", "doesn't matter", "does not matter", "same"] },
@@ -1073,7 +1073,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Lower bound: rounds both down, 3 × 4 = 12, so the product is more than 12.", keywords: ["3 × 4", "3 x 4", "round down", "rounded down", "12"] },
             { point: "Upper bound: rounds both up, 4 × 5 = 20, so the product is less than 20.", keywords: ["4 × 5", "4 x 5", "round up", "rounded up", "20"] },
-            { point: "Better estimate just under 20 (about 19), because both numbers are close to 4 and 5.", keywords: ["19", "just under 20", "close to 20", "a bit less than 20"] },
+            { point: "Gives a better estimate just under 20, e.g. about 19 (both numbers are only a little less than 4 and 5).", keywords: ["19", "just under 20", "close to 20", "a bit less than 20"] },
           ],
           difficulty: "core",
           guideRef: "calculating-with-fractions",
@@ -1120,7 +1120,7 @@ export const practice: TopicPractice = {
             "Split the {{2 1/2}} by {{2 1/2}} square into four parts: a 2 by 2 square (area 4), two strips that are each 2 by {{1/2}} (area 1 each), and a small {{1/2}} by {{1/2}} corner (area {{1/4}}). Ethan counted only the big square and the corner — he missed the two strips.\n\nThe total is {{4 + 1 + 1 + 1/4 = 6 1/4}}. Check with improper fractions: {{5/2 × 5/2 = 25/4 = 6 1/4}}.",
           markScheme: [
             {
-              point: "Explains that Ethan misses the two 'cross' parts, each {{2 × 1/2 = 1}}.",
+              point: "Explains why Ethan is wrong: he misses the two 'cross' parts, each {{2 × 1/2 = 1}} (or shows that his answer is too small, because {{2 1/2 × 2}} is already 5).",
               keywords: ["strips", "2 × 1/2", "2 x 1/2", "missed", "missing", "two rectangles", "1 + 1"],
             },
             { point: "Correct method: improper fractions {{5/2 × 5/2}}, or the area model 4 + 1 + 1 + {{1/4}}.", keywords: ["5/2", "25/4", "4 + 1 + 1"] },
@@ -1159,7 +1159,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "fractions-p2-q16",
           question: "Simplify {{(3x^2)/4 ÷ (9x)/8}}, where {{x != 0}}.",
-          answer: { type: "expression", expr: "2x/3", display: "{{(2x)/3}}" },
+          answer: {"type":"expression","expr":"2x/3","form":"simplified","display":"{{(2x)/3}}"},
           solution: [
             "Keep, change, flip: {{(3x^2)/4 × 8/(9x)}}.",
             "{{x^2 = x × x}}, so one {{x}} on top cancels with the {{x}} below: {{(3x)/4 × 8/9}}.",
@@ -1526,7 +1526,7 @@ export const practice: TopicPractice = {
         { point: "States the method is not valid (the examples work by coincidence).", keywords: ["not valid", "coincidence", "doesn't work", "does not work", "no"] },
         { point: "Gives a correct counter-example, e.g. {{12/24}} would become {{1/4}} but equals {{1/2}}.", keywords: ["12/24", "13/39", "counter", "1/2"] },
         {
-          point: "Explains that you may only divide top and bottom by a common factor; a digit is not a factor (16 = 10 + 6).",
+          point: "Explains that you may only divide the whole top and the whole bottom by the same number, a common factor (crossing out a digit is not dividing: 16 means 10 + 6).",
           keywords: ["factor", "divide", "10 + 6", "same number", "whole numerator"],
         },
       ],
@@ -1575,7 +1575,7 @@ export const practice: TopicPractice = {
       traps: [
         {
           spec: { type: "number", value: 15 },
-          feedback: "Don't forget numbers like 49 = 7 × 7: it isn't prime, but it shares no factor with 60, so {{49/60}} is already in simplest form.",
+          feedback: "Check 1 and 49 (= 7 × 7). Neither is prime, but neither shares a factor with 60 except 1, so {{1/60}} and {{49/60}} are both already in simplest form.",
         },
       ],
       difficulty: "challenge",
@@ -1675,9 +1675,9 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "States 'always'.", keywords: ["always"] },
         { point: "At least one example checked properly, e.g. {{1/3 < 2/5 < 1/2}} using a common denominator.", keywords: ["2/5", "30", "example", "between", "3/4"] },
-        { point: "A valid reason, e.g. combining two groups (or a weighted-average idea) pulls the proportion between the two.", keywords: ["combine", "class", "group", "average", "pull", "together"] },
+        { point: "A valid reason, e.g. combining two groups (or a weighted-average idea) pulls the proportion between the two, or cross-multiplying using {{ad < bc}}.", keywords: ["combine", "class", "group", "average", "pull", "together"] },
         {
-          point: "Shows both inequalities, e.g. by cross-multiplying: {{ad < bc}} gives {{ab + ad < ab + bc}} and {{ad + cd < bc + cd}}.",
+          point: "The reason covers both sides, in words or in algebra: Ravi's fraction is more than {{a/b}} and less than {{c/d}} (e.g. {{ad < bc}} gives {{ab + ad < ab + bc}} and {{ad + cd < bc + cd}}).",
           keywords: ["ad < bc", "cross", "ab + ad", "ab + bc", "cross-multiply"],
         },
       ],

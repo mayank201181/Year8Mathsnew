@@ -258,7 +258,7 @@ export const morePapers: Paper[] = [
           "(a) Each piece has to fit exactly into 90 cm **and** into 150 cm, so its length must be a **factor** of both numbers — a common factor, not a common multiple. A 450 cm piece is longer than either ribbon, so it can't even be cut from them. This is an HCF problem.\n\n(b) {{90 = 2 * 3^2 * 5}} and {{150 = 2 * 3 * 5^2}}, so HCF = 2 × 3 × 5 = 30. Each piece is 30 cm long. 90 ÷ 30 = 3 and 150 ÷ 30 = 5, so there are 3 + 5 = 8 pieces.",
         markScheme: [
           {
-            point: "Explains the piece length must divide both ribbon lengths (a common factor / HCF), e.g. 450 cm is longer than the ribbons",
+            point: "Explains why 450 cm is wrong: the piece length must divide both 90 and 150, so it is a common factor (HCF), not a multiple (or: 450 cm is longer than either ribbon)",
             keywords: ["factor", "hcf", "divide", "longer", "too long", "highest common factor"],
           },
           { point: "Each piece is 30 cm (the HCF of 90 and 150)", keywords: ["30"] },
@@ -465,7 +465,7 @@ export const morePapers: Paper[] = [
         answer: { type: "list", values: [3, 3, 8], display: "3, 3 and 8" },
         solution: [
           "{{72 = 2^3 * 3^2}}. Share these primes out among three children in every possible way (an age can be 1):",
-          "| Ages | Sum |\n|---|---|\n| 1, 1, 72 | 74 |\n| 1, 2, 36 | 39 |\n| 1, 3, 24 | 28 |\n| 1, 4, 18 | 23 |\n| 1, 6, 12 | 19 |\n| 1, 8, 9 | 18 |\n| 2, 2, 18 | 22 |\n| 2, 3, 12 | 17 |\n| 2, 4, 9 | 15 |\n| 2, 6, 6 | 14 |\n| 3, 3, 8 | 14 |\n| 3, 4, 6 | 13 |",
+          "Ages → sum:\n1, 1, 72 → 74\n1, 2, 36 → 39\n1, 3, 24 → 28\n1, 4, 18 → 23\n1, 6, 12 → 19\n1, 8, 9 → 18\n2, 2, 18 → 22\n2, 3, 12 → 17\n2, 4, 9 → 15\n2, 6, 6 → 14\n3, 3, 8 → 14\n3, 4, 6 → 13",
           "Ravi knows the sum but is still stuck, so the sum must belong to more than one set of ages. Only 14 does: 2, 6, 6 and 3, 3, 8.",
           "2, 6, 6 has two oldest children (twins aged 6). There is only one oldest child, so the ages are 3, 3 and 8.",
         ],
@@ -520,7 +520,7 @@ export const morePapers: Paper[] = [
             point: "Factors pair up, except in square numbers (one factor pairs with itself), so only squares have an odd number of factors",
             keywords: ["pairs", "pair", "itself", "6 × 6", "repeated"],
           },
-          { point: "Open lockers: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100 (10 lockers)", keywords: ["square numbers", "squares", "1, 4, 9", "100", "10 lockers"] },
+          { point: "States that the open lockers are the square numbers: 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100 (saying 'the square numbers up to 100' is enough)", keywords: ["square numbers", "squares", "1, 4, 9", "100", "10 lockers"] },
         ],
         commonError: "Guessing 'the prime-numbered lockers'. A prime has exactly 2 factors, so it is changed twice and ends closed.",
         difficulty: "challenge",
@@ -873,7 +873,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "factors-multiples-p4-q14",
         question:
-          "{{n = 2^4 * 3^3 * 5}}.\n\n(a) Find the smallest whole number k so that nk is a square number.\n\n(b) Find the smallest whole number m so that nm is a cube number.\n\nGive k first, then m.",
+          "{{n = 2^4 * 3^3 * 5}}.\n\n(a) Find the smallest positive whole number k so that nk is a square number.\n\n(b) Find the smallest positive whole number m so that nm is a cube number.\n\nGive k first, then m.",
         answer: { type: "list", values: [15, 100], ordered: true, display: "k = 15, m = 100" },
         solution: [
           "**Square:** every index must be even. {{2^4}} is fine; {{3^3}} needs one more 3; {{5^1}} needs one more 5. So k = 3 × 5 = 15, giving {{2^4 * 3^4 * 5^2}} = 32 400 = 180².",
@@ -934,8 +934,8 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "(a) Ravi is wrong. For a square number, **every** index must be even. The index of 3 is 3, which is odd. (In fact {{2^6 * 3^3 = 1728}}, which lies between 41² = 1681 and 42² = 1764.)\n\n(b) For a cube number, every index must be a multiple of 3. Here 6 and 3 are both multiples of 3, so it is a cube:\n\n    {{2^6 * 3^3 = (2^2 * 3) * (2^2 * 3) * (2^2 * 3)}}\n\nso the cube root is {{2^2 * 3 = 12}}. Check: 12 × 12 × 12 = 1728 ✓",
         markScheme: [
-          { point: "Ravi is wrong: every index must be even, and the index of 3 is odd", keywords: ["every", "all", "odd", "wrong", "not a square"] },
-          { point: "The indices 6 and 3 are both multiples of 3, so it is a cube", keywords: ["multiple of 3", "multiples of 3", "divisible by 3", "cube"] },
+          { point: "Ravi is wrong: every index must be even, and the index of 3 is odd (or: the number is 1728, which lies between 41² = 1681 and 42² = 1764)", keywords: ["every", "all", "odd", "wrong", "not a square"] },
+          { point: "Shows it is a cube: the indices 6 and 3 are both multiples of 3, or it can be written as (2² × 3)³", keywords: ["multiple of 3", "multiples of 3", "divisible by 3", "cube"] },
           { point: "Cube root = 2² × 3 = 12", keywords: ["12", "2^2 × 3", "2² × 3"] },
         ],
         commonError: "Checking only the first index. A square needs **all** of its indices to be even.",

@@ -200,15 +200,15 @@ const quiz: Question[] = [
       "The sequence goes up in 4s and the zero term is 7 − 4 = 3, so the nth term is 4n + 3. If 300 were a term, 4n + 3 = 300, so 4n = 297 and n = 74.25. That is not a whole number, so 300 is **not** a term: the 74th term is 299 and the 75th is 303, so the sequence jumps over 300. (A quicker reason: every term is odd, and 300 is even.)",
     markScheme: [
       {
-        point: "Finds the nth term 4n + 3 (or notes that every term is odd)",
+        point: "Finds the nth term 4n + 3 (or notes that every term is odd, or 3 more than a multiple of 4)",
         keywords: ["4n + 3", "4n+3", "odd"],
       },
       {
-        point: "Solves 4n + 3 = 300 to get n = 74.25, or shows the terms either side are 299 and 303, or notes 300 is even",
+        point: "Solves 4n + 3 = 300 to get n = 74.25, or shows the terms either side are 299 and 303, or notes that 300 is even (or that 300 is a multiple of 4)",
         keywords: ["74.25", "297", "299", "303", "even"],
       },
       {
-        point: "Concludes 300 is not a term because n is not a whole number (or because of odd/even)",
+        point: "Concludes that 300 is not a term, with a reason that matches: n is not a whole number, or 300 is skipped, or 300 is even, or it has the wrong remainder",
         keywords: ["not a whole number", "not a term", "not in", "whole number", "never"],
       },
     ],
@@ -451,11 +451,11 @@ const paper1: Paper = {
           keywords: ["shares", "shared", "share", "2 new", "2 more", "adds 2", "add 2"],
         },
         {
-          point: "So the counts are not the 3 times table (3, 5, 7 not 3, 6, 9): multiplying by 3 does not work",
+          point: "Shows why 'multiply by 3' fails, or uses a correct method instead: the counts go 3, 5, 7, … (add 2), not 3, 6, 9, …, or 3 + 9 × 2, or 2n + 1",
           keywords: ["3, 6, 9", "not 3", "times table", "proportional", "not multiply", "can't multiply"],
         },
         {
-          point: "Correct answer 21 (e.g. 3 + 9 × 2 or 2n + 1)",
+          point: "Correct answer: 21 matches",
           keywords: ["21", "2n + 1", "2n+1"],
         },
       ],
@@ -677,7 +677,7 @@ const paper1: Paper = {
           keywords: ["allowed", "can share", "same output", "both give 9", "doesn't matter"],
         },
         {
-          point: "Concludes Mei is wrong: squaring is a function (ideally with a non-example such as 'number whose square is the input')",
+          point: "Concludes Mei is wrong: squaring is a function",
           keywords: ["wrong", "not right", "is a function", "square root", "two outputs"],
         },
       ],
@@ -770,15 +770,15 @@ const paper1: Paper = {
         "The terms start at 2 and go up in 5s, so every term ends in **2 or 7**: 2, 7, 12, 17, 22, 27, … The last digit of a square number depends only on the last digit of the number being squared, and {{0^2}}, {{1^2}}, {{2^2}}, …, {{9^2}} end in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1. So square numbers can only end in **0, 1, 4, 5, 6 or 9**, never in 2 or 7. Therefore no term of the sequence is a square, even though the sequence goes on forever.",
       markScheme: [
         {
-          point: "Every term ends in 2 or 7 (the nth term is 5n − 3)",
+          point: "Every term ends in 2 or 7 (or: every term is 5n − 3, so it leaves remainder 2 when divided by 5)",
           keywords: ["ends in 2", "end in 2", "2 or 7", "last digit", "units digit", "5n - 3", "5n-3", "5n − 3"],
         },
         {
-          point: "Square numbers can only end in 0, 1, 4, 5, 6 or 9 (checked by squaring 0 to 9)",
+          point: "Square numbers can only end in 0, 1, 4, 5, 6 or 9 (or: a square leaves remainder 0, 1 or 4 when divided by 5)",
           keywords: ["0, 1, 4, 5, 6", "1, 4, 9, 6, 5", "squares end", "never end in 2", "never end in 7"],
         },
         {
-          point: "Concludes no term can be square: going on forever does not mean every kind of number appears",
+          point: "Concludes that no term can be a square number, so Hana is wrong",
           keywords: ["never", "no term", "cannot", "can't", "not a square"],
         },
       ],
@@ -1065,11 +1065,11 @@ const paper2: Paper = {
         "Aisha's amounts form an **arithmetic** sequence (add $10): 50, 60, 70, 80, 90, 100, 110, 120, … Marcus's form a **geometric** sequence (multiply by 2): 1, 2, 4, 8, 16, 32, 64, 128, … In week 7 Aisha saves $110 and Marcus $64; in week 8 Aisha saves $120 and Marcus $128. So **week 8** is the first week Marcus saves more. He was bound to overtake her because doubling adds more each week (each week's increase equals the whole of the previous week's amount, which keeps growing), while Aisha's increase is always just $10. From week 6 on, his weekly increase ($16, $32, $64, …) is more than $10, so he closes the gap every week after that.",
       markScheme: [
         {
-          point: "Aisha's amounts are arithmetic: add $10 each week",
+          point: "Works out Aisha's amounts by adding $10 each week: 50, 60, 70, … (naming it 'arithmetic' is not needed)",
           keywords: ["arithmetic", "add 10", "+10", "adds 10", "10 more"],
         },
         {
-          point: "Marcus's amounts are geometric: double each week",
+          point: "Works out Marcus's amounts by doubling each week: 1, 2, 4, … (naming it 'geometric' is not needed)",
           keywords: ["geometric", "double", "×2", "x2", "times 2", "multiply by 2"],
         },
         {
@@ -1153,7 +1153,7 @@ const paper2: Paper = {
         "Arjun **multiplies by 2** each time: a geometric sequence with common ratio 2. Priya **adds 1, then 2, then 3, then 4**: the differences go up by 1 each time. Both rules fit 1, 2, 4, so **both are right**. Three terms on their own do not fix a sequence; to know which one is meant you need the rule itself, or more terms.",
       markScheme: [
         {
-          point: "Arjun multiplies by 2 (doubles): geometric",
+          point: "Arjun multiplies by 2 (doubles) each time",
           keywords: ["double", "×2", "x2", "times 2", "multiply by 2", "multiplies by 2", "geometric"],
         },
         {
@@ -1161,7 +1161,7 @@ const paper2: Paper = {
           keywords: ["add 1", "adds 1", "differences", "add 3", "add 4", "increase by 1", "up by 1"],
         },
         {
-          point: "Both are right: three terms are not enough to fix the rule, so you need the rule or more terms",
+          point: "Both are right, because both rules fit 1, 2, 4 (or: because three terms are not enough to fix the rule)",
           keywords: ["both", "not enough", "more terms", "the rule", "either"],
         },
       ],
@@ -1177,7 +1177,7 @@ const paper2: Paper = {
     {
       kind: "short",
       id: "sequences-graphs-p2-q14",
-      question: "Find the nth term of the sequence 6, 5.5, 5, 4.5, … (type an expression in n).",
+      question: "Find the nth term of the sequence 6, 5.5, 5, 4.5, … (type an expression in n, using decimals).",
       answer: { type: "expression", expr: "6.5-0.5n", display: "{{6.5 - 0.5n}}" },
       traps: [
         {
@@ -1247,7 +1247,7 @@ const paper2: Paper = {
           keywords: ["4x + 8", "4x+8", "4(x + 2)", "4(x+2)"],
         },
         {
-          point: "The outputs always differ by 6, so they are never equal: Zara is wrong",
+          point: "Concludes that the outputs are never equal, so Zara is wrong, because they always differ by 6 (or because 4x + 2 = 4x + 8 would mean 2 = 8)",
           keywords: ["6 more", "differ by 6", "never", "always", "wrong", "no input"],
         },
       ],
@@ -1353,15 +1353,15 @@ const paper2: Paper = {
         "**Never.** Two consecutive terms are the nth and the (n + 1)th: 4n + 1 and 4(n + 1) + 1 = 4n + 5. Their total is 8n + 6 = 4(2n + 1) + 2, which is always 2 more than a multiple of 4, so it is never a multiple of 4. Examples agree: 5 + 9 = 14, 9 + 13 = 22 and 13 + 17 = 30 all leave remainder 2 when divided by 4.",
       markScheme: [
         {
-          point: "Writes two consecutive terms as 4n + 1 and 4n + 5 (or 4(n + 1) + 1)",
+          point: "Writes two consecutive terms with algebra, e.g. 4n + 1 and 4n + 5 (or says every term leaves remainder 1 when divided by 4)",
           keywords: ["4n + 5", "4n+5", "4(n + 1) + 1", "4(n+1)+1", "n + 1", "n+1"],
         },
         {
-          point: "Their total is 8n + 6",
+          point: "Adds them: the total is 8n + 6 (or the remainders add to 1 + 1 = 2)",
           keywords: ["8n + 6", "8n+6"],
         },
         {
-          point: "8n + 6 = 4(2n + 1) + 2 leaves remainder 2, so it is never a multiple of 4",
+          point: "Concludes never, with a reason: 8n + 6 = 4(2n + 1) + 2 always leaves remainder 2 (or 8n is a multiple of 4 but 6 is not)",
           keywords: ["never", "remainder 2", "4(2n + 1) + 2", "4(2n+1)+2", "2 more", "not a multiple"],
         },
       ],
@@ -1647,7 +1647,7 @@ const challenge: Question[] = [
     kind: "short",
     id: "sequences-graphs-ch-q06",
     question:
-      "Hana's function machine doubles the input and then subtracts 6. She puts in 7, then feeds each output back in as the next input. How many times does the machine run before an output is greater than 1000 for the first time?",
+      "Hana's function machine doubles the input and then subtracts 6. She puts in 7, then feeds each output back in as the next input. How many times must the machine run to get an output greater than 1000 for the first time?",
     answer: { type: "number", value: 10 },
     traps: [
       {
@@ -1775,11 +1775,11 @@ const challenge: Question[] = [
       "**Always true.** In a linear sequence consecutive terms differ by the same amount, d. Call the middle term m. Then the three terms are m − d, m and m + d. Their sum is (m − d) + m + (m + d) = 3m, because the −d and +d cancel. So the sum is always three times the middle term, whatever the sequence and wherever you start. (Example: 7 + 11 + 15 = 33 = 3 × 11. It works for decreasing sequences and fractional ones too.)",
     markScheme: [
       {
-        point: "Writes three consecutive terms algebraically, e.g. m − d, m, m + d or a, a + d, a + 2d",
+        point: "Describes three consecutive terms in general, e.g. m − d, m, m + d or a, a + d, a + 2d (or says the first is d less and the last is d more than the middle term)",
         keywords: ["m - d", "m + d", "m − d", "a + d", "a+d", "a + 2d", "a+2d"],
       },
       {
-        point: "Shows the sum simplifies to 3m (or 3a + 3d = 3(a + d))",
+        point: "Shows that the sum is 3 × the middle term: 3m, or 3a + 3d = 3(a + d) (or explains that the −d and +d cancel)",
         keywords: ["3m", "3a + 3d", "3a+3d", "3(a + d)", "3(a+d)", "cancel"],
       },
       {
@@ -1817,15 +1817,15 @@ const challenge: Question[] = [
       "Checking examples, even lots of them, does not prove a statement about **every** term; a single counterexample is enough to disprove it. Try n = 41: every part is a multiple of 41, so {{41^2 + 41 + 41 = 41 * (41 + 1 + 1) = 41 * 43}} = 1763, which is not prime. (n = 40 also works: {{40^2 + 40 + 41 = 40 * 41 + 41 = 41 * 41}} = 1681.) So Jun is wrong. Amazingly, the terms are prime for n = 1 to 39, which is exactly why patterns need proof.",
     markScheme: [
       {
-        point: "Checking some cases is not a proof; one counterexample disproves 'every'",
+        point: "Explains the flaw: checking ten terms (or any number of examples) does not prove it for every term",
         keywords: ["not a proof", "counterexample", "only checked", "examples", "doesn't prove", "does not prove"],
       },
       {
-        point: "Chooses n = 41 (or n = 40)",
+        point: "Finds a value of n that gives a counterexample, e.g. n = 41 or n = 40 (any correct one counts, such as n = 44)",
         keywords: ["41", "40"],
       },
       {
-        point: "Shows that term is not prime: 41 × 43 = 1763 (or 1681 = 41 × 41)",
+        point: "Shows that its term is not prime, e.g. 1763 = 41 × 43 or 1681 = 41 × 41",
         keywords: ["41 × 43", "41 x 43", "41*43", "1763", "1681", "divisible by 41", "41 × 41"],
       },
     ],

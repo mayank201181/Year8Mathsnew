@@ -1016,7 +1016,7 @@ export const mcqPapers: Paper[] = [
         options: ["1", "1.0001", "0.9999", "0.999"],
         answerIndex: 2,
         explanation:
-          "Split 1.01 into 1 + 0.01: 0.99 × 1.01 = 0.99 + 0.99 × 0.01 = 0.99 + 0.0099 = 0.9999. The extra 0.0099 is a little less than the 0.01 that was lost, so the answer is just under 1. '1' assumes the −0.01 and +0.01 cancel out. 0.999 misplaces the point: 99 × 101 = 9999 and there are 4 decimal places.",
+          "Split 1.01 into 1 + 0.01: 0.99 × 1.01 = 0.99 + 0.99 × 0.01 = 0.99 + 0.0099 = 0.9999. The extra 0.0099 is a little less than the 0.01 that was lost, so the answer is just under 1. '1' assumes the −0.01 and +0.01 cancel out. 0.999 comes from writing 0.99 × 0.01 as 0.009 instead of 0.0099. Check: 99 × 101 = 9999, and there are 4 decimal places.",
         difficulty: "core",
         guideRef: "ordering-and-shortcuts",
         hints: [
@@ -1407,7 +1407,7 @@ export const mcqPapers: Paper[] = [
         options: ["1", "0.01", "0.1", "2.54"],
         answerIndex: 2,
         explanation:
-          "25 × 4 = 100, and the two numbers have 1 + 2 = 3 decimal places altogether. Place the decimal point first to get 0.100, then tidy the trailing zeros to 0.1. Writing 1 comes from dropping a zero too early or counting only 2 decimal places; 0.01 puts too many zeros after the point; 2.54 adds instead of multiplying.",
+          "25 × 4 = 100, and the two numbers have 1 + 2 = 3 decimal places altogether. Place the decimal point first to get 0.100, then tidy the trailing zeros to 0.1. Getting 1 means counting only 2 decimal places (1.00); 0.01 comes from dropping one zero of 100 too early and then counting 3 places (0.010); 2.54 adds instead of multiplying.",
         difficulty: "warmup",
         guideRef: "multiplying-decimals",
         hints: ["Multiply 25 × 4 first, then give the answer 1 + 2 = 3 decimal places before tidying any end zeros."],

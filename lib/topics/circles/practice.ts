@@ -174,7 +174,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Sets area equal to circumference: πr² = 2πr", keywords: ["πr² = 2πr", "pi r^2 = 2 pi r", "equal", "same", "2πr"] },
         { point: "Divides by πr (r is not 0) to get r = 2 cm", keywords: ["divide", "r = 2", "r=2", "2 cm"] },
-        { point: "Checks (both 4π) and explains why only one, e.g. area ÷ circumference = {{r/2}}", keywords: ["4π", "4pi", "r/2", "only", "bigger", "smaller"] },
+        { point: "Explains why there is only one such circle, e.g. area ÷ circumference = {{r/2}}, which equals 1 only when r = 2 (or: dividing πr² = 2πr by πr leaves only one possible value of r)", keywords: ["4π", "4pi", "r/2", "only", "bigger", "smaller"] },
       ],
       commonError: "Just trying numbers until one works, without explaining why no other radius can work.",
       difficulty: "challenge",
@@ -360,16 +360,16 @@ export const practice: TopicPractice = {
         {
           kind: "written",
           id: "circles-p1-q11",
-          question: "Jun says: *π is exactly {{22/7}}.* Explain why Jun is wrong, and give one reason why {{22/7}} is still a useful value.",
+          question: "Jun says: *π is exactly {{22/7}}.* Explain why Jun is wrong: say what kind of number π is, **and** compare the two values as decimals. Then give one reason why {{22/7}} is still a useful value.",
           marks: 3,
           modelAnswer:
             "π is **irrational**: its decimal 3.14159… goes on for ever without repeating, so it cannot be written exactly as a fraction of whole numbers. In fact {{22/7 = 3.142857…}}, which is about 0.0013 bigger than π, so {{22/7}} is only an approximation.\n\nIt is still useful because it is very close to π, and when a radius or diameter is a multiple of 7 the 7s cancel, so you can work without a calculator. For example, {{22/7 * 14 = 44}}.",
           markScheme: [
             { point: "π is irrational: it cannot be written exactly as a fraction / its decimal never ends or repeats", keywords: ["irrational", "not a fraction", "cannot be written", "never ends", "never repeats", "doesn't repeat"] },
             { point: "Compares values: {{22/7}} = 3.1428… but π = 3.1415…, so they are different", keywords: ["3.142", "3.1415", "3.14159", "too big", "bigger", "different"] },
-            { point: "Useful as a close approximation, especially when the radius or diameter is a multiple of 7 (it cancels)", keywords: ["approximation", "close", "multiple of 7", "cancel", "without a calculator", "estimate"] },
+            { point: "Gives one reason {{22/7}} is useful: it is very close to π, or the 7s cancel when the radius or diameter is a multiple of 7, so no calculator is needed", keywords: ["approximation", "close", "multiple of 7", "cancel", "without a calculator", "estimate"] },
           ],
-          commonError: "Saying {{22/7}} is wrong just because it is a fraction, without comparing its value with π.",
+          commonError: "Stopping at 'because it is a fraction' without saying that π is irrational, which is why no fraction can equal it exactly.",
           difficulty: "core",
           guideRef: "discovering-pi",
           hints: [
@@ -435,7 +435,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Cuts the circle into many equal sectors and arranges them alternately into a (near) parallelogram or rectangle", keywords: ["sectors", "slices", "alternate", "rearrange", "parallelogram", "rectangle"] },
             { point: "Long side = half the circumference = πr, and height = the radius r", keywords: ["half the circumference", "πr", "pi r", "height", "radius"] },
-            { point: "Area = πr × r = πr²; with more, thinner sectors the shape becomes a rectangle exactly", keywords: ["πr²", "pi r^2", "length × height", "more sectors", "thinner", "closer"] },
+            { point: "Area = length × height = πr × r = πr² (extra, not needed for the mark: with more and thinner sectors the shape gets closer and closer to a true rectangle)", keywords: ["πr²", "pi r^2", "length × height", "more sectors", "thinner", "closer"] },
           ],
           commonError: "Saying the long side is the whole circumference {{2 pi r}}, forgetting half the crust is on each side.",
           difficulty: "core",
@@ -501,7 +501,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Compare **areas**, not diameters. 30 cm pizza: radius 15 cm, area {{pi * 15^2 = 225 pi ~= 707}} cm². 20 cm pizza: radius 10 cm, area {{pi * 10^2 = 100 pi ~= 314}} cm².\n\nPizza per dollar: {{707 / 18 ~= 39.3}} cm² per $1 for the large one and {{314 / 9 ~= 34.9}} cm² per $1 for the small one. So the **30 cm pizza is better value** and Priya is wrong.\n\nHer mistake is comparing diameters: 20 cm is {{2/3}} of 30 cm, but the area is only {{(2/3)^2 = 4/9}} of the large pizza, which is *less* than half.",
           markScheme: [
-            { point: "Finds both areas using the radii: 225π ≈ 707 cm² and 100π ≈ 314 cm²", keywords: ["225π", "225pi", "706", "707", "100π", "100pi", "314"] },
+            { point: "Compares areas, not diameters: 225π ≈ 707 cm² and 100π ≈ 314 cm² (or uses the area scale factor, {{(2/3)^2 = 4/9}})", keywords: ["225π", "225pi", "706", "707", "100π", "100pi", "314"] },
             { point: "Makes a fair comparison: area per dollar (≈ 39.3 and 34.9) or cost per cm², or shows the small one is less than half the area", keywords: ["per dollar", "per $", "39.3", "34.9", "less than half", "353", "4/9"] },
             { point: "Concludes Priya is wrong: the 30 cm pizza is better value", keywords: ["wrong", "not right", "30 cm", "larger", "bigger pizza", "better value"] },
           ],
@@ -578,7 +578,7 @@ export const practice: TopicPractice = {
             "**Always** true. A circle of radius {{r}} has circumference {{2 pi r}}. With radius {{r + 1}} the circumference is {{2 pi (r + 1) = 2 pi r + 2 pi}}.\n\nThe increase is {{2 pi r + 2 pi - 2 pi r = 2 pi}} m ≈ 6.28 m. The {{r}} has cancelled out, so the increase is the same for a 1 m hoop or for a rope round the whole Earth.\n\nThis works because circumference is directly proportional to radius: every extra metre of radius always adds {{2 pi}} metres of circumference.",
           markScheme: [
             { point: "States always (true)", keywords: ["always"] },
-            { point: "Uses algebra: 2π(r + 1) = 2πr + 2π, so the increase is 2π", keywords: ["2π(r + 1)", "2π(r+1)", "2pi(r+1)", "2πr + 2π", "2π", "2pi"] },
+            { point: "Shows that the increase is 2π, e.g. 2π(r + 1) = 2πr + 2π (or: C = 2πr, so one extra metre of radius adds 2π metres)", keywords: ["2π(r + 1)", "2π(r+1)", "2pi(r+1)", "2πr + 2π", "2π", "2pi"] },
             { point: "Increase ≈ 6.28 m does not depend on r (e.g. same for a coin and the Earth)", keywords: ["6.28", "6.3", "doesn't depend", "does not depend", "any radius", "whatever", "earth", "cancel"] },
           ],
           commonError: "Testing one example only. One example can show 'sometimes', but 'always' needs an argument that works for every radius.",
@@ -813,7 +813,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Semicircle's curved edge = half of 2π × 6 = 6π cm", keywords: ["6π", "6pi", "half"] },
             { point: "Circle's circumference = 2π × 3 = 6π cm, the same as the curved edge", keywords: ["same", "equal", "2π × 3", "6π"] },
-            { point: "Semicircle also has the 12 cm diameter, so it is longer by 12 cm", keywords: ["12", "diameter", "straight", "longer", "semicircle"] },
+            { point: "The semicircle also has its straight edge, the 12 cm diameter, so its perimeter is the longer one (saying 'by 12 cm' is not needed)", keywords: ["12", "diameter", "straight", "longer", "semicircle"] },
           ],
           commonError: "Comparing only the curved parts and saying they are equal, forgetting the straight edge.",
           difficulty: "core",
@@ -951,7 +951,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "A whole circle of radius {{2r}} has area {{pi (2r)^2 = pi * 4r^2 = 4 pi r^2}}.\n\nA quarter of it is {{1/4 * 4 pi r^2 = pi r^2}}.\n\nA circle of radius {{r}} has area {{pi r^2}}. These are equal whatever the value of {{r}}. (The reason: doubling the radius multiplies the area by {{2^2 = 4}}, and taking a quarter divides it by 4 again.)",
           markScheme: [
-            { point: "Area of the circle of radius 2r = π(2r)² = 4πr² (squares the 2 as well)", keywords: ["4r²", "4r^2", "4πr²", "4pi r^2", "(2r)²", "(2r)^2"] },
+            { point: "Area of the circle of radius 2r = π(2r)² = 4πr², squaring the 2 as well (or: doubling the radius makes the area 2² = 4 times as big)", keywords: ["4r²", "4r^2", "4πr²", "4pi r^2", "(2r)²", "(2r)^2"] },
             { point: "Quarter of it: ¼ × 4πr² = πr²", keywords: ["quarter", "÷ 4", "divide by 4", "1/4", "πr²", "pi r^2"] },
             { point: "Equal to the area of a circle of radius r, for any r", keywords: ["same", "equal", "radius r", "any"] },
           ],
@@ -1038,7 +1038,7 @@ export const practice: TopicPractice = {
             "**Upper bound.** The outer square touches the circle, so its side is a diameter, {{2r}}. Its area is {{(2r)^2 = 4r^2}}. The circle lies inside this square, so the circle's area is less than {{4r^2}}.\n\n**Lower bound.** The inner square has its corners on the circle, so its diagonals are diameters, crossing at the centre at right angles. They split it into 4 right-angled triangles, each with two sides of length {{r}}. Each triangle has area {{1/2 * r * r}}, so the inner square has area {{4 * 1/2 r^2 = 2r^2}}. This square lies inside the circle, so the circle's area is more than {{2r^2}}.\n\nSo {{2r^2 < A < 4r^2}}. (This fits with {{A = pi r^2}}, because π is between 2 and 4.)",
           markScheme: [
             { point: "Outer square has side 2r (a diameter), area 4r², and the circle is inside it, so area < 4r²", keywords: ["2r", "4r²", "4r^2", "outside", "around", "less than"] },
-            { point: "Inner square: diagonals are diameters, making 4 triangles of area ½r² each, so its area is 2r²", keywords: ["2r²", "2r^2", "diagonal", "triangles", "1/2", "½"] },
+            { point: "Inner square has area 2r²: its diagonals are diameters, making 4 triangles of area ½r² each (or another valid method, e.g. 2 triangles of base 2r and height r, or half of the outer square)", keywords: ["2r²", "2r^2", "diagonal", "triangles", "1/2", "½"] },
             { point: "Circle contains the inner square, so 2r² < area < 4r²", keywords: ["between", "more than", "greater than", "inside the circle", "contains"] },
           ],
           commonError: "Thinking the inner square's side is {{r}}. Its diagonal is {{2r}}, so split it into triangles instead.",
@@ -1258,7 +1258,7 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Let {{AC = a}} and {{CB = b}}, so {{AB = a + b}}.\n\nThe curved edge of a semicircle with diameter {{x}} is half of {{pi x}}, which is {{1/2 pi x}}. So the three arcs have lengths {{1/2 pi a}}, {{1/2 pi b}} and {{1/2 pi (a + b)}}.\n\nThe shaded shape's perimeter is made of all three arcs:\n\n    {{1/2 pi a + 1/2 pi b + 1/2 pi (a + b) = 1/2 pi (a + b) + 1/2 pi (a + b) = pi (a + b)}}\n\nand {{pi (a + b) = pi * AB}} is the circumference of a circle with diameter AB. Nothing depended on the values of {{a}} and {{b}}, so this is true wherever C is.",
       markScheme: [
-        { point: "Introduces letters: AC = a, CB = b, so AB = a + b", keywords: ["a + b", "a+b", "let"] },
+        { point: "Introduces letters, e.g. AC = a and CB = b, so AB = a + b (letters for the radii work just as well)", keywords: ["a + b", "a+b", "let"] },
         { point: "Arc of a semicircle with diameter x is ½πx, giving ½πa, ½πb and ½π(a + b)", keywords: ["½π", "1/2 π", "1/2 pi", "πa/2", "half", "πa", "πb"] },
         { point: "The two small arcs add to ½π(a + b), the same as the big arc, so the total is π(a + b)", keywords: ["π(a + b)", "π(a+b)", "pi(a+b)", "same as", "equal"] },
         { point: "π(a + b) = π × AB is the circumference of the circle on AB, for any position of C", keywords: ["circumference", "πd", "any", "wherever", "always"] },
@@ -1394,7 +1394,7 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Work out the length of the curve at each stage.\n\n- Stage 1: one semicircle of diameter 2 has length {{1/2 * pi * 2 = pi}}.\n- Stage 2: two semicircles of diameter 1 have length {{2 * 1/2 * pi * 1 = pi}}.\n- Stage 3: four semicircles of diameter {{1/2}} have length {{4 * 1/2 * pi * 1/2 = pi}}.\n- In general, n semicircles of diameter {{2/n}} have length {{n * 1/2 * pi * 2/n = pi}}.\n\nSo the wiggly curve is **always** π long (about 3.14) at every stage: its length never gets closer to 2. Steps 1–3 are true, but step 4 is the flaw. A curve can get closer and closer to a line in *position* while its *length* stays the same: the bumps get smaller, but there are more of them. So π is not 2.",
       markScheme: [
-        { point: "Works out the stages: two semicircles of diameter 1 give π; four of diameter ½ give π", keywords: ["2 semicircles", "4 semicircles", "diameter 1", "still π", "still pi", "= π", "each stage"] },
+        { point: "Shows the curve is π long at each stage: two semicircles of diameter 1 give π, four of diameter ½ give π (or: halving the diameter halves each arc but doubles how many there are)", keywords: ["2 semicircles", "4 semicircles", "diameter 1", "still π", "still pi", "= π", "each stage"] },
         { point: "States that the length never changes: it is always π (≈ 3.14), never approaching 2", keywords: ["never changes", "stays", "always π", "always pi", "same length", "constant", "3.14"] },
         { point: "Identifies the flaw in step 4: being close in position does not mean being close in length", keywords: ["step 4", "position", "doesn't mean", "does not mean", "length", "flaw", "more bumps"] },
       ],

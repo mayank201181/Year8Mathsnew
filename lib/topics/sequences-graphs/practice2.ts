@@ -100,7 +100,7 @@ export const morePapers: Paper[] = [
         id: "sequences-graphs-p3-q05",
         question:
           "Rectangular tables are pushed together end to end for a class party. Each table seats 2 people along each long side and 1 person at each end.\n\n| Number of tables | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Number of seats | 6 | 10 | 14 | 18 |\n\nWrite an expression for the number of seats when n tables are pushed together.",
-        answer: { type: "expression", expr: "4n+2", form: "simplified", display: "4n + 2" },
+        answer: { type: "expression", expr: "4n+2", form: "any", display: "4n + 2" },
         traps: [
           {
             spec: { type: "expression", expr: "6n" },
@@ -199,11 +199,11 @@ export const morePapers: Paper[] = [
             keywords: ["4n - 1", "4n−1", "4n-1", "add 4", "up in 4", "4 each"],
           },
           {
-            point: "Solves 4n − 1 = 2026 to get n = 506.75, or shows the neighbouring tickets are 2023 and 2027, or notes every ticket is odd",
+            point: "Solves 4n − 1 = 2026 to get n = 506.75, or shows the neighbouring tickets are 2023 and 2027, or notes that every ticket number is odd (or 1 less than a multiple of 4)",
             keywords: ["506.75", "2027", "2023", "odd"],
           },
           {
-            point: "Concludes 2026 is not a ticket because n is not a whole number (or because 2026 is even)",
+            point: "Concludes that 2026 is not a ticket, with a reason that matches: n is not a whole number, or 2026 is skipped, or 2026 is even, or 2027 is not a multiple of 4",
             keywords: ["not a whole number", "not whole", "not an integer", "decimal", "even", "cannot"],
           },
         ],
@@ -281,7 +281,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "sequences-graphs-p3-q11",
         question:
-          "A candle burns down steadily. Siti measures its height every hour.\n\n| Hours burning, n | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Height (cm) | 22.5 | 21 | 19.5 | 18 |\n\nWrite an expression for the height of the candle, in cm, after n hours.",
+          "A candle burns down steadily. Siti measures its height every hour.\n\n| Hours burning, n | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Height (cm) | 22.5 | 21 | 19.5 | 18 |\n\nWrite an expression for the height of the candle, in cm, after n hours. Use decimals, not mixed numbers.",
         answer: { type: "expression", expr: "24-1.5n", display: "24 − 1.5n" },
         traps: [
           {
@@ -701,7 +701,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "sequences-graphs-p4-q05",
         question: "Find the nth term of the sequence 21, 15, 9, 3, … Write your answer as an expression in n.",
-        answer: { type: "expression", expr: "27-6n", form: "simplified", display: "27 − 6n" },
+        answer: { type: "expression", expr: "27-6n", form: "any", display: "27 − 6n" },
         traps: [
           { spec: { type: "expression", expr: "6n+15" }, feedback: "The terms go **down** by 6, so the coefficient of n is −6, not 6." },
           {
@@ -795,7 +795,7 @@ export const morePapers: Paper[] = [
           },
           { point: "Correct nth term 3n + 2", keywords: ["3n + 2", "3n+2"] },
           {
-            point: "Explains that the 3 multiplies n (the coefficient of n), and the 2 is the zero term",
+            point: "Explains that the 'goes up by 3' is the 3 multiplying n (the coefficient of n)",
             keywords: ["coefficient", "3n", "times n", "multiplies", "3 times table", "zero term"],
           },
         ],
@@ -876,11 +876,11 @@ export const morePapers: Paper[] = [
           "(a) Start with the left-hand wall of the first house: 1 match. Then every house adds 5 more matches: its floor, its ceiling, its right-hand wall and its 2 roof matches. Its left-hand wall is already there (it is the starting wall, or the previous house's right-hand wall). So n houses need 1 + 5n = 5n + 1 matches. Check: Pattern 3 has 5 × 3 + 1 = 16 ✓.\n\n(b) Pattern 30 needs 5 × 30 + 1 = **151** matches.",
         markScheme: [
           {
-            point: "Explains that each house adds 5 matches (floor, ceiling, right wall and 2 roof matches)",
+            point: "Explains the 5n: each new house adds 5 matches (floor, ceiling, one wall and 2 roof matches), or counts n floors, n ceilings and 2n roof matches plus the walls",
             keywords: ["5", "five", "floor", "roof", "ceiling"],
           },
           {
-            point: "Explains the + 1 as the extra starting (left-hand) wall, because walls are shared",
+            point: "Explains the + 1: shared walls mean there is one more wall than houses (the starting left-hand wall), or writes 6 + 5(n − 1) = 5n + 1 because the first house needs 6",
             keywords: ["first wall", "left wall", "left-hand", "shared", "share", "starting", "extra"],
           },
           { point: "151 matches for Pattern 30", keywords: ["151"] },
@@ -1085,16 +1085,16 @@ export const morePapers: Paper[] = [
           "(a) 7 + 12 + 17 = 36, which is not a multiple of 5. So Mei is wrong.\n\n(b) Three consecutive terms are the nth, (n + 1)th and (n + 2)th terms:\n\n    5n + 2,   5(n + 1) + 2 = 5n + 7,   5(n + 2) + 2 = 5n + 12\n\nTheir total is 5n + 2 + 5n + 7 + 5n + 12 = 15n + 21 = 3(5n + 7). That is 3 times a whole number, so it is always a multiple of 3. In fact 5n + 7 is the middle term, so the total is always **3 × the middle term** (for example 7 + 12 + 17 = 36 = 3 × 12).\n\nWhy Mei's idea fails: 15n is a multiple of 5, but 21 is not, so 15n + 21 always leaves remainder 1 when divided by 5. The total is **never** a multiple of 5.",
         markScheme: [
           {
-            point: "A counter-example, e.g. 7 + 12 + 17 = 36, which is not a multiple of 5",
+            point: "A counter-example, e.g. 7 + 12 + 17 = 36, which is not a multiple of 5 (or shows that 15n + 21 is not a multiple of 5)",
             keywords: ["36", "51", "66", "81", "not a multiple of 5", "counter"],
           },
           {
-            point: "Writes three consecutive terms in terms of n: 5n + 2, 5n + 7, 5n + 12",
+            point: "Writes three consecutive terms with algebra: 5n + 2, 5n + 7, 5n + 12 (or m − 5, m, m + 5, where m is the middle term)",
             keywords: ["5n + 7", "5n+7", "5n + 12", "5n+12", "n + 1", "n+1"],
           },
-          { point: "Adds them to get 15n + 21", keywords: ["15n + 21", "15n+21"] },
+          { point: "Adds them to get 15n + 21 (or 3m)", keywords: ["15n + 21", "15n+21"] },
           {
-            point: "Writes the total as 3(5n + 7), or 3 × the middle term, so it is always a multiple of 3",
+            point: "Shows that this is always a multiple of 3: 3(5n + 7), or 3 × the middle term, or 15n and 21 are both multiples of 3",
             keywords: ["3(5n + 7)", "3(5n+7)", "middle term", "divisible by 3", "multiple of 3", "3 ×"],
           },
         ],

@@ -43,6 +43,7 @@ export function normalizeInput(raw: string): string {
     .replace(/[∶]/g, ":")
     .replace(/√/g, "sqrt")
     .replace(/π/g, "pi")
+    .replace(/[∠∡]\s*/g, "") // "∠ABC = 72°" is read as "ABC = 72°"
     .replace(/[     ​]/g, " ")
     .replace(/≤/g, "<=")
     .replace(/≥/g, ">=")
@@ -84,6 +85,40 @@ const UNIT_TAIL = new RegExp(
   "i",
 );
 
+/** Words that change the number or ask for another one: "3 and a half", "5 or more", "2 thirds", "10 out of 12". */
+const NUMBER_WORDS = new Set(
+  ("or and to x by times plus minus point half halves third thirds quarter quarters fourths fifth fifths sixth sixths " +
+    "seventh sevenths eighth eighths ninth ninths tenth tenths hundredths thousandths hundred hundreds thousand thousands million millions billion " +
+    "billions trillion trillions dozen remainder rem r over out of less more than not no between least most").split(" "),
+);
+
+/** A unit in several plain words: "6 square units", "408 square cm", "24 km per hour", "12 red counters". */
+function wordyTail(tail: string): boolean {
+  const words = tail.trim().toLowerCase().replace(/\.$/, "").split(/\s+/);
+  return (
+    words.length >= 2 &&
+    words.length <= 5 &&
+    words.every((w) => (/^[a-z]{1,14}$/.test(w) || /^(?:mm|cm|m|km|units?)\^?[23]$/.test(w)) && !NUMBER_WORDS.has(w))
+  );
+}
+
+/** Is what follows the number only a unit? */
+function isUnitTail(tail: string): boolean {
+  const word = tail.trim().toLowerCase();
+  if (NUMBER_WORDS.has(word) && /^(?:hal|third|quarter|fourth|fifth|sixth|seventh|eighth|ninth|tenth|hundredths|thousandths)/.test(word)) return false;
+  return UNIT_TAIL.test(tail) || wordyTail(tail);
+}
+
+const MAGNITUDES: Record<string, number> = { hundred: 100, thousand: 1e3, million: 1e6, billion: 1e9, bn: 1e9, trillion: 1e12 };
+
+/** The number and size word in "about 6.1 million people" → { value: 6.1, mult: 1000000 }; null without one. */
+export function readMagnitude(raw: string): { value: number; mult: number } | null {
+  const m = normalizeInput(raw).match(/^[^\d.]*?(-?(?:\d[\d, ]*(?:\.\d+)?|\.\d+))\s*(hundred|thousand|million|billion|bn|trillion)s?\b[^\d]*$/i);
+  if (!m) return null;
+  const value = parseFloat(m[1].replace(/[, ]/g, ""));
+  return Number.isFinite(value) ? { value, mult: MAGNITUDES[m[2].toLowerCase()] } : null;
+}
+
 /**
  * Parse a single number answer such as "-2.5", "3/4", "1 3/4", "1,200",
  * "£46", "12 cm", "x = 5", "3.2 × 10^4". Returns null if it is not one number.
@@ -93,8 +128,14 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
   if (!s) return null;
   // Strip a leading label like "x =", "a=", "angle x =", "answer:".
   s = s.replace(/^(?:[a-z][a-z ]{0,14}?\s*=|answer\s*[:=])\s*/i, "");
+  // "= 11", "≈ 400", "about 400", "after 7 years", "year 7", "the 10th bounce" → the number itself.
+  s = s.replace(/^=\s*/, "").replace(/^(?:≈|~|about|approx(?:imately)?\.?)\s*/i, "");
+  s = s.replace(/^(?:the|after|in|on|at|day|week|month|year|hour|minute|term|question|(?:a\s+)?bearing(?:\s+of)?)\s+(?=(?:s\$|[£$€¥₹])?[-+]?[\d.])/i, "");
+  s = s.replace(/^(\d+)(?:st|nd|rd|th)\b/i, "$1");
+  // A multiplier written with its leading "×" ("× 1.07", "x 0.85") is still that number.
+  s = s.replace(/^(?:\*|x(?=\s*[\d.]))\s*/i, "");
   // Strip currency symbols / codes at either end.
-  s = s.replace(/^(?:s\$|sgd|us\$|[£$€¥₹])\s*/i, "").replace(/\s*(?:sgd|dollars?|pounds?)$/i, "");
+  s = s.replace(/^(?:s\$|sgd|us\$|rm|[£$€¥₹])\s*/i, "").replace(/\s*(?:sgd|dollars?|pounds?|[£$€¥₹])$/i, "");
   s = s.trim();
   let negative = false;
   s = s.replace(/^\+\s*/, "");
@@ -107,27 +148,29 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
 
   // Standard form: 3.2 * 10^4, 3.2x10^4, 3.2 × 10^(-3), 3.2*10**-4, or E-notation 4.8e-4 / 1.6E-19
   let m = s.match(/^(\d+(?:\.\d+)?)\s*(?:\*|x)\s*10\s*(?:\^|\*\*)\s*\(?\s*([+-]?\d+)\s*\)?(.*)$/i);
-  if (m && UNIT_TAIL.test(m[3])) {
+  if (m && isUnitTail(m[3])) {
     const mant = parseFloat(m[1]);
     const exp = parseInt(m[2], 10);
     return { value: sign * mant * Math.pow(10, exp), standardForm: { mantissa: sign * mant, exponent: exp }, kind: "standard" };
   }
   m = s.match(/^(\d+(?:\.\d+)?)\s*e\s*([+-]?\d+)(.*)$/i);
-  if (m && UNIT_TAIL.test(m[3])) {
+  if (m && isUnitTail(m[3])) {
     const mant = parseFloat(m[1]);
     const exp = parseInt(m[2], 10);
     return { value: sign * mant * Math.pow(10, exp), standardForm: { mantissa: sign * mant, exponent: exp }, kind: "standard" };
   }
+  // "1/10 000" or "1/10,000": thousands separators in a denominator.
+  s = s.replace(/\/\s*(\d{1,3}(?:[ ,]\d{3})+)(?!\d)/, (_m, d: string) => "/" + d.replace(/[ ,]/g, ""));
   // Mixed number: 1 3/4
   m = s.match(/^(\d+)\s+(\d+)\s*\/\s*(\d+)(.*)$/);
-  if (m && UNIT_TAIL.test(m[4])) {
+  if (m && isUnitTail(m[4])) {
     const whole = parseInt(m[1], 10), n = parseInt(m[2], 10), d = parseInt(m[3], 10);
     if (d === 0) return null;
     return { value: sign * (whole + n / d), frac: { whole, n, d, negative }, kind: "mixed" };
   }
   // Fraction: 3/4
   m = s.match(/^(\d+)\s*\/\s*(\d+)(.*)$/);
-  if (m && UNIT_TAIL.test(m[3])) {
+  if (m && isUnitTail(m[3])) {
     const n = parseInt(m[1], 10), d = parseInt(m[2], 10);
     if (d === 0) return null;
     return { value: (sign * n) / d, frac: { whole: 0, n, d, negative }, kind: "fraction" };
@@ -135,12 +178,12 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
   // Thousands separators: 1,200 or 12,345.6 — or spaced, as the app writes them:
   // 7 050 000, 2 591.8, 0.000 25 (groups of exactly three, never followed by "/").
   m = s.match(/^(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d{1,3}(?: \d{3})+(?:\.\d{3}(?: \d{1,3})*|\.\d+)?|\d+\.\d{3}(?: \d{1,3})+)(?!\s*\/)(.*)$/);
-  if (m && UNIT_TAIL.test(m[2])) {
+  if (m && isUnitTail(m[2])) {
     return { value: sign * parseFloat(m[1].replace(/[, ]/g, "")), kind: m[1].includes(".") ? "decimal" : "integer" };
   }
   // Plain integer / decimal (".5" and "5." allowed)
   m = s.match(/^(\d+(?:\.\d*)?|\.\d+)(.*)$/);
-  if (m && UNIT_TAIL.test(m[2])) {
+  if (m && isUnitTail(m[2])) {
     const v = parseFloat(m[1]);
     if (!Number.isFinite(v)) return null;
     return { value: sign * v, kind: /\.\d/.test(m[1]) ? "decimal" : "integer" };
@@ -157,6 +200,7 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
 export function extractNumbers(raw: string, thousands = false): number[] | null {
   let s = normalizeInput(raw)
     .replace(/\b[a-z]+\s*=/gi, " ") // "x =", "HCF =" labels
+    .replace(/\b[a-z]['′’]*\s*(?=\()/gi, " ") // "P(8, 3)", "P′(8, 3)" → (8, 3)
     .replace(/(?:±|\+\s*\/?\s*-)\s*(\d+(?:\.\d+)?(?:\/\d+)?)/g, "$1, -$1") // "±12" → 12, -12
     .replace(/\b(?:or|and)\b/gi, ",")
     .replace(/(^|[,;(\[{])\s*-\s+(?=\d)/g, "$1 -") // "(-½, 3)" became "(- 1/2, 3)"
@@ -209,6 +253,13 @@ function tokenizeExpr(input: string): Tok[] | null {
     const c = s[i];
     if (c === " ") { i++; continue; }
     if (/[0-9.]/.test(c)) {
+      // A mixed number is one number: "6 1/2 - 1/2n" starts with 6.5, not 6 × 1/2.
+      const mixed = s.slice(i).match(/^(\d+) (\d+) ?\/ ?(\d+)(?![\d.])/);
+      if (mixed && Number(mixed[3]) !== 0) {
+        toks.push({ k: "num", v: Number(mixed[1]) + Number(mixed[2]) / Number(mixed[3]) });
+        i += mixed[0].length;
+        continue;
+      }
       const m = s.slice(i).match(/^(\d+(?:\.\d*)?|\.\d+)/);
       if (!m) return null;
       toks.push({ k: "num", v: parseFloat(m[1]) });

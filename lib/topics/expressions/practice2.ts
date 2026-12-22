@@ -343,7 +343,7 @@ export const morePapers: Paper[] = [
             keywords: ["37(23 + 77)", "37(23+77)", "common factor", "take out", "factor"],
           },
           {
-            point: "Uses 23 + 77 = 100 (links to ab + ac = a(b + c)) to get 3700",
+            point: "Uses 23 + 77 = 100 to get 37 × 100 = 3700",
             keywords: ["100", "37 × 100", "37 x 100", "a(b + c)", "a(b+c)", "ab + ac"],
           },
           {
@@ -580,20 +580,20 @@ export const morePapers: Paper[] = [
           "Call the middle date n. Dates in a row go up by 1, and the date directly below is a week (7 days) later, so the box is:\n\n    {{n - 8}}, {{n - 7}}, {{n - 6}}\n    {{n - 1}}, {{n}}, {{n + 1}}\n    {{n + 6}}, {{n + 7}}, {{n + 8}}\n\nAdding: there are nine n's, which give 9n. The numbers −8 − 7 − 6 − 1 + 1 + 6 + 7 + 8 add to 0, because they cancel in pairs (−8 with +8, −7 with +7, −6 with +6, −1 with +1). So the total is 9n — nine times the middle date — for any 3 × 3 box.",
         markScheme: [
           {
-            point: "Uses n for the middle date and n − 7, n + 7 for the dates a week before and after",
+            point: "Uses one letter for one of the dates, e.g. n for the middle date (or for the first date), and knows that the date directly below is 7 more",
             keywords: ["n - 7", "n-7", "n + 7", "n+7", "week", "7"],
           },
           {
-            point: "Writes all nine dates in terms of n (n − 8, n − 6, n − 1, n + 1, n + 6, n + 8)",
-            keywords: ["n - 8", "n-8", "n + 8", "n+8", "n - 1", "n + 1", "n + 6"],
+            point: "Writes all nine dates correctly using that letter, e.g. n − 8, n − 7, n − 6, n − 1, n, n + 1, n + 6, n + 7, n + 8 (or, from the first date: n, n + 1, n + 2, n + 7, n + 8, n + 9, n + 14, n + 15, n + 16)",
+            keywords: ["n - 8","n-8","n + 8","n+8","n - 1","n + 1","n + 6","n + 16","n+16"],
           },
           {
-            point: "Adds to get 9n, with the number parts cancelling in pairs to 0",
-            keywords: ["9n", "cancel", "pairs", "0"],
+            point: "Adds them correctly, e.g. 9n because the other numbers cancel to 0 (or 9n + 72, from the first date)",
+            keywords: ["9n","cancel","pairs","0","9n + 72","9n+72"],
           },
           {
-            point: "Concludes the total is 9 times the middle date for any box",
-            keywords: ["any", "every", "always", "9 times", "nine times"],
+            point: "Concludes that the total is 9 times the middle date for any box (from the first date: {{9n + 72 = 9(n + 8)}}, and n + 8 is the middle date)",
+            keywords: ["any","every","always","9 times","nine times","9(n + 8)","9(n+8)"],
           },
         ],
         commonError: "Checking two or three boxes. Examples suggest it is true, but only algebra proves it for every box.",
@@ -1203,19 +1203,19 @@ export const morePapers: Paper[] = [
           "Let the width be w cm, where w is a whole number. Then the length is {{w + 3}} cm and the perimeter is\n\n    {{2(w + w + 3) = 2(2w + 3) = 4w + 6}}\n\nWrite {{4w + 6 = 4w + 4 + 2 = 4(w + 1) + 2}}. Since {{4(w + 1)}} is a multiple of 4, the perimeter is always 2 more than a multiple of 4 — it leaves a remainder of 2 when divided by 4. So it can never be a multiple of 4.\n\n(Another way: the perimeter is {{2(2w + 3)}}, and 2w + 3 is odd, so the perimeter is 2 × an odd number, which is never a multiple of 4.)",
         markScheme: [
           {
-            point: "Uses w for the width and w + 3 for the length",
+            point: "Uses one letter to write both sides, e.g. width w and length w + 3 (or length l and width l − 3)",
             keywords: ["w + 3", "w+3", "let", "width"],
           },
           {
-            point: "Perimeter = 2(2w + 3) = 4w + 6",
-            keywords: ["4w + 6", "4w+6", "2(2w + 3)", "2(2w+3)"],
+            point: "Finds the perimeter and simplifies it, e.g. 2(2w + 3) = 4w + 6 (or 4l − 6)",
+            keywords: ["4w + 6","4w+6","2(2w + 3)","2(2w+3)","4l - 6","4l-6"],
           },
           {
-            point: "Rewrites it as 4(w + 1) + 2, or explains that 2w + 3 is odd",
-            keywords: ["4(w + 1) + 2", "4(w+1)+2", "4w + 4", "odd"],
+            point: "Gives a reason why this is not a multiple of 4, e.g. it equals 4(w + 1) + 2; or 4w is a multiple of 4 but 6 is not; or it is 2(2w + 3) and 2w + 3 is odd",
+            keywords: ["4(w + 1) + 2","4(w+1)+2","4w + 4","odd","6 is not","6 isn't"],
           },
           {
-            point: "Concludes there is always a remainder of 2, so the perimeter is never a multiple of 4",
+            point: "Concludes that the perimeter is never a multiple of 4, whatever whole number the width is (e.g. there is always a remainder of 2)",
             keywords: ["remainder", "2 more", "never", "not a multiple"],
           },
         ],

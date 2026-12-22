@@ -42,15 +42,10 @@ export const morePapers: Paper[] = [
           "A recipe says: *Bake the banana bread for 1.25 hours.* Mei puts it in the oven at 16:50. At what time should she take it out? Give your answer using the 24-hour clock, for example 09:40.",
         answer: {
           type: "text",
-          accept: ["18:05", "1805", "18.05", "18h05", "6:05pm", "6.05pm", "6:05p.m"],
+          accept: ["18:05","1805","18.05","18h05","18:05h","1805h","18:05hrs","1805hrs","18:05hours","1805hours"],
           display: "18:05",
         },
-        traps: [
-          {
-            spec: { type: "text", accept: ["18:15", "1815", "18.15", "6:15pm", "6.15pm"] },
-            feedback: "1.25 hours is not 1 h 25 min. The 0.25 is a quarter of an hour: 0.25 × 60 = 15 minutes.",
-          },
-        ],
+        traps: [{"spec":{"type":"text","accept":["18:15","1815","18.15","6:15pm","6.15pm"]},"feedback":"1.25 hours is not 1 h 25 min. The 0.25 is a quarter of an hour: 0.25 × 60 = 15 minutes."},{"spec":{"type":"text","accept":["6:05pm","6.05pm","605pm","6:05p.m","6.05p.m","06:05pm","06.05pm","0605pm","06:05p.m","06.05p.m","6:05","06:05","6.05","0605","605"]},"feedback":"Right time, wrong clock: use the 24-hour clock. 6:05 pm is 18:05."}],
         solution: [
           "Change the decimal part into minutes: 0.25 h = 0.25 × 60 = 15 min, so 1.25 h = 1 h 15 min.",
           "16:50 + 1 h = 17:50.",
@@ -310,7 +305,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Volume 300 m³", keywords: ["300 m³", "300m³", "= 300"] },
           { point: "Converts to 300 000 litres", keywords: ["300 000", "300000"] },
-          { point: "Time 600 minutes (10 hours)", keywords: ["600", "10 hours", "10 h"] },
+          { point: "Time 600 minutes (10 hours), or shows that in 8 hours the pump delivers only 8 × 60 × 500 = 240 000 litres", keywords: ["600","10 hours","10 h","240 000","240000"] },
           { point: "Conclusion: Hana is wrong, it takes longer than 8 hours", keywords: ["no", "wrong", "not right", "longer", "more than 8"] },
         ],
         commonError: "Using 1 m³ = 100 litres. A 1 m cube holds 1000 litres (ten layers of 10 cm × 10 cm × 10 cm litre-cubes, 100 in each layer).",
@@ -331,19 +326,10 @@ export const morePapers: Paper[] = [
           "Wei Ling must reach Pasir Ris by 08:15 for a CCA meet. It takes her 9 minutes to walk from home to Bedok Interchange. Here is part of the bus timetable.\n\n| Stop | Bus 1 | Bus 2 | Bus 3 |\n|---|---|---|---|\n| Bedok Interchange | 07:12 | 07:34 | 07:56 |\n| Tampines | 07:31 | 07:53 | 08:15 |\n| Pasir Ris | 07:45 | 08:07 | 08:29 |\n\nWhat is the **latest** time she can leave home? Give your answer using the 24-hour clock.",
         answer: {
           type: "text",
-          accept: ["07:25", "7:25", "0725", "725", "07.25", "7.25", "7:25am", "07:25am", "7.25am", "07.25am", "7:25a.m"],
+          accept: ["07:25","0725","07.25","7:25","725","7.25","07h25","07:25h","0725h","07:25hrs","0725hrs","07:25hours","0725hours"],
           display: "07:25",
         },
-        traps: [
-          {
-            spec: { type: "text", accept: ["07:47", "7:47", "0747", "747", "07.47", "7.47"] },
-            feedback: "Bus 3 leaves Bedok at 07:56 but reaches Pasir Ris at 08:29 — too late. Check the arrival row first.",
-          },
-          {
-            spec: { type: "text", accept: ["07:03", "7:03", "0703", "703", "07.03", "7.03"] },
-            feedback: "Bus 1 would get her there in time, but it isn't the **latest** bus she could catch.",
-          },
-        ],
+        traps: [{"spec":{"type":"text","accept":["07:47","7:47","0747","747","07.47","7.47"]},"feedback":"Bus 3 leaves Bedok at 07:56 but reaches Pasir Ris at 08:29 — too late. Check the arrival row first."},{"spec":{"type":"text","accept":["07:03","7:03","0703","703","07.03","7.03"]},"feedback":"Bus 1 would get her there in time, but it isn't the **latest** bus she could catch."},{"spec":{"type":"text","accept":["7:25am","7.25am","725am","7:25a.m","7.25a.m","07:25am","07.25am","0725am","07:25a.m","07.25a.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 07:25."}],
         solution: [
           "Work backwards from the arrival time. The Pasir Ris row shows Bus 1 arrives at 07:45, Bus 2 at 08:07 and Bus 3 at 08:29.",
           "Bus 3 arrives too late, so the latest bus she can take is Bus 2.",
@@ -439,8 +425,8 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Mass of water = density × volume = 1 × 500 = 500 g. Freezing doesn't change the mass, so there is 500 g of ice.\n\nVolume of ice = mass ÷ density = 500 ÷ 0.92 ≈ 543 cm³.\n\n543 cm³ is more than the 500 cm³ the tub holds, so Mei is wrong: the ice needs about 43 cm³ more space, so it will push the lid off or crack the tub. The *mass* stays the same, but the *volume* grows because ice is less dense than water.",
         markScheme: [
-          { point: "Mass of water 500 g, and the mass stays the same when it freezes", keywords: ["500 g", "same mass", "mass stays", "mass doesn't change", "mass does not change"] },
-          { point: "Volume of ice = 500 ÷ 0.92 ≈ 543 cm³", keywords: ["543", "543.5", "543.48"] },
+          { point: "Mass of water 500 g, and the ice has the same mass (says so, or uses 500 g in the next step)", keywords: ["500 g", "same mass", "mass stays", "mass doesn't change", "mass does not change"] },
+          { point: "Volume of ice = 500 ÷ 0.92 ≈ 543 cm³ (or: the tub holds only 500 × 0.92 = 460 g of ice, less than the 500 g there is)", keywords: ["543","543.5","543.48","460"] },
           { point: "Conclusion: no, the ice is bigger than 500 cm³ (by about 43 cm³), so it won't fit", keywords: ["no", "won't fit", "will not fit", "more than 500", "bigger", "43", "wrong"] },
         ],
         commonError: "Working out 500 × 0.92 = 460 cm³ and saying the ice shrinks. Volume = mass ÷ density, so a smaller density means a **bigger** volume.",
@@ -564,8 +550,8 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Times for 30 km: 3 h, 1.5 h and 1 h", keywords: ["3 h", "3 hours", "1.5", "1 h", "1 hour"] },
           { point: "Savings 1.5 h (90 min) and 0.5 h (30 min), so Zara is wrong", keywords: ["90", "0.5", "30 min", "wrong", "not the same", "no"] },
-          { point: "General times {{d/10}}, {{d/20}} and {{d/30}} for a route of d km", keywords: ["d/10", "d/20", "d/30", "d ÷ 10", "d ÷ 20"] },
-          { point: "Savings {{d/20}} and {{d/60}}, and {{d/20 = 3 * d/60}}", keywords: ["d/60", "3d/60", "3 times", "three times"] },
+          { point: "General times {{d/10}}, {{d/20}} and {{d/30}} for a route of d km (or {{1/10}}, {{1/20}} and {{1/30}} h for every 1 km)", keywords: ["d/10","d/20","d/30","d ÷ 10","d ÷ 20","1/10"] },
+          { point: "Savings {{d/20}} and {{d/60}}, and {{d/20 = 3 * d/60}} (or {{1/20}} h and {{1/60}} h for every 1 km, so 3 times as much on any route)", keywords: ["d/60","3d/60","3 times","three times","1/60"] },
         ],
         commonError: "Assuming time goes down by equal steps when speed goes up by equal steps. Time = distance ÷ speed, so dividing by bigger and bigger speeds changes the time by less and less.",
         difficulty: "challenge",
@@ -847,7 +833,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "At 0 °C: rule gives 30 °F, graph gives 32 °F", keywords: ["30", "32"] },
           { point: "At 100 °C: rule gives 230 °F, graph gives about 212 °F", keywords: ["230", "212", "210"] },
-          { point: "Conclusion: not exact (graph rises 1.8 °F per °C, not 2); a good estimate for everyday or low temperatures, worse as the temperature rises", keywords: ["not exact", "1.8", "everyday", "low", "small", "worse", "further", "grows"] },
+          { point: "Conclusion: not exact; a good estimate for everyday or low temperatures, worse as the temperature rises", keywords: ["not exact", "1.8", "everyday", "low", "small", "worse", "further", "grows"] },
         ],
         commonError: "Testing the rule at only one temperature. A rule that works at one point can still go badly wrong elsewhere.",
         difficulty: "core",
@@ -956,10 +942,10 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "5 miles ≈ 8 km.\n\nAisha: 8 km in 40 min = {{2/3}} h, so her speed = 8 ÷ {{2/3}} = 12 km/h (0.2 km per minute).\n\nJun: 10 km in 50 min = {{5/6}} h, so his speed = 10 ÷ {{5/6}} = 12 km/h (0.2 km per minute).\n\nTo this accuracy they ran at the same speed, so Aisha's reason is not correct. Taking less time doesn't mean running faster when the distances are different: you have to compare the distance covered in each unit of time. (5 miles is really a little more than 8 km, so Aisha was very slightly faster — but not *because* she took less time.)",
         markScheme: [
-          { point: "Converts 5 miles to 8 km", keywords: ["8 km", "8"] },
-          { point: "Aisha's speed: 12 km/h (or 0.2 km per minute)", keywords: ["12", "0.2"] },
-          { point: "Jun's speed: 12 km/h (or 0.2 km per minute)", keywords: ["12", "0.2"] },
-          { point: "Conclusion: (about) the same speed, so Aisha's reason is wrong; the distances are different, so time alone can't decide", keywords: ["same", "equal", "wrong", "not right", "no", "different distances"] },
+          { point: "Puts both distances in the same unit: 5 miles ≈ 8 km (or 10 km ≈ 6.25 miles)", keywords: ["8 km","8","6.25"] },
+          { point: "Aisha's speed: 12 km/h (or 0.2 km per minute, or 7.5 miles per hour, or 5 minutes for each km)", keywords: ["12","0.2","7.5","5 min"] },
+          { point: "Jun's speed: 12 km/h (or 0.2 km per minute, or 7.5 miles per hour, or 5 minutes for each km)", keywords: ["12","0.2","7.5","5 min"] },
+          { point: "Conclusion: they ran at (about) the same speed, so Aisha's reason is wrong", keywords: ["same", "equal", "wrong", "not right", "no", "different distances"] },
         ],
         commonError: "Comparing the times only. A shorter time means faster only when the distances are the same.",
         difficulty: "core",
@@ -1081,7 +1067,7 @@ export const morePapers: Paper[] = [
           "Volume of the cube = 10 × 10 × 10 = 1000 cm³. Mass = 1.62 kg = 1620 g.\n\n(a) A solid aluminium cube would have mass = density × volume = 2.7 × 1000 = 2700 g = 2.7 kg. The cube is only 1.62 kg, so it cannot be solid. (Or: its average density is 1620 ÷ 1000 = 1.62 g/cm³, less than 2.7 g/cm³.)\n\n(b) Volume of aluminium = mass ÷ density = 1620 ÷ 2.7 = 600 cm³.\n\nHollow space = 1000 − 600 = 400 cm³.",
         markScheme: [
           { point: "Cube volume 1000 cm³ and mass 1620 g", keywords: ["1000", "1620"] },
-          { point: "Solid mass would be 2700 g (or average density 1.62 g/cm³ < 2.7), so not solid", keywords: ["2700", "2.7 kg", "1.62 g", "not solid", "less than 2.7"] },
+          { point: "Shows it is not solid: a solid cube would be 2700 g, or its average density is only 1.62 g/cm³, or 1620 g of aluminium fills only 600 cm³ of the 1000 cm³", keywords: ["2700","2.7 kg","1.62 g","not solid","less than 2.7","600"] },
           { point: "Volume of aluminium 600 cm³", keywords: ["600"] },
           { point: "Hollow volume 400 cm³", keywords: ["400"] },
         ],

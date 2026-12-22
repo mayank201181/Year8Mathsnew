@@ -4,7 +4,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { MCQ, Question, ShortQ, WrittenQ } from "@/lib/types";
-import { checkWithTraps, displayAnswer, type CheckStatus } from "@/lib/answerCheck";
+import { checkAnswer, checkWithTraps, displayAnswer, type CheckStatus } from "@/lib/answerCheck";
 import { optionOrder } from "@/lib/optionOrder";
 import { Diagram, Rich, RichInline } from "./Rich";
 import { AnswerInput } from "./AnswerInput";
@@ -357,6 +357,12 @@ function ShortBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nextL
     finish({ score: 0, correct: false, hints, tries: Math.max(tries, 1), solutionShown: true, answer: value, slip });
   }
 
+  // Exam mode collects answers without marking them, so warn while she can still retype an unreadable one.
+  const typed = exam && value.trim() ? checkAnswer(q.answer, value) : null;
+  const unreadable = typed?.status === "invalid" ? (typed.feedback ?? "Try writing it another way.") : null;
+  // Looking back at a finished exam: say what went wrong, as practice does.
+  const reviewNote = done && !done.correct && !msg && restored?.outcome && value.trim() ? checkWithTraps(q.answer, value, q.traps).feedback : undefined;
+
   return (
     <div>
       <AnswerInput
@@ -370,6 +376,12 @@ function ShortBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nextL
         type={q.answer.type}
         disabled={!!done && !exam}
       />
+      {unreadable ? (
+        <p className="mt-3 rounded-xl bg-info-soft px-3 py-2 text-sm" role="status" aria-live="polite">
+          <strong>I can’t read this yet, so it would score 0. </strong>
+          {unreadable}
+        </p>
+      ) : null}
       {!exam && !done ? (
         <>
           {msg ? (
@@ -379,7 +391,7 @@ function ShortBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nextL
               aria-live="polite"
             >
               {msg.status === "incorrect" ? <strong>Not quite. </strong> : msg.status === "close" ? <strong>Almost! </strong> : null}
-              {msg.text ?? (msg.status === "incorrect" ? "Check your working and have another go — or take a hint." : null)}
+              {msg.text ? <RichInline text={msg.text} /> : msg.status === "incorrect" ? "Check your working and have another go — or take a hint." : null}
               {msg.status === "incorrect" && tries < MAX_TRIES ? <span className="block text-ink-2">You have one more try.</span> : null}
             </div>
           ) : null}
@@ -399,7 +411,8 @@ function ShortBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nextL
       {!exam && done ? (
         <Verdict status={done.correct ? "correct" : "incorrect"}>
           {/* Only specific feedback on the last wrong answer (a trap or checker hint) — never a "try again" prompt. */}
-          {!done.correct && msg?.status === "incorrect" && msg.text ? <p className="font-semibold">{msg.text}</p> : null}
+          {!done.correct && msg?.status === "incorrect" && msg.text ? <p className="font-semibold"><RichInline text={msg.text} /></p> : null}
+          {reviewNote ? <p className="font-semibold"><RichInline text={reviewNote} /></p> : null}
           <p>
             <span className="font-bold">Answer: </span>
             <RichInline text={displayAnswer(q.answer)} />

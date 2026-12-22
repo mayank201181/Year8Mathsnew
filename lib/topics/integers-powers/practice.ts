@@ -189,8 +189,8 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Traps {{sqrt(30)}} between 5 and 6 using 25 and 36", keywords: ["25", "36", "5 and 6", "between 5"] },
         { point: "Traps {{sqrt(70)}} between 8 and 9 using 64 and 81, and adds the bounds to get 13 and 15", keywords: ["64", "81", "8 and 9", "13", "15"] },
-        { point: "Shows {{sqrt(30) < 5.5}} because {{5.5^2 = 30.25}}", keywords: ["5.5", "30.25"] },
-        { point: "Shows {{sqrt(70) < 8.5}} because {{8.5^2 = 72.25}}, so the sum is less than 14", keywords: ["8.5", "72.25", "less than 14", "< 14", "less"] },
+        { point: "Shows {{sqrt(30) < 5.5}} because {{5.5^2 = 30.25}} (or uses another bound that works)", keywords: ["5.5", "30.25"] },
+        { point: "Shows {{sqrt(70) < 8.5}} because {{8.5^2 = 72.25}} (or a closer bound, e.g. {{8.4^2 = 70.56}}), so the sum is less than 14", keywords: ["8.5", "72.25", "less than 14", "< 14", "less"] },
       ],
       commonError: "Rounding each root to a whole number (5 + 8 = 13). Rounding throws away exactly the information you need for part (b).",
       difficulty: "challenge",
@@ -251,7 +251,7 @@ export const practice: TopicPractice = {
               label: "Spot a pattern",
               steps: [
                 "{{13^2 - 12^2 = (13 - 12) * (13 + 12)}}.",
-                "= 1 × 25 = 25. The difference between two consecutive square numbers is the sum of the two numbers — try it with {{5^2 - 4^2}}.",
+                "= 1 × 25 = 25. The difference between two consecutive square numbers is the sum of the two numbers you squared — try it with {{5^2 - 4^2}}.",
               ],
             },
           ],
@@ -357,7 +357,7 @@ export const practice: TopicPractice = {
             "Divide: −6000 ÷ (−60) = 100 (negative ÷ negative = positive).",
             "The exact value is about 92.8, so 100 is a sensible estimate.",
           ],
-          commonError: "Losing track of the sign. Decide the sign separately at the end, then deal with the sizes.",
+          commonError: "Losing track of the sign. Work out the size first, then decide the sign separately at the end.",
           difficulty: "core",
           guideRef: "multiplying-dividing-negatives",
           hints: [
@@ -405,8 +405,8 @@ export const practice: TopicPractice = {
               point: "Identifies that he added 2 + 3 before squaring (worked left to right, as if it were {{(2 + 3)^2}})",
               keywords: ["2 + 3", "added first", "left to right", "(2+3)", "5", "25"],
             },
-            { point: "States that the index must be done first and applies only to the 3", keywords: ["indices first", "index", "square first", "only the 3", "bidmas", "3^2", "3 squared", "= 9"] },
-            { point: "Correct answer 37 with working (9 × 4 = 36)", keywords: ["37", "36"] },
+            { point: "States that the power comes before the addition (the 3 should be squared first)", keywords: ["indices first", "index", "square first", "only the 3", "bidmas", "3^2", "3 squared", "= 9"] },
+            { point: "Correct answer 37 (9 × 4 = 36, then 2 + 36 − 1)", keywords: ["37", "36"] },
           ],
           commonError: "Saying 'he did it in the wrong order' without explaining which step should have come first.",
           difficulty: "core",
@@ -641,7 +641,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "integers-powers-p1-q19",
           question:
-            "Is this statement always, sometimes or never true? Explain your answer using examples.\n\n*The cube root of a number is smaller than the number.*",
+            "Is this statement always, sometimes or never true? Explain your answer using examples. Test different kinds of number: positive and negative, whole numbers and fractions.\n\n*The cube root of a number is smaller than the number.*",
           marks: 4,
           modelAnswer:
             "**Sometimes** true. It is true for numbers greater than 1: {{cbrt(8) = 2}}, and 2 < 8. It is false for numbers less than −1: {{cbrt(-8) = -2}}, and −2 is *bigger* than −8. It is also false for numbers between 0 and 1: {{cbrt(0.001) = 0.1}}, and 0.1 is bigger than 0.001. For 0, 1 and −1 the cube root equals the number. (It is true again for numbers between −1 and 0: {{cbrt(-0.001) = -0.1}}, which is less than −0.001.)",
@@ -833,7 +833,7 @@ export const practice: TopicPractice = {
             "(a) There are 10 negative numbers. Group them in pairs: each pair of negatives multiplies to a positive, and 10 negatives make 5 pairs, so the product is **positive**. (An even number of negative factors always gives a positive product.)\n\n(b) Jun's list includes 0, and anything multiplied by 0 is 0, so his answer is **0**.",
           markScheme: [
             { point: "Counts 10 negative factors (an even number)", keywords: ["10", "ten", "even"] },
-            { point: "Explains that the negatives pair up to give positives, so the product is positive", keywords: ["pair", "pairs", "positive", "even number"] },
+            { point: "Says the product is positive, because negatives pair up to give positives (or because an even number of negative factors gives a positive product)", keywords: ["pair", "pairs", "positive", "even number"] },
             { point: "Jun's answer is 0, because 0 is one of the numbers he multiplies", keywords: ["zero", "is 0", "= 0", "be 0", "includes 0", "times 0", "× 0", "x 0"] },
           ],
           commonError: "Saying 'negative, because all the numbers are negative'. It is *how many* negatives there are that decides the sign.",
@@ -1072,7 +1072,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "integers-powers-p2-q18",
           question:
-            "Ravi writes {{2^3 + 2^4 = 2^7}}. Hana says Ravi is wrong, but that {{2^3 + 2^3 = 2^4}} is correct.\n\n(a) Show that Ravi is wrong.\n\n(b) Explain why Hana's statement is correct.\n\n(c) Write {{2^3 + 2^4}} in the form {{k * 2^3}}, where k is a whole number.",
+            "Ravi writes {{2^3 + 2^4 = 2^7}}. Hana says Ravi is wrong, but that {{2^3 + 2^3 = 2^4}} is correct.\n\n(a) Show that Ravi is wrong, and say which rule he has misused.\n\n(b) Explain why Hana's statement is correct.\n\n(c) Write {{2^3 + 2^4}} in the form {{k * 2^3}}, where k is a whole number.",
           marks: 4,
           modelAnswer:
             "(a) {{2^3 + 2^4 = 8 + 16 = 24}}, but {{2^7 = 128}}, so Ravi is wrong. The 'add the indices' law is for **multiplying** powers of the same base, not adding them.\n\n(b) {{2^3 + 2^3}} is two lots of {{2^3}}: {{2 * 2^3 = 2^1 * 2^3 = 2^4}}. Check: 8 + 8 = 16 = {{2^4}} ✓\n\n(c) {{2^4 = 2 * 2^3}}, so {{2^3 + 2^4 = 1 * 2^3 + 2 * 2^3 = 3 * 2^3}}. Check: 3 × 8 = 24 ✓",
@@ -1096,7 +1096,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "integers-powers-p2-q19",
           question:
-            "Is this statement always, sometimes or never true? Explain your answer using examples.\n\n*If a > b, then {{a^2 > b^2}}.*",
+            "Is this statement always, sometimes or never true? Explain your answer using examples, and give a reason for what you find.\n\n*If a > b, then {{a^2 > b^2}}.*",
           marks: 4,
           modelAnswer:
             "**Sometimes** true. When both numbers are positive it works: 5 > 2 and 25 > 4. But it can fail when negative numbers are involved: 1 > −3, yet {{1^2 = 1}} and {{(-3)^2 = 9}}, so {{a^2 < b^2}}. It even fails when both are negative: −2 > −5, but 4 < 25. Squaring throws away the sign, so what decides which square is bigger is the **distance from zero**: {{a^2 > b^2}} exactly when a is further from 0 than b.",
@@ -1104,7 +1104,7 @@ export const practice: TopicPractice = {
             { point: "States sometimes true", keywords: ["sometimes"] },
             { point: "An example where it is true (e.g. both positive: 5 > 2 and 25 > 4)", keywords: ["5 > 2", "25 > 4", "both positive", "positive numbers", "25", "when it works", "it works"] },
             { point: "A counterexample involving a negative number (e.g. 1 > −3 but 1 < 9)", keywords: ["negative", "-3", "−3", "-5", "−5", "counterexample", "9", "25"] },
-            { point: "Explains why: squaring removes the sign, so it depends on distance from zero (size)", keywords: ["distance", "sign", "size", "further from 0", "further from zero", "positive"] },
+            { point: "Gives a reason: squaring removes the sign (a negative becomes positive), or what matters is distance from zero (size)", keywords: ["distance", "sign", "size", "further from 0", "further from zero", "positive"] },
           ],
           commonError: "Testing only positive numbers and concluding 'always'.",
           difficulty: "challenge",
@@ -1239,7 +1239,7 @@ export const practice: TopicPractice = {
       answer: { type: "number", value: 150 },
       traps: [
         { spec: { type: "number", value: 60 }, feedback: "{{4^x}} is not 4 × 5. Write 4 as {{2^2}}: then {{4^x = (2^2)^x = (2^x)^2}}." },
-        { spec: { type: "number", value: 25 }, feedback: "{{4^x = 2^(2x)}}, which is {{(2^x)^2}} — you need to *square* {{2^x}}, not double it." },
+        { spec: { type: "number", value: 25 }, feedback: "If 25 is your {{4^x}}, that part is right: now add {{8^x = (2^x)^3}}. If you got 25 from 10 + 15, remember that {{4^x = (2^x)^2}}: you need to *square* {{2^x}}, not double it." },
       ],
       solution: [
         "You never need to find x itself. Write everything in terms of {{2^x}} using the power-of-a-power law.",
@@ -1264,7 +1264,7 @@ export const practice: TopicPractice = {
       question: "What is the units digit (last digit) of {{7^2026 + 3^2026}}?",
       answer: { type: "number", value: 8 },
       traps: [
-        { spec: { type: "number", value: 0 }, feedback: "7 + 3 = 10 ends in 0, but that only works for the first powers. Find the last digits of {{7^2026}} and {{3^2026}} separately." },
+        { spec: { type: "number", value: 0 }, feedback: "7 + 3 = 10 ends in 0, but you can't just add the bases: the last digit changes from power to power. Find the last digits of {{7^2026}} and {{3^2026}} separately." },
         { spec: { type: "number", value: 9 }, feedback: "That's the last digit of each power — but you need the last digit of their *sum*: 9 + 9 = 18." },
       ],
       solution: [
@@ -1410,10 +1410,10 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Look at the **total** of all the numbers on the board. At the start it is 1 + 2 + … + 10 = 55, which is odd.\n\nIn a move, a and b (which add to {{a + b}}) are replaced by {{a - b}}. So the total changes by {{(a - b) - (a + b) = -2b}}, which is an even number. Every move changes the total by an even amount, so the total stays **odd** after every move.\n\nAt the end the total is just the one number left, so that number is odd. 0 is even, so the last number can never be 0.",
       markScheme: [
-        { point: "Considers the total of the numbers on the board (or whether it is odd or even)", keywords: ["sum", "total", "add up", "parity", "odd", "even"] },
-        { point: "The starting total is 55, which is odd", keywords: ["55", "odd"] },
+        { point: "Considers the total of the numbers on the board, or how many of them are odd", keywords: ["sum", "total", "add up", "parity", "odd", "even"] },
+        { point: "The starting total is 55, which is odd (or: at the start there are 5 odd numbers, an odd count)", keywords: ["55", "odd"] },
         {
-          point: "Shows each move changes the total by an even amount ({{-2b}}), so it stays odd",
+          point: "Shows each move changes the total by an even amount ({{-2b}}), so it stays odd (or: each move changes the count of odd numbers by 0 or 2, so that count stays odd)",
           keywords: ["-2b", "−2b", "2b", "even", "changes by", "stays odd", "same parity", "invariant"],
         },
         { point: "Concludes the final number is odd, so it cannot be 0", keywords: ["odd", "cannot be 0", "can't be 0", "never 0", "not 0", "0 is even"] },
@@ -1450,7 +1450,7 @@ export const practice: TopicPractice = {
         "Lines 1 and 2 are correct: {{(-3)^2 = 9 = 3^2}}. The mistake is in **Line 3**, the square-root step. The symbol √ means the **positive** square root, so {{sqrt((-3)^2) = sqrt(9) = 3}}, not −3. Squaring loses the sign: two different numbers, 3 and −3, have the same square. So from {{a^2 = b^2}} you can only conclude that **a = b or a = −b**. Here that gives −3 = −(3), which is true.",
       markScheme: [
         { point: "Identifies Line 3 (the square-rooting step) as the mistake", keywords: ["line 3", "square root", "third", "last step", "sqrt", "√"] },
-        { point: "Explains that {{sqrt(9) = 3}} (the positive root), so {{sqrt((-3)^2)}} is 3, not −3", keywords: ["positive", "√9 = 3", "sqrt(9) = 3", "3 not -3", "3 not −3"] },
+        { point: "Explains that {{sqrt(9) = 3}} (the positive root), so {{sqrt((-3)^2)}} is 3, not −3 (or: 9 has two square roots, 3 and −3, so square rooting does not show that −3 and 3 are equal)", keywords: ["positive", "√9 = 3", "sqrt(9) = 3", "3 not -3", "3 not −3"] },
         {
           point: "States that {{a^2 = b^2}} means a = b or a = −b (squaring loses the sign)",
           keywords: ["a = -b", "a = −b", "or", "two square roots", "plus or minus", "±", "loses the sign", "same square"],

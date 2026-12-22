@@ -117,7 +117,7 @@ export const practice: TopicPractice = {
       options: ["20 km", "200 m", "2 km", "2000 km"],
       answerIndex: 2,
       explanation:
-        "Map → real: 5 × 40 000 = 200 000 cm. Divide by 100 to get 2000 m, then by 1000 to get 2 km. 2000 km comes from stopping at metres but writing km; 200 m comes from dividing 200 000 by 1000 as if it were already metres; 20 km comes from dividing by 10 000 instead of 100 000.",
+        "Map → real: 5 × 40 000 = 200 000 cm. Divide by 100 to get 2000 m, then by 1000 to get 2 km. 2000 km comes from stopping at metres but writing km; 200 m comes from dividing 200 000 cm by 1000 instead of by 100 to change it to metres; 20 km comes from dividing by 10 000 instead of 100 000.",
       difficulty: "core",
       guideRef: "scale-and-maps",
       hints: [
@@ -200,13 +200,13 @@ export const practice: TopicPractice = {
         "Wei Ling has two jugs of orange drink. Jug A holds 400 ml of cordial and water mixed in the ratio 1 : 3. Jug B holds 300 ml mixed in the ratio 1 : 5. She pours both jugs into one bowl and says:\n\n> 'The new mix must be 1 : 4, because 4 is halfway between 3 and 5.'\n\nIs she right? Work out the actual ratio of cordial to water in the bowl, in its simplest form, and explain what is wrong with her reasoning.",
       marks: 4,
       modelAnswer:
-        "No, she is not right.\n\nJug A: 1 + 3 = 4 parts, so one part = 400 ÷ 4 = 100 ml. It holds 100 ml of cordial and 300 ml of water.\n\nJug B: 1 + 5 = 6 parts, so one part = 300 ÷ 6 = 50 ml. It holds 50 ml of cordial and 250 ml of water.\n\nIn the bowl: cordial = 100 + 50 = 150 ml and water = 300 + 250 = 550 ml, so cordial : water = 150 : 550 = **3 : 11** (about 1 : 3.67), not 1 : 4.\n\nHer mistake is averaging the ratios. You can only combine mixtures by adding the actual amounts. The jugs are different sizes — and the bigger jug A is also the stronger mix — so the bowl is stronger than 1 : 4.",
+        "No, she is not right.\n\nJug A: 1 + 3 = 4 parts, so one part = 400 ÷ 4 = 100 ml. It holds 100 ml of cordial and 300 ml of water.\n\nJug B: 1 + 5 = 6 parts, so one part = 300 ÷ 6 = 50 ml. It holds 50 ml of cordial and 250 ml of water.\n\nIn the bowl: cordial = 100 + 50 = 150 ml and water = 300 + 250 = 550 ml, so cordial : water = 150 : 550 = **3 : 11** (about 1 : 3.67), not 1 : 4.\n\nHer mistake is averaging the ratios. You can only combine mixtures by adding the actual amounts. Averaging 3 and 5 only works if both jugs hold the same amount of cordial. Here jug A holds 100 ml of cordial and jug B only 50 ml, so the stronger jug A counts for more and the bowl is stronger than 1 : 4.",
       markScheme: [
         { point: "Finds jug A holds 100 ml of cordial and 300 ml of water", keywords: ["100", "300"] },
         { point: "Finds jug B holds 50 ml of cordial and 250 ml of water", keywords: ["50", "250"] },
         { point: "Adds to get 150 : 550 and simplifies to 3 : 11", keywords: ["150", "550", "3 : 11", "3:11"] },
         {
-          point: "Explains she is wrong: you can't average ratios; you must add actual amounts because the jugs are different sizes",
+          point: "Explains she is wrong: you can't just average the ratios, you must add the actual amounts from each jug (averaging only works if both jugs hold the same amount of cordial)",
           keywords: ["no", "not", "average", "different sizes", "amounts", "bigger"],
         },
       ],
@@ -437,7 +437,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "ratio-proportion-p1-q10",
           question:
-            "A print shop charges for posters as shown.\n\n| Number of posters | 10 | 20 | 50 |\n|---|---|---|---|\n| Cost ($) | 18 | 30 | 66 |\n\nArjun says, 'The cost is directly proportional to the number of posters.' Is he right? Explain using the numbers in the table.",
+            "A print shop charges for posters as shown.\n\n| Number of posters | 10 | 20 | 50 |\n|---|---|---|---|\n| Cost ($) | 18 | 30 | 66 |\n\nArjun says, 'The cost is directly proportional to the number of posters.' Is he right? Explain using the numbers in the table. Then follow the pattern back to find what 0 posters would cost.",
           marks: 3,
           modelAnswer:
             "No, Arjun is wrong.\n\nIf the cost were directly proportional, the cost per poster would be the same every time. But $18 ÷ 10 = $1.80, $30 ÷ 20 = $1.50 and $66 ÷ 50 = $1.32, which are not equal. Another check: doubling from 10 to 20 posters should double the cost to $36, but it is only $30.\n\nIn fact each extra poster costs $1.20 (10 more posters cost $12 more), plus a fixed $6 set-up fee: $6 + 10 × $1.20 = $18. Because of the fixed fee, 0 posters would still cost $6, so the graph would not pass through the origin.",
@@ -451,7 +451,7 @@ export const practice: TopicPractice = {
               keywords: ["no", "not", "constant", "not the same", "not proportional"],
             },
             {
-              point: "Identifies the fixed charge: $1.20 per poster plus a $6 fee, so the graph would not go through the origin",
+              point: "Finds that 0 posters would still cost $6 (10 fewer posters cost $12 less), so there is a fixed $6 charge",
               keywords: ["6", "fixed", "1.20", "1.2", "origin", "fee", "set-up"],
             },
           ],
@@ -513,7 +513,7 @@ export const practice: TopicPractice = {
               point: "Explains that he added instead of multiplying — similar shapes use a scale factor (multiplier)",
               keywords: ["added", "add", "multiply", "multiplied", "scale factor", "times"],
             },
-            { point: "Finds the scale factor 10 ÷ 4 = 2.5", keywords: ["2.5", "10 ÷ 4", "10/4"] },
+            { point: "Finds the scale factor 10 ÷ 4 = 2.5, or uses equal ratios such as 4 : 10 = 10 : 25", keywords: ["2.5", "10 ÷ 4", "10/4"] },
             { point: "Correct longer side: 25 cm", keywords: ["25"] },
           ],
           commonError: "Adding the same amount to every side — that changes the shape, so the rectangles are no longer similar.",
@@ -571,7 +571,7 @@ export const practice: TopicPractice = {
               point: "Correct values, e.g. 1 : 2.67 and 1 : 2.6, or 15 : 40 and 15 : 39, or 0.375 and 0.385",
               keywords: ["2.67", "2.6", "40", "39", "0.375", "0.385", "0.38"],
             },
-            { point: "Correct conclusion with a reason: Marcus's is redder because it has less white for the same red", keywords: ["marcus", "less white", "more red"] },
+            { point: "Correct conclusion with a reason: Marcus's is redder because it has less white for the same red (or more red for the same white, or a bigger fraction of red)", keywords: ["marcus", "less white", "more red"] },
           ],
           solutions: [
             {
@@ -946,7 +946,7 @@ export const practice: TopicPractice = {
             "(a) Draw Ravi's money as a bar cut into 3 equal pieces and Hana's money as a bar cut into 2 equal pieces. One of Ravi's thirds equals one of Hana's halves, so all the pieces are the same size. Ravi's bar is 3 pieces long and Hana's is 2 pieces, so **Ravi : Hana = 3 : 2**. Ravi has *more* money, not less — a smaller fraction of a bigger amount equals a bigger fraction of a smaller amount.\n\n(b) 3 + 2 = 5 parts = $150, so one part = $30. Ravi has 3 × $30 = **$90** (and Hana has $60). Check: {{1/3}} of $90 = $30 = {{1/2}} of $60 ✓",
           markScheme: [
             {
-              point: "Explains using equal pieces (bar model) or a numerical example: Ravi's money is 3 equal pieces and Hana's is 2 pieces of the same size",
+              point: "Explains why 1 : 2 is wrong in any valid way: equal pieces (Ravi's money is 3 pieces and Hana's is 2 of the same size), a numerical example, algebra, or saying Ravi must have more because just a third of his money matches half of hers",
               keywords: ["pieces", "units", "bar", "equal", "same size", "3 parts", "2 parts"],
             },
             { point: "Correct ratio Ravi : Hana = 3 : 2 (Ravi has more)", keywords: ["3 : 2", "3:2", "more"] },
@@ -1035,7 +1035,7 @@ export const practice: TopicPractice = {
               point: "Explains she must compare what she has with what the recipe needs, e.g. peas: 300 ÷ 60 = 5 batches",
               keywords: ["5 batches", "batches", "recipe needs", "compare", "300 ÷ 60"],
             },
-            { point: "Flour: 900 ÷ 240 = 3.75 batches (potato about 4.17 batches)", keywords: ["3.75", "4.17", "4.16"] },
+            { point: "Works out how far the flour goes: 900 ÷ 240 = 3.75 batches, or 900 ÷ 20 = 45 puffs (potato gives about 4.17 batches, or 50 puffs)", keywords: ["3.75", "4.17", "4.16"] },
             { point: "Identifies flour as the limiting ingredient", keywords: ["flour"] },
             { point: "Greatest number: 3.75 × 12 = 45 curry puffs", keywords: ["45"] },
           ],
@@ -1547,7 +1547,7 @@ export const practice: TopicPractice = {
           point: "Explains the difference stays the same while the prices grow, so the ratio moves closer to 1 : 1",
           keywords: ["difference", "gap", "closer", "1 : 1", "1:1"],
         },
-        { point: "Concludes it is impossible, because 4 : 3 is further from 1 : 1 than 5 : 4", keywords: ["impossible", "further", "cannot", "can't", "never"] },
+        { point: "Concludes it is impossible, because the prices would have to go down (a is negative) or because 4 : 3 is further from 1 : 1 than 5 : 4", keywords: ["impossible", "further", "cannot", "can't", "never"] },
       ],
       solutions: [
         {
@@ -1651,7 +1651,7 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "ratio-proportion-ch-q10",
       question:
-        "Four jugs, A, B, C and D, each contain squash mixed with water. Jug A is stronger than jug B (a bigger fraction of A is squash), and jug C is stronger than jug D.\n\nZara says, 'If I pour A and C into one bowl, and B and D into another bowl, then the A + C bowl must be stronger than the B + D bowl.'\n\nIs Zara's statement always true, sometimes true or never true? Justify your answer with examples.",
+        "Four jugs, A, B, C and D, each contain squash mixed with water. Jug A is stronger than jug B (a bigger fraction of A is squash), and jug C is stronger than jug D.\n\nZara says, 'If I pour A and C into one bowl, and B and D into another bowl, then the A + C bowl must be stronger than the B + D bowl.'\n\nIs Zara's statement always true, sometimes true or never true? Justify your answer with examples, and explain what makes the difference.",
       marks: 4,
       modelAnswer:
         "**Sometimes true.**\n\n*When it works:* if all four jugs hold the same amount, it is true. For example, with 100 ml jugs: A has 30 ml of squash, B 20 ml, C 50 ml and D 40 ml. The A + C bowl has 80 ml of squash in 200 ml (40%) and the B + D bowl has 60 ml in 200 ml (30%), so A + C is stronger.\n\n*When it fails:*\n- A: 20 ml squash + 10 ml water ({{2/3}} squash)\n- B: 300 ml squash + 200 ml water ({{3/5}} squash), weaker than A\n- C: 100 ml squash + 400 ml water ({{1/5}} squash)\n- D: 10 ml squash + 90 ml water ({{1/10}} squash), weaker than C\n\nThe A + C bowl has 120 ml of squash in 530 ml, about 23% squash. The B + D bowl has 310 ml of squash in 600 ml, about 52% squash. So the A + C bowl is much *weaker*.\n\n*Why:* the strength of a bowl depends on how much of each jug goes in, not just on how strong each jug is. In the counterexample the A + C bowl is mostly the large, weak jug C, while the B + D bowl is mostly the large, strong jug B.",

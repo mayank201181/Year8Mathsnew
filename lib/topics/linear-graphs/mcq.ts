@@ -18,7 +18,7 @@ export const mcqPapers: Paper[] = [
           "S",
         ],
         answerIndex: 0,
-        explanation: "(−3, 2) means start at the origin, go 3 **left** (x comes first), then 2 **up**: that is P. Q is at (2, −3) — the same numbers swapped round. R is at (3, 2), which ignores the minus sign, and S is at (−3, −2), which puts the minus on the wrong coordinate.",
+        explanation: "(−3, 2) means start at the origin, go 3 **left** (x comes first), then 2 **up**: that is P. Q is at (2, −3) — the same numbers swapped round. R is at (3, 2), which ignores the minus sign, and S is at (−3, −2), which puts a minus sign on both coordinates.",
         difficulty: "warmup",
         guideRef: "coordinates-midpoints",
         hints: [
@@ -1621,7 +1621,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "linear-graphs-m4-q18",
-        question: "Always, sometimes or never true?\n\n*The line {{y = mx + c}} passes through the point (1, m + c).*",
+        question: "Always, sometimes or never true?\n\n> The line {{y = mx + c}} passes through the point (1, m + c).",
         options: [
           "Always",
           "Sometimes — only when c = 0",

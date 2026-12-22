@@ -184,7 +184,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "circles-p3-q07",
         question:
-          "For the Mid-Autumn Festival, Zara decorates a round paper lantern with a diameter of 25 cm. She wraps a ribbon once around its widest part, with the two ends overlapping by 2 cm. How long must the ribbon be? Give your answer in cm, to 1 decimal place.",
+          "For the Mid-Autumn Festival, Zara decorates a round paper lantern with a diameter of 25 cm. She wraps a ribbon once around its widest part, with the two ends overlapping by 2 cm. How long must the ribbon be? Use the π button and give your answer in cm, to 1 decimal place.",
         answer: { type: "number", value: 80.5, allowFraction: false, display: "80.5 cm" },
         traps: [
           {
@@ -219,15 +219,15 @@ export const morePapers: Paper[] = [
           "Arjun wants to estimate π without wrapping string round anything. He marks a point on the edge of a can of tomato soup, which has a diameter of 8.0 cm. He rolls the can in a straight line along the floor for exactly 5 complete turns, and it travels 125.6 cm.\n\n(a) Use his results to estimate π. Show your working.\n\n(b) His sister says rolling it for just 1 turn would be simpler. Explain why rolling 5 turns gives a more reliable estimate.",
         marks: 3,
         modelAnswer:
-          "(a) In one turn, the can rolls exactly one circumference. So one circumference is 125.6 ÷ 5 = 25.12 cm, and π ≈ C ÷ d = 25.12 ÷ 8.0 = 3.14.\n\n(b) Every measurement has a small error, for example 0.5 cm when reading the tape measure. Over 5 turns that error is shared between 5 circumferences, so each circumference is only out by about 0.1 cm instead of 0.5 cm. The estimate of π is about 5 times more accurate. (A long distance is also easier to measure precisely than a short one.)",
+          "(a) In one turn, the can rolls exactly one circumference. So one circumference is 125.6 ÷ 5 = 25.12 cm, and π ≈ C ÷ d = 25.12 ÷ 8.0 = 3.14.\n\n(b) Every measurement has a small error, for example 0.5 cm when reading the tape measure. Over 5 turns that error is shared between 5 circumferences, so each circumference is only out by about 0.1 cm instead of 0.5 cm. The estimate of π is about 5 times more accurate. (Put another way, the same 0.5 cm error is a much smaller part of 125.6 cm than of 25.12 cm.)",
         markScheme: [
           {
-            point: "One turn rolls one circumference: 125.6 ÷ 5 = 25.12 cm",
+            point: "One turn rolls one circumference: 125.6 ÷ 5 = 25.12 cm (or: 5 turns roll 5 × π × 8 = 40π cm)",
             keywords: ["25.12", "÷ 5", "/5", "one turn", "circumference"],
           },
-          { point: "π ≈ 25.12 ÷ 8 = 3.14", keywords: ["3.14", "÷ 8", "/8"] },
+          { point: "π ≈ 25.12 ÷ 8 = 3.14 (or 125.6 ÷ 40 = 3.14)", keywords: ["3.14", "÷ 8", "/8"] },
           {
-            point: "Explains that the measuring error is shared over 5 turns, so it is about 5 times smaller per turn",
+            point: "Explains that a measuring error matters less over 5 turns: the same small error is shared between 5 circumferences (or is a smaller part of a longer distance)",
             keywords: ["error", "accurate", "5 times", "shared", "spread", "divided", "smaller"],
           },
         ],
@@ -327,11 +327,11 @@ export const morePapers: Paper[] = [
           "The cakes are the same height, so compare the areas of their tops.\n\nOne large cake: radius 12 cm, area {{pi * 12^2 = 144 pi ~= 452}} cm².\n\nTwo small cakes: radius 8 cm, total area {{2 * pi * 8^2 = 128 pi ~= 402}} cm².\n\n144π is more than 128π, so Siti is wrong: the one large cake gives more cake (about 50 cm² more top area). Adding diameters doesn't work, because area depends on the radius *squared*.",
         markScheme: [
           {
-            point: "Area of the large cake's top: 144π or about 452 cm² (radius 12 cm)",
+            point: "Area of the large cake's top, using radius 12 cm: 144π or about 452 cm² (just 144 is fine if π is left out of both areas)",
             keywords: ["144", "452", "radius 12", "r = 12"],
           },
           {
-            point: "Total area of the two small tops: 128π or about 402 cm² (radius 8 cm)",
+            point: "Total area of the two small tops, using radius 8 cm: 128π or about 402 cm² (just 128 is fine if π is left out of both areas)",
             keywords: ["128", "402", "64", "201"],
           },
           {
@@ -474,7 +474,7 @@ export const morePapers: Paper[] = [
             point: "Adds only the outside straight edges (16 m), giving a perimeter of about 22.3 m",
             keywords: ["22.3", "22.28", "16"],
           },
-          { point: "Conclusion: yes, 23 m is enough, with about 0.7 m spare", keywords: ["yes", "enough", "0.7", "0.72", "spare"] },
+          { point: "Conclusion: yes, 23 m is enough, because it is more than 22.3 m (saying that about 0.7 m is left over is not needed)", keywords: ["yes", "enough", "0.7", "0.72", "spare"] },
         ],
         commonError: "Including the dashed join line, which gives 26.3 m and the wrong conclusion.",
         difficulty: "core",
@@ -522,7 +522,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "circles-p3-q17",
         question:
-          "On Jun's bicycle, the chain goes round a front gear wheel of diameter 20 cm, turned by the pedals, and a back gear wheel of diameter 8 cm, fixed to the back wheel. The back wheel has a diameter of 66 cm. How far does the bicycle travel for one complete turn of the pedals? Give your answer in metres, to 2 decimal places.",
+          "On Jun's bicycle, the chain goes round a front gear wheel of diameter 20 cm, turned by the pedals, and a back gear wheel of diameter 8 cm, fixed to the back wheel. The back wheel has a diameter of 66 cm. How far does the bicycle travel for one complete turn of the pedals? Use the π button and give your answer in metres, to 2 decimal places.",
         answer: { type: "number", value: 5.18, allowFraction: false, display: "5.18 m" },
         traps: [
           {
@@ -589,7 +589,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "circles-p3-q19",
         question:
-          "A car's windscreen wiper arm turns about a pivot through an angle of 120°. The rubber blade lies along the arm, from 15 cm to 60 cm away from the pivot, as shown. What area of windscreen does the blade wipe? Give your answer in cm², to 3 significant figures.",
+          "A car's windscreen wiper arm turns about a pivot through an angle of 120°. The rubber blade lies along the arm, from 15 cm to 60 cm away from the pivot, as shown. What area of windscreen does the blade wipe? Use the π button and give your answer in cm², to 3 significant figures.",
         diagram: `<svg viewBox="0 0 400 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A wiper arm turns about a pivot through 120 degrees. The blade covers the part of the arm from 15 cm to 60 cm from the pivot, so the wiped region is a 120 degree sector of radius 60 cm with a 120 degree sector of radius 15 cm missing next to the pivot."><rect width="400" height="235" fill="#ffffff"/><path d="M70.1,135 A150,150 0 0,1 329.9,135 L232.48,191.25 A37.5,37.5 0 0,0 167.52,191.25 Z" fill="#bae6fd" stroke="#1f2937" stroke-width="2"/><line x1="200" y1="210" x2="167.52" y2="191.25" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="200" y1="210" x2="232.48" y2="191.25" stroke="#334155" stroke-width="2.5"/><line x1="232.48" y1="191.25" x2="329.9" y2="135" stroke="#1f2937" stroke-width="5"/><path d="M187.88,203 A14,14 0 0,1 212.12,203" fill="none" stroke="#334155" stroke-width="1.2"/><circle cx="200" cy="210" r="4" fill="#1f2937"/><text x="200" y="188" font-size="11" font-family="sans-serif" text-anchor="middle" fill="#1f2937">120°</text><text x="294" y="184" font-size="12" font-family="sans-serif" fill="#1f2937">blade</text><text x="222" y="222" font-size="11" font-family="sans-serif" fill="#1f2937">15 cm</text><text x="126" y="188" font-size="11" font-family="sans-serif" text-anchor="end" fill="#1f2937">60 cm</text><text x="200" y="228" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2937">pivot</text></svg>`,
         answer: { type: "number", value: 3530, allowFraction: false, display: "3530 cm²" },
         traps: [
@@ -630,7 +630,7 @@ export const morePapers: Paper[] = [
           "(a) Central disc: {{pi * 1^2 = pi}}. Ring 1 (radius 1 to 2): {{4 pi - pi = 3 pi}}. Ring 2 (radius 2 to 3): {{9 pi - 4 pi = 5 pi}}. Ring 3 (radius 3 to 4): {{16 pi - 9 pi = 7 pi}}. The areas are π times the odd numbers 1, 3, 5, 7, …\n\n(b) Ring area {{= pi (n + 1)^2 - pi n^2 = pi (n^2 + 2n + 1 - n^2) = (2n + 1) pi}} cm².\n\n(c) The disc and the first 9 rings fill a circle of radius 10 cm, whose area is {{100 pi}}. Their areas are {{pi + 3 pi + 5 pi + … + 19 pi}}. So {{(1 + 3 + 5 + … + 19) pi = 100 pi}}, and dividing by π gives 1 + 3 + 5 + … + 19 = 100.",
         markScheme: [
           {
-            point: "Finds π, 3π, 5π, 7π and notices the odd numbers",
+            point: "Finds π, 3π, 5π, 7π and describes the pattern: odd numbers times π (or: each area is 2π more than the one before)",
             keywords: ["3π", "5π", "7π", "3pi", "5pi", "7pi", "odd"],
           },
           {
@@ -854,13 +854,13 @@ export const morePapers: Paper[] = [
           "Ravi is wrong.\n\nExample: radius 1 cm → 2 cm: the area goes from {{pi}} to {{4 pi}}, an increase of {{3 pi}} cm². Radius 10 cm → 11 cm: the area goes from {{100 pi}} to {{121 pi}}, an increase of {{21 pi}} cm². The increases are different.\n\nIn general, {{pi (r + 1)^2 - pi r^2 = pi (2r + 1)}}, which gets bigger as r gets bigger: a bigger circle gains a longer, bigger ring. (Ravi would be right about the circumference, which always goes up by {{2 pi}}.)",
         markScheme: [
           {
-            point: "Two worked examples showing different increases (e.g. 3π and 21π)",
-            keywords: ["3π", "21π", "3pi", "21pi", "increase", "different"],
+            point: "Works out one increase correctly, e.g. radius 1 cm to 2 cm: 4π − π = 3π cm² (or in general: π(r + 1)² − πr² = π(2r + 1))",
+            keywords: ["3π","3pi","increase","2r + 1","2r+1"],
           },
           { point: "States that Ravi is wrong", keywords: ["wrong", "not right", "incorrect", "isn't right"] },
           {
-            point: "General reason: the increase is π(2r + 1), which depends on r",
-            keywords: ["2r + 1", "2r+1", "depends", "bigger", "larger", "r²"],
+            point: "Shows that the increase changes with the size of the circle: a second example with a different increase, e.g. radius 10 cm to 11 cm gives 21π cm² (or says that π(2r + 1) gets bigger as r gets bigger)",
+            keywords: ["21π","21pi","different","2r + 1","2r+1","depends","bigger","larger","r²"],
           },
         ],
         commonError: "Mixing this up with the circumference, which really does go up by the same amount ({{2 pi}}) every time.",
@@ -1017,7 +1017,7 @@ export const morePapers: Paper[] = [
             point: "Explains that he used the diameter instead of the radius",
             keywords: ["diameter", "radius", "instead", "should be 9", "r = 9"],
           },
-          { point: "Correct method: ½ × π × 9² (= 40.5π)", keywords: ["40.5", "9²", "9^2", "81π", "81pi", "254.5"] },
+          { point: "Correct method: ½ × π × 9² (= 40.5π), or divides Jun's 508.9 by 4", keywords: ["40.5", "9²", "9^2", "81π", "81pi", "254.5"] },
           { point: "Correct answer: 127.2 cm²", keywords: ["127.2", "127.23"] },
         ],
         commonError: "Saying the mistake was dividing by 2. Halving is right for a semicircle; the error is using the diameter.",
@@ -1110,7 +1110,7 @@ export const morePapers: Paper[] = [
             keywords: ["16π", "16pi", "full circle", "one circle", "4π", "4pi"],
           },
           {
-            point: "Writes 64 − 16π as 16(4 − π) by taking out the factor 16",
+            point: "Shows that 64 − 16π = 16(4 − π), by taking out the factor 16 (or by expanding 16(4 − π))",
             keywords: ["64 − 16π", "64 - 16π", "64-16pi", "factor", "16(4"],
           },
         ],
@@ -1128,7 +1128,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "circles-p4-q17",
         question:
-          "On a penny-farthing bicycle, the front wheel has a diameter of 1.5 m and the back wheel has a diameter of 0.5 m. On one ride, the back wheel makes 400 more complete turns than the front wheel. How far was the ride? Give your answer in metres, to the nearest metre.",
+          "On a penny-farthing bicycle, the front wheel has a diameter of 1.5 m and the back wheel has a diameter of 0.5 m. On one ride, the back wheel makes 400 more complete turns than the front wheel. How far was the ride? Use the π button and give your answer in metres, to the nearest metre.",
         answer: { type: "number", value: 942, display: "942 m" },
         traps: [
           {
@@ -1247,12 +1247,12 @@ export const morePapers: Paper[] = [
           "**Never true:** the quarter circle always has the bigger area.\n\nTry a perimeter of 10 cm.\n\n- Semicircle, radius r: {{pi r + 2r = r(pi + 2) = 10}}, so {{r = 10/(pi + 2) ~= 1.945}} cm. Area {{= 1/2 pi r^2 ~= 5.94}} cm².\n- Quarter circle, radius R: {{1/2 pi R + 2R = R(1/2 pi + 2) = 10}}, so {{R = 10/(1/2 pi + 2) ~= 2.800}} cm. Area {{= 1/4 pi R^2 ~= 6.16}} cm².\n\nThe quarter circle has the bigger area.\n\nFor any other perimeter, both shapes are just enlargements of these two. If the perimeter is multiplied by k, both radii are multiplied by k and both areas are multiplied by {{k^2}}, so the quarter circle stays bigger (by about 3.7%). So the statement is never true.",
         markScheme: [
           {
-            point: "Chooses a perimeter and finds each radius, e.g. r = 10 ÷ (π + 2) ≈ 1.94 and R = 10 ÷ (½π + 2) ≈ 2.80",
+            point: "Gives both shapes the same perimeter (any number, or a letter P) and finds each radius, e.g. for 10 cm: r = 10 ÷ (π + 2) ≈ 1.94 and R = 10 ÷ (½π + 2) ≈ 2.80",
             keywords: ["π + 2", "pi + 2", "1.94", "2.80", "2.8", "radius"],
           },
-          { point: "Finds both areas: semicircle ≈ 5.94 cm², quarter circle ≈ 6.16 cm²", keywords: ["5.94", "6.16", "5.9", "6.2"] },
+          { point: "Finds both areas for that perimeter, e.g. for 10 cm: semicircle ≈ 5.94 cm², quarter circle ≈ 6.16 cm²", keywords: ["5.94", "6.16", "5.9", "6.2"] },
           {
-            point: "Explains why the result is the same for every perimeter (enlarging multiplies both areas by the same factor)",
+            point: "Explains why the result is the same for every perimeter, e.g. enlarging multiplies both areas by the same factor (or the working used a letter P for any perimeter)",
             keywords: ["scale", "k²", "k^2", "enlarge", "every perimeter", "any perimeter", "same factor"],
           },
           { point: "Concludes the statement is never true: the quarter circle always wins", keywords: ["never", "quarter circle is bigger", "quarter circle always", "quarter circle wins", "always bigger"] },

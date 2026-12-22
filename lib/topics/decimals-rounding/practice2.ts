@@ -216,10 +216,10 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "(a) Round to 1 significant figure: 54.6 ≈ 50 and 0.21 ≈ 0.2. There are five 0.2s in every 1, so 50 ÷ 0.2 = 250. The answer should be roughly 250, not 26. Also, dividing by a number less than 1 must give an answer **bigger** than 54.6, so 26 is far too small.\n\n(b) 26 is about 10 times too small, so he probably typed 2.1 instead of 0.21 (54.6 ÷ 2.1 = 26). The correct answer is 54.6 ÷ 0.21 = 5460 ÷ 21 = 260 cups.",
         markScheme: [
-          { point: "Estimate of about 250 (e.g. 50 ÷ 0.2)", keywords: ["250", "50 ÷ 0.2", "50/0.2", "500 ÷ 2", "0.2"] },
+          { point: "A sensible estimate, e.g. 50 ÷ 0.2 = 250 (or 55 ÷ 0.2 = 275)", keywords: ["250","275","270","300","50 ÷ 0.2","50/0.2","500 ÷ 2","0.2"] },
           {
-            point: "Explains that dividing by a number less than 1 gives a bigger answer, so 26 is too small",
-            keywords: ["less than 1", "bigger", "larger", "too small", "more than 54.6"],
+            point: "Concludes that 26 can't be right: it is about 10 times smaller than the estimate (or: dividing by a number less than 1 must give more than 54.6)",
+            keywords: ["less than 1","bigger","larger","too small","more than 54.6","10 times","ten times"],
           },
           { point: "Correct answer 260 cups (error was a factor of 10, e.g. typing 2.1)", keywords: ["260", "2.1", "10 times", "factor of 10"] },
         ],
@@ -433,7 +433,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "decimals-rounding-p3-q16",
         question:
-          "Siti is buying 38 bottles of water at $1.85 each for a CCA trip. She has $75. She estimates 40 × $2 = $80 and says: 'I don't have enough money.'\n\n(a) Is her estimate an overestimate or an underestimate? Explain how you know without working out the exact cost.\n\n(b) Is Siti right that she doesn't have enough money? Show how you decide.",
+          "Siti is buying 38 bottles of water at $1.85 each for a CCA trip. She has $75. She estimates 40 × $2 = $80 and says: 'I don't have enough money.'\n\n(a) Is her estimate an overestimate or an underestimate? Explain how you know without working out the exact cost.\n\n(b) Does her estimate prove that she doesn't have enough money? Explain, then work out whether she has enough.",
         marks: 3,
         modelAnswer:
           "(a) It is an overestimate: she rounded both 38 and 1.85 **up**, so the estimate is bigger than the real cost.\n\n(b) Because $80 is an overestimate, the real cost is less than $80 — it could still be under $75, so the estimate alone can't decide. Work it out exactly: 38 × 1.85 = 40 × 1.85 − 2 × 1.85 = 74 − 3.70 = $70.30. That is less than $75, so Siti **does** have enough, with $4.70 to spare.",
@@ -518,9 +518,9 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "The units digits matter most, so they should be the two biggest digits, 8 and 6. (If they are not, one number has a units digit of 4 or less, so it is less than 5, and the other is less than 9 — the product is then less than 5 × 9 = 45.) That leaves 2 and 4 for the tenths, giving two options:\n\n    8.2 × 6.4 = 52.48\n    8.4 × 6.2 = 52.08\n\nBoth are bigger than 45, and the largest product is **8.2 × 6.4 = 52.48**.\n\nWhy: both pairs have the same sum, 14.6, and for a fixed sum the product is bigger when the two numbers are closer together (8.2 and 6.4 differ by 1.8; 8.4 and 6.2 differ by 2.2). Another way to see it: expand. 8.2 × 6.4 = 48 + 8 × 0.4 + 6 × 0.2 + 0.08 = 48 + 4.4 + 0.08, but 8.4 × 6.2 = 48 + 8 × 0.2 + 6 × 0.4 + 0.08 = 48 + 4.0 + 0.08. The bigger tenths digit (0.4) should be multiplied by the bigger units digit (8), so it belongs in the other number: 6.4.",
         markScheme: [
-          { point: "Units digits must be 8 and 6 (largest digits in the most valuable places; otherwise the product is under 45)", keywords: ["8 and 6", "6 and 8", "units", "ones", "biggest digits", "45"] },
-          { point: "Compares 8.2 × 6.4 with 8.4 × 6.2 = 52.08", keywords: ["52.08", "8.4 × 6.2", "8.4 x 6.2"] },
-          { point: "Valid reason: same sum so closer numbers give a bigger product, or expanding shows 8 × 0.4 + 6 × 0.2 = 4.4 beats 8 × 0.2 + 6 × 0.4 = 4.0", keywords: ["same sum", "14.6", "closer", "4.4", "multiplied by 8"] },
+          { point: "Explains why the units digits must be 8 and 6 (the biggest digits in the most valuable places; otherwise the product is under 45), or checks every other arrangement", keywords: ["8 and 6", "6 and 8", "units", "ones", "biggest digits", "45"] },
+          { point: "Works out the closest rival: 8.4 × 6.2 = 52.08", keywords: ["52.08", "8.4 × 6.2", "8.4 x 6.2"] },
+          { point: "Shows why 8.2 × 6.4 beats it: by comparing the two products (52.48 > 52.08), or same sum so closer numbers give a bigger product, or by expanding (8 × 0.4 + 6 × 0.2 = 4.4 beats 8 × 0.2 + 6 × 0.4 = 4.0)", keywords: ["same sum","14.6","closer","4.4","multiplied by 8","52.48 > 52.08","bigger than 52.08","more than 52.08"] },
           { point: "Largest product 52.48", keywords: ["52.48"] },
         ],
         commonError: "Putting the larger tenths digit with the larger units digit (8.4 × 6.2) because it 'makes the biggest number bigger'.",
@@ -788,7 +788,7 @@ export const morePapers: Paper[] = [
           "Bottom: 2.6 × 0.35 = 0.91.",
           "14.8689 ÷ 0.91 = 16.3394…",
           "Second decimal place: 16.33|94… The next digit is 9, so round up: 16.34.",
-          "Sense check: (5 + 9) ÷ (3 × 0.3) ≈ 14 ÷ 0.9 ≈ 16 ✓",
+          "Sense check: the top is about 5 + 10 = 15 and the bottom is a little less than 1, so the answer should be a little more than 15 ✓",
         ],
         traps: [
           {
@@ -870,7 +870,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Ravi is wrong: 30 = 2 × 3 × 5 has a prime factor 3 (not just 2s and 5s)", keywords: ["2 × 3 × 5", "2x3x5", "factor of 3", "prime factor", "3"] },
           { point: "7/30 is already in its simplest form, so the 3 cannot cancel", keywords: ["simplest", "cancel", "can't simplify", "cannot simplify", "no common factor"] },
-          { point: "Shows 7/30 = 0.2333… which recurs", keywords: ["0.2333", "0.233", "recurring", "recurs", "repeat"] },
+          { point: "Concludes that {{7/30}} is a recurring decimal (working out 0.2333… is fine but not needed)", keywords: ["0.2333", "0.233", "recurring", "recurs", "repeat"] },
         ],
         commonError: "Looking at the denominator before simplifying, or thinking any multiple of 10 terminates.",
         difficulty: "core",
@@ -945,7 +945,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "decimals-rounding-p4-q15",
         question:
-          "Zara rounds 0.04052 to 2 significant figures. Here is her working:\n\n    The first two figures after the point are 0 and 4,\n    so 0.04052 = 0.04 (2 s.f.)\n\nExplain her mistake and give the correct answer.",
+          "Zara rounds 0.04052 to 2 significant figures. Here is her working:\n\n    The first two figures after the point are 0 and 4,\n    so 0.04052 = 0.04 (2 s.f.)\n\nExplain her mistake, then show how to get the correct answer.",
         marks: 3,
         modelAnswer:
           "Zara counted the zero straight after the decimal point as significant, but zeros in front of the first non-zero digit are only place holders — they are never significant. The significant figures start at the 4.\n\nThe first two significant figures are 4 and 0 (the zero between 4 and 5 **is** significant, because it comes after the first non-zero digit). The next digit is 5, so round up: 0.040|52 → 0.041.\n\nThe correct answer is 0.041.",

@@ -188,7 +188,7 @@ export const morePapers: Paper[] = [
           { point: "Stall A: she pays {{2/3}} of the normal cost (saves {{1/3}})", keywords: ["2/3", "1/3", "pay for 2", "two thirds", "one third"] },
           { point: "Stall B: she pays {{3/4}} of the normal cost (saves {{1/4}})", keywords: ["3/4", "three quarters", "1/4", "a quarter"] },
           {
-            point: "Compares correctly ({{8/12 < 9/12}}, or a saving of {{1/3}} beats {{1/4}}) and chooses Stall A",
+            point: "Compares correctly ({{8/12 < 9/12}}, or a saving of {{1/3}} beats {{1/4}}, or a trial price such as $4 against $4.50) and chooses Stall A",
             keywords: ["8/12", "9/12", "stall a", "a is cheaper", "cheaper", "1/3 is bigger", "twelfths"],
           },
         ],
@@ -296,7 +296,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Total raised {{3/8 + 2/5 = 31/40}} (or $180 + $192 = $372)", keywords: ["31/40", "40", "372", "180", "192"] },
           { point: "Compares with {{3/4 = 30/40}} (or $360) and says Jun is right", keywords: ["30/40", "360", "yes", "right", "more than"] },
-          { point: "Still needs {{9/40}} of $480 = $108", keywords: ["108", "9/40"] },
+          { point: "Still needs $108 ({{9/40}} of $480, or $480 − $372)", keywords: ["108", "9/40"] },
         ],
         commonError: "Adding the fractions without a common denominator, e.g. {{3/8 + 2/5 = 5/13}}.",
         difficulty: "core",
@@ -772,7 +772,7 @@ export const morePapers: Paper[] = [
           "(a) Over 35: {{-3/7 = -15/35}} and {{-2/5 = -14/35}}. {{-15/35}} is further left on the number line (further below 0), so **yes**, {{-3/7 < -2/5}}.\n\n(b) Her conclusion is right but her reason isn't. You can't compare fractions just by looking at the denominators — the numerators matter too. For example, compare {{-1/7}} and {{-1/5}}: 7 is bigger than 5, but {{-1/7}} is **greater** than {{-1/5}}, because it is closer to 0.",
         markScheme: [
           {
-            point: "Writes both over a common denominator, {{-15/35}} and {{-14/35}} (or as decimals −0.43 and −0.4)",
+            point: "Compares them correctly: over a common denominator, {{-15/35}} and {{-14/35}}, or as decimals −0.43 and −0.4, or by cross-multiplying (3 × 5 = 15 and 2 × 7 = 14)",
             keywords: ["35", "-15/35", "-14/35", "15/35", "14/35", "0.43", "0.428", "0.4"],
           },
           { point: "Concludes yes, {{-3/7 < -2/5}} (it is further from 0 / further left)", keywords: ["yes", "smaller", "further from 0", "more negative", "further left", "true"] },

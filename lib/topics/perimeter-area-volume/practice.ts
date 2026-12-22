@@ -548,8 +548,8 @@ export const practice: TopicPractice = {
             "(a) From above you can see the four sloping edges running up from the corners of the base to the apex, so the plan should be a 6 cm square with both diagonals drawn in, crossing at the centre (where the apex is). (b) From the front you see a triangle with a base of 6 cm and a height of 4 cm, with its top vertex directly above the middle of the base — an isosceles triangle. (The side elevation is the same triangle.)",
           markScheme: [
             { point: "The plan needs lines from the corners to the centre (the two diagonals), showing the sloping edges", keywords: ["diagonal", "diagonals", "corners", "centre", "center", "sloping edges", "lines"] },
-            { point: "The front elevation is an isosceles triangle", keywords: ["triangle", "isosceles"] },
-            { point: "Its base is 6 cm and its height is 4 cm, with the apex above the middle of the base", keywords: ["6", "4", "middle", "centre", "height"] },
+            { point: "The front elevation is a triangle ('isosceles' is correct but not required)", keywords: ["triangle", "isosceles"] },
+            { point: "Its base is 6 cm and its height is 4 cm (the vertical height, not the slant height)", keywords: ["6", "4", "middle", "centre", "height"] },
           ],
           commonError: "Drawing the plan without the edges that slope up to the apex, or giving the front elevation the slant height instead of the vertical height.",
           difficulty: "core",
@@ -641,8 +641,8 @@ export const practice: TopicPractice = {
             "She is not right — the statement is only sometimes true. A 5 cm by 5 cm square has perimeter 20 cm and area 25 cm². A 1 cm by 12 cm rectangle has a bigger perimeter, 26 cm, but a smaller area, 12 cm². So increasing the perimeter can decrease the area. It can also work: a 6 cm by 6 cm square has a bigger perimeter (24 cm) and a bigger area (36 cm²) than the 5 by 5 square. Perimeter and area measure different things: long, thin rectangles have a large perimeter but a small area.",
           markScheme: [
             { point: "States that it is not always true (it is sometimes true)", keywords: ["sometimes", "not always", "no", "wrong"] },
-            { point: "A correct counterexample with a larger perimeter but smaller area, with both values worked out", keywords: ["1 by 12", "1 × 12", "1x12", "26", "counterexample", "smaller area", "less area"] },
-            { point: "An example where both increase, or a reason why (long thin rectangles have small areas)", keywords: ["6 by 6", "36", "24", "thin", "both increase", "both go up"] },
+            { point: "Gives a counterexample: two rectangles where the one with the larger perimeter has the smaller (or the same) area, e.g. 5 by 5 and 1 by 12", keywords: ["1 by 12", "1 × 12", "1x12", "26", "counterexample", "smaller area", "less area"] },
+            { point: "Backs it up: correct perimeters and areas for both rectangles, or a reason (long, thin rectangles have small areas), or an example where both increase", keywords: ["6 by 6", "36", "24", "thin", "both increase", "both go up"] },
           ],
           commonError: "Giving only examples that agree with Zara — one counterexample is what disproves an 'always' claim.",
           difficulty: "challenge",
@@ -881,7 +881,7 @@ export const practice: TopicPractice = {
             "Jun's two rectangles overlap. The 4 m by 3 m rectangle in the bottom-left corner is inside both the tall part and the wide part, so he has counted it twice. That overlap has area 4 × 3 = 12 m². The correct area is 55 − 12 = 43 m². Check by splitting without overlap: the tall part 4 × 7 = 28 m² plus the rest of the bottom strip, (9 − 4) × 3 = 15 m², gives 43 m².",
           markScheme: [
             { point: "Identifies that the two rectangles overlap, so part of the room is counted twice", keywords: ["overlap", "twice", "double", "counted"] },
-            { point: "The overlap is 4 × 3 = 12 m²", keywords: ["12", "4 × 3", "4 x 3", "corner"] },
+            { point: "Uses a correct method: takes the 4 × 3 = 12 m² overlap off once, or splits the room without an overlap (e.g. 4 × 7 + 5 × 3), or works out 9 × 7 − 5 × 4", keywords: ["12","4 × 3","4 x 3","corner","5 × 3","5 x 3","4 × 4","4 x 4","5 × 4","5 x 4"] },
             { point: "Correct area 43 m²", keywords: ["43"] },
           ],
           commonError: "Saying Jun 'used the wrong numbers' without spotting that his rectangles overlap.",
@@ -905,8 +905,8 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "n edges round each end face, so 2n for the two ends", keywords: ["2n", "each end", "n edges", "both ends"] },
             { point: "n more edges join the ends, giving 3n in total", keywords: ["join", "joining", "connect", "along", "3n"] },
-            { point: "So the number of edges is always a multiple of 3", keywords: ["multiple of 3", "divisible by 3", "3 times table"] },
-            { point: "20 is not a multiple of 3 (18 and 21 are)", keywords: ["20", "not a multiple", "remainder", "18", "21", "not divisible"] },
+            { point: "So the number of edges must be a multiple of 3 (or: 3n would have to equal 20)", keywords: ["multiple of 3", "divisible by 3", "3 times table"] },
+            { point: "20 is not a multiple of 3 (or: 20 ÷ 3 is not a whole number), so no prism has 20 edges", keywords: ["20", "not a multiple", "remainder", "18", "21", "not divisible"] },
           ],
           difficulty: "core",
           guideRef: "nets-and-euler",
@@ -1165,8 +1165,8 @@ export const practice: TopicPractice = {
             "Never true. The surface area of a prism is 2 × (area of cross-section) + (perimeter of cross-section) × length. Doubling the length doubles the rectangular side faces (perimeter × length), but the two end faces stay exactly the same size. Double the old surface area would need the ends to double too, and they don't, so the new surface area is always less than double. Example: a 1 cm cube has surface area 6 cm². Doubling its length gives a 1 × 1 × 2 cuboid with surface area 2 × (1 + 2 + 2) = 10 cm², not 12 cm².",
           markScheme: [
             { point: "States 'never'", keywords: ["never"] },
-            { point: "Explains that the side (rectangular) faces double but the two end faces stay the same", keywords: ["ends", "end faces", "stay the same", "don't change", "cross-section", "rectangles double", "sides double"] },
-            { point: "Shows the total is less than double, e.g. 6 cm² becomes 10 cm², not 12 cm²", keywords: ["less than double", "10", "12", "not double", "example"] },
+            { point: "Explains that the side (rectangular) faces double in area", keywords: ["rectangles","rectangular","side faces","sides double","long faces"] },
+            { point: "Explains that the two end faces stay the same size, so the total is less than double (an example such as 6 cm² becoming 10 cm², not 12 cm², also earns this mark)", keywords: ["ends","end faces","stay the same","don't change","less than double","not double","10","12"] },
           ],
           commonError: "Testing one example and saying 'never' without explaining why it can never work for any prism.",
           difficulty: "challenge",
@@ -1215,7 +1215,7 @@ export const practice: TopicPractice = {
       id: "perimeter-area-volume-ch-q01",
       question:
         "P is a point inside rectangle ABCD, which has an area of 60 cm². Joining P to the four corners makes triangles PAB, PBC, PCD and PDA. Triangle PAB has area 13 cm² and triangle PBC has area 21 cm². Find the area of triangle PDA in cm².",
-      diagram: `<svg viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rectangle ABCD with A bottom left, B bottom right, C top right and D top left. A point P inside is joined to all four corners, making four triangles. Triangle PAB is labelled 13 square centimetres, triangle PBC 21 square centimetres, and triangle PDA has a question mark."><rect x="0" y="0" width="340" height="220" fill="#ffffff"/><g stroke="#1f2937" stroke-width="2"><polygon points="30,190 310,190 114,121" fill="#c7d2fe"/><polygon points="310,190 310,30 114,121" fill="#fde68a"/><polygon points="310,30 30,30 114,121" fill="#bbf7d0"/><polygon points="30,30 30,190 114,121" fill="#fecaca"/></g><circle cx="114" cy="121" r="3.5" fill="#1f2937"/><g font-family="sans-serif" font-size="13" fill="#1f2937"><text x="22" y="204" text-anchor="end">A</text><text x="318" y="204">B</text><text x="318" y="26">C</text><text x="22" y="26" text-anchor="end">D</text><text x="104" y="114" text-anchor="end">P</text><text x="151" y="172" text-anchor="middle">13 cm²</text><text x="245" y="118" text-anchor="middle">21 cm²</text><text x="58" y="122" text-anchor="middle">?</text></g></svg>`,
+      diagram: `<svg viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rectangle ABCD with A bottom left, B bottom right, C top right and D top left. A point P inside is joined to all four corners, making four triangles. Triangle PAB is labelled 13 square centimetres, triangle PBC 21 square centimetres, and triangle PDA has a question mark."><rect x="0" y="0" width="340" height="220" fill="#ffffff"/><g stroke="#1f2937" stroke-width="2"><polygon points="30,190 310,190 114,121" fill="#c7d2fe"/><polygon points="310,190 310,30 114,121" fill="#fde68a"/><polygon points="310,30 30,30 114,121" fill="#bbf7d0"/><polygon points="30,30 30,190 114,121" fill="#fecaca"/></g><circle cx="114" cy="121" r="3.5" fill="#1f2937"/><g font-family="sans-serif" font-size="13" fill="#1f2937"><text x="22" y="204" text-anchor="end">A</text><text x="318" y="204">B</text><text x="318" y="26">C</text><text x="22" y="26" text-anchor="end">D</text><text x="104" y="125" text-anchor="end">P</text><text x="151" y="172" text-anchor="middle">13 cm²</text><text x="245" y="118" text-anchor="middle">21 cm²</text><text x="58" y="122" text-anchor="middle">?</text></g></svg>`,
       answer: { type: "number", value: 9, display: "9 cm²" },
       traps: [
         { spec: { type: "number", value: 26 }, feedback: "60 − 13 − 21 = 26 is the total of PCD and PDA together. You need a way to split it." },
@@ -1256,9 +1256,9 @@ export const practice: TopicPractice = {
         "Area = perimeter gives ab = 2a + 2b, so ab − 2a − 2b = 0. Add 4 to both sides: ab − 2a − 2b + 4 = 4, which factorises as (a − 2)(b − 2) = 4 (expand to check). Neither side can be 1 or 2: if a = 1 then b = 2 + 2b, which is impossible, and if a = 2 then 2b = 4 + 2b, which is also impossible; the same goes for b. So a − 2 and b − 2 are positive whole numbers that multiply to 4. The only options are 1 × 4, 2 × 2 and 4 × 1, giving a = 3, b = 6; a = 4, b = 4; or a = 6, b = 3. So the rectangle is 3 cm by 6 cm (area 18 cm², perimeter 18 cm) or 4 cm by 4 cm (area 16 cm², perimeter 16 cm), and there are no others.",
       markScheme: [
         { point: "Forms the equation ab = 2a + 2b (or ab = 2(a + b))", keywords: ["ab = 2a + 2b", "ab = 2(a + b)", "2a + 2b", "2(a + b)", "ab"] },
-        { point: "Rearranges to (a − 2)(b − 2) = 4, or to {{b = 2 + 4/(a - 2)}}", keywords: ["(a - 2)(b - 2)", "(a-2)(b-2)", "(a − 2)(b − 2)", "= 4", "4/(a-2)", "4/(a - 2)", "factorise"] },
-        { point: "Explains why a and b must be more than 2, so only positive factor pairs of 4 count", keywords: ["a = 1", "a = 2", "impossible", "positive", "factor pairs", "1 × 4", "2 × 2", "1 and 4"] },
-        { point: "Concludes the only rectangles are 3 by 6 and 4 by 4, and checks them (18 and 16)", keywords: ["3 by 6", "4 by 4", "3 and 6", "4 and 4", "18", "16"] },
+        { point: "Rearranges it into a form that shows every solution, e.g. (a − 2)(b − 2) = 4, {{b = (2a)/(a - 2)}} or {{b = 2 + 4/(a - 2)}} — or shows that the shorter side can't be more than 4", keywords: ["(a - 2)(b - 2)", "(a-2)(b-2)", "(a − 2)(b − 2)", "= 4", "4/(a-2)", "4/(a - 2)", "factorise"] },
+        { point: "Explains why no rectangle is missed: a and b must be more than 2, so only the positive factor pairs of 4 count — or tests every possible shorter side (1, 2, 3 and 4)", keywords: ["a = 1", "a = 2", "impossible", "positive", "factor pairs", "1 × 4", "2 × 2", "1 and 4"] },
+        { point: "Concludes that the only rectangles are 3 cm by 6 cm and 4 cm by 4 cm", keywords: ["3 by 6", "4 by 4", "3 and 6", "4 and 4", "18", "16"] },
       ],
       solutions: [
         {
@@ -1339,7 +1339,7 @@ export const practice: TopicPractice = {
         "Cutting up a shape and moving the pieces can't change the total area, so the four pieces can't really make a perfect 13 by 5 rectangle — something must be slightly wrong with it. Look at the long 'diagonal'. Along the triangle's sloping edge the height rises 3 cm over 8 cm across, a gradient of {{3/8}} = 0.375. Along the trapezium's sloping edge it rises 2 cm (from 3 cm to 5 cm) over 5 cm across, a gradient of {{2/5}} = 0.4. These are different, so the two edges do not form one straight line: the 'diagonal' bends slightly where the pieces meet. When the two halves are put together, a very thin parallelogram-shaped gap is left along the diagonal — too thin to notice. Its area is exactly 65 − 64 = 1 cm², which is the 'extra' square. No area was created.",
       markScheme: [
         { point: "Says cutting and rearranging can't change area, so the 13 by 5 shape is not a true rectangle", keywords: ["can't create", "cannot create", "same area", "not a rectangle", "not a real rectangle", "64"] },
-        { point: "Compares the slopes of the sloping edges: {{3/8}} for the triangle and {{2/5}} for the trapezium", keywords: ["3/8", "2/5", "0.375", "0.4", "gradient", "slope", "steep"] },
+        { point: "Shows the sloping edges don't line up: compares their slopes ({{3/8}} for the triangle, {{2/5}} for the trapezium), or checks one point (8 cm along, a straight diagonal would be {{40/13}} ≈ 3.08 cm high, not 3 cm)", keywords: ["3/8","2/5","0.375","0.4","gradient","slope","steep","40/13","3.08","3.07"] },
         { point: "Concludes the 'diagonal' is not straight, leaving a thin gap along it", keywords: ["not straight", "gap", "bend", "bends", "thin", "sliver", "parallelogram"] },
         { point: "The gap has area 1 cm² (65 − 64)", keywords: ["1 cm", "65 - 64", "65 − 64", "area 1", "extra"] },
       ],
@@ -1397,7 +1397,7 @@ export const practice: TopicPractice = {
             "With P pentagons and H hexagons: {{V = (5P + 6H)/3}}, {{E = (5P + 6H)/2}}, F = P + H.",
             "Then V + F − E = {{(5P + 6H)/3 - (5P + 6H)/2 + P + H = P/6}}. The H terms cancel completely!",
             "So {{P/6 = 2}} and P = 12 for *every* such ball, whatever H is.",
-            "With P = 12 and H = 30: V = (60 + 180) ÷ 3 = 80. Seeing that H cancels is the slicker insight — it explains why every football has exactly 12 pentagons.",
+            "With P = 12 and H = 30: V = (60 + 180) ÷ 3 = 80. Seeing that H cancels is the slicker insight — it explains why every ball stitched from pentagons and hexagons in this way has exactly 12 pentagons.",
           ],
         },
       ],

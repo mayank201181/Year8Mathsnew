@@ -365,7 +365,7 @@ export const mcqPapers: Paper[] = [
           "Two different triangles are possible, because the 5 cm arc from B crosses the other arm of the 30° angle twice.",
         ],
         answerIndex: 3,
-        explanation: "Draw AB = 8 cm and the 30° arm from A. C must lie on that arm **and** be 5 cm from B, so swing a 5 cm arc from B. An accurate drawing shows the arm passes within 4 cm of B, so the 5 cm arc crosses it **twice** (about 3.9 cm and 9.9 cm from A): two different triangles. 'Three facts always fix a triangle' is only true for SSS, SAS (the angle *between* the two sides) and ASA — here the angle isn't between the given sides. For no triangle, BC would have to be shorter than 4 cm.",
+        explanation: "Draw AB = 8 cm and the 30° arm from A. C must lie on that arm **and** be 5 cm from B, so swing a 5 cm arc from B. An accurate drawing shows the arm passes within 4 cm of B, so the 5 cm arc crosses it **twice** (about 3.9 cm and 9.9 cm from A): two different triangles. Three facts don't *always* fix a triangle: SSS, SAS (the angle *between* the two sides) and ASA do, but here the angle isn't between the given sides. For no triangle, BC would have to be shorter than 4 cm.",
         difficulty: "challenge",
         guideRef: "constructing-triangles",
         hints: [
@@ -454,7 +454,7 @@ export const mcqPapers: Paper[] = [
           "About 130°",
         ],
         answerIndex: 3,
-        explanation: "The angle is clearly more than a right angle (90°) but less than a straight line (180°) — a bit more than halfway between them, so **about 130°**. 50° is the small gap between the slanted arm and the straight line, which is what you get by reading the wrong protractor scale. 230° is the reflex angle on the outside of the arms.",
+        explanation: "The angle is clearly more than a right angle (90°) but less than a straight line (180°) — a little less than halfway between them (halfway would be 135°), so **about 130°**. 50° is the small gap between the slanted arm and the straight line, which is what you get by reading the wrong protractor scale. 230° is the reflex angle on the outside of the arms.",
         difficulty: "warmup",
         guideRef: "measuring-angles",
         hints: [
@@ -1755,7 +1755,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "constructions-bearings-m5-q05",
-        question: "On a scale drawing of a swimming complex, 1 cm represents 40 m. A straight running track is 260 m long in real life. How long should it be on the drawing?",
+        question: "On a scale drawing of a sports complex, 1 cm represents 40 m. A straight running track is 260 m long in real life. How long should it be on the drawing?",
         options: [
           "10.4 cm",
           "65 cm",
@@ -2105,13 +2105,13 @@ export const mcqPapers: Paper[] = [
         id: "constructions-bearings-m6-q02",
         question: "A lighthouse is due South of a buoy, so the bearing of the lighthouse from the buoy is 180°. What is the three-figure bearing of the buoy from the lighthouse?",
         options: [
-          "360°",
+          "270°",
           "180°",
           "090°",
           "000°",
         ],
         answerIndex: 3,
-        explanation: "Because 180° is 180° or more, subtract 180° to find the back bearing: 180° − 180° = **000°** (due North). Bearings run from 000° to 359°, so due North is written **000°**, never 360°. Writing 360° adds 180° instead of subtracting, 180° forgets to reverse the direction, and 090° makes only a quarter turn.",
+        explanation: "Because 180° is 180° or more, subtract 180° to find the back bearing: 180° − 180° = **000°** (due North). If you add 180° instead you get 360°, a full turn that brings you back to North, which we write as **000°**. 180° forgets to reverse the direction, while 090° and 270° make only a quarter turn (to East or West).",
         difficulty: "warmup",
         guideRef: "back-bearings",
         hints: [

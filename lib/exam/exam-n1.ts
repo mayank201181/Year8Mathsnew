@@ -421,8 +421,8 @@ export const paper: ExamPaper = {
       modelAnswer:
         "Hana is not right. If each interior angle were 100°, each exterior angle would be 180° − 100° = 80°. The exterior angles of any polygon add up to 360°, so the polygon would need 360 ÷ 80 = 4.5 sides. A polygon cannot have 4.5 sides, so no regular polygon has interior angles of 100°.",
       markScheme: [
-        { point: "Finds the exterior angle: 180° − 100° = 80°", keywords: ["80", "exterior"] },
-        { point: "Uses the exterior angle sum: 360 ÷ 80 = 4.5 sides", keywords: ["4.5", "360", "4 1/2", "four and a half"] },
+        { point: "Makes a correct start: exterior angle = 180° − 100° = 80° (or sets up 180(n − 2) = 100n, or says a square's interior angles are 90°)", keywords: ["80", "exterior"] },
+        { point: "Links it to the number of sides: 360 ÷ 80 = 4.5 (or solves the equation to get n = 4.5, or says a regular pentagon's interior angles are 108°, so 100° would need between 4 and 5 sides)", keywords: ["4.5", "360", "4 1/2", "four and a half"] },
         { point: "Concludes: the number of sides is not a whole number, so Hana is wrong", keywords: ["whole number", "integer", "impossible", "not possible", "wrong", "cannot", "can't"] },
       ],
       hints: [
@@ -583,7 +583,7 @@ export const paper: ExamPaper = {
       markScheme: [
         { point: "Compares the medians in context: a typical wait is shorter at Q (4 < 6 minutes)", keywords: ["median", "4 minutes", "shorter", "quicker", "faster", "on average", "typical"] },
         { point: "Compares the ranges in context: P's waits are more consistent; Q's vary much more (3 vs 11 minutes)", keywords: ["range", "consistent", "reliable", "vary", "varied", "spread", "11"] },
-        { point: "Justified choice of P: its longest wait is at most 9 minutes, while Q had a wait of 11 minutes or more", keywords: ["stall p", "choose p", "9 minutes", "at most", "longest", "at least 11", "more than 10", "risk"] },
+        { point: "Justified choice of P using the 10-minute limit: its waits vary little, so he should be served in time, but at Q he could wait longer than 10 minutes (or, more exactly: P's longest wait is at most 9 minutes and Q's is at least 11)", keywords: ["stall p", "choose p", "9 minutes", "at most", "longest", "at least 11", "more than 10", "risk"] },
       ],
       hints: [
         "Which stall is quicker for a typical customer?",
@@ -742,10 +742,10 @@ export const paper: ExamPaper = {
       modelAnswer:
         "Let the middle date be n. Dates next to each other in a row differ by 1, and the date directly above is 7 less (one week earlier). So the block is:\n\n| n − 8 | n − 7 | n − 6 |\n|---|---|---|\n| n − 1 | n | n + 1 |\n| n + 6 | n + 7 | n + 8 |\n\nAdding all nine gives 9n + (−8 − 7 − 6 − 1 + 1 + 6 + 7 + 8) = 9n, because the numbers cancel in pairs. So the total is always 9 times the middle date.",
       markScheme: [
-        { point: "Lets the middle date be a letter, e.g. n", keywords: ["let n", "let x", "n =", "x =", "n=", "x=", "middle date", "call the middle"] },
-        { point: "Writes the dates above, below, left and right as n − 7, n + 7, n − 1, n + 1", keywords: ["n-7", "n+7", "n-1", "n+1", "n − 7", "n + 7"] },
-        { point: "Writes the corner dates as n − 8, n − 6, n + 6, n + 8", keywords: ["n-8", "n+8", "n-6", "n+6", "n − 8", "n + 8"] },
-        { point: "Adds to get 9n (the numbers cancel), so the total is 9 × the middle date", keywords: ["9n", "cancel", "9x", "9 times"] },
+        { point: "Uses a letter for one of the dates, e.g. the middle date is n (or the top-left date is n)", keywords: ["let n", "let x", "n =", "x =", "n=", "x=", "middle date", "call the middle"] },
+        { point: "Writes the dates above, below, left and right of the middle using the letter: n − 7, n + 7, n − 1, n + 1 (or n + 1, n + 15, n + 7, n + 9 if n is the top-left date), or explains that each opposite pair adds up to 2n", keywords: ["n-7", "n+7", "n-1", "n+1", "n − 7", "n + 7"] },
+        { point: "Writes the corner dates using the letter: n − 8, n − 6, n + 6, n + 8 (or n, n + 2, n + 14, n + 16 if n is the top-left date), or explains that opposite corners add up to 2n", keywords: ["n-8", "n+8", "n-6", "n+6", "n − 8", "n + 8"] },
+        { point: "Adds to get 9n (the numbers cancel), so the total is 9 × the middle date (or 9n + 72 = 9(n + 8), where n + 8 is the middle date)", keywords: ["9n", "cancel", "9x", "9 times"] },
       ],
       hints: [
         "Test another block first, so you believe it.",

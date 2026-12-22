@@ -268,9 +268,9 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "No, they are not exactly parallel.\n\nThe 72° and 106° angles are **co-interior** angles: both lie between the shelves, on the same side of the brace. If the shelves were parallel, co-interior angles would add up to 180°.\n\nBut 72 + 106 = 178°, not 180°. So the shelves are **not** parallel — they get very slightly closer together on that side of the brace.",
         markScheme: [
-          { point: "Identifies the angles as co-interior (between the shelves, same side of the brace)", keywords: ["co-interior", "allied", "c-shape", "same side", "interior"] },
-          { point: "Adds the angles: 72 + 106 = 178°", keywords: ["178"] },
-          { point: "Concludes not parallel, because co-interior angles on parallel lines add to 180° and 178 ≠ 180", keywords: ["not parallel", "180", "no"] },
+          { point: "Names the angle fact used: the two angles are co-interior, between the shelves on the same side of the brace (or compares alternate or corresponding angles)", keywords: ["co-interior", "allied", "c-shape", "same side", "interior"] },
+          { point: "Correct working: 72 + 106 = 178° (or 180 − 72 = 108°, not 106°; or 180 − 106 = 74°, not 72°)", keywords: ["178"] },
+          { point: "Concludes not parallel, because on parallel lines co-interior angles add to exactly 180° (or alternate and corresponding angles are equal) and these do not", keywords: ["not parallel", "180", "no"] },
         ],
         commonError: "Saying 'they look parallel'. A 2° difference is invisible by eye — that is exactly why the angle fact is needed.",
         difficulty: "core",
@@ -287,7 +287,7 @@ export const morePapers: Paper[] = [
         id: "angles-polygons-p3-q11",
         question:
           "The diagram shows the side view of a playground slide. The ladder makes an angle of 70° with the ground, and the angle between the ladder and the slide at the top is 80°. Find angle x, the angle between the slide and the ground measured *outside* the triangle, as shown. Give your answer in degrees.",
-        diagram: `<svg viewBox="0 0 460 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Side view of a slide. The ground is horizontal. The ladder rises from the ground at 70 degrees to the top, where it meets the slide at an angle of 80 degrees. The slide comes down to the ground on the right. Angle x is between the slide and the ground beyond the bottom of the slide, outside the triangle."><rect width="460" height="240" fill="#ffffff"/><polygon points="120,200 154.73,104.58 320,200" fill="#fde68a"/><line x1="40" y1="200" x2="440" y2="200" stroke="#1f2937" stroke-width="2"/><line x1="120" y1="200" x2="154.73" y2="104.58" stroke="#334155" stroke-width="3"/><line x1="154.73" y1="104.58" x2="320" y2="200" stroke="#334155" stroke-width="3"/><path d="M140,200 A20,20 0 0 0 126.84,181.21" fill="none" stroke="#b91c1c" stroke-width="1.5"/><path d="M147.89,123.37 A20,20 0 0 0 172.05,114.58" fill="none" stroke="#b91c1c" stroke-width="1.5"/><path d="M342,200 A22,22 0 0 0 300.95,189" fill="none" stroke="#b91c1c" stroke-width="1.5"/><g font-family="sans-serif" font-size="13" fill="#1f2937"><text x="142" y="190" font-size="12">70°</text><text x="166" y="142" text-anchor="middle" font-size="12">80°</text><text x="326" y="178" font-style="italic">x</text><text x="128" y="150" text-anchor="end">ladder</text><text x="248" y="144">slide</text><text x="52" y="220">ground</text></g></svg>`,
+        diagram: `<svg viewBox="0 0 460 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Side view of a slide. The ground is horizontal. The ladder rises from the ground at 70 degrees to the top, where it meets the slide at an angle of 80 degrees. The slide comes down to the ground on the right. Angle x is between the slide and the ground beyond the bottom of the slide, outside the triangle."><rect width="460" height="240" fill="#ffffff"/><polygon points="120,200 154.73,104.58 320,200" fill="#fde68a"/><line x1="40" y1="200" x2="440" y2="200" stroke="#1f2937" stroke-width="2"/><line x1="120" y1="200" x2="154.73" y2="104.58" stroke="#334155" stroke-width="3"/><line x1="154.73" y1="104.58" x2="320" y2="200" stroke="#334155" stroke-width="3"/><path d="M140,200 A20,20 0 0 0 126.84,181.21" fill="none" stroke="#b91c1c" stroke-width="1.5"/><path d="M147.89,123.37 A20,20 0 0 0 172.05,114.58" fill="none" stroke="#b91c1c" stroke-width="1.5"/><path d="M342,200 A22,22 0 0 0 300.95,189" fill="none" stroke="#b91c1c" stroke-width="1.5"/><g font-family="sans-serif" font-size="13" fill="#1f2937"><text x="142" y="190" font-size="12">70°</text><text x="166" y="142" text-anchor="middle" font-size="12">80°</text><text x="326" y="171" font-style="italic">x</text><text x="128" y="150" text-anchor="end">ladder</text><text x="248" y="144">slide</text><text x="52" y="220">ground</text></g></svg>`,
         answer: { type: "number", value: 150, display: "150°" },
         traps: [
           {
@@ -588,9 +588,9 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Call the angles at A, B and C a, b and c.\n\n- AD is parallel to BC, and AB crosses them. Angles a and b are co-interior, so a + b = 180°.\n- AB is parallel to DC, and BC crosses them. Angles b and c are co-interior, so b + c = 180°.\n- So a = 180° − b and c = 180° − b, which means a = c.\n\nNothing here depends on the actual sizes of the angles, so the opposite angles of **every** parallelogram are equal.",
         markScheme: [
-          { point: "Angle A + angle B = 180°: co-interior angles, because AD is parallel to BC", keywords: ["co-interior", "allied", "a + b", "180"] },
-          { point: "Angle B + angle C = 180°: co-interior angles, because AB is parallel to DC", keywords: ["co-interior", "b + c", "180"] },
-          { point: "Concludes angle A = 180° − angle B = angle C", keywords: ["180 - b", "180 − b", "a = c", "equal", "same"] },
+          { point: "First correct parallel-line fact with its reason, e.g. angle A + angle B = 180°, co-interior, AD parallel to BC (or, with AB extended to E: angle CBE = angle A, corresponding)", keywords: ["co-interior", "allied", "a + b", "180"] },
+          { point: "Second correct parallel-line fact with its reason, e.g. angle B + angle C = 180°, co-interior, AB parallel to DC (or angle CBE = angle C, alternate)", keywords: ["co-interior", "b + c", "180"] },
+          { point: "Links the two facts to conclude angle A = angle C, e.g. both equal 180° − angle B (or both equal angle CBE)", keywords: ["180 - b", "180 − b", "a = c", "equal", "same"] },
         ],
         solutions: [
           {
@@ -932,9 +932,9 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "At X, the angle between XZ and XW (inside the shape) is 65° — **corresponding angles**, because WY is parallel to XZ.\n\nAt Z, the angle between the extension of XZ beyond Z and ZY is also 65° — **corresponding angles**, because WX is parallel to YZ.\n\nx and that 65° angle lie together on the straight line XZ, so x = 180 − 65 = 115° — **angles on a straight line add up to 180°**.",
         markScheme: [
-          { point: "First step: finds a 65° angle (e.g. angle WXZ) with a correct reason such as corresponding angles", keywords: ["corresponding", "alternate", "65"] },
-          { point: "Second step: moves the angle across using the other pair of parallel lines, with a reason", keywords: ["corresponding", "alternate", "co-interior", "vertically opposite", "parallel"] },
-          { point: "Uses angles on a straight line (or co-interior angles) to get from 65° to x", keywords: ["straight line", "co-interior", "180"] },
+          { point: "First correct step from the 65° angle with its reason, e.g. angle WXZ = 65° (corresponding angles) or angle XWY = 115° (angles on a straight line)", keywords: ["corresponding", "alternate", "65"] },
+          { point: "Uses the other pair of parallel lines with a correct reason, e.g. corresponding angles at Z, co-interior angles at X and Z, or opposite angles of a parallelogram are equal", keywords: ["corresponding", "alternate", "co-interior", "vertically opposite", "parallel"] },
+          { point: "Reaches x with no gaps in the chain of reasons, e.g. angles on a straight line at Z (a shorter correct route earns this mark too)", keywords: ["straight line", "co-interior", "180"] },
           { point: "x = 115°", keywords: ["115"] },
         ],
         solutions: [
@@ -1058,8 +1058,8 @@ export const morePapers: Paper[] = [
           "Ravi is wrong.\n\nThe exterior angles of any polygon add up to 360°, so each exterior angle of a regular n-sided polygon is 360° ÷ n. With more sides, the 360° is shared between more corners, so each exterior angle is **smaller**.\n\nRavi is right that the interior angles get bigger, but at each corner interior + exterior = 180°, so a bigger interior angle means a smaller exterior angle. For example, an equilateral triangle has exterior angles of 120° (interior 60°), but a regular hexagon has exterior angles of only 60° (interior 120°).",
         markScheme: [
           { point: "States that Ravi is wrong: more sides means smaller exterior angles", keywords: ["no", "wrong", "smaller", "not right"] },
-          { point: "Exterior angles always add up to 360°, so each is 360 ÷ n — shared between more corners", keywords: ["360", "shared", "divided", "÷ n"] },
-          { point: "Interior + exterior = 180°, so bigger interior means smaller exterior, or a correct numerical example (e.g. triangle 120° vs hexagon 60°)", keywords: ["180", "120", "60", "triangle", "hexagon", "square"] },
+          { point: "Gives a correct reason: exterior angles always add up to 360°, so each is 360 ÷ n, shared between more corners (or: interior + exterior = 180°, so a bigger interior angle means a smaller exterior angle)", keywords: ["360", "shared", "divided", "÷ n"] },
+          { point: "Backs it up with a correct numerical example, e.g. triangle 120° but hexagon 60° (or gives the other of those two reasons as well)", keywords: ["180", "120", "60", "triangle", "hexagon", "square"] },
         ],
         commonError: "Agreeing with Ravi because the interior angles do get bigger. The exterior angle is the turn at each corner, and that gets smaller.",
         difficulty: "core",
@@ -1178,9 +1178,9 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Draw a line through P parallel to AB. It is then also parallel to CD, and it splits angle APC into an upper part and a lower part.\n\n- The upper part and angle a are **alternate angles** (AB is parallel to the new line), so the upper part = a.\n- The lower part and angle c are **alternate angles** (CD is parallel to the new line), so the lower part = c.\n\nSo angle APC = a + c. Nothing depended on the actual sizes of a and c, so this is true for every diagram like this one: P between the lines, with a and c marked as shown.",
         markScheme: [
-          { point: "Draws (or describes) a line through P parallel to AB and CD", keywords: ["parallel", "line through p", "draw a line", "extra line"] },
-          { point: "Upper part of angle APC equals a, because they are alternate angles", keywords: ["alternate", "= a"] },
-          { point: "Lower part equals c (alternate angles), so angle APC = a + c", keywords: ["= c", "a + c"] },
+          { point: "Draws (or describes) a helpful extra line, e.g. a line through P parallel to AB and CD (or extends AP to meet CD at E, or joins A to C)", keywords: ["parallel", "line through p", "draw a line", "extra line"] },
+          { point: "First correct angle fact with its reason, e.g. the upper part of angle APC equals a, alternate angles (or angle PEC = a, alternate angles)", keywords: ["alternate", "= a"] },
+          { point: "Second correct fact with its reason, leading to angle APC = a + c, e.g. the lower part equals c, alternate angles (or angle APC is an exterior angle of triangle PEC)", keywords: ["= c", "a + c"] },
         ],
         solutions: [
           {

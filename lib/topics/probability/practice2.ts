@@ -289,7 +289,7 @@ export const morePapers: Paper[] = [
           "Boys: 120 − 55 = 65.",
           "Boys who cycled: 65 − 30 = 35.",
           "Girls who cycled: 70 − 35 = 35.",
-          "| | Kayaking | Cycling | Total |\n|---|---|---|---|\n| Boys | 30 | 35 | 65 |\n| Girls | 20 | 35 | 55 |\n| Total | 50 | 70 | 120 |",
+          "In a two-way table — boys: 30 kayaking, 35 cycling (65). Girls: 20 kayaking, 35 cycling (55). Totals: 50 kayaking, 70 cycling (120 ✓).",
           "P(girl who chose cycling) = {{35/120}} = {{7/24}}.",
         ],
         traps: [
@@ -363,7 +363,7 @@ export const morePapers: Paper[] = [
             keywords: ["28/40", "0.7", "70%", "7/10"],
           },
           {
-            point: "Concludes Zara is wrong — a girl is more likely — because the groups are different sizes, so proportions (not counts) must be compared",
+            point: "Concludes Zara is wrong: a girl is more likely to bring a bottle, because 0.7 is more than 0.6 (or because the groups are different sizes, so the counts can't be compared directly)",
             keywords: ["wrong", "girl", "more boys", "proportion", "not right", "different sizes"],
           },
         ],
@@ -420,15 +420,15 @@ export const morePapers: Paper[] = [
           "For each question P(correct) = {{1/4}}, so Mei expects 20 × {{1/4}} = 5 correct answers and 20 − 5 = 15 wrong answers. Expected score = 5 × 3 − 15 × 1 = 15 − 15 = 0. So, on average, random guessing gains nothing: the marks lost on wrong answers exactly cancel the marks from lucky guesses. On a real attempt she could score a bit more or less than 0 — 0 is the long-run average.",
         markScheme: [
           {
-            point: "Expected number correct = 20 × {{1/4}} = 5",
+            point: "Uses P(correct) = {{1/4}}: expected number correct = 20 × {{1/4}} = 5 (or expected gain per question = {{1/4}} × 3)",
             keywords: ["5", "five", "1/4", "0.25"],
           },
           {
-            point: "Expected wrong = 15, so expected score = 5 × 3 − 15 × 1 = 0",
+            point: "Takes off the expected loss to get 0: 5 × 3 − 15 × 1 = 0 (or per question: {{1/4}} × 3 − {{3/4}} × 1 = 0)",
             keywords: ["15", "15 − 15", "15 - 15", "0", "zero"],
           },
           {
-            point: "Interprets: guessing gives no advantage on average (the penalty cancels the gains), though an actual score can vary",
+            point: "Interprets: guessing gives no advantage on average (the penalty cancels the gains)",
             keywords: ["average", "nothing", "cancel", "penalty", "vary", "no advantage"],
           },
         ],
@@ -534,7 +534,7 @@ export const morePapers: Paper[] = [
           "Ethan and Ravi play a game with two fair six-sided dice. They roll both dice and work out the difference between the scores (larger minus smaller, so it could be 0). Ethan wins if the difference is 0 or 1. Ravi wins if the difference is 2, 3, 4 or 5.\n\n(a) Is the game fair? Show how you decide.\n\n(b) Find a different way to share out the differences 0 to 5 between the two players so that each player is equally likely to win.",
         marks: 4,
         modelAnswer:
-          "A 6 × 6 sample space has 36 equally likely outcomes. Counting the differences: 0 in 6 ways, 1 in 10 ways, 2 in 8 ways, 3 in 6 ways, 4 in 4 ways and 5 in 2 ways (total 36 ✓).\n\n(a) Ethan wins in 6 + 10 = 16 outcomes, so P(Ethan wins) = {{16/36}}. Ravi wins in 8 + 6 + 4 + 2 = 20 outcomes, so P(Ravi wins) = {{20/36}}. The game is not fair: Ravi is more likely to win, even though Ethan has the two most common differences.\n\n(b) For a fair game each player needs 18 of the 36 outcomes. For example, Ethan wins on a difference of 1 or 2 (10 + 8 = 18) and Ravi wins on 0, 3, 4 or 5 (6 + 6 + 4 + 2 = 18).",
+          "A 6 × 6 sample space has 36 equally likely outcomes. Counting the differences: 0 in 6 ways, 1 in 10 ways, 2 in 8 ways, 3 in 6 ways, 4 in 4 ways and 5 in 2 ways (total 36 ✓).\n\n(a) Ethan wins in 6 + 10 = 16 outcomes, so P(Ethan wins) = {{16/36}}. Ravi wins in 8 + 6 + 4 + 2 = 20 outcomes, so P(Ravi wins) = {{20/36}}. The game is not fair: Ravi is more likely to win, even though Ethan has the single most common difference, 1.\n\n(b) For a fair game each player needs 18 of the 36 outcomes. For example, Ethan wins on a difference of 1 or 2 (10 + 8 = 18) and Ravi wins on 0, 3, 4 or 5 (6 + 6 + 4 + 2 = 18).",
         markScheme: [
           {
             point: "Uses a 36-outcome sample space and counts the differences correctly (6, 10, 8, 6, 4, 2)",
@@ -549,7 +549,7 @@ export const morePapers: Paper[] = [
             keywords: ["not fair", "unfair", "ravi"],
           },
           {
-            point: "Gives a fair split with 18 outcomes each, e.g. Ethan wins on 1 or 2 and Ravi wins on 0, 3, 4 or 5",
+            point: "Gives a fair split with 18 outcomes each: 1, 2 against 0, 3, 4, 5; or 0, 1, 5 against 2, 3, 4; or 0, 2, 4 against 1, 3, 5 (either player can have either set)",
             keywords: ["18", "18/36", "1/2", "1 or 2", "half"],
           },
         ],
@@ -955,7 +955,7 @@ export const morePapers: Paper[] = [
             keywords: ["50", "1/4", "0.25", "expected"],
           },
           {
-            point: "Compares red with expected (12 more, relative frequency 0.31) and notes that results naturally vary, so it isn't proof",
+            point: "Compares red with expected (12 more than 50, or a relative frequency of 0.31 against 0.25) and notes that results naturally vary, so it isn't proof",
             keywords: ["12", "0.31", "vary", "chance", "luck", "not proof"],
           },
           {
@@ -1085,7 +1085,7 @@ export const morePapers: Paper[] = [
         answer: { type: "fraction", n: 2, d: 3, simplest: true },
         solution: [
           "Sample space: 6 × 3 = 18 equally likely outcomes.",
-          "| Dice ↓ Spinner → | 1 | 2 | 3 |\n|---|---|---|---|\n| 1 | 0 | −1 | −2 |\n| 2 | 1 | 0 | −1 |\n| 3 | 2 | 1 | 0 |\n| 4 | 3 | 2 | 1 |\n| 5 | 4 | 3 | 2 |\n| 6 | 5 | 4 | 3 |",
+          "Work out dice − spinner for spinner 1, 2, 3. Dice 1: 0, −1, −2. Dice 2: 1, 0, −1. Dice 3: 2, 1, 0. Dice 4: 3, 2, 1. Dice 5: 4, 3, 2. Dice 6: 5, 4, 3.",
           "Positive scores: 0 + 1 + 2 + 3 + 3 + 3 = 12 cells (0 is not positive).",
           "P(positive) = {{12/18}} = {{2/3}}.",
         ],
@@ -1115,7 +1115,7 @@ export const morePapers: Paper[] = [
           "(a) Expected number who do not turn up = 0.05 × 160 = 8, so the expected number who turn up = 160 − 8 = 152 (or 0.95 × 160 = 152).\n\n(b) Ravi is not right. 152 is an expected (average) number, not a guarantee — the actual number who turn up changes from flight to flight. If 10 or more passengers don't turn up, everyone gets a seat. On many flights there will be too many passengers, so it is likely that someone sometimes has no seat, but it is not definite on any one flight.",
         markScheme: [
           {
-            point: "Expected no-shows = 0.05 × 160 = 8",
+            point: "Expected no-shows = 0.05 × 160 = 8 (or uses P(turns up) = 1 − 0.05 = 0.95)",
             keywords: ["8", "0.05", "eight"],
           },
           {
@@ -1127,7 +1127,7 @@ export const morePapers: Paper[] = [
             keywords: ["average", "not definitely", "vary", "not guaranteed", "not right", "wrong"],
           },
           {
-            point: "Gives a specific case, e.g. if 10 or more passengers don't turn up everyone gets a seat",
+            point: "Says that 150 or fewer might actually turn up, so everyone could get a seat (e.g. if 10 or more don't come)",
             keywords: ["10", "ten", "more than 10", "fewer", "everyone"],
           },
         ],
@@ -1261,7 +1261,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "probability-p4-q19",
         question:
-          "Three fair spinners each have three equal sections:\n\n| Spinner | Numbers |\n|---|---|\n| A | 2, 4, 9 |\n| B | 1, 6, 8 |\n| C | 3, 5, 7 |\n\nTwo players each pick a different spinner and spin once. The higher number wins.\n\nMarcus says: \"A beats B more often than not, and B beats C more often than not, so A must beat C more often than not.\"\n\nIs Marcus right? Show your working.",
+          "Three fair spinners each have three equal sections:\n\n| Spinner | Numbers |\n|---|---|\n| A | 2, 4, 9 |\n| B | 1, 6, 8 |\n| C | 3, 5, 7 |\n\nTwo players each pick a different spinner and spin once. The higher number wins.\n\nMarcus says: \"A beats B more often than not, and B beats C more often than not, so A must beat C more often than not.\"\n\nIs Marcus right? Check all three pairs of spinners (A against B, B against C and A against C) and show your working.",
         marks: 4,
         modelAnswer:
           "Each game has 3 × 3 = 9 equally likely outcomes.\n\nA against B: A wins with (2, 1), (4, 1), (9, 1), (9, 6), (9, 8) — 5 outcomes, so P(A beats B) = {{5/9}}.\n\nB against C: B wins with (6, 3), (6, 5), (8, 3), (8, 5), (8, 7) — so P(B beats C) = {{5/9}}.\n\nA against C: A wins only with (4, 3), (9, 3), (9, 5), (9, 7) — so P(A beats C) = {{4/9}} and P(C beats A) = {{5/9}}.\n\nMarcus is wrong: A beats B and B beats C, yet C beats A. 'Beats more often' doesn't pass along the way 'taller than' does — whichever spinner your opponent picks, there is another spinner that beats it.",

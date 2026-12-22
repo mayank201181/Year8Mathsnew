@@ -231,7 +231,7 @@ export const guide: TopicGuide = {
           ],
           answer: "(a) {{49 pi}} cm² (b) 154 cm²",
           yourTurn: {
-            question: "Your turn: find the area of a circle of radius 9 cm. Give your answer in cm², correct to 1 decimal place.",
+            question: "Your turn: use the π button to find the area of a circle of radius 9 cm. Give your answer in cm², correct to 1 decimal place.",
             answer: { type: "number", value: 254.5, allowFraction: false },
             solution: "{{A = pi * 9^2 = 81 pi = 254.469…}}, so 254.5 cm².",
           },

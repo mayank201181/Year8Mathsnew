@@ -483,7 +483,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "linear-graphs-p3-q16",
         question:
-          "Two e-scooter rental apps charge like this:\n\n- **Scoot:** $1.00 to unlock, then $0.40 per minute.\n- **Zoom:** $2.50 to unlock, then $0.40 per minute.\n\nEthan says: \"If I ride for long enough, Scoot and Zoom will end up costing the same.\"\n\nUsing the graphs of cost against time, explain why Ethan is wrong.",
+          "Two e-scooter rental apps charge like this:\n\n- **Scoot:** $1.00 to unlock, then $0.40 per minute.\n- **Zoom:** $2.50 to unlock, then $0.40 per minute.\n\nEthan says: \"If I ride for long enough, Scoot and Zoom will end up costing the same.\"\n\nImagine (or sketch) the two graphs of cost against time. Use them to explain why Ethan is wrong.",
         marks: 3,
         modelAnswer:
           "With t minutes and cost C dollars: Scoot is C = 0.4t + 1 and Zoom is C = 0.4t + 2.5.\n\nBoth graphs have the same gradient, 0.4, because both charge $0.40 per minute — so the lines are **parallel**.\n\nThey have different intercepts (1 and 2.5), so Zoom's line is always $1.50 above Scoot's. Parallel lines never meet, so the costs are never equal: Zoom always costs exactly $1.50 more, however long Ethan rides.",
@@ -605,16 +605,16 @@ export const morePapers: Paper[] = [
           "Always, sometimes or never true?\n\n> *If A and B are any two points on the line y = 3x − 2, then the midpoint of AB is also on the line y = 3x − 2.*\n\nDecide, and prove your answer. (Testing one example is not a proof.)",
         marks: 3,
         modelAnswer:
-          "**Always true.**\n\nAny point on the line has coordinates of the form (a, 3a − 2). So let A = (a, 3a − 2) and B = (b, 3b − 2).\n\nThe midpoint of AB is\n\n    {{((a + b)/2, (3a - 2 + 3b - 2)/2)}}\n\nThe y-coordinate simplifies: {{(3a + 3b - 4)/2 = 3 * (a + b)/2 - 2}}.\n\nSo the midpoint's y-coordinate is 3 × (its x-coordinate) − 2. That means it satisfies y = 3x − 2, so it lies on the line — whatever a and b are.\n\n(Example check: A(0, −2) and B(2, 4) have midpoint (1, 1), and 3 × 1 − 2 = 1. ✓)",
+          "**Always true.**\n\nAny point on the line has coordinates of the form (a, 3a − 2). So let A = (a, 3a − 2) and B = (b, 3b − 2).\n\nThe midpoint of AB is\n\n    {{((a + b)/2, (3a - 2 + 3b - 2)/2)}}\n\nThe y-coordinate simplifies: {{(3a + 3b - 4)/2 = 3 * (a + b)/2 - 2}}.\n\nSo the midpoint's y-coordinate is 3 × (its x-coordinate) − 2. That means it satisfies y = 3x − 2, so it lies on the line — whatever a and b are.\n\n**Or without algebra:** a straight line contains the whole segment between any two of its points. The midpoint of AB is on the segment AB, so it is on the line.\n\n(Example check: A(0, −2) and B(2, 4) have midpoint (1, 1), and 3 × 1 − 2 = 1. ✓)",
         markScheme: [
           { point: "States 'always true'", keywords: ["always"] },
           {
-            point: "Uses general points on the line, such as (a, 3a − 2) and (b, 3b − 2)",
-            keywords: ["3a", "3b", "(a,", "general", "any point", "3p", "3q"],
+            point: "Argues about any two points on the line, not just an example: uses general points such as (a, 3a − 2) and (b, 3b − 2), or says that a straight line contains the whole segment between any two of its points",
+            keywords: ["3a","3b","(a,","general","any point","any two","3p","3q","segment","straight","between"],
           },
           {
-            point: "Shows the midpoint's y-coordinate is 3 × its x-coordinate − 2, so it satisfies the equation",
-            keywords: ["(a + b)/2", "(a+b)/2", "3(a + b)", "3(a+b)", "satisfies", "on the line"],
+            point: "Finishes the proof: shows the midpoint's y-coordinate is 3 × its x-coordinate − 2, so it satisfies the equation, or says the midpoint is on the segment AB, so it must be on the line too",
+            keywords: ["(a + b)/2","(a+b)/2","3(a + b)","3(a+b)","satisfies","on the line","on the segment","between a and b"],
           },
         ],
         commonError: "Checking one or two examples and stopping. Examples can suggest 'always', but only a general argument proves it.",
@@ -929,7 +929,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "linear-graphs-p4-q10",
         question:
-          "The graph shows a delivery van's distance from its depot one morning. It leaves at 8:00 a.m., stops once to make a delivery, drives further out, and then returns to the depot.\n\nFind the van's average speed, in km/h, for the whole trip from 8:00 a.m. until it is back at the depot (including the stop).",
+          "The graph shows a delivery van's distance from its depot one morning. It leaves at 8:00 a.m., stops once to make a delivery 18 km from the depot, drives on until it is 48 km from the depot, and then returns to the depot.\n\nFind the van's average speed, in km/h, for the whole trip from 8:00 a.m. until it is back at the depot (including the stop).",
         diagram: `<svg viewBox="0 0 418 272" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distance–time graph of a delivery van. Distance from the depot in km goes up to 50; time after 8 a.m. in minutes goes across to 120. Section A rises from 0 km at 0 minutes to 18 km at 30 minutes. Section B is flat at 18 km from 30 to 45 minutes. Section C rises from 18 km at 45 minutes to 48 km at 75 minutes. Section D falls from 48 km at 75 minutes to 0 km at 120 minutes."><rect x="0" y="0" width="418" height="272" fill="#ffffff"/><line x1="52" y1="226" x2="52" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="95.5" y1="226" x2="95.5" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="139" y1="226" x2="139" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="182.5" y1="226" x2="182.5" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="226" y1="226" x2="226" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="269.5" y1="226" x2="269.5" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="313" y1="226" x2="313" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="356.5" y1="226" x2="356.5" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="400" y1="226" x2="400" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="226" x2="400" y2="226" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="205" x2="400" y2="205" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="184" x2="400" y2="184" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="163" x2="400" y2="163" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="142" x2="400" y2="142" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="121" x2="400" y2="121" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="100" x2="400" y2="100" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="79" x2="400" y2="79" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="58" x2="400" y2="58" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="37" x2="400" y2="37" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="16" x2="400" y2="16" stroke="#e5e7eb" stroke-width="1"/><line x1="52" y1="226" x2="406" y2="226" stroke="#334155" stroke-width="1.5"/><line x1="52" y1="226" x2="52" y2="10" stroke="#334155" stroke-width="1.5"/><line x1="52" y1="226" x2="52" y2="230" stroke="#334155" stroke-width="1.5"/><text x="52" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">0</text><line x1="95.5" y1="226" x2="95.5" y2="230" stroke="#334155" stroke-width="1.5"/><text x="95.5" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">15</text><line x1="139" y1="226" x2="139" y2="230" stroke="#334155" stroke-width="1.5"/><text x="139" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">30</text><line x1="182.5" y1="226" x2="182.5" y2="230" stroke="#334155" stroke-width="1.5"/><text x="182.5" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">45</text><line x1="226" y1="226" x2="226" y2="230" stroke="#334155" stroke-width="1.5"/><text x="226" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">60</text><line x1="269.5" y1="226" x2="269.5" y2="230" stroke="#334155" stroke-width="1.5"/><text x="269.5" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">75</text><line x1="313" y1="226" x2="313" y2="230" stroke="#334155" stroke-width="1.5"/><text x="313" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">90</text><line x1="356.5" y1="226" x2="356.5" y2="230" stroke="#334155" stroke-width="1.5"/><text x="356.5" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">105</text><line x1="400" y1="226" x2="400" y2="230" stroke="#334155" stroke-width="1.5"/><text x="400" y="242" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">120</text><line x1="48" y1="226" x2="52" y2="226" stroke="#334155" stroke-width="1.5"/><line x1="48" y1="184" x2="52" y2="184" stroke="#334155" stroke-width="1.5"/><text x="45" y="188" font-size="11" text-anchor="end" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">10</text><line x1="48" y1="142" x2="52" y2="142" stroke="#334155" stroke-width="1.5"/><text x="45" y="146" font-size="11" text-anchor="end" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">20</text><line x1="48" y1="100" x2="52" y2="100" stroke="#334155" stroke-width="1.5"/><text x="45" y="104" font-size="11" text-anchor="end" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">30</text><line x1="48" y1="58" x2="52" y2="58" stroke="#334155" stroke-width="1.5"/><text x="45" y="62" font-size="11" text-anchor="end" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">40</text><line x1="48" y1="16" x2="52" y2="16" stroke="#334155" stroke-width="1.5"/><text x="45" y="20" font-size="11" text-anchor="end" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">50</text><text x="226" y="264" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#334155" stroke="#ffffff" stroke-width="3" paint-order="stroke">Time after 8:00 a.m. (minutes)</text><text x="14" y="121" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#334155" transform="rotate(-90 14 121)">Distance from depot (km)</text><polyline points="52,226 139,150.4 182.5,150.4 269.5,24.4 400,226" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="139" cy="150.4" r="3" fill="#1f2937"/><circle cx="182.5" cy="150.4" r="3" fill="#1f2937"/><circle cx="269.5" cy="24.4" r="3" fill="#1f2937"/><circle cx="400" cy="226" r="3" fill="#1f2937"/><text x="83.9" y="173.5" font-size="13" text-anchor="middle" font-weight="bold" font-family="sans-serif" fill="#1f2937" stroke="#ffffff" stroke-width="3" paint-order="stroke">A</text><text x="160.75" y="139.9" font-size="13" text-anchor="middle" font-weight="bold" font-family="sans-serif" fill="#1f2937" stroke="#ffffff" stroke-width="3" paint-order="stroke">B</text><text x="214.4" y="70.6" font-size="13" text-anchor="middle" font-weight="bold" font-family="sans-serif" fill="#1f2937" stroke="#ffffff" stroke-width="3" paint-order="stroke">C</text><text x="350.7" y="112.6" font-size="13" text-anchor="middle" font-weight="bold" font-family="sans-serif" fill="#1f2937" stroke="#ffffff" stroke-width="3" paint-order="stroke">D</text></svg>`,
         answer: { type: "number", value: 48, display: "48 km/h" },
         traps: [
@@ -1029,7 +1029,7 @@ export const morePapers: Paper[] = [
           "**P and Q:** the bath is filling. P rises 20 cm in 4 minutes (5 cm per minute) but Q rises only 8 cm in 4 minutes (2 cm per minute), so water is coming in more slowly during Q — for example, one tap has been turned off.\n\n**R and T:** at 8 minutes the depth jumps up 6 cm with no time passing — Mei gets into the bath and her body pushes the water level up. At 20 minutes it drops straight down 6 cm: she gets out.\n\n**S:** the line is flat, so the depth is not changing. The taps are off and the plug is in while Mei is in the bath (from 8 to 20 minutes).\n\n**U:** the depth falls steadily from 28 cm to 0 cm in 14 minutes. The plug has been pulled and the water drains at a constant 2 cm per minute until the bath is empty at 34 minutes.",
         markScheme: [
           {
-            point: "Q is less steep than P because water is coming in more slowly (e.g. one tap turned off): 5 cm per minute, then 2 cm per minute",
+            point: "Q is less steep than P because the depth rises more slowly: water is coming in more slowly (e.g. one tap turned off). The rates (5, then 2 cm per minute) are not needed",
             keywords: ["slower", "less steep", "one tap", "tap", "5 cm", "2 cm", "rate"],
           },
           {
@@ -1037,11 +1037,11 @@ export const morePapers: Paper[] = [
             keywords: ["gets in", "got in", "gets out", "got out", "vertical", "sudden", "instant"],
           },
           {
-            point: "S is flat: the depth is constant — taps off, plug in",
+            point: "S is flat: the depth stays the same while Mei is in the bath (no water is going in or out)",
             keywords: ["flat", "constant", "taps off", "not changing", "same depth", "stays"],
           },
           {
-            point: "U: plug pulled, water drains at a steady 2 cm per minute until empty at 34 minutes",
+            point: "U: the plug is pulled and the water drains away at a steady 2 cm per minute",
             keywords: ["drain", "plug", "steady", "2 cm", "empty", "34", "decreas"],
           },
         ],
@@ -1128,7 +1128,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "linear-graphs-p4-q16",
         question:
-          "Ravi says:\n\n> \"The line y = −4x + 1 is less steep than the line y = 2x + 7, because −4 is less than 2.\"\n\nIs Ravi right? Explain your answer.",
+          "Ravi says:\n\n> \"The line y = −4x + 1 is less steep than the line y = 2x + 7, because −4 is less than 2.\"\n\nIs Ravi right? Explain your answer, and say what the minus sign in −4 tells you about the line.",
         marks: 3,
         modelAnswer:
           "Ravi is wrong — the line y = −4x + 1 is **steeper**.\n\nSteepness depends on the *size* of the gradient, ignoring its sign. On y = −4x + 1, y changes by 4 for every 1 across; on y = 2x + 7, y changes by only 2 for every 1 across. Since 4 > 2, the first line is steeper.\n\nThe minus sign only tells you the direction: y = −4x + 1 slopes **downwards** from left to right, while y = 2x + 7 slopes upwards. (The intercepts, 1 and 7, have nothing to do with steepness.)",
@@ -1230,8 +1230,8 @@ export const morePapers: Paper[] = [
             keywords: ["3 right", "1 up", "1 left", "3 up", "1 right", "3 down", "90", "turn", "rotate", "step"],
           },
           {
-            point: "Explains there are two squares (one on each side of AB), with a check such as diagonals sharing a midpoint or equal sides",
-            keywords: ["each side", "either side", "both sides", "two squares", "midpoint", "diagonal", "check"],
+            point: "Explains how there can be two squares: the turn can go either way, so there is one square on each side of AB (a check, such as diagonals sharing a midpoint, is good but not needed)",
+            keywords: ["each side","either side","both sides","other side","either way","both ways","clockwise","two squares","midpoint","diagonal","check"],
           },
         ],
         commonError: "Swapping the numbers without changing a sign (using '1 right, 3 up' for the next side). That side is not at 90° to AB — a quarter turn swaps the two numbers AND reverses one direction.",

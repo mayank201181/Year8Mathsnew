@@ -195,10 +195,10 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "integers-powers-p3-q09",
         question:
-          "Ethan wants the mean of four temperatures: −7 °C, 3 °C, −5 °C and 1 °C. He types this into his calculator:\n\n    −7 + 3 + −5 + 1 ÷ 4\n\nWhat number does his calculator show, and what is the correct mean? Give the calculator's answer first, then the correct mean.",
+          "Ethan wants the mean of four temperatures: −7 °C, 3 °C, −5 °C and 1 °C. He types this into his scientific calculator:\n\n    −7 + 3 + −5 + 1 ÷ 4\n\nWhat number does his calculator show, and what is the correct mean? Give the calculator's answer first, then the correct mean.",
         answer: { type: "list", values: [-8.75, -2], ordered: true, display: "−8.75, then −2 °C" },
         solution: [
-          "A calculator follows the order of operations, so it divides first: 1 ÷ 4 = 0.25.",
+          "A scientific calculator follows the order of operations, so it divides first: 1 ÷ 4 = 0.25.",
           "Then it adds: −7 + 3 + (−5) + 0.25 = −8.75.",
           "The correct mean divides the whole total by 4: (−7 + 3 + (−5) + 1) ÷ 4 = −8 ÷ 4 = −2 °C.",
           "Ethan should type (−7 + 3 + −5 + 1) ÷ 4, with brackets round the total.",
@@ -211,7 +211,7 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         guideRef: "order-of-operations",
         hints: [
-          "A calculator obeys the order of operations. Which operation in Ethan's line comes first?",
+          "A scientific calculator obeys the order of operations. Which operation in Ethan's line comes first?",
           "It works out 1 ÷ 4 first, then does the additions.",
           "For the true mean, the whole total must be divided by 4, which needs brackets.",
         ],
@@ -250,10 +250,10 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "No, Ravi is wrong. The temperature must change from 26 °C to −10 °C, a change of −10 − 26 = −36 °C. Each 3 minutes the change is −4 °C, so it needs −36 ÷ (−4) = 9 lots of 3 minutes, which is 9 × 3 = 27 minutes. 27 minutes is more than 25 minutes. (After 24 minutes it has only reached 26 + 8 × (−4) = −6 °C.)",
         markScheme: [
-          { point: "Finds the total change needed: 36 °C (or −36 °C)", keywords: ["36", "-36", "−36"] },
-          { point: "Finds the number of 3-minute steps: 36 ÷ 4 = 9 (or −36 ÷ −4 = 9)", keywords: ["9", "nine", "36 ÷ 4", "36/4"] },
+          { point: "Finds the total change needed: 36 °C (or −36 °C), or steps down 4 °C at a time from 26 °C, or finds the change in 24 minutes: 8 × (−4) = −32 °C", keywords: ["36", "-36", "−36"] },
+          { point: "Finds the number of 3-minute steps: 36 ÷ 4 = 9 (or −36 ÷ −4 = 9), or that only 8 full steps fit into 25 minutes", keywords: ["9", "nine", "36 ÷ 4", "36/4"] },
           { point: "Finds the time needed, 27 minutes (or shows the temperature is only −6 °C after 24 minutes)", keywords: ["27", "-6", "−6"] },
-          { point: "Concludes Ravi is wrong because 27 minutes is more than 25", keywords: ["wrong", "no", "not", "more than 25", "longer"] },
+          { point: "Concludes Ravi is wrong, because 27 minutes is more than 25 (or because the food is still warmer than −10 °C at 25 minutes)", keywords: ["wrong", "no", "not", "more than 25", "longer"] },
         ],
         commonError: "Working out 26 − 10 = 16 degrees, forgetting that the temperature has to go below zero.",
         difficulty: "core",
@@ -326,8 +326,8 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Yes, Hana is right. Free space in MB: {{2^7 * 2^10 = 2^(7+10) = 2^17}} MB. Number of videos: {{2^17 ÷ 2^9 = 2^(17-9) = 2^8}}. So she has room for {{2^8}} = 256 videos.",
         markScheme: [
-          { point: "Converts the free space to MB: {{2^7 * 2^10 = 2^17}} (adds the indices)", keywords: ["2^17", "17", "131072"] },
-          { point: "Divides by the video size: {{2^17 ÷ 2^9 = 2^8}} (subtracts the indices)", keywords: ["2^8", "17 - 9", "17 − 9", "256"] },
+          { point: "Puts both amounts in the same unit, e.g. free space = {{2^7 * 2^10 = 2^17}} MB (adds the indices)", keywords: ["2^17", "17", "131072"] },
+          { point: "Divides by the video size: {{2^17 ÷ 2^9 = 2^8}} (subtracts the indices), or checks that {{2^8 * 2^9 = 2^17}}", keywords: ["2^8", "17 - 9", "17 − 9", "256"] },
           { point: "Concludes that Hana is right", keywords: ["right", "correct", "yes", "true"] },
         ],
         commonError: "Dividing {{2^7}} by {{2^9}} straight away, without first changing GB into MB.",
@@ -837,7 +837,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "integers-powers-p4-q15",
         question:
-          "Ravi says: \"{{3^4 * 2^3 = 6^7}}, because you multiply the bases and add the powers.\"\n\nIs Ravi right? Explain your answer.",
+          "Ravi says: \"{{3^4 * 2^3 = 6^7}}, because you multiply the bases and add the powers.\"\n\nIs Ravi right? Explain your answer, and back it up with a calculation.",
         marks: 3,
         modelAnswer:
           "Ravi is wrong. The rule 'add the indices' only works when the bases are the same, for example {{3^4 * 3^3 = 3^7}}. Here the bases, 3 and 2, are different. Working it out: {{3^4 * 2^3 = 81 * 8 = 648}}, but {{6^7}} = 279 936, which is far bigger. (In factors: the left side is four 3s and three 2s multiplied together, but {{6^7}} would need seven 3s and seven 2s.)",
@@ -846,7 +846,7 @@ export const morePapers: Paper[] = [
           { point: "Explains that the index law only applies when the bases are the same", keywords: ["same base", "different bases", "different base", "same number"] },
           { point: "Shows it numerically: {{3^4 * 2^3}} = 648 but {{6^7}} = 279 936 (or another valid check)", keywords: ["648", "81", "279936", "279 936"] },
         ],
-        commonError: "Saying he should have multiplied the indices instead. No index law combines powers with different bases.",
+        commonError: "Saying he should have multiplied the indices instead. You can't combine powers directly when the bases **and** the indices are both different.",
         difficulty: "core",
         guideRef: "index-laws",
         hints: [
@@ -867,7 +867,7 @@ export const morePapers: Paper[] = [
           "(b) {{2^x = 2^(-3) * 2^10 = 2^(-3 + 10) = 2^7}}, so x = 7.",
           "Check: {{2^10}} = 1024 and 1024 ÷ 8 = 128 = {{2^7}} ✓",
         ],
-        commonError: "Writing {{1/8 = 2^3}}. A number less than 1 needs a negative index.",
+        commonError: "Writing {{1/8 = 2^3}}. As a power of 2, a number between 0 and 1 needs a negative index.",
         traps: [
           { spec: { type: "list", values: [3, 7], ordered: true }, feedback: "{{1/8}} is less than 1, so its index is negative: {{1/8 = 1/2^3 = 2^(-3)}}." },
           { spec: { type: "list", values: [-3, 13], ordered: true }, feedback: "Add the indices carefully: −3 + 10 = 7, not 13." },

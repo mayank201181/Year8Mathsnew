@@ -1318,7 +1318,7 @@ export const drills: Drill[] = [
           traps: numTraps(S, [
             [ends / 2 + rects, "There are TWO triangular ends."],
             [2 * ends + rects, "Each triangle is half of a × b — remember the {{1/2}}."],
-            [(ends / 2) * L, "That's the volume (cross-section × length), not the surface area."],
+            [(ends / 2) * L, "Surface area = 2 triangular ends + 3 rectangles. Check that you added both ends, and that you didn't work out cross-section × length (that gives the volume)."],
           ]),
         };
       }

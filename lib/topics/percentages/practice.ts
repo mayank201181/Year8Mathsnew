@@ -152,7 +152,7 @@ export const practice: TopicPractice = {
         { point: "Shop A: $5 off $25 is a 20% reduction", keywords: ["20%", "20", "5/25", "0.2"] },
         { point: "Shop B: $7 off $40 is a 17.5% reduction", keywords: ["17.5", "17.5%", "7/40", "0.175"] },
         {
-          point: "Concludes Marcus is wrong: B's cut is bigger in dollars (absolute) but A's is bigger as a percentage of the original price",
+          point: "Concludes Marcus is wrong: Shop A gave the bigger percentage reduction (20% is more than 17.5%)",
           keywords: ["wrong", "not right", "absolute", "original", "shop a", "dollars"],
         },
       ],
@@ -273,7 +273,7 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "percentages-p1-q05",
-          question: "Write down the single decimal multiplier that increases an amount by 3.5%.",
+          question: "Write down the single decimal multiplier that increases an amount by 3.5%. Type just the number, without a × sign.",
           answer: { type: "number", value: 1.035, allowFraction: false, display: "1.035" },
           solution: ["After a 3.5% increase you have 100% + 3.5% = 103.5% of the amount.", "103.5% = 103.5 ÷ 100 = 1.035, so the multiplier is × 1.035."],
           traps: [
@@ -335,7 +335,7 @@ export const practice: TopicPractice = {
             "10% of $430 = 430 ÷ 10 = $43.\n\n1% of $430 = 430 ÷ 100 = $4.30, so 3% = 3 × 4.30 = $12.90.\n\n13% = 10% + 3% = 43 + 12.90 = $55.90.",
           markScheme: [
             { point: "Finds 10% of 430 = 43", keywords: ["43", "10%"] },
-            { point: "Finds 1% = 4.30 and so 3% = 12.90", keywords: ["4.3", "4.30", "12.9", "12.90", "1%"] },
+            { point: "Finds 1% = 4.30 and uses three lots of it (3% = 12.90, or 4.30 + 4.30 + 4.30)", keywords: ["4.3", "4.30", "12.9", "12.90", "1%"] },
             { point: "Adds to get 13% = $55.90", keywords: ["55.9", "55.90"] },
           ],
           commonError: "Writing 1% of 430 as 43 — that's 10%. 1% means dividing by 100.",
@@ -410,7 +410,7 @@ export const practice: TopicPractice = {
             { point: "Gallery: increase of 5000, which is 10%", keywords: ["5000", "5 000", "10%"] },
             { point: "The museum has the bigger percentage (relative) increase", keywords: ["percentage", "relative", "museum", "faster"] },
             {
-              point: "The gallery has the bigger absolute increase; each percentage compares with a very different starting number",
+              point: "The gallery has the bigger absolute increase (5000 extra visitors, against 600)",
               keywords: ["absolute", "more visitors", "original", "starting", "gallery"],
             },
           ],
@@ -512,7 +512,7 @@ export const practice: TopicPractice = {
             { point: "States that $76.30 is 109% of the price before GST", keywords: ["109%", "109"] },
             { point: "Both methods carried out correctly, each giving $70 (76.30 ÷ 109 × 100 and 76.30 ÷ 1.09)", keywords: ["70", "0.70", "0.7", "1.09"] },
             {
-              point: "Explains that ÷ 109 then × 100 is the same as ÷ 1.09",
+              point: "Explains why they agree: ÷ 109 then × 100 is the same as ÷ 1.09 (or: 109% = 1.09, so both methods undo the same × 1.09)",
               keywords: ["same as", "109/100", "÷ 1.09", "divide by 1.09", "same thing"],
             },
           ],
@@ -641,7 +641,7 @@ export const practice: TopicPractice = {
             { point: "3 notebooks: Deal B costs $8.40, so A is cheaper", keywords: ["8.40", "8.4"] },
             { point: "4 notebooks: Deal A costs $12 but Deal B costs $11.20, so B is cheaper", keywords: ["12", "11.20", "11.2"] },
             {
-              point: "Zara is wrong: A is only 33% off for multiples of 3; with 4 notebooks it is just 25% off",
+              point: "Zara is wrong, with a reason: Deal B is cheaper for 4 notebooks, or Deal A is 33% off only for multiples of 3 (just 25% off for 4)",
               keywords: ["wrong", "not always", "sometimes", "25%", "multiple of 3"],
             },
           ],
@@ -777,7 +777,7 @@ export const practice: TopicPractice = {
             { point: "Arjun's class: 12 out of 30 = 40%", keywords: ["40%", "40", "0.4", "12/30"] },
             { point: "Cousin's class: 15 out of 40 = 37.5%", keywords: ["37.5", "37.5%", "0.375", "15/40"] },
             {
-              point: "Concludes Arjun is wrong: the classes are different sizes, so compare percentages, not raw numbers",
+              point: "Concludes Arjun is wrong: having a pet is more common in his own class (40% is more than 37.5%)",
               keywords: ["wrong", "different sizes", "out of", "percentage", "arjun's class"],
             },
           ],
@@ -849,7 +849,7 @@ export const practice: TopicPractice = {
             { point: "The rate rose by 1 percentage point (3 − 2)", keywords: ["percentage point", "1 point", "points", "3 - 2", "3 − 2"] },
             { point: "As a percentage of the old rate, the increase is {{1/2}} × 100 = 50%", keywords: ["50%", "50", "1/2", "half"] },
             {
-              point: "Explains absolute vs relative change: Jun's 50% is the relative change; Hana's change is 1 percentage point (absolute), not 1%",
+              point: "Says who is right: Jun's 50% is the correct percentage increase; Hana should say 1 percentage point, not 1%",
               keywords: ["relative", "absolute", "percentage point", "jun", "both"],
             },
           ],
@@ -1247,7 +1247,7 @@ export const practice: TopicPractice = {
       traps: [
         { spec: { type: "number", value: 70 }, feedback: "70% is the LARGEST possible overlap (if every maths fan also likes science and art). The question asks for the smallest." },
         {
-          spec: { type: "number", value: 50.4, tolerance: 0.6 },
+          spec: { type: "number", value: 50.4, tolerance: 0.05 },
           feedback: "Multiplying 0.7 × 0.8 × 0.9 assumes the likes are independent of each other — nothing says that. Think about the extreme case where the 'dislike' groups don't overlap.",
         },
       ],
@@ -1312,8 +1312,8 @@ export const practice: TopicPractice = {
       modelAnswer:
         "(a) Compare the cost of the same mass, 100 g.\n\nOffer A: $6 for 600 g, so 100 g costs 6 ÷ 6 = $1.00.\n\nOffer B: $4.80 for 500 g, so 100 g costs 4.80 ÷ 5 = $0.96.\n\nOffer B is better value (cheaper per 100 g).\n\n(b) At Offer B's price, $6 would buy 6 ÷ 0.96 × 100 = 625 g. That is 125 g more than 500 g, and {{125/500}} × 100 = 25%. So '25% extra free' is exactly as good as 20% off.\n\nThe reason: 20% off means paying × 0.8, and getting the same deal with extra free food means getting × {{1/0.8}} = × 1.25 as much — 25% extra.",
       markScheme: [
-        { point: "Offer A costs $1.00 per 100 g (or equivalent unit price)", keywords: ["1.00", "$1", "600", "per 100"] },
-        { point: "Offer B costs $0.96 per 100 g (or equivalent unit price)", keywords: ["0.96", "96", "4.80"] },
+        { point: "Offer A costs $1.00 per 100 g (or another fair comparison, e.g. 100 g per $1, or price per gram × 0.833)", keywords: ["1.00", "$1", "600", "per 100"] },
+        { point: "Offer B costs $0.96 per 100 g (or the matching comparison, e.g. about 104 g per $1, or price per gram × 0.8)", keywords: ["0.96", "96", "4.80"] },
         { point: "Concludes Offer B is better value", keywords: ["offer b", "b is better", "20% off", "cheaper"] },
         { point: "25% extra free matches 20% off (625 g for $6, or {{1/0.8}} = 1.25)", keywords: ["25%", "25", "625", "1.25"] },
       ],
@@ -1393,12 +1393,12 @@ export const practice: TopicPractice = {
         { point: "(a) 1.2 × 1.3 = 1.56, so a 56% increase", keywords: ["1.56", "56%", "56", "156"] },
         { point: "(b) States 'always'", keywords: ["always"] },
         {
-          point: "Reason: the second increase is a percentage of a bigger amount than the original price",
-          keywords: ["bigger", "larger", "new price", "more than", "of the original"],
+          point: "Starts a general argument: writes {{(1 + x/100)(1 + y/100)}}, or says the second increase is y% of a price that is already bigger than the original",
+          keywords: ["bigger","larger","new price","more than","of the original","x/100"],
         },
         {
-          point: "Proof: the product of the multipliers has an extra positive term ({{(x * y)/10000}}, i.e. an extra {{(x * y)/100}} per cent)",
-          keywords: ["xy", "x × y", "extra", "positive", "10000"],
+          point: "Completes the proof: there is an extra positive term {{(x * y)/10000}} (an extra {{(x * y)/100}} per cent), or y% of a bigger price is more than y% of the original, so the total is always more than (x + y)%",
+          keywords: ["xy","x × y","extra","positive","10000","more than"],
         },
       ],
       solutions: [

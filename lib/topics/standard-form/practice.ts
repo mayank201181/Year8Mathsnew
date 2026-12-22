@@ -191,7 +191,7 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "standard-form-quiz-q09",
       question:
-        "Arjun says: '{{3 * 10^(-5)}} is bigger than {{3 * 10^(-4)}}, because 5 is bigger than 4.'\n\nIs Arjun right? Explain your answer.",
+        "Arjun says: '{{3 * 10^(-5)}} is bigger than {{3 * 10^(-4)}}, because 5 is bigger than 4.'\n\nIs Arjun right? Explain what is wrong with his reason, then check by writing both numbers as ordinary numbers.",
       marks: 3,
       modelAnswer:
         "Arjun is wrong: {{3 * 10^(-4)}} is the bigger number. The powers are −5 and −4, and −5 is *smaller* than −4 (it is further below zero on a number line). A more negative power means dividing by 10 more times, so the number is smaller. As ordinary numbers, {{3 * 10^(-5)}} = 0.000 03 and {{3 * 10^(-4)}} = 0.0003, so {{3 * 10^(-4)}} is 10 times bigger.",
@@ -412,11 +412,11 @@ export const practice: TopicPractice = {
               keywords: ["same", "still 2.5", "does not change", "doesn't change", "no change", "equal"],
             },
             {
-              point: "Correct answer 25, with the digits moving one place left",
+              point: "Gives the correct answer, 25 (saying that the digits move one place left is good, but not needed for this mark)",
               keywords: ["25", "one place", "left", "digits move", "place value"],
             },
             {
-              point: "Explains ÷ 0.1 = × 10 because there are 10 tenths in every 1",
+              point: "Explains why ÷ 0.1 is the same as × 10: there are 10 tenths in every 1 (or: 0.1 = {{1/10}}, and dividing by a fraction means multiplying by its reciprocal, which is 10)",
               keywords: ["10 tenths", "tenths", "how many", "× 10", "x 10", "times 10"],
             },
           ],
@@ -657,12 +657,12 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Correct answer: 9 digits", keywords: ["9", "nine"] },
             {
-              point: "{{10^8}} is 1 followed by 8 zeros (9 digits), or the first digit is in the hundred-millions column",
-              keywords: ["8 zeros", "eight zeros", "100 000 000", "100000000", "hundred million"],
+              point: "Explains what the power 8 tells you: {{10^8}} is 1 followed by 8 zeros (9 digits), or 8 digits come after the first digit, or the first digit is in the hundred-millions column",
+              keywords: ["8 zeros","eight zeros","8 digits","8 places","100 000 000","100000000","hundred million"],
             },
             {
-              point: "Uses 1 ≤ A < 10, so the number lies between {{10^8}} and {{10^9}}",
-              keywords: ["between", "less than 10", "10^9", "1 000 000 000", "1000000000", "billion"],
+              point: "Completes the argument: A is at least 1 and less than 10, so the number lies between {{10^8}} and {{10^9}} (or: one digit in front of the point plus 8 more makes 9)",
+              keywords: ["between","less than 10","10^9","1 000 000 000","1000000000","billion","8 + 1","plus 1","one more","one digit"],
             },
           ],
           commonError: "Answering 8, the number of zeros in {{10^8}} — the leading digit counts too.",
@@ -898,7 +898,7 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "standard-form-p2-q03",
-          question: "Write {{10^(-4)}} as a fraction.",
+          question: "Write {{10^(-4)}} as a fraction. (Type big numbers without spaces or commas.)",
           answer: { type: "fraction", n: 1, d: 10000, display: "{{1/10000}}" },
           traps: [
             {
@@ -1032,15 +1032,15 @@ export const practice: TopicPractice = {
             "Hana says: '{{10^0 = 0}}, because zero lots of 10 is nothing.'\n\nGive **two different** reasons why {{10^0}} is actually 1, and explain Hana's mistake.",
           marks: 3,
           modelAnswer:
-            "**Pattern:** {{10^3}} = 1000, {{10^2}} = 100, {{10^1}} = 10. Each time the index drops by 1 you divide by 10, so {{10^0}} = 10 ÷ 10 = 1.\n\n**Index law:** {{10^3 ÷ 10^3}} = 1, because any number divided by itself is 1. But the index law says {{10^3 ÷ 10^3 = 10^(3-3) = 10^0}}. So {{10^0}} must be 1.\n\n**Hana's mistake:** {{10^0}} does not mean 10 × 0. The index counts how many 10s you multiply 1 by — and multiplying by no 10s leaves 1 unchanged.",
+            "**Pattern:** {{10^3}} = 1000, {{10^2}} = 100, {{10^1}} = 10. Each time the index drops by 1 you divide by 10, so {{10^0}} = 10 ÷ 10 = 1.\n\n**Index law:** {{10^3 ÷ 10^3}} = 1, because any number (except 0) divided by itself is 1. But the index law says {{10^3 ÷ 10^3 = 10^(3-3) = 10^0}}. So {{10^0}} must be 1.\n\n**Hana's mistake:** {{10^0}} does not mean 10 × 0. The index counts how many 10s you multiply 1 by — and multiplying by no 10s leaves 1 unchanged.",
           markScheme: [
             {
-              point: "Pattern argument: divide by 10 each step, so {{10^0}} = 10 ÷ 10 = 1",
+              point: "One valid reason, e.g. the pattern: divide by 10 each step, so {{10^0}} = 10 ÷ 10 = 1",
               keywords: ["pattern", "divide by 10", "÷ 10", "10 ÷ 10", "1000, 100, 10"],
             },
             {
-              point: "Index-law argument: {{10^3 ÷ 10^3 = 10^0}}, and a number divided by itself is 1",
-              keywords: ["divided by itself", "subtract", "index law", "3 - 3", "3 − 3", "10^3 ÷ 10^3"],
+              point: "A second, different valid reason, e.g. the index law: {{10^3 ÷ 10^3 = 10^0}}, and a number divided by itself is 1 (or: {{10^0}} is the ones column, or 1 multiplied by no 10s is still 1)",
+              keywords: ["divided by itself","subtract","index law","3 - 3","3 − 3","10^3 ÷ 10^3","ones column","units column","place value"],
             },
             {
               point: "Explains Hana's error: the index is not a multiplier ({{10^0}} is not 10 × 0)",
@@ -1139,7 +1139,7 @@ export const practice: TopicPractice = {
               keywords: ["negative", "less than 1", "45 000", "45000", "minus", "small"],
             },
             {
-              point: "Jun: right value, but 45 is not between 1 and 10",
+              point: "Jun: 45 is not between 1 and 10, so {{45 * 10^(-5)}} is not in standard form (noticing that his value is right is good, but not needed for this mark)",
               keywords: ["between 1 and 10", "less than 10", "too big", "not in standard form", "not standard form"],
             },
             {
@@ -1262,7 +1262,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "standard-form-p2-q15",
           question:
-            "Wei Ling says: '{{4.8 * 10^4}} is bigger than {{52 * 10^3}}, because its power is higher.'\n\nIs she right? Explain carefully.",
+            "Wei Ling says: '{{4.8 * 10^4}} is bigger than {{52 * 10^3}}, because its power is higher.'\n\nIs she right? Explain what is wrong with her reason, and show which number is really bigger.",
           marks: 3,
           modelAnswer:
             "No. {{52 * 10^3}} = 52 000 and {{4.8 * 10^4}} = 48 000, so {{52 * 10^3}} is bigger. The 'bigger power wins' rule only works when both numbers are properly in standard form, and {{52 * 10^3}} is not, because 52 is not between 1 and 10. Rewritten, it is {{5.2 * 10^4}}. Now the powers are equal, so compare A: 5.2 > 4.8.",
@@ -1820,12 +1820,12 @@ export const practice: TopicPractice = {
           keywords: ["-1", "−1", "+2", "× 100", "x 100", "times 100", "down 1", "up 2", "power", "index"],
         },
         {
-          point: "Final power after 10 moves is 3d − 10 (or: power + number of moves is always a multiple of 3)",
-          keywords: ["3d", "2d", "10 - d", "10 − d", "multiple of 3"],
+          point: "Final power after 10 moves is 3d − 10 (or 20 − 3m, where m counts the × 0.1 moves; or: power + number of moves is always a multiple of 3)",
+          keywords: ["3d","2d","10 - d","10 − d","3m","2m","multiple of 3"],
         },
         {
-          point: "Needs 3d = 11 (11 is not a multiple of 3), so it is impossible",
-          keywords: ["11", "not a multiple", "impossible", "can't", "cannot", "never"],
+          point: "Needs 3d = 11 (or 3m = 19), which is not a multiple of 3, so it is impossible",
+          keywords: ["11","19","not a multiple","impossible","can't","cannot","never"],
         },
       ],
       solutions: [
@@ -1868,7 +1868,7 @@ export const practice: TopicPractice = {
           keywords: ["13", "1.3", "counterexample", "for example"],
         },
         {
-          point: "Proof: 2 ≤ A + B < 20, so the power is n or n + 1 (never n + 2)",
+          point: "Proof: 2 ≤ A + B < 20 (or {{2 * 10^n <= x + y < 2 * 10^(n+1)}}), so the power is n or n + 1 (never n + 2)",
           keywords: ["20", "less than 20", "< 20", "n + 1", "n+1"],
         },
         {

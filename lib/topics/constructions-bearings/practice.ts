@@ -218,7 +218,7 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "constructions-bearings-p1-q02",
-          question: "A plane flies **north-east**. Write this direction as a three-figure bearing. Give the number of degrees.",
+          question: "A plane flies **north-east**. Write this direction as a three-figure bearing.",
           answer: { type: "number", value: 45, display: "045°" },
           solution: ["North-east is halfway between North (000°) and East (090°).", "Halfway: 90° ÷ 2 = 45°.", "As a three-figure bearing: 045°."],
           traps: [{ spec: { type: "number", value: 315 }, feedback: "315° is north-*west* — that is 45° measured anticlockwise. Bearings turn clockwise from North." }],
@@ -610,8 +610,8 @@ export const practice: TopicPractice = {
           modelAnswer:
             "At B: the bearing of A from B is 050° + 180° = 230°, and the bearing of C from B is 170°, so angle ABC = 230° − 170° = 60°.\n\nAt C: the bearing of B from C is 170° + 180° = 350°, and the bearing of A from C is 290°, so angle BCA = 350° − 290° = 60°.\n\nThe angles of a triangle add to 180°, so angle CAB = 180° − 60° − 60° = 60°. All three angles are equal, and equal angles face equal sides, so all three sides are equal: the triangle is equilateral.",
           markScheme: [
-            { point: "Uses a back bearing at B (230°) to find angle ABC = 60°", keywords: ["230", "60"] },
-            { point: "Finds a second angle of 60° (at C using 350° and 290°, or at A using 110°)", keywords: ["350", "110", "60"] },
+            { point: "Finds angle ABC = 60° (using the back bearing at B, 230° − 170°, or the 120° turn at B, 180° − 120°)", keywords: ["230", "60"] },
+            { point: "Finds a second angle of 60° (at C using 350° and 290°, at A using 110°, or from another 120° turn)", keywords: ["350", "110", "60"] },
             { point: "Third angle is 60°; equal angles give equal sides, so the triangle is equilateral", keywords: ["180", "equal sides", "equilateral", "all angles"] },
           ],
           solutions: [
@@ -645,7 +645,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "PG = PH (same arc), so P is equidistant from G and H", keywords: ["pg = ph", "same arc", "same radius", "equidistant"] },
             { point: "KG = KH (equal arcs), so K is also equidistant from G and H", keywords: ["kg = kh", "equal arcs", "equal radii", "also equidistant"] },
-            { point: "P and K both lie on the perpendicular bisector of GH, so PK is that line and meets l at 90°", keywords: ["perpendicular bisector", "both", "90", "right angle"] },
+            { point: "P and K both lie on the perpendicular bisector of GH, so PK is that line and meets l at 90° (or a complete kite, symmetry or congruent-triangles argument for the right angle)", keywords: ["perpendicular bisector", "both", "90", "right angle"] },
           ],
           commonError: "Saying \"it looks like 90°\" or measuring it — a proof must work for every point P and every line l.",
           difficulty: "challenge",
@@ -815,7 +815,7 @@ export const practice: TopicPractice = {
             },
           ],
           traps: [
-            { spec: { type: "number", value: 63 }, feedback: "63° is the angle between BA and the *South* line at B. C is due West — another 90° round." },
+            { spec: { type: "number", value: 63 }, feedback: "63° is the angle between BA and the South line at B. C is due West, and West is 90° round from South. So how much is left between BA and West?" },
             { spec: { type: "number", value: 117 }, feedback: "117° = 180° − 63° isn't angle ABC. Find the bearing of A from B (243°), then compare it with West (270°)." },
           ],
           difficulty: "core",
@@ -874,7 +874,7 @@ export const practice: TopicPractice = {
             "Ethan is right. Every point on an angle bisector is the same distance from the two **arms** — the lines OA and OB — with distances measured at right angles to the lines.\n\nSiti is describing a different locus: the points equidistant from the two *points* A and B form the perpendicular bisector of AB.\n\nCounterexample: the vertex O itself lies on the bisector, but it is 2 cm from A and 8 cm from B — not equal. (Siti's statement would only hold all along the bisector if OA = OB.)",
           markScheme: [
             { point: "Ethan is right: points on the angle bisector are equidistant from the two arms (lines)", keywords: ["ethan", "arms", "lines", "equidistant", "perpendicular distance"] },
-            { point: "Siti is describing the perpendicular bisector of AB, a different locus", keywords: ["perpendicular bisector", "different"] },
+            { point: "Siti is describing the perpendicular bisector of AB, a different locus (or: her statement is true all along the angle bisector only if OA = OB)", keywords: ["perpendicular bisector", "different"] },
             { point: "Counterexample: the vertex O is on the bisector but is 2 cm from A and 8 cm from B", keywords: ["vertex", "2 cm", "8 cm", "counterexample", "not equal"] },
           ],
           difficulty: "core",
@@ -890,13 +890,13 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "constructions-bearings-p2-q13",
           question:
-            "The bearing of B from A is 070° and the bearing of C from A is 110°. Jun says: \"So the bearing of C from B is 110° − 70° = 040°.\"\n\nExplain why Jun's reasoning is wrong. You could test it with the case AB = AC.",
+            "The bearing of B from A is 070° and the bearing of C from A is 110°. Jun says: \"So the bearing of C from B is 110° − 70° = 040°.\"\n\nExplain why Jun's reasoning is wrong. Then test it with the case AB = AC: what is the bearing of C from B?",
           marks: 3,
           modelAnswer:
             "110° − 70° = 40° is the **angle BAC** — the angle at A between the two directions. It is not a bearing from B. A bearing of C from B must be measured clockwise from a North line **at B**, and it depends on where B and C actually are (how far they are from A), not just on the angle at A.\n\nTest AB = AC: then B and C are mirror images in the East line through A (070° and 110° are each 20° from 090°), so C is directly below B. The bearing of C from B is 180°, nowhere near 040°.",
           markScheme: [
             { point: "40° is angle BAC, the angle at A between the two directions — not a bearing", keywords: ["angle bac", "angle at a", "between", "40"] },
-            { point: "A bearing from B is measured clockwise from a North line at B, and depends on the distances", keywords: ["at b", "from b", "north line", "distance", "depends"] },
+            { point: "A bearing from B must be measured clockwise from a North line at B (so it also depends on how far B and C are from A)", keywords: ["at b", "from b", "north line", "distance", "depends"] },
             { point: "Counterexample: with AB = AC, C is due South of B, so the bearing is 180°", keywords: ["180", "south", "due south", "isosceles"] },
           ],
           difficulty: "core",
@@ -1036,7 +1036,7 @@ export const practice: TopicPractice = {
             "On the original map, 1 cm stands for 25 000 cm. After enlarging, that same real distance is drawn 1.25 cm long, so 1.25 cm represents 25 000 cm. Then 1 cm represents 25 000 ÷ 1.25 = 20 000 cm, and the new scale is 1 : 20 000.\n\nRavi multiplied, but the copy shows everything *bigger*, so each centimetre of the copy stands for *less* real distance — the scale number must get smaller, not bigger. Check: 4 cm on the original is 100 000 cm = 1 km; on the copy that is 5 cm, and 5 × 20 000 = 100 000 cm = 1 km.",
           markScheme: [
             { point: "The copy is bigger, so each cm represents less real distance — the scale number must decrease", keywords: ["smaller", "less", "decrease", "bigger", "divide"] },
-            { point: "1.25 cm on the copy represents 25 000 cm", keywords: ["1.25 cm", "1.25", "25 000"] },
+            { point: "1.25 cm on the copy represents 25 000 cm (or divides 25 000 by 1.25, or uses another matching pair, e.g. 5 cm on the copy represents 1 km)", keywords: ["1.25 cm", "1.25", "25 000"] },
             { point: "Correct scale 1 : 20 000", keywords: ["20 000", "20000", "1 : 20 000", "1:20000"] },
           ],
           commonError: "Multiplying the scale number by the enlargement factor instead of dividing.",
@@ -1058,8 +1058,8 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Complete the rectangle: add a point D so that ACBD is a rectangle (this works because angle C = 90°). Its diagonals are AB and CD.\n\nThe diagonals of a rectangle are equal in length and cut each other in half. So they cross at the midpoint of AB, which is M, and MA = MB = MC = MD (each is half of a diagonal).\n\nSo M is equidistant from A, B and C. Because MA = MB, M lies on the perpendicular bisector of AB; because MB = MC, it lies on the perpendicular bisector of BC; because MA = MC, it lies on the perpendicular bisector of AC. All three perpendicular bisectors pass through M — and the circle through A, B and C has AB as a diameter.",
           markScheme: [
-            { point: "Completes the rectangle ACBD (or rotates the triangle 180° about M)", keywords: ["rectangle", "complete", "rotate", "acbd"] },
-            { point: "Uses: the diagonals of a rectangle are equal and bisect each other", keywords: ["diagonals", "equal", "bisect"] },
+            { point: "Completes the rectangle ACBD, or rotates the triangle 180° about M (or starts another valid proof, e.g. splits angle C to make two isosceles triangles)", keywords: ["rectangle", "complete", "rotate", "acbd"] },
+            { point: "Uses: the diagonals of a rectangle are equal and bisect each other (or the key facts another valid proof needs, e.g. equal base angles give equal sides)", keywords: ["diagonals", "equal", "bisect"] },
             { point: "Concludes MA = MB = MC", keywords: ["ma = mb = mc", "ma = mc", "mc = ma", "same distance", "equidistant"] },
             { point: "Links to perpendicular bisectors: equidistant from two points means on their perpendicular bisector", keywords: ["perpendicular bisector", "equidistant", "all three"] },
           ],
@@ -1190,8 +1190,8 @@ export const practice: TopicPractice = {
       modelAnswer:
         "Join P to M and compare triangles PAM and PBM.\n\n- PA = PB (given).\n- AM = BM (M is the midpoint of AB).\n- PM is a side of both triangles.\n\nSo the triangles are congruent (SSS), and their matching angles are equal: angle PMA = angle PMB.\n\nThese two angles sit side by side on the straight line AB, so they add to 180°. Two equal angles that add to 180° are 90° each. So PM is at right angles to AB and passes through its midpoint — PM is the perpendicular bisector of AB, and P lies on it.\n\nTogether with the fact that every point *on* the bisector is equidistant from A and B, this shows the perpendicular bisector is **exactly** the set of points equidistant from A and B.",
       markScheme: [
-        { point: "Identifies three pairs of equal sides: PA = PB, AM = BM and the shared side PM", keywords: ["pa = pb", "am = bm", "common", "shared", "both triangles"] },
-        { point: "Triangles PAM and PBM are congruent (SSS)", keywords: ["congruent", "sss"] },
+        { point: "Identifies three matching pairs: PA = PB, AM = BM and the shared side PM (or, for SAS, PA = PB, AM = BM and the equal base angles PAM = PBM)", keywords: ["pa = pb", "am = bm", "common", "shared", "both triangles"] },
+        { point: "Triangles PAM and PBM are congruent (SSS, or SAS using the base angles)", keywords: ["congruent", "sss"] },
         { point: "Angle PMA = angle PMB, and together they make a straight line (180°)", keywords: ["180", "straight line", "pma", "pmb", "equal angles"] },
         { point: "So each angle is 90°: PM is the perpendicular bisector of AB, and P lies on it", keywords: ["90", "right angle", "perpendicular bisector", "perpendicular"] },
       ],

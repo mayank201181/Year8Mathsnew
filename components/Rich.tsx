@@ -8,26 +8,37 @@ import { toMathML } from "@/lib/mathml";
 
 /** Inline: {{maths}}, **bold**, *italic*, `code`. Newlines become <br/>. */
 export function renderInline(text: string): ReactNode[] {
+  // Each piece of maths becomes one private-use character, so bold and italic can wrap round it: **{{3/4}} of the class**.
+  const maths: string[] = [];
+  const flat = String(text ?? "").replace(/\{\{([\s\S]+?)\}\}/g, (_m, inner: string) => {
+    maths.push(inner);
+    return String.fromCharCode(0xe000 + maths.length - 1);
+  });
+  return renderStyled(flat, maths);
+}
+
+/** Code keeps its asterisks: `10*hits` is not italic. */
+function plainCode(text: string, maths: string[]): string {
+  return text.replace(/[\uE000-\uF8FF]/g, (c) => maths[c.charCodeAt(0) - 0xe000] ?? c);
+}
+
+function renderStyled(text: string, maths: string[]): ReactNode[] {
   const out: ReactNode[] = [];
   const k = () => out.length;
-  const parts = String(text ?? "").split(/(\{\{[\s\S]+?\}\})/g);
-  for (const part of parts) {
-    if (!part) continue;
-    if (part.startsWith("{{") && part.endsWith("}}")) {
-      out.push(
-        <span key={k()} className="math" dangerouslySetInnerHTML={{ __html: toMathML(part.slice(2, -2)) }} />,
-      );
-      continue;
-    }
-    const tokens = part.split(/(\*\*[^*]+\*\*|`[^`]+`|\*[^*\s][^*]*\*|\n)/g);
-    for (const t of tokens) {
-      if (!t) continue;
-      if (t === "\n") out.push(<br key={k()} />);
-      else if (t.startsWith("**") && t.endsWith("**") && t.length > 4) out.push(<strong key={k()}>{t.slice(2, -2)}</strong>);
-      else if (t.startsWith("`") && t.endsWith("`") && t.length > 2) out.push(<code key={k()}>{t.slice(1, -1)}</code>);
-      else if (t.startsWith("*") && t.endsWith("*") && t.length > 2) out.push(<em key={k()}>{t.slice(1, -1)}</em>);
-      else out.push(<Fragment key={k()}>{t}</Fragment>);
-    }
+  // ***both***, **bold (may hold *italic*)**, `code`, *italic (may hold **bold**)*, line break, maths
+  const tokens = text.split(
+    /(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*[^*\s][^*]*\*)+?\*\*|`[^`]+`|\*(?!\*)(?:[^*\s]|\*\*[^*]+\*\*)(?:[^*]|\*\*[^*]+\*\*)*\*|\n|[\uE000-\uF8FF])/g,
+  );
+  for (const t of tokens) {
+    if (!t) continue;
+    const m = t.length === 1 ? maths[t.charCodeAt(0) - 0xe000] : undefined;
+    if (m !== undefined) out.push(<span key={k()} className="math" dangerouslySetInnerHTML={{ __html: toMathML(m) }} />);
+    else if (t === "\n") out.push(<br key={k()} />);
+    else if (/^\*\*\*[^*]+\*\*\*$/.test(t)) out.push(<strong key={k()}><em>{renderStyled(t.slice(3, -3), maths)}</em></strong>);
+    else if (t.startsWith("**") && t.endsWith("**") && t.length > 4) out.push(<strong key={k()}>{renderStyled(t.slice(2, -2), maths)}</strong>);
+    else if (t.startsWith("`") && t.endsWith("`") && t.length > 2) out.push(<code key={k()}>{plainCode(t.slice(1, -1), maths)}</code>);
+    else if (t.startsWith("*") && t.endsWith("*") && t.length > 2) out.push(<em key={k()}>{renderStyled(t.slice(1, -1), maths)}</em>);
+    else out.push(<Fragment key={k()}>{t}</Fragment>);
   }
   return out;
 }

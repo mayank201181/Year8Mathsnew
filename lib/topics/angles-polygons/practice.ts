@@ -203,9 +203,9 @@ export const practice: TopicPractice = {
       modelAnswer:
         "a + b + c = 180°, because angles in a triangle add to 180°.\n\nc + d = 180°, because angles on a straight line add to 180°.\n\nBoth expressions equal 180°, so a + b + c = c + d. Subtracting c from both sides gives d = a + b. Nothing depended on the particular triangle, so this is true for every triangle.",
       markScheme: [
-        { point: "a + b + c = 180° with the reason: angles in a triangle", keywords: ["triangle", "a + b + c", "a+b+c", "180"] },
-        { point: "c + d = 180° with the reason: angles on a straight line", keywords: ["straight line", "c + d", "c+d", "bcd"] },
-        { point: "Equates the two and subtracts c to conclude d = a + b", keywords: ["subtract", "a + b + c = c + d", "d = a + b", "d=a+b", "take away"] },
+        { point: "a + b + c = 180° with the reason: angles in a triangle (or, drawing a line through C parallel to BA: the upper part of d equals a, alternate angles)", keywords: ["triangle", "a + b + c", "a+b+c", "180"] },
+        { point: "c + d = 180° with the reason: angles on a straight line (or, with the parallel line: the lower part of d equals b, corresponding angles)", keywords: ["straight line", "c + d", "c+d", "bcd"] },
+        { point: "Combines the two facts to conclude d = a + b, e.g. a + b + c = c + d, then subtracts c (or adds the two parts of d)", keywords: ["subtract", "a + b + c = c + d", "d = a + b", "d=a+b", "take away"] },
       ],
       commonError: "Checking with numbers (say a = 50° and b = 60°). One example is not a proof: the argument must work for every triangle.",
       solutions: [
@@ -431,7 +431,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "∠PQR = 64° because alternate angles are equal", keywords: ["alternate", "z shape", "z angle", "64"] },
             { point: "∠PRQ = 64° because the triangle is isosceles (base angles equal)", keywords: ["isosceles", "base angles", "base", "pq = pr"] },
-            { point: "x = 180 − 64 − 64 = 52° because angles in a triangle add to 180°", keywords: ["52", "triangle", "180"] },
+            { point: "x = 180 − 64 − 64 = 52° because angles in a triangle add to 180° (or because angles on the straight line at P add to 180°)", keywords: ["52", "triangle", "180"] },
           ],
           commonError: "Writing the numbers with no reasons, or calling the Z-shaped pair 'corresponding' angles.",
           solutions: [
@@ -672,9 +672,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "In any polygon, an interior angle and its exterior angle add to 180°, so each exterior angle would be 180° − 100° = 80°.\n\nThe exterior angles of a polygon add to 360°, so the number of sides would be 360 ÷ 80 = 4.5.\n\nA polygon cannot have 4.5 sides: the number of sides must be a whole number. So no regular polygon has interior angles of 100°.",
           markScheme: [
-            { point: "Exterior angle would be 180 − 100 = 80°", keywords: ["80", "exterior"] },
-            { point: "Number of sides = 360 ÷ 80 = 4.5", keywords: ["4.5", "360", "4 and a half"] },
-            { point: "The number of sides must be a whole number, so it is impossible", keywords: ["whole number", "integer", "not whole", "half a side"] },
+            { point: "Exterior angle would be 180 − 100 = 80° (or sets up (n − 2) × 180 = 100n, or says a square's angles are 90°)", keywords: ["80", "exterior"] },
+            { point: "Number of sides = 360 ÷ 80 = 4.5 (or solves the equation to get n = 4.5, or says a regular pentagon's angles are 108°)", keywords: ["4.5", "360", "4 and a half"] },
+            { point: "The number of sides must be a whole number, so it is impossible (or: 100° is between 90° and 108°, so it would need between 4 and 5 sides)", keywords: ["whole number", "integer", "not whole", "half a side"] },
           ],
           commonError: "Saying \"100 doesn't go into 360\". The test uses the exterior angle (80°), not the interior angle.",
           solutions: [
@@ -942,7 +942,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "The 360° fact is about *all four* angles around the crossing point, not just these two. Her answer of 302° is a reflex angle, but y is clearly less than 180°.\n\ny and the 58° angle sit together on one of the straight lines, so they add to 180°.\n\ny = 180° − 58° = 122°. (Check: the four angles are 58°, 122°, 58° and 122°, which do add to 360°.)",
           markScheme: [
-            { point: "Explains the error: 360° is the total of all four angles round the point (302° would be reflex)", keywords: ["four angles", "all four", "all the angles", "reflex", "302", "only two"] },
+            { point: "Explains the error in any correct way, e.g. 360° is the total of all four angles round the point, not just these two; or 302° is reflex but y is clearly less than 180°; or she used the 'around a point' fact for two angles that only make a straight line", keywords: ["four angles", "all four", "all the angles", "reflex", "302", "only two"] },
             { point: "y and 58° lie on a straight line, so they add to 180°", keywords: ["straight line", "180"] },
             { point: "y = 122°", keywords: ["122"] },
           ],
@@ -1031,8 +1031,8 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Zara has assumed that 70° is the angle between the two equal sides. In that case the other two angles share 180° − 70° = 110°, giving 55° and 55°. That is one possibility.\n\nBut 70° could instead be one of the two equal base angles. Then the other base angle is also 70°.\n\nThe third angle is then 180° − 70° − 70° = 40°. So the other two angles could be 70° and 40°.",
           markScheme: [
-            { point: "55° and 55° only works if 70° is the angle between the equal sides", keywords: ["between the equal sides", "apex", "top angle", "55", "110"] },
-            { point: "70° could be a base angle, so another angle is also 70°", keywords: ["base angle", "base", "also 70", "two 70", "70 and 70"] },
+            { point: "Explains that Zara looked at only one case: 55° and 55° needs 70° to be the angle between the equal sides, which we aren't told (or simply says 70° could be one of the equal base angles instead)", keywords: ["between the equal sides", "apex", "top angle", "55", "110"] },
+            { point: "If 70° is a base angle, the other base angle is also 70°", keywords: ["base angle", "base", "also 70", "two 70", "70 and 70"] },
             { point: "Third angle = 180 − 140 = 40°, giving 70° and 40°", keywords: ["40", "140"] },
           ],
           commonError: "Only finding one case. With isosceles triangles, always ask which angle you have been given.",
@@ -1220,9 +1220,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "At each vertex, the interior angle and the exterior angle lie on a straight line, so they add to 180°.\n\nThere are n vertices, so all the interior and exterior angles together add to 180n degrees.\n\nThe interior angles add to (n − 2) × 180 = 180n − 360 degrees. So the exterior angles add to 180n − (180n − 360) = 360°. This does not depend on n, so it is true for every convex polygon.",
           markScheme: [
-            { point: "At each vertex interior + exterior = 180° (angles on a straight line)", keywords: ["straight line", "180", "each vertex"] },
-            { point: "So all n interior and n exterior angles together total 180n", keywords: ["180n", "180 × n", "n × 180", "180 x n", "n lots"] },
-            { point: "Exterior sum = 180n − (180n − 360) = 360°", keywords: ["360", "180n - 360", "180n − 360", "subtract"] },
+            { point: "At each vertex interior + exterior = 180°, angles on a straight line (or, walking round the polygon: at each corner you turn through the exterior angle)", keywords: ["straight line", "180", "each vertex"] },
+            { point: "So all n interior and n exterior angles together total 180n (or: back at the start, you are facing the way you began)", keywords: ["180n", "180 × n", "n × 180", "180 x n", "n lots"] },
+            { point: "Exterior sum = 180n − (180n − 360) = 360° (or: so the turns make exactly one full turn, 360°)", keywords: ["360", "180n - 360", "180n − 360", "subtract"] },
           ],
           commonError: "Checking a hexagon or a square only. A proof has to work for every value of n.",
           solutions: [
@@ -1565,7 +1565,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Uses the two isosceles triangles: ∠DAB = ∠DBA and ∠DAC = ∠DCA", keywords: ["isosceles", "base angles", "equal"] },
         { point: "Writes ∠BAC as the sum of the two parts (p + q)", keywords: ["p + q", "p+q", "sum", "add"] },
-        { point: "Angle sum of triangle ABC: 2p + 2q = 180", keywords: ["2p + 2q", "2p+2q", "180", "triangle abc"] },
+        { point: "Gets 2p + 2q = 180° with a reason: angle sum of triangle ABC (or the exterior angle at D with triangle ADC, or angles on the straight line BDC)", keywords: ["2p + 2q", "2p+2q", "180", "triangle abc"] },
         { point: "Concludes p + q = 90, so ∠BAC = 90°", keywords: ["90", "p + q = 90", "right angle"] },
       ],
       commonError: "Measuring the diagram, or assuming AB = AC. The proof must work wherever A is, as long as DA = DB = DC.",
@@ -1600,7 +1600,7 @@ export const practice: TopicPractice = {
         "Always.\n\nLet the bisectors of ∠A and ∠B meet at P. AD is parallel to BC and AB crosses both, so ∠A and ∠B are co-interior angles: ∠A + ∠B = 180°.\n\nThe bisectors cut these angles in half, so ∠PAB + ∠PBA = {{1/2}} × 180° = 90°.\n\nThe angles of triangle APB add to 180°, so ∠APB = 180° − 90° = 90°. Nothing depended on the particular parallelogram, so the bisectors always meet at a right angle.",
       markScheme: [
         { point: "States 'always'", keywords: ["always"] },
-        { point: "∠A + ∠B = 180° because they are co-interior angles (AD ∥ BC)", keywords: ["co-interior", "allied", "parallel", "180"] },
+        { point: "∠A + ∠B = 180° because they are co-interior angles, AD ∥ BC (or: because neighbouring angles of a parallelogram add to 180°)", keywords: ["co-interior", "allied", "parallel", "180"] },
         { point: "The halves add to 90°: ∠PAB + ∠PBA = 90°", keywords: ["half", "halves", "90", "bisect"] },
         { point: "Angle sum of triangle APB gives ∠APB = 180 − 90 = 90°", keywords: ["triangle", "180 - 90", "180 − 90", "right angle"] },
       ],

@@ -946,7 +946,7 @@ export const mcqPapers: Paper[] = [
         hints: [
           "For each statement, look for a counterexample: one number that breaks it.",
           "Picture a number line. If you are to the right of 5, where are you compared with 3?",
-          "Try x = 4 in the first statement.",
+          "Try x = 4 in 'If x > 3, then x > 5'. Does that statement hold?",
         ],
         strategy: "Find a counterexample",
       },
@@ -2022,7 +2022,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{-2a < -2b}}", "{{-2a > -2b}}", "{{a^2 < b^2}}", "{{2a < b}}"],
         answerIndex: 1,
         explanation:
-          "Multiplying both sides of an inequality by a negative number reverses the order of numbers, so a < b always implies {{-2a > -2b}}. For example, 1 < 3 gives −2 > −6 ✓, and −5 < 2 gives 10 > −4 ✓. {{-2a < -2b}} forgets to flip the sign when multiplying by −2 (it is actually always false). {{a^2 < b^2}} fails when a is a larger negative number, such as a = −4, b = 2 (16 is not less than 4). {{2a < b}} fails for positive numbers close together, such as a = 4, b = 5 (8 is not less than 5).",
+          "Multiplying both sides of an inequality by a negative number reverses the order of numbers, so a < b always implies {{-2a > -2b}}. For example, 1 < 3 gives −2 > −6 ✓, and −5 < 2 gives 10 > −4 ✓. {{-2a < -2b}} forgets to flip the sign when multiplying by −2 (it is actually always false). {{a^2 < b^2}} fails when a is negative and further from 0 than b, such as a = −4, b = 2 (16 is not less than 4). {{2a < b}} fails for positive numbers close together, such as a = 4, b = 5 (8 is not less than 5).",
         difficulty: "challenge",
         guideRef: "solving-inequalities",
         hints: [

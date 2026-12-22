@@ -134,16 +134,13 @@ function countOn(s: number, e: number): string {
   return `Count on: ${parts.join(", ")}.`;
 }
 
-/** Every reasonable way of typing a clock time. */
+/** Every reasonable way of typing a 24-hour clock time (am and pm belong to the 12-hour clock). */
 function timeAccept(t: number): string[] {
   const m = wrapDay(t);
   const h = Math.floor(m / 60), mm = m % 60;
   const H = pad2(h), M = pad2(mm);
-  const h12 = h % 12 || 12;
-  const ap = h < 12 ? "am" : "pm";
   const out = [`${H}:${M}`, `${H}${M}`, `${H}.${M}`, `${H}:${M}h`, `${H}${M}h`, `${H}${M}hrs`, `${H}:${M}hrs`, `${H}${M}hours`];
   if (h < 10) out.push(`${h}:${M}`, `${h}.${M}`);
-  out.push(`${h12}:${M}${ap}`, `${h12}.${M}${ap}`, `${h12}:${M}${ap[0]}.m`, `${h12}.${M}${ap[0]}.m`);
   return Array.from(new Set(out));
 }
 

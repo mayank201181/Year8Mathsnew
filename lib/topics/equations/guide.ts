@@ -272,7 +272,7 @@ export const guide: TopicGuide = {
         "{{2/3 x = 8}}: multiply by 3, then divide by 2 (or multiply by {{3/2}}).",
       ],
       whyItWorks:
-        "Multiplying both sides by 5 keeps the balance, and {{5 * (2x - 1)/5}} is simply {{2x - 1}}, because × 5 and ÷ 5 cancel — five lots of a fifth is the whole thing. The fraction bar groups the *entire* numerator, which is why you can't split it: {{(2x - 1)/5}} is not the same as {{2x - 1/5}}.",
+        "Multiplying both sides by 5 keeps the balance, and {{5 * (2x - 1)/5}} is simply {{2x - 1}}, because × 5 and ÷ 5 cancel — five lots of a fifth is the whole thing. The fraction bar groups the *entire* numerator, which is why you can't divide just one part of it by 5: {{(2x - 1)/5}} is not the same as {{2x - 1/5}}.",
       strategies: ["Work backwards", "Clear the fractions (multiply by the LCM)", "Use a bar model"],
       thinkDeeper:
         "Siti tries to clear the fractions in {{x/2 + x/3 = 10}} by multiplying everything by 5, 'because 2 + 3 = 5'. Does it work? Explain why 6 and 12 both clear the fractions but 5 can't, and describe every number that would work.",

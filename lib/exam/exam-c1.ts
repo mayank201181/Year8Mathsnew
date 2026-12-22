@@ -87,7 +87,7 @@ export const paper: ExamPaper = {
       solution: [
         "In standard form the first number must be at least 1 and less than 10, so it is 6.77.",
         "To get from 6.77 to 67 700 000 the digits move 7 places to the left (× 10 seven times).",
-        "67 700 000 = **{{6.77 * 10^7}}**.",
+        "67 700 000 = {{6.77 * 10^7}}.",
       ],
       commonError: "Counting the zeros (5 of them) instead of the places the digits move.",
       hints: [
@@ -128,7 +128,7 @@ export const paper: ExamPaper = {
       guideRef: "circumference",
       difficulty: "warmup",
       question:
-        "Siti's bicycle wheel has a diameter of 66 cm. On a ride along the Punggol Park Connector, the wheel turns exactly 1250 times.\n\nHow far does Siti travel? Give your answer in metres, to 1 decimal place.",
+        "Siti's bicycle wheel has a diameter of 66 cm. On a ride along the Punggol Park Connector, the wheel turns exactly 1250 times.\n\nHow far does Siti travel? Use the π button on your calculator and give your answer in metres, to 1 decimal place.",
       answer: { type: "number", value: 2591.8, display: "2591.8 m" },
       traps: [
         { spec: { type: "number", value: 5183.6, tolerance: 0.06 }, feedback: "You used 2 × π × 66. The formula C = 2πr needs the *radius* (33 cm); with the diameter, use C = πd." },
@@ -466,8 +466,8 @@ export const paper: ExamPaper = {
       markScheme: [
         { point: "Negative correlation", keywords: ["negative"] },
         { point: "In context: the more rain, the fewer visitors (tend to be)", keywords: ["more rain", "fewer visitors", "less visitors", "fewer people", "rainier", "wetter"] },
-        { point: "90 mm is outside the range of the data (0 to about 48 mm) — extrapolation", keywords: ["outside", "beyond", "range", "48", "50", "extrapolat", "no data"] },
-        { point: "The extended line gives a negative / impossible number of visitors (visitors would level off, not go below zero)", keywords: ["below zero", "less than zero", "minus", "impossible", "level off", "can't be negative", "cannot be negative"] },
+        { point: "One valid reason, e.g. 90 mm is outside the range of the data (0 to about 48 mm), so this is extrapolation", keywords: ["outside", "beyond", "range", "48", "50", "extrapolat", "no data"] },
+        { point: "A second, different valid reason, e.g. the extended line gives a negative / impossible number of visitors (visitors would level off, not go below zero), or only 16 days were recorded, or other things such as weekends and holidays also affect visitor numbers", keywords: ["below zero", "less than zero", "minus", "impossible", "level off", "can't be negative", "cannot be negative"] },
       ],
       commonError: "Writing 'it's only an estimate' without saying *why*: 90 mm is outside the data, and the line would go below zero.",
       hints: [
@@ -604,7 +604,7 @@ export const paper: ExamPaper = {
         { point: "Means: Green Leaf 6.5 min, Lotus Bowl 7.8 min", keywords: ["6.5", "7.8"] },
         { point: "Ranges: Green Leaf 10.5 min, Lotus Bowl 2.5 min", keywords: ["10.5", "2.5"] },
         { point: "Comparison in context: Green Leaf is quicker on average, but Lotus Bowl's waits are more consistent (smaller range)", keywords: ["on average", "quicker", "shorter", "consistent", "less spread", "more spread", "varied", "predictable"] },
-        { point: "Chooses Lotus Bowl because all its waits were under 10 minutes (Green Leaf had waits of 11.5 and 13 minutes)", keywords: ["lotus", "under 10", "less than 10", "9 minutes", "11.5", "13", "reliable"] },
+        { point: "Chooses Lotus Bowl with a reason from the data, e.g. all its waits were under 10 minutes (Green Leaf had waits of 11.5 and 13 minutes), or its waits vary much less, so a wait over 10 minutes is unlikely", keywords: ["lotus", "under 10", "less than 10", "9 minutes", "11.5", "13", "reliable"] },
       ],
       commonError: "Choosing the stall with the lower mean without looking at the spread, or quoting numbers without saying what they mean for customers.",
       hints: [
@@ -717,9 +717,9 @@ export const paper: ExamPaper = {
       modelAnswer:
         "(a) An interior angle and its exterior angle lie on a straight line, so they add up to 180°. If the exterior angle is e, then 7.5e + e = 180, so 8.5e = 180 and e = 21.176…°. The exterior angles of any polygon add up to 360°, so n = 360 ÷ 21.176… = 17 sides.\n\n(b) If the interior angle is ke, then ke + e = 180, so e(k + 1) = 180 and e = {{180/(k + 1)}}. The number of sides is n = 360 ÷ e = {{(360(k + 1))/180}} = 2(k + 1).\n\n(c) If k = 3.2, then n = 2 × 4.2 = 8.4. A polygon must have a whole number of sides, so this is impossible.",
       markScheme: [
-        { point: "Uses interior + exterior = 180°: 8.5e = 180, so e = 180 ÷ 8.5 ≈ 21.18°", keywords: ["180", "8.5", "21.2", "21.18"] },
-        { point: "n = 360 ÷ e = 17 sides", keywords: ["17", "360"] },
-        { point: "General case: e = 180 ÷ (k + 1), so n = 360 ÷ e = 2(k + 1)", keywords: ["k + 1", "k+1", "2(k + 1)", "2(k+1)", "2k + 2", "2k+2"] },
+        { point: "Uses interior + exterior = 180°: 8.5e = 180, so e = 180 ÷ 8.5 ≈ 21.18° (or another correct equation, e.g. 180(n − 2) = 7.5 × 360, or puts k = 7.5 into 2(k + 1))", keywords: ["180", "8.5", "21.2", "21.18"] },
+        { point: "Gets 17 sides, e.g. n = 360 ÷ e = 17", keywords: ["17", "360"] },
+        { point: "General case: e = 180 ÷ (k + 1), so n = 360 ÷ e = 2(k + 1) (or 180(n − 2) = 360k, so n = 2k + 2 = 2(k + 1))", keywords: ["k + 1", "k+1", "2(k + 1)", "2(k+1)", "2k + 2", "2k+2"] },
         { point: "k = 3.2 gives n = 8.4, which is not a whole number, so it is impossible", keywords: ["8.4", "whole number", "not an integer", "integer"] },
       ],
       commonError: "Rounding e to 21.2° and getting 16.98 sides. Keep the full calculator value (in fact e = {{360/17}}°).",
@@ -768,14 +768,14 @@ export const paper: ExamPaper = {
       guideRef: "semicircles-quarter-circles",
       difficulty: "challenge",
       question:
-        "A standard running track has two straights, each 84.39 m long, joined by two semicircular bends. Along the inside edge of lane 1, each bend has radius 36.5 m. Each lane is 1.22 m wide.\n\n(a) Work out how much further it is to run one lap along the inside edge of lane 2 than along the inside edge of lane 1. Give your answer to 2 decimal places.\n\n(b) Explain why your answer to (a) would be exactly the same on a track with longer straights or bigger bends.",
+        "A standard running track has two straights, each 84.39 m long, joined by two semicircular bends. Along the inside edge of lane 1, each bend has radius 36.5 m. Each lane is 1.22 m wide.\n\n(a) Work out how much further it is to run one lap along the inside edge of lane 2 than along the inside edge of lane 1. Use the π button on your calculator and give your answer to 2 decimal places.\n\n(b) Explain why your answer to (a) would be exactly the same on a track with longer straights or bigger bends.",
       diagram: RUNNING_TRACK,
       marks: 4,
       modelAnswer:
         "(a) The straights are the same length in both lanes, so the difference comes only from the bends. The two semicircles together make one full circle. Lane 1: 2π × 36.5 = 229.336… m. Lane 2: the radius is 36.5 + 1.22 = 37.72 m, so 2π × 37.72 = 237.001… m. Difference = 237.001… − 229.336… = 7.665… = 7.67 m (2 d.p.). (The full laps are 398.12 m and 405.78 m.)\n\n(b) For any bend radius r, the extra distance is 2π(r + 1.22) − 2πr = 2πr + 2π × 1.22 − 2πr = 2π × 1.22. The r cancels, and the straights are equal in both lanes, so the difference is always 2π × 1.22 ≈ 7.67 m. It depends only on the lane width. This is why one-lap races use staggered starts: each lane further out starts further round the track, so that everyone runs the same distance.",
       markScheme: [
         { point: "Straights are the same in both lanes, so only the bends matter (two semicircles make a full circle)", keywords: ["straight", "same", "full circle", "two semicircles", "bends"] },
-        { point: "Lane 2 bend radius 36.5 + 1.22 = 37.72 m (or lap lengths 398.12 m and 405.78 m)", keywords: ["37.72", "398.1", "405.7", "405.8"] },
+        { point: "Lane 2's bend radius is 1.22 m bigger: 36.5 + 1.22 = 37.72 m (or r + 1.22, or lap lengths 398.12 m and 405.78 m)", keywords: ["37.72", "398.1", "405.7", "405.8"] },
         { point: "Difference = 2π × 1.22 = 7.67 m", keywords: ["7.67", "2π", "2 x π", "2pi", "1.22"] },
         { point: "The radius cancels: 2π(r + 1.22) − 2πr = 2π × 1.22, so the answer depends only on the lane width", keywords: ["cancel", "doesn't depend", "does not depend", "r + 1.22", "only on the width", "lane width"] },
       ],

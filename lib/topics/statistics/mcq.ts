@@ -97,7 +97,7 @@ export const mcqPapers: Paper[] = [
           "25",
         ],
         answerIndex: 1,
-        explanation: "The ★ cell needs a number that is even AND not a multiple of 3. 14 is even, and 14 ÷ 3 is not a whole number, so it fits. 12 is even but *is* a multiple of 3; 21 is a multiple of 3 and odd; 25 is not a multiple of 3 but is odd — each of these matches only one of the two conditions.",
+        explanation: "The ★ cell needs a number that is even AND not a multiple of 3. 14 is even, and 14 ÷ 3 is not a whole number, so it fits. 12 is even but *is* a multiple of 3, and 25 is not a multiple of 3 but is odd, so each of those meets only one of the two conditions. 21 is odd *and* a multiple of 3, so it meets neither.",
         difficulty: "warmup",
         guideRef: "venn-carroll",
         hints: [
@@ -1012,7 +1012,7 @@ export const mcqPapers: Paper[] = [
           "Nothing — a line of best fit should always join the first and last points",
           "A line of best fit must always pass through (0, 0)",
           "The line should be curved so that it passes through every point",
-          "A line of best fit should follow the overall trend, with points roughly balanced on either side — it needn't pass through any particular point",
+          "A line of best fit should follow the overall trend, with points roughly balanced on either side — it needn't pass through any particular data point",
         ],
         answerIndex: 3,
         explanation: "The first and last points might be unusual, so joining them can give a line that misses the trend of all the others. A line of best fit is a straight line that follows the overall pattern, with about as many points above it as below. It doesn't have to pass through (0, 0), and a wiggly curve through every point would follow random variation rather than the trend.",

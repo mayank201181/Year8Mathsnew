@@ -323,7 +323,7 @@ export const mcqPapers: Paper[] = [
         options: ["30", "26", "24", "27"],
         answerIndex: 2,
         explanation:
-          "Check every ingredient. Flour: 750 ÷ 200 = 3.75 batches (30 people). Eggs: 10 ÷ 3 ≈ 3.33 batches (about 26 people). Milk: 1500 ÷ 500 = 3 batches (24 people). The milk runs out first, so 24 people — which needs 600 g flour, 9 eggs and 1500 ml milk. 30 only checks the flour; the ingredient that runs out first sets the limit.",
+          "Check every ingredient. Flour: 750 ÷ 200 = 3.75 batches (30 people). Eggs: 10 ÷ 3 ≈ 3.33 batches (enough for only 26 people). Milk: 1500 ÷ 500 = 3 batches (24 people). The milk runs out first, so 24 people — which needs 600 g flour, 9 eggs and 1500 ml milk. 30 only checks the flour; the ingredient that runs out first sets the limit.",
         difficulty: "challenge",
         guideRef: "recipes-and-currency",
         hints: [
@@ -773,7 +773,7 @@ export const mcqPapers: Paper[] = [
         options: ["8.5 m", "17.5 m", "0.7 m", "175 m"],
         answerIndex: 1,
         explanation:
-          "Each centimetre stands for 5 m, so 3.5 cm stands for 3.5 × 5 = 17.5 m. 0.7 m divides by 5 instead of multiplying — the real garden must be bigger than the drawing. 8.5 m adds 5 instead of multiplying.",
+          "Each centimetre stands for 5 m, so 3.5 cm stands for 3.5 × 5 = 17.5 m. 0.7 m divides by 5 instead of multiplying — but each whole centimetre on the drawing stands for 5 m, so the garden must be wider than 5 m. 8.5 m adds 5 instead of multiplying.",
         difficulty: "warmup",
         guideRef: "scale-and-maps",
         hints: ["Each 1 cm is 5 m. How many centimetres are there?"],
@@ -1814,7 +1814,7 @@ export const mcqPapers: Paper[] = [
         options: ["38", "56", "40", "48"],
         answerIndex: 1,
         explanation:
-          "To go from 5 to 35, multiply by 7. Multiply the second part by 7 as well: 8 × 7 = 56. 38 comes from adding 30 to both parts (5 + 30 = 35, so 8 + 30 = 38) — adding the same number never produces an equivalent ratio. 40 multiplies 5 by 8 instead of scaling by 7, and 48 uses 6 instead of 7.",
+          "To go from 5 to 35, multiply by 7. Multiply the second part by 7 as well: 8 × 7 = 56. 38 comes from adding 30 to both parts (5 + 30 = 35, so 8 + 30 = 38) — adding the same number to both parts changes the ratio (unless the two parts were equal to start with). 40 multiplies 5 by 8 instead of scaling by 7, and 48 uses 6 instead of 7.",
         difficulty: "warmup",
         guideRef: "ratio-basics",
         hints: ["What number do you multiply 5 by to get 35?"],

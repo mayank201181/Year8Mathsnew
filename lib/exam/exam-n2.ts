@@ -36,7 +36,7 @@ export const paper: ExamPaper = {
         { spec: { type: "number", value: 3 }, feedback: "The cube root of −125 is −5, not 5. Cube roots of negative numbers are negative, because (−5)³ = −125." },
         { spec: { type: "number", value: -2.625 }, feedback: "You subtracted first and then divided the whole thing by 8. Division comes before subtraction." },
       ],
-      commonError: "Thinking a negative number has no cube root. That is only true for square roots — (−5)³ = −125.",
+      commonError: "Thinking a negative number has no cube root. That is true of square roots but not of cube roots: (−5)³ = −125.",
       strategy: "Use the inverse",
     },
     {
@@ -484,7 +484,7 @@ export const paper: ExamPaper = {
       guideRef: "rotation",
       difficulty: "core",
       question:
-        "On the grid, P is the point (2, 5) and C is the point (4, 1).\n\nP is rotated 90° clockwise about C. Find the coordinates of the image of P.",
+        "On the grid, P is the point (2, 5) and C is the point (4, 1).\n\nP is rotated 90° clockwise about C. Find the coordinates of the image of P. (Type just the coordinates, like (3, 4).)",
       diagram: `<svg viewBox="0 0 290 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coordinate grid from x = −1 to 9 and y = −2 to 7 showing the point P at (2, 5) and the point C at (4, 1)"><rect x="0" y="0" width="290" height="260" fill="#ffffff"/><path d="M26 28V244M74 28V244M98 28V244M122 28V244M146 28V244M170 28V244M194 28V244M218 28V244M242 28V244M266 28V244M26 28H266M26 52H266M26 76H266M26 100H266M26 124H266M26 148H266M26 172H266M26 220H266M26 244H266" stroke="#cbd5e1" stroke-width="1" fill="none"/><line x1="26" y1="196" x2="274" y2="196" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="250" x2="50" y2="22" stroke="#1f2937" stroke-width="1.5"/><text x="280" y="200" font-size="13" font-family="sans-serif" fill="#1f2937">x</text><text x="56" y="20" font-size="13" font-family="sans-serif" fill="#1f2937">y</text><text x="44" y="210" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">O</text><text x="98" y="210" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">2</text><text x="146" y="210" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">4</text><text x="194" y="210" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">6</text><text x="242" y="210" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="middle">8</text><text x="44" y="152" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">2</text><text x="44" y="104" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">4</text><text x="44" y="56" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">6</text><text x="44" y="248" font-size="11" font-family="sans-serif" fill="#334155" text-anchor="end">−2</text><circle cx="98" cy="76" r="4" fill="#4338ca"/><text x="106" y="70" font-size="14" font-family="sans-serif" fill="#1f2937" font-weight="bold">P</text><circle cx="146" cy="172" r="4" fill="#b45309"/><text x="154" y="166" font-size="14" font-family="sans-serif" fill="#1f2937" font-weight="bold">C</text></svg>`,
       answer: { type: "list", values: [8, 3], ordered: true, display: "(8, 3)" },
       hints: [
@@ -559,8 +559,8 @@ export const paper: ExamPaper = {
       markScheme: [
         { point: "Angle PQR = 64° with the reason: alternate angles (AB parallel to CD)", keywords: ["alternate", "z angle", "parallel"] },
         { point: "Angle PRQ = 64° with the reason: base angles of an isosceles triangle are equal", keywords: ["isosceles", "base angles", "pq = pr", "equal sides"] },
-        { point: "x = 52° with the reason: angles in a triangle add up to 180°", keywords: ["52", "triangle", "180"] },
-        { point: "y = 116° with the reason: angles on a straight line add up to 180° (or exterior angle = 52° + 64°)", keywords: ["116", "straight line", "exterior angle"] },
+        { point: "x = 52° with a correct reason: angles in a triangle add up to 180° (or angles on a straight line at P)", keywords: ["52", "triangle", "180"] },
+        { point: "y = 116° with a correct reason: angles on a straight line add up to 180° (or exterior angle = 52° + 64°, or alternate angles: y = angle APR = 64° + 52°)", keywords: ["116", "straight line", "exterior angle"] },
       ],
       hints: [
         "Look for a Z-shape between the parallel lines that contains the 64° angle.",
@@ -632,7 +632,7 @@ export const paper: ExamPaper = {
         "(a) The vertical axis starts at 380 instead of 0, so the bars only show the part of the sales above 380. The old bar shows 20 cups' worth of height and the new bar shows 60, so the new bar looks three times as tall. In fact sales went from 400 to 440 cups a week. Tripling would mean 3 × 400 = 1200 cups.\n\n(b) The increase is 440 − 400 = 40 cups. As a percentage of the original: {{40/400}} = {{1/10}} = 10%.",
       markScheme: [
         { point: "The vertical axis does not start at zero (it starts at 380)", keywords: ["zero", "380", "axis", "start", "truncated", "cut off"] },
-        { point: "So bar heights are not in proportion: the new bar looks 3 times as tall, but 440 is nowhere near 3 × 400 = 1200", keywords: ["three times", "3 times", "1200", "taller", "height", "proportion", "not triple"] },
+        { point: "So the bars exaggerate the increase (their heights are not in proportion), e.g. the new bar looks 3 times as tall, but 440 is nowhere near 3 × 400 = 1200", keywords: ["three times", "3 times", "1200", "taller", "height", "proportion", "not triple"] },
         { point: "Actual increase: 40 cups out of 400, which is 10%", keywords: ["10%", "10 percent", "40/400", "1/10"] },
       ],
       hints: [
@@ -705,7 +705,7 @@ export const paper: ExamPaper = {
       guideRef: "gradient-intercept",
       difficulty: "challenge",
       question:
-        "The diagram shows the lines y = 2x + 1 and y = 7 − x. They cross at the point P. The two lines and the y-axis enclose the shaded triangle.\n\nWork out the area of the shaded triangle.",
+        "The diagram shows the lines y = 2x + 1 and y = 7 − x. They cross at the point P. The two lines and the y-axis enclose the shaded triangle.\n\nWork out the area of the shaded triangle in square units. (Type just the number.)",
       diagram: `<svg viewBox="0 0 270 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Axes with the lines y = 2x + 1 and y = 7 − x crossing at P. The triangle between the two lines and the y-axis is shaded"><rect x="0" y="0" width="270" height="300" fill="#ffffff"/><polygon points="50,240 50,60 110,120" fill="#fde68a" stroke="none"/><line x1="20" y1="270" x2="252" y2="270" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="295" x2="50" y2="20" stroke="#1f2937" stroke-width="1.5"/><text x="258" y="274" font-size="13" font-family="sans-serif" fill="#1f2937">x</text><text x="56" y="18" font-size="13" font-family="sans-serif" fill="#1f2937">y</text><text x="42" y="286" font-size="12" font-family="sans-serif" fill="#334155" text-anchor="end">O</text><line x1="35" y1="270" x2="155" y2="30" stroke="#4338ca" stroke-width="2"/><line x1="35" y1="45" x2="230" y2="240" stroke="#b45309" stroke-width="2"/><circle cx="110" cy="120" r="3.5" fill="#1f2937"/><text x="118" y="114" font-size="14" font-family="sans-serif" fill="#1f2937" font-weight="bold">P</text><text x="162" y="40" font-size="13" font-family="sans-serif" fill="#4338ca">y = 2x + 1</text><text x="182" y="246" font-size="13" font-family="sans-serif" fill="#b45309" text-anchor="end">y = 7 − x</text></svg>`,
       answer: { type: "number", value: 6, display: "6 square units" },
       hints: [

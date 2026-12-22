@@ -402,14 +402,14 @@ const paper1: Paper = {
         "Ethan wants to know whether 179 is prime. He says he must try dividing 179 by every whole number from 2 up to 178.\n\nExplain why he only needs to test the primes 2, 3, 5, 7, 11 and 13. Then decide whether 179 is prime, showing your checks.",
       marks: 3,
       modelAnswer:
-        "**Only primes:** if a composite number such as 6 divided 179, then its prime factors (2 and 3) would divide 179 too. So if no prime divides 179, no composite number can either.\n\n**Only up to 13:** factors come in pairs that multiply to 179. In each pair, one factor is at most {{sqrt(179)}}, which is between 13 and 14 because {{13^2 = 169}} and {{14^2 = 196}}. So if 179 had a factor pair, testing up to 13 would find the smaller factor.\n\n**The checks:** 179 is odd (not 2); its digit sum is 17 (not 3); it ends in 9 (not 5); 179 = 7 × 25 + 4, 179 = 11 × 16 + 3 and 179 = 13 × 13 + 10. None of them divides exactly, so **179 is prime**.",
+        "**Only primes:** if a composite number such as 6 divided 179, then its prime factors (2 and 3) would divide 179 too. So if no prime divides 179, no composite number can either.\n\n**Only up to 13:** factors come in pairs that multiply to 179. In each pair, one factor is at most {{sqrt(179)}}, which is between 13 and 14 because {{13^2 = 169}} and {{14^2 = 196}}. So if 179 had any factor pair besides 1 × 179, testing up to 13 would find the smaller factor (or a prime that divides it).\n\n**The checks:** 179 is odd (not 2); its digit sum is 17 (not 3); it ends in 9 (not 5); 179 = 7 × 25 + 4, 179 = 11 × 16 + 3 and 179 = 13 × 13 + 10. None of them divides exactly, so **179 is prime**.",
       markScheme: [
         {
           point: "Explains why composite divisors needn't be tested: their prime factors would already divide the number",
           keywords: ["prime factors", "composite", "already", "would divide", "made of primes"],
         },
         {
-          point: "Explains stopping at 13: one factor in every pair is at most the square root, and 13² = 169 < 179 < 196 = 14²",
+          point: "Explains stopping at 13: in every factor pair one factor is at most √179, which is between 13 and 14 (or: the next prime is 17, and 17² = 289 is already bigger than 179)",
           keywords: ["square root", "sqrt", "169", "196", "pair", "14"],
         },
         {
@@ -591,7 +591,7 @@ const paper1: Paper = {
         "216 bags is impossible: with only 54 pencils she can't put even one pencil in each of 216 bags. The number of bags must divide **both** 54 and 72 exactly, so that the pencils and erasers share out with none left over. That makes it a common **factor**, and 'as many as possible' means the HCF, not the LCM.\n\n{{54 = 2 * 3^3}} and {{72 = 2^3 * 3^2}}, so HCF = {{2 * 3^2 = 18}}.\n\nShe can make **18 bags**, each with 54 ÷ 18 = **3 pencils** and 72 ÷ 18 = **4 erasers**.",
       markScheme: [
         {
-          point: "Explains why the LCM is wrong: the number of bags must be a common factor of 54 and 72 (and 216 bags is more than the number of pencils)",
+          point: "Explains why 216 is wrong: the number of bags must be a common factor of 54 and 72, not a multiple (or: 54 pencils can't be shared between 216 bags)",
           keywords: ["factor", "divide", "hcf", "too many", "more than 54", "only 54"],
         },
         { point: "Finds HCF(54, 72) = 18 bags", keywords: ["18"] },
@@ -717,7 +717,7 @@ const paper1: Paper = {
         { point: "Ending in 0 means being a multiple of 10, which needs a prime factor of 5", keywords: ["multiple of 10", "10", "factor of 5", "5"] },
         { point: "Powers of 6 are {{2^n * 3^n}}: their only prime factors are 2 and 3", keywords: ["2 and 3", "only 2", "2^n", "3^n", "only primes"] },
         {
-          point: "Uses uniqueness of prime factorisation to conclude that 5 can never appear, so no power of 6 ends in 0",
+          point: "Concludes that 5 can never be a factor of a power of 6 (its one and only prime factorisation has just 2s and 3s), so no power of 6 ends in 0",
           keywords: ["unique", "only one", "one way", "never", "no 5"],
         },
       ],
@@ -1131,7 +1131,7 @@ const paper2: Paper = {
           keywords: ["4 and 6", "12", "24", "6 and 8", "too big"],
         },
         {
-          point: "Explains that it works exactly when HCF = 1 (no common prime factors), using HCF × LCM = product",
+          point: "Explains that it works exactly when the HCF is 1, with a reason: HCF × LCM = product, or no shared prime factor gets counted twice",
           keywords: ["hcf = 1", "hcf is 1", "no common", "share no", "product ÷ hcf", "hcf × lcm"],
         },
       ],
@@ -1272,12 +1272,12 @@ const paper2: Paper = {
         "Factors come in pairs that multiply to the number. Three is odd, so one factor must pair with itself. That means the number is a square, say {{n = m^2}} with m bigger than 1, and its factors include 1, m and {{m^2}}. These are already three different factors, so there can be no others.\n\nAny factor of m is also a factor of n. If m had a factor other than 1 and m (say m = 6, with factor 2), that would be a fourth factor of n. So m has no factors except 1 and itself: **m is prime**.\n\nSo n is the square of a prime.",
       markScheme: [
         {
-          point: "Uses factor pairs: an odd number of factors means one factor pairs with itself, so n is a square",
+          point: "Shows n is a square: an odd number of factors means one factor pairs with itself (or starts from the rule (a + 1)(b + 1)… = 3)",
           keywords: ["pair", "itself", "odd", "square"],
         },
-        { point: "Identifies the three factors as 1, m and m² (where n = m²)", keywords: ["1, m", "m^2", "m²", "three factors", "1, p"] },
+        { point: "Identifies the three factors as 1, m and m², where n = m² (or says 3 is prime, so there is only one bracket and n is a power of one prime)", keywords: ["1, m", "m^2", "m²", "three factors", "1, p"] },
         {
-          point: "Argues that m must be prime, because any other factor of m would be an extra factor of n (or uses (a + 1)(b + 1)… = 3 with 3 prime)",
+          point: "Argues that m must be prime, because any other factor of m would be an extra factor of n (or gets a + 1 = 3, so a = 2 and n = p² with p prime)",
           keywords: ["prime", "extra factor", "fourth factor", "a + 1 = 3", "a+1=3", "only one bracket", "more than three"],
         },
       ],
@@ -1617,7 +1617,7 @@ const challenge: Question[] = [
     modelAnswer:
       "1. 30031 ÷ 59 = 509, so 30031 = 59 × 509. It has factors other than 1 and itself, so it is **not prime**, and Jun's claim is false.\n\n2. 30030 = 2 × 3 × 5 × 7 × 11 × 13 is a multiple of each of these primes. So 30031 is 1 more than a multiple of each of them: dividing 30031 by any of them leaves remainder 1. None of them divides it exactly.\n\n3. 30031 still has prime factors (here 59 and 509), and by part 2 they are *not* on the list 2, 3, 5, 7, 11, 13. So 'product plus one' isn't always prime, but its prime factors are always **new primes** that weren't on the list. Whatever finite list of primes you start with, this finds a prime missing from it. So no list can contain every prime, and there is no largest prime: the primes go on for ever.",
     markScheme: [
-      { point: "Shows 30031 = 59 × 509, so it is not prime", keywords: ["509", "59 × 509", "59 x 509", "not prime", "composite"] },
+      { point: "Shows 30031 is not prime: 59 divides it, so it has a factor other than 1 and itself (30031 = 59 × 509)", keywords: ["509", "59 × 509", "59 x 509", "not prime", "composite"] },
       {
         point: "Explains that dividing 30031 by any of 2, 3, 5, 7, 11, 13 leaves remainder 1 (because 30030 is a multiple of each)",
         keywords: ["remainder 1", "remainder of 1", "30030", "one more", "1 more", "leaves 1"],
@@ -1652,18 +1652,18 @@ const challenge: Question[] = [
       "First, {{p^2 - 1 = (p - 1)(p + 1)}}, because {{(p - 1)(p + 1) = p^2 + p - p - 1}}.\n\n**A factor of 3:** of any three consecutive whole numbers p − 1, p, p + 1, one is a multiple of 3. It isn't p, because p is a prime bigger than 3. So p − 1 or p + 1 is a multiple of 3.\n\n**A factor of 8:** p is odd (it is a prime bigger than 2), so p − 1 and p + 1 are both even. They are consecutive even numbers, so one of them is a multiple of 4. Their product therefore contains 2 × 4 = 8.\n\n**Putting it together:** (p − 1)(p + 1) is a multiple of 3 and a multiple of 8. Since 3 and 8 have no common factor, it is a multiple of 3 × 8 = 24.",
     markScheme: [
       {
-        point: "Rewrites p² − 1 as (p − 1)(p + 1)",
+        point: "Rewrites p² − 1 as (p − 1)(p + 1) (or: shows that p must be 1 more or 1 less than a multiple of 6, so p = 6m ± 1)",
         keywords: ["(p - 1)(p + 1)", "(p-1)(p+1)", "(p − 1)(p + 1)", "p - 1", "p − 1"],
       },
       {
-        point: "Multiple of 3: one of the three consecutive numbers p − 1, p, p + 1 is a multiple of 3, and it can't be p",
+        point: "Multiple of 3: one of the three consecutive numbers p − 1, p, p + 1 is a multiple of 3, and it can't be p (or: expands to p² − 1 = 12m(3m ± 1))",
         keywords: ["consecutive", "multiple of 3", "three", "not p"],
       },
       {
-        point: "Multiple of 8: p − 1 and p + 1 are consecutive even numbers, one of them a multiple of 4, so the product has a factor of 8",
+        point: "Multiple of 8: p − 1 and p + 1 are consecutive even numbers, one of them a multiple of 4, so the product has a factor of 8 (or: shows that m or 3m ± 1 must be even)",
         keywords: ["even", "multiple of 4", "2 × 4", "consecutive even", "8"],
       },
-      { point: "Combines: 3 and 8 share no factor, so the product is a multiple of 24", keywords: ["24", "3 × 8", "no common factor", "coprime", "hcf"] },
+      { point: "Combines: 3 and 8 share no factor, so the product is a multiple of 24 (or: 12 × an even number is a multiple of 24)", keywords: ["24", "3 × 8", "no common factor", "coprime", "hcf"] },
     ],
     solutions: [
       {

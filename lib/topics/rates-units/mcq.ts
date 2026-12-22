@@ -71,7 +71,7 @@ export const mcqPapers: Paper[] = [
         options: ["12.5 km", "32 km", "23 km", "160 km"],
         answerIndex: 1,
         explanation:
-          "20 miles is 4 lots of 5 miles, so it is about 4 lots of 8 km: 4 × 8 = 32 km. 23 km comes from *adding* 3 (because 5 + 3 = 8) — conversions multiply, they don't add. 12.5 km goes the wrong way: a kilometre is shorter than a mile, so you need *more* kilometres than miles.",
+          "20 miles is 4 lots of 5 miles, so it is about 4 lots of 8 km: 4 × 8 = 32 km. 23 km comes from *adding* 3 (because 5 + 3 = 8) — but miles and kilometres are in direct proportion, so you multiply, you don't add. 12.5 km goes the wrong way: a kilometre is shorter than a mile, so you need *more* kilometres than miles.",
         difficulty: "warmup",
         guideRef: "imperial-units",
         hints: ["How many lots of 5 miles are in 20 miles?"],
@@ -182,7 +182,7 @@ export const mcqPapers: Paper[] = [
         options: ["16 miles", "6.25 miles", "8.4 miles", "0.16 miles"],
         answerIndex: 1,
         explanation:
-          "A mile is longer than a kilometre, so the number of miles must be *smaller* than 10. Miles = 10 ÷ 1.6 = 6.25 miles. 16 miles multiplies by 1.6, which goes the wrong way. 8.4 miles subtracts 1.6 — conversions multiply or divide; they never add or subtract.",
+          "A mile is longer than a kilometre, so the number of miles must be *smaller* than 10. Miles = 10 ÷ 1.6 = 6.25 miles. 16 miles multiplies by 1.6, which goes the wrong way. 8.4 miles subtracts 1.6 — but miles and kilometres are in direct proportion, so you multiply or divide; you never add or subtract.",
         difficulty: "core",
         guideRef: "imperial-units",
         hints: [
@@ -354,7 +354,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Density = mass ÷ volume = 1930 ÷ 150 ≈ 12.9 g/cm³, well below 19.3 g/cm³, so a lighter metal has been mixed in. Another route: 1930 g of pure gold would fill only 1930 ÷ 19.3 = 100 cm³, not 150 cm³. 'Mass is 100 × 19.3' says nothing about the material — anything can have a mass of 1930 g. The 2895 g calculation is right, but it shows the crown is *lighter* than the same volume of gold, so it is less dense, not more. Shape doesn't matter: density depends only on the material. (Archimedes is said to have solved exactly this puzzle.)",
+          "Density = mass ÷ volume = 1930 ÷ 150 ≈ 12.9 g/cm³, well below 19.3 g/cm³, so a less dense metal has been mixed in. Another route: 1930 g of pure gold would fill only 1930 ÷ 19.3 = 100 cm³, not 150 cm³. 'Mass is 100 × 19.3' says nothing about the material — anything can have a mass of 1930 g. The 2895 g calculation is right, but it shows the crown is *lighter* than the same volume of gold, so it is less dense, not more. Shape doesn't matter: density depends only on the material. (Archimedes is said to have solved exactly this puzzle.)",
         difficulty: "core",
         guideRef: "density-and-rates",
         hints: [
@@ -546,7 +546,7 @@ export const mcqPapers: Paper[] = [
         options: ["5 h 45 min", "18 h 15 min", "6 h 45 min", "4 h 45 min"],
         answerIndex: 0,
         explanation:
-          "Count on: 22:50 → 23:00 is 10 min, 23:00 → 04:00 is 5 h (1 h to midnight, then 4 h more), 04:00 → 04:35 is 35 min. Total: 5 h 45 min. 18 h 15 min is the time from 04:35 to 22:50 — the subtraction done the wrong way round. 6 h 45 min counts 22:00 → 04:00 as six hours *and* adds the 10 minutes, so those 10 minutes are counted twice.",
+          "Count on: 22:50 → 23:00 is 10 min, 23:00 → 04:00 is 5 h (1 h to midnight, then 4 h more), 04:00 → 04:35 is 35 min. Total: 5 h 45 min. 18 h 15 min is the time from 04:35 to 22:50 — the subtraction done the wrong way round. 6 h 45 min counts 22:00 → 04:00 as six hours, then adds the 10 and 35 minutes as well. But the coach did not leave until 22:50, so that is a whole hour too long.",
         difficulty: "core",
         guideRef: "time",
         hints: [
@@ -1209,7 +1209,7 @@ export const mcqPapers: Paper[] = [
         options: ["96.8 kg", "41.8 kg", "20 kg", "46.2 kg"],
         answerIndex: 2,
         explanation:
-          "A kilogram is about 2.2 lb, so there are fewer kilograms than pounds: 44 ÷ 2.2 = 20 kg. 96.8 kg multiplies by 2.2, converting the wrong way. 41.8 kg subtracts 2.2 — conversions multiply or divide; they never add or subtract.",
+          "A kilogram is about 2.2 lb, so there are fewer kilograms than pounds: 44 ÷ 2.2 = 20 kg. 96.8 kg multiplies by 2.2, converting the wrong way. 41.8 kg subtracts 2.2 — but pounds and kilograms are in direct proportion, so you multiply or divide; you never add or subtract.",
         difficulty: "core",
         guideRef: "imperial-units",
         hints: [
@@ -1299,7 +1299,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Convert all four into km/h. Cheetah: 30 × 3.6 = 108 km/h. Train: 1.5 × 60 = 90 km/h. Scooter: 400 ÷ 20 = 20 m/s = 72 km/h. So the cheetah is the fastest. The car is tempting because 100 is the biggest number, but you can only compare speeds in the same units.",
+          "Convert all four into km/h. Cheetah: 30 × 3.6 = 108 km/h. Train: 1.5 × 60 = 90 km/h. Scooter: 400 ÷ 20 = 20 m/s = 72 km/h. So the cheetah is the fastest. The car is tempting because its speed has the biggest number (100), but you can only compare speeds in the same units.",
         difficulty: "core",
         guideRef: "speed",
         hints: [
@@ -1504,7 +1504,7 @@ export const mcqPapers: Paper[] = [
         options: ["16.5 litres", "2.7 litres", "45 litres", "54 litres"],
         answerIndex: 3,
         explanation:
-          "Each gallon is about 4.5 litres, so 12 gallons ≈ 12 × 4.5 = 54 litres (12 × 4 = 48, plus half of 12 is 6). 16.5 litres adds 12 + 4.5, but unit conversions multiply rather than add. 2.7 litres divides 12 by 4.5, going the wrong way — a litre is smaller than a gallon, so the number of litres must be bigger.",
+          "Each gallon is about 4.5 litres, so 12 gallons ≈ 12 × 4.5 = 54 litres (12 × 4 = 48, plus half of 12 is 6). 16.5 litres adds 12 + 4.5, but every gallon is about 4.5 litres, so you multiply, not add. 2.7 litres divides 12 by 4.5, going the wrong way — a litre is smaller than a gallon, so the number of litres must be bigger.",
         difficulty: "warmup",
         guideRef: "imperial-units",
         hints: ["A litre is smaller than a gallon, so should the number of litres be bigger or smaller than 12?"],
@@ -1623,7 +1623,7 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Work backwards from 01:20 to midnight (00:00) first.",
           "01:20 to 00:00 uses up 1 h 20 min of the 3 h 45 min voyage. How much time is left?",
-          "Count back the remaining 2 h 25 min from 24:00 (midnight).",
+          "Count back the remaining 2 h 25 min from midnight. (To subtract, think of 00:00 as 24:00.)",
         ],
         strategy: "Work backwards",
       },
@@ -2111,7 +2111,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "rates-units-m6-q17",
         question:
-          "A sharp thumbtack presses onto a noticeboard with a pressure of 2.5 N/cm². What is this pressure in pascals (N/m²)?",
+          "Someone standing in trainers presses on the floor with a pressure of 2.5 N/cm². What is this pressure in pascals (N/m²)?",
         options: ["250 Pa", "0.00025 Pa", "2500 Pa", "25,000 Pa"],
         answerIndex: 3,
         explanation:

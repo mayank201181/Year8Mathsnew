@@ -66,7 +66,7 @@ export const morePapers: Paper[] = [
         answer: { type: "number", value: 6 },
         traps: [
           { spec: { type: "number", value: 7 }, feedback: "A time of 14.5 s is not *under* 14.5 s, so that runner just misses out." },
-          { spec: { type: "number", value: 9 }, feedback: "9 runners were slower. In a race the *smaller* time is better, so count the times below 14.5 s." },
+          { spec: { type: "number", value: 9 }, feedback: "9 is the number who *miss* the final (14.5 s or slower). In a race the *smaller* time is better, so count the times below 14.5 s." },
         ],
         solution: [
           "Use the key: 13 | 2 is 13.2 s, 14 | 4 is 14.4 s, and so on.",
@@ -157,12 +157,12 @@ export const morePapers: Paper[] = [
           "**Reason 1: who he asks.** Everyone he asks is already queuing for noodles, so they probably like noodles more than a typical pupil. Pupils who eat at other stalls, bring food from home, or are not there on Monday have no chance of being asked, so the sample does not represent the school.\n\n**Reason 2: the question.** \"You'd love another noodle stall, wouldn't you?\" is a **leading question**. It pushes people towards saying yes. (Also, 20 pupils on one day is a small sample.)\n\n**Better method.** Number every pupil on the school register and use a random number generator to choose a larger random sample, say 60 pupils from all year groups. Ask a neutral question such as \"Would you use a new vegetarian noodle stall? Yes / No / Not sure\".",
         markScheme: [
           {
-            point: "Sample is not representative: only pupils already in the noodle queue, in one place, on one day",
+            point: "One valid reason, e.g. everyone he asks is already in the noodle queue, so the sample does not represent the whole school",
             keywords: ["noodle", "queue", "already", "like noodles", "not representative", "one day", "monday", "same place"],
           },
-          { point: "The question is leading (or: 20 pupils is a small sample)", keywords: ["leading", "wouldn't you", "pushes", "biased question", "small", "only 20"] },
+          { point: "A second, different reason, e.g. the question is leading, he asks on only one day, or 20 pupils is a small sample", keywords: ["leading", "wouldn't you", "pushes", "biased question", "small", "only 20"] },
           {
-            point: "Better method: a random sample from the whole school (e.g. from the register), larger, with a neutral question",
+            point: "Better method, e.g. a random sample from the whole school (such as from the register). A larger sample or a neutral question also helps, but is not needed for this mark",
             keywords: ["random", "whole school", "register", "list", "larger", "neutral", "every pupil"],
           },
         ],
@@ -391,7 +391,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Says she is not right: correlation does not prove causation", keywords: ["not right", "no", "causation", "does not mean", "doesn't mean", "not cause", "correlation"] },
           { point: "Names a third variable, such as rain or wet weather, that affects both", keywords: ["rain", "weather", "wet", "storm", "third", "monsoon"] },
-          { point: "Explains that stopping umbrella sales would not reduce the delays", keywords: ["still", "would not", "won't", "stop selling", "not reduce", "same delays"] },
+          { point: "Explains how the third variable affects both (e.g. on rainy days more people buy umbrellas and trains are delayed more), or says that stopping umbrella sales would not reduce the delays", keywords: ["still", "would not", "won't", "stop selling", "not reduce", "same delays"] },
         ],
         commonError: "Treating correlation as proof of cause and effect.",
         difficulty: "core",
@@ -620,7 +620,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "statistics-p4-q04",
         question:
-          "Here are the times, in seconds, that 12 members of a Rubik's cube club took to solve a cube:\n\n    38, 52, 41, 47, 35, 60, 44, 49, 53, 41, 39, 58\n\nWei Ling draws an ordered stem-and-leaf diagram with the key 4 | 7 means 47 seconds. Write down the leaves in the row for stem 4, in order.",
+          "Here are the times, in seconds, that 12 members of a Rubik's cube club took to solve a cube:\n\n    38, 52, 41, 47, 35, 60, 44, 49, 53, 41, 39, 58\n\nWei Ling draws an ordered stem-and-leaf diagram with the key 4 | 7 means 47 seconds. Write down the leaves in the row for stem 4, in order, with a space or a comma between them.",
         answer: { type: "list", values: [1, 1, 4, 7, 9], ordered: true, display: "1 1 4 7 9" },
         traps: [
           {
@@ -915,7 +915,7 @@ export const morePapers: Paper[] = [
           "Wei Ling measures the heights of 30 pupils to the nearest centimetre. The shortest is 138 cm and the tallest is 181 cm. She plans this grouped frequency table:\n\n| Height (cm) | Frequency |\n|---|---|\n| 140–150 | |\n| 150–160 | |\n| 160–170 | |\n| 170–180 | |\n\nDescribe **two** problems with her classes. Then write a better set of classes.",
         marks: 3,
         modelAnswer:
-          "**Problem 1: the classes overlap.** A height of 150 cm fits in both 140–150 and 150–160 (the same happens at 160 and 170), so she won't know where to put it.\n\n**Problem 2: the classes don't cover all the data.** 138 cm is below 140 and 181 cm is above 180, so those two pupils have no class.\n\n**Better classes** (inequalities, no gaps or overlaps, covering 138 to 181):\n\n| Height, h cm |\n|---|\n| {{130 <= h < 140}} |\n| {{140 <= h < 150}} |\n| {{150 <= h < 160}} |\n| {{160 <= h < 170}} |\n| {{170 <= h < 180}} |\n| {{180 <= h < 190}} |",
+          "**Problem 1: the classes overlap.** A height of 150 cm fits in both 140–150 and 150–160 (the same happens at 160 and 170), so she won't know where to put it.\n\n**Problem 2: the classes don't cover all the data.** 138 cm is below 140 and 181 cm is above 180, so those two pupils have no class.\n\n**Better classes** (no gaps or overlaps, covering 138 to 181). The heights are whole centimetres, so 130–139, 140–149, … , 180–189 would work. So would inequalities:\n\n| Height, h cm |\n|---|\n| {{130 <= h < 140}} |\n| {{140 <= h < 150}} |\n| {{150 <= h < 160}} |\n| {{160 <= h < 170}} |\n| {{170 <= h < 180}} |\n| {{180 <= h < 190}} |",
         markScheme: [
           { point: "The classes overlap: a boundary value such as 150 cm fits in two classes", keywords: ["overlap", "two classes", "both", "150", "160", "170"] },
           {
@@ -923,7 +923,7 @@ export const morePapers: Paper[] = [
             keywords: ["138", "181", "missing", "not covered", "no class", "below 140", "above 180", "don't fit"],
           },
           {
-            point: "New classes written with inequalities, with no gaps or overlaps, from 130 (or 135) up to 190 (or 185)",
+            point: "New classes with no gaps or overlaps that include every height from 138 to 181, e.g. 130 ≤ h < 140, 140 ≤ h < 150, … , 180 ≤ h < 190 (or 130–139, 140–149, … , 180–189, as heights are to the nearest cm)",
             keywords: ["<=", "≤", "<", "130", "190", "inequality", "inequalities", "135", "185"],
           },
         ],

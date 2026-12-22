@@ -32,7 +32,7 @@ export const extras: TopicExtras = {
     {
       title: "Toothpick squares: three ways to count",
       emoji: "🟫",
-      materials: ["About 40 toothpicks, matchsticks or pieces of uncooked spaghetti", "Paper and a pencil"],
+      materials: ["About 40 toothpicks, headless craft matchsticks or pieces of uncooked spaghetti", "Paper and a pencil"],
       steps: [
         "Make one square from 4 toothpicks. Next to it, build a row of 2 squares that share a side, then 3 squares, then 4. Count the toothpicks each time and record them in a table: 4, 7, 10, 13.",
         "Why does each new square need only 3 more toothpicks? Write a formula for the number of toothpicks T in a row of n squares: {{T = 3n + 1}}. Check it by building 5 squares — you should need 16.",

@@ -37,23 +37,14 @@ export const practice: TopicPractice = {
       question: "Write 12:25 am (25 minutes after midnight) using the 24-hour clock.",
       answer: {
         type: "text",
-        accept: ["00:25", "0025", "00.25", "0:25", "00:25hrs", "0025hrs", "00h25"],
+        accept: ["00:25","0025","00.25","0:25","00h25","00:25h","0025h","00:25hrs","0025hrs","00:25hours","0025hours"],
         display: "00:25",
       },
       solution: [
         "The 24-hour clock starts a new day at 00:00 (midnight).",
         "25 minutes after midnight is 00:25. The hour is 00, not 12 and not 24.",
       ],
-      traps: [
-        {
-          spec: { type: "text", accept: ["12:25", "1225", "12.25"] },
-          feedback: "12:25 on the 24-hour clock is 25 minutes after *midday*. Between midnight and 1 am, the hour is 00.",
-        },
-        {
-          spec: { type: "text", accept: ["24:25", "2425", "24.25"] },
-          feedback: "The 24-hour clock runs from 00:00 to 23:59, so there is no 24:25. Just after midnight, the hour is 00.",
-        },
-      ],
+      traps: [{"spec":{"type":"text","accept":["12:25","1225","12.25"]},"feedback":"12:25 on the 24-hour clock is 25 minutes after *midday*. Between midnight and 1 am, the hour is 00."},{"spec":{"type":"text","accept":["24:25","2425","24.25"]},"feedback":"The 24-hour clock runs from 00:00 to 23:59, so there is no 24:25. Just after midnight, the hour is 00."},{"spec":{"type":"text","accept":["0:25am","0.25am","025am","0:25a.m","0.25a.m","00:25am","00.25am","0025am","00:25a.m","00.25a.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 00:25."}],
       commonError: "Writing the hour after midnight as 12 or 24 instead of 00.",
       difficulty: "warmup",
       guideRef: "time",
@@ -185,7 +176,7 @@ export const practice: TopicPractice = {
         "A school concert starts at 13:50 and lasts 2 hours 25 minutes. At what time does it end? Give your answer using the 24-hour clock.",
       answer: {
         type: "text",
-        accept: ["16:15", "1615", "16.15", "16:15hrs", "1615hrs", "16h15"],
+        accept: ["16:15","1615","16.15","16h15","16:15h","1615h","16:15hrs","1615hrs","16:15hours","1615hours"],
         display: "16:15",
       },
       solution: [
@@ -199,7 +190,7 @@ export const practice: TopicPractice = {
           feedback: "Minutes only go up to 59. 50 + 25 = 75 minutes is 1 h 15 min, so carry an hour.",
         },
         {
-          spec: { type: "text", accept: ["4:15", "04:15", "0415", "415", "4.15", "4:15pm", "4.15pm", "415pm"] },
+          spec: { type: "text", accept: ["4:15","04:15","4.15","0415","415","4:15pm","4.15pm","415pm","4:15p.m","4.15p.m","04:15pm","04.15pm","0415pm","04:15p.m","04.15p.m"] },
           feedback: "Right time, wrong clock: use the 24-hour clock. 4:15 pm is 16:15.",
         },
       ],
@@ -222,19 +213,19 @@ export const practice: TopicPractice = {
         "Every dollar should buy the same number of ringgit, so the points of a conversion graph must lie on one straight line through the origin, and RM ÷ $ must be the same for every point. Check each point: 32 ÷ 10 = 3.2 and 64 ÷ 20 = 3.2, but 85 ÷ 25 = 3.4. The origin and the $10 and $20 points all fit RM 3.20 per dollar, so ($25, RM 85) is the odd one out. The correct value is 25 × 3.2 = **RM 80**. (Check: $25 is 2.5 times $10, so it should be 2.5 × 32 = RM 80.)",
       markScheme: [
         {
-          point: "States that the points must lie on one straight line through the origin, i.e. the rate (RM per $) must be the same for every point",
+          point: "Uses the idea that every dollar buys the same number of ringgit, so the points lie on one straight line through the origin (either way of putting it earns this)",
           keywords: ["straight line", "origin", "same rate", "proportion", "per dollar", "constant"],
         },
         {
-          point: "Compares the rates: 32 ÷ 10 = 64 ÷ 20 = 3.2 but 85 ÷ 25 = 3.4, so ($25, RM 85) is the wrong point",
-          keywords: ["3.2", "3.4", "64 ÷ 20", "85 ÷ 25", "rm 85"],
+          point: "Shows that ($25, RM 85) is the wrong point: 32 ÷ 10 = 64 ÷ 20 = 3.2 but 85 ÷ 25 = 3.4, or by scaling: $25 should give 2.5 × 32 = 80, not 85",
+          keywords: ["3.2","3.4","64 ÷ 20","85 ÷ 25","rm 85","2.5 × 32","not 85"],
         },
         {
           point: "Correct value: $25 = 25 × 3.2 = RM 80",
           keywords: ["80", "rm 80", "2.5 × 32"],
         },
       ],
-      commonError: "Just saying 'one point is wrong' without checking the rate, or 'fixing' it by drawing a curve through all three points.",
+      commonError: "Just saying 'one point is wrong' without checking the rate, or 'fixing' it by drawing a curve through all four points.",
       difficulty: "core",
       guideRef: "conversion-graphs",
       hints: [
@@ -402,7 +393,7 @@ export const practice: TopicPractice = {
             },
             { point: "Correct answer: 3.05 m", keywords: ["3.05"] },
             {
-              point: "Explains that 3.5 m means 3 m 50 cm, so his answer is 45 cm too long",
+              point: "Says what went wrong: he wrote 5 cm as 0.5 m (tenths of a metre instead of hundredths), or his 3.5 m is really 3 m 50 cm",
               keywords: ["50 cm", "3 m 50", "350", "45 cm", "0.5 m"],
             },
           ],
@@ -672,7 +663,7 @@ export const practice: TopicPractice = {
             "No. You can't compare 320 and 90 directly because they are in different units. Convert the falcon's speed to km/h: 90 m every second is 90 × 3600 = 324 000 m = 324 km every hour, so 90 m/s = 324 km/h (the shortcut is × 3.6). 324 km/h is more than 320 km/h, so the falcon is (just) faster. (Or: 320 km/h ÷ 3.6 ≈ 88.9 m/s, which is less than 90 m/s.)",
           markScheme: [
             {
-              point: "Recognises the speeds are in different units and must be converted to the same unit",
+              point: "Compares the speeds in the same unit: says that the units are different, or converts one speed to match the other",
               keywords: ["different units", "same unit", "convert", "units"],
             },
             {
@@ -701,7 +692,7 @@ export const practice: TopicPractice = {
             "A train leaves at 09:47. It travels 34 km at an average speed of 85 km/h. At what time does it arrive? Give your answer using the 24-hour clock.",
           answer: {
             type: "text",
-            accept: ["10:11", "1011", "10.11", "10:11hrs", "1011hrs", "10h11"],
+            accept: ["10:11","1011","10.11","10h11","10:11h","1011h","10:11hrs","1011hrs","10:11hours","1011hours"],
             display: "10:11",
           },
           solution: [
@@ -710,12 +701,7 @@ export const practice: TopicPractice = {
             "09:47 + 13 min = 10:00, then + 11 min = 10:11.",
           ],
           commonError: "Turning 0.4 h into 40 minutes.",
-          traps: [
-            {
-              spec: { type: "text", accept: ["10:27", "1027", "10.27"] },
-              feedback: "0.4 h is not 40 minutes. 0.4 × 60 = 24 minutes.",
-            },
-          ],
+          traps: [{"spec":{"type":"text","accept":["10:27","1027","10.27"]},"feedback":"0.4 h is not 40 minutes. 0.4 × 60 = 24 minutes."},{"spec":{"type":"text","accept":["10:11am","10.11am","1011am","10:11a.m","10.11a.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 10:11."}],
           difficulty: "core",
           guideRef: "time",
           hints: [
@@ -780,7 +766,7 @@ export const practice: TopicPractice = {
               keywords: ["16.1", "16.08", "16", "50 cm³", "50"],
             },
             {
-              point: "Conclusion: not pure gold, because its density is less than 19.3 g/cm³ (mixed with a less dense metal)",
+              point: "Conclusion: not pure gold, because its density is less than 19.3 g/cm³, or because it takes up more space than the 50 cm³ that pure gold would",
               keywords: ["not pure", "less dense", "not gold", "mixed", "lower"],
             },
           ],
@@ -1057,7 +1043,7 @@ export const practice: TopicPractice = {
               point: "Explains that volume uses three lengths, so the length factor must be cubed (100 × 100 × 100), not used once",
               keywords: ["cubed", "three", "100 x 100 x 100", "100 × 100 × 100", "100³", "layers", "length, width and height"],
             },
-            { point: "1 m³ = 1 000 000 cm³", keywords: ["1 000 000", "1000000", "million"] },
+            { point: "Uses 1 m³ = 1 000 000 cm³, or multiplies by 100 × 100 × 100", keywords: ["1 000 000", "1000000", "million"] },
             { point: "Correct answer: 2 500 000 cm³", keywords: ["2 500 000", "2500000", "2.5 million"] },
           ],
           commonError: "Using the length factor (100) for volume, or squaring it (10 000) as if it were area.",
@@ -1084,7 +1070,7 @@ export const practice: TopicPractice = {
               keywords: ["60", "100", "not a decimal", "not decimals", "hour has 60"],
             },
             {
-              point: "Uses a correct method, e.g. counting on via 10:00 and 11:00",
+              point: "Uses a correct method, e.g. counting on via 10:00 and 11:00 (a correct journey time on its own earns this too)",
               keywords: ["count on", "10:00", "11:00", "20 min", "5 min"],
             },
             { point: "Correct answer: 1 hour 25 minutes (85 minutes)", keywords: ["1 hour 25", "1 h 25", "85", "1:25"] },
@@ -1283,7 +1269,7 @@ export const practice: TopicPractice = {
             "A flight leaves Singapore at 08:55 Singapore time and takes 2 h 20 min to reach Bangkok. Bangkok time is 1 hour behind Singapore time. What is the local time in Bangkok when the plane lands? Use the 24-hour clock.",
           answer: {
             type: "text",
-            accept: ["10:15", "1015", "10.15", "10:15hrs", "1015hrs", "10h15"],
+            accept: ["10:15","1015","10.15","10h15","10:15h","1015h","10:15hrs","1015hrs","10:15hours","1015hours"],
             display: "10:15",
           },
           solution: [
@@ -1291,16 +1277,7 @@ export const practice: TopicPractice = {
             "10:55 + 20 min: 5 min to 11:00, then 15 more, so 11:15 Singapore time.",
             "Bangkok is 1 hour behind, so subtract 1 hour: 11:15 − 1 h = 10:15.",
           ],
-          traps: [
-            {
-              spec: { type: "text", accept: ["12:15", "1215", "12.15"] },
-              feedback: "Bangkok is *behind* Singapore, so take the hour away, don't add it.",
-            },
-            {
-              spec: { type: "text", accept: ["11:15", "1115", "11.15"] },
-              feedback: "11:15 is the landing time in Singapore. Now adjust for the time difference.",
-            },
-          ],
+          traps: [{"spec":{"type":"text","accept":["12:15","1215","12.15"]},"feedback":"Bangkok is *behind* Singapore, so take the hour away, don't add it."},{"spec":{"type":"text","accept":["11:15","1115","11.15"]},"feedback":"11:15 is the landing time in Singapore. Now adjust for the time difference."},{"spec":{"type":"text","accept":["10:15am","10.15am","1015am","10:15a.m","10.15a.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 10:15."}],
           difficulty: "core",
           guideRef: "time",
           hints: [
@@ -1320,7 +1297,7 @@ export const practice: TopicPractice = {
             "No, Mei is wrong. The force stays 24 N, but pressure = force ÷ area, and the faces have different areas: 8 × 5 = 40 cm², 8 × 3 = 24 cm² and 5 × 3 = 15 cm². Least pressure (largest face): 24 ÷ 40 = **0.6 N/cm²**. Greatest pressure (smallest face): 24 ÷ 15 = **1.6 N/cm²**. The smaller the area, the bigger the pressure.",
           markScheme: [
             {
-              point: "Mei is wrong: pressure depends on the area as well as the force (same force, smaller area, bigger pressure)",
+              point: "Mei is wrong: the pressure depends on the area of the face it rests on (says so, or shows that two faces give different pressures)",
               keywords: ["area", "wrong", "no", "smaller area", "depends"],
             },
             { point: "Least pressure: 24 ÷ 40 = 0.6 N/cm²", keywords: ["0.6", "40"] },
@@ -1607,7 +1584,7 @@ export const practice: TopicPractice = {
         "Mei's watch runs slow: for every real hour that passes, it moves on only 55 minutes. She sets it to the correct time at 12:00. Later that day her watch shows 17:30. What is the real time? Use the 24-hour clock.",
       answer: {
         type: "text",
-        accept: ["18:00", "1800", "18.00", "18:00hrs", "1800hrs", "18h00"],
+        accept: ["18:00","1800","18.00","18h00","18:00h","1800h","18:00hrs","1800hrs","18:00hours","1800hours"],
         display: "18:00",
       },
       solution: [
@@ -1632,7 +1609,7 @@ export const practice: TopicPractice = {
           feedback: "Adding 5 minutes for each hour shown on the watch undercounts: the watch loses 5 minutes per *real* hour, and more than 5.5 real hours have passed. How many real minutes match 330 watch-minutes?",
         },
         {
-          spec: { type: "text", accept: ["6pm", "6:00pm", "6.00pm", "6 pm", "6:00 pm"] },
+          spec: { type: "text", accept: ["6pm","06pm","6p.m","6:00pm","6.00pm","600pm","6:00p.m","6.00p.m","06:00pm","06.00pm","0600pm","06:00p.m","06.00p.m","6:00","06:00","6.00","0600","600"] },
           feedback: "Right time! Now write it using the 24-hour clock.",
         },
       ],
@@ -1774,8 +1751,8 @@ export const practice: TopicPractice = {
           keywords: ["per", "bottom", "denominator", "multiply", "more mass", "bigger volume", "1 000 000 times"],
         },
         {
-          point: "Mass of 1 m³ of gold = 19.3 × 1 000 000 = 19 300 000 g",
-          keywords: ["19 300 000", "19300000", "19.3 million", "1 000 000 cm"],
+          point: "Correct working: 1 m³ of gold has a mass of 19.3 × 1 000 000 = 19 300 000 g, or 19.3 ÷ 1000 × 1 000 000, or × 1000 overall (e.g. from water: 1 g/cm³ = 1000 kg/m³)",
+          keywords: ["19 300 000","19300000","19.3 million","1 000 000 cm","× 1 000 000","× 1000","x 1000","1000 kg"],
         },
         { point: "Correct density: 19 300 kg/m³", keywords: ["19 300", "19300"] },
       ],
@@ -1845,17 +1822,17 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "rates-units-ch-q10",
       question:
-        "Always, sometimes or never? 'When you convert a temperature from °C to °F, the °F number is bigger than the °C number.' Use the formula F = 1.8C + 32 to decide, and justify your answer.",
+        "Always, sometimes or never? 'When you convert a temperature from °C to °F, the °F number is bigger than the °C number.' Use the formula F = 1.8C + 32 to decide, and justify your answer. If you choose 'sometimes', find the temperature where it changes.",
       marks: 3,
       modelAnswer:
         "**Sometimes.** It is true for everyday temperatures: for example 20 °C = 1.8 × 20 + 32 = 68 °F, and 68 is bigger than 20. But it is false for very cold temperatures: −50 °C = 1.8 × (−50) + 32 = −90 + 32 = −58 °F, and −58 is *less* than −50. The changeover is where the two numbers are equal: 1.8C + 32 = C gives 0.8C = −32, so C = −40. At −40 °C the reading is −40 °F. Above −40 the °F number is bigger; below −40 it is smaller. On a graph, the conversion line crosses the line F = C at (−40, −40).",
       markScheme: [
         {
-          point: "Answers 'sometimes', with an example where it is true, e.g. 20 °C = 68 °F",
+          point: "Answers 'sometimes', and shows it can be true: an example such as 20 °C = 68 °F, or algebra or a graph showing the °F number is bigger above −40",
           keywords: ["sometimes", "68", "20", "true"],
         },
         {
-          point: "Gives a counterexample below −40, e.g. −50 °C = −58 °F",
+          point: "Shows it can be false: a counterexample below −40, e.g. −50 °C = −58 °F, or algebra or a graph showing the °F number is smaller below −40",
           keywords: ["-50", "−50", "-58", "−58", "-60", "−60", "-76", "−76", "counterexample", "smaller", "less"],
         },
         {

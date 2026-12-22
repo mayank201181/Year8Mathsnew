@@ -334,7 +334,7 @@ export const mcqPapers: Paper[] = [
         options: ["125", "10", "60", "15"],
         answerIndex: 2,
         explanation:
-          "Product rule: 5 choices for the first digit, then 4 left for the second, then 3 for the third: 5 × 4 × 3 = 60. 125 = 5 × 5 × 5 allows repeated digits, which the question rules out. 10 counts *sets* of three digits and ignores order — but 123 and 321 are different codes. 15 adds 5 + 4 + 3 instead of multiplying.",
+          "Product rule: 5 choices for the first digit, then 4 left for the second, then 3 for the third: 5 × 4 × 3 = 60. 125 = 5 × 5 × 5 allows repeated digits, which the question rules out. 10 counts *sets* of three digits and ignores order — but 123 and 321 are different codes. 15 is 5 × 3 (five digits, three places), which doesn't multiply the choices at each stage.",
         difficulty: "core",
         guideRef: "sample-spaces",
         hints: [
@@ -631,7 +631,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "For a fair dice you'd expect about {{1/6}} × 300 = 50 ones. 95 is nearly double that over a lot of rolls, which is strong evidence of bias towards 1. \"Definitely\" goes too far — experiments give evidence, not certainty, and a fair dice is never expected to hit exactly 50. A dice has no memory, so past 1s don't make the next 1 less likely; if anything, this dice seems to favour 1.",
+          "For a fair dice you'd expect about {{1/6}} × 300 = 50 ones. 95 is nearly double that over a lot of rolls, which is strong evidence of bias towards 1. \"Definitely\" goes too far — experiments give evidence, not certainty, and even a fair dice usually won't give exactly 50. A dice has no memory, so past 1s don't make the next 1 less likely; if anything, this dice seems to favour 1.",
         difficulty: "core",
         guideRef: "relative-frequency",
         hints: [
@@ -1332,7 +1332,7 @@ export const mcqPapers: Paper[] = [
         options: ["0.6", "0.3", "0.25", "0.36"],
         answerIndex: 1,
         explanation:
-          "As the number of spins grows, the relative frequency settles down at about 0.3, and the last point uses all 100 spins, so 0.3 is the best estimate. 0.6 is the value after only 10 spins — the least reliable point. 0.25 assumes the four colours are equally likely, which the data doesn't support. 0.36 is the mean of the plotted points, which gives the early, unreliable points too much weight.",
+          "As the number of spins grows, the relative frequency settles down at about 0.3, and the last point uses all 100 spins, so 0.3 is the best estimate. 0.6 is the value after only 10 spins — the least reliable point. 0.25 assumes the four colours are equally likely, but the spinner may not be fair, so use her results instead. 0.36 is the mean of the plotted points, which gives the early, unreliable points too much weight.",
         difficulty: "core",
         guideRef: "relative-frequency",
         hints: [
@@ -1445,7 +1445,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "More trials make a close result more *likely*, not certain. Aisha might, by luck, get exactly 3 reds in 10 spins — a relative frequency of exactly 0.3 — while Jun gets 27 reds in 100, which is 0.27. Over many repeats, though, 100 spins land near 0.3 far more often, so the statement is sometimes (usually) true. \"Always\" confuses \"more reliable\" with \"guaranteed\". Both \"never\" statements get the trend backwards.",
+          "More trials make a close result more *likely*, not certain. Aisha might, by luck, get exactly 3 reds in 10 spins — a relative frequency of exactly 0.3 — while Jun gets 27 reds in 100, which is 0.27. Over many repeats, though, 100 spins land near 0.3 far more often, so the statement is sometimes (usually) true. \"Always\" confuses \"more reliable\" with \"guaranteed\". Both \"never\" statements are wrong too: more trials do usually bring you closer.",
         difficulty: "challenge",
         guideRef: "relative-frequency",
         hints: [
