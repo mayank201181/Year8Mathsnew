@@ -247,12 +247,17 @@ body {
 .rich-table th, .rich-table td { border: 1px solid var(--line); padding: 0.35rem 0.7rem; text-align: center; }
 .rich-table th { background: var(--surface-2); font-weight: 800; }
 
+/* A long formula must scroll inside its card, not push the page sideways. */
+.grid > * { min-width: 0; }
 .math {
   display: inline-block;
   max-width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
   vertical-align: middle;
+  /* room for the slant of the last italic letter, which the box would cut off */
+  padding-inline: 0.14em;
+  margin-inline: -0.14em;
 }
 .math math {
   font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "Times New Roman", serif;

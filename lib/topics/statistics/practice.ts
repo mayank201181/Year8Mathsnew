@@ -260,7 +260,7 @@ export const practice: TopicPractice = {
           id: "statistics-p1-q01",
           question:
             "Is *the number of goals scored in a football match* categorical, discrete or continuous data? Type one word.",
-          answer: { type: "text", accept: ["discrete","discrete data","discrete numerical","numerical discrete","discrete numerical data","quantitative discrete","discrete quantitative","discreet","discreet data"], display: "discrete" },
+          answer: { type: "text", accept: ["discrete","discrete data","discrete numerical","numerical discrete","discrete numerical data","quantitative discrete","discrete quantitative"], display: "discrete" },
           traps: [
             {
               spec: { type: "text", accept: ["continuous"] },
@@ -1749,8 +1749,8 @@ export const practice: TopicPractice = {
         "The flaw: a lot of driving happens close to home. Almost every journey starts or ends near home, so a very large share of all driving is within 8 km of home. You would expect a very large share of accidents there too, even if those roads were no more dangerous at all.\n\nThe 80% counts accidents, but ignores how much driving happens in each zone. To compare fairly you need a **rate**: for example, the number of accidents per million kilometres driven (or per journey) near home and far from home.\n\nExample: if 90% of all driving is within 8 km of home but only 80% of accidents are, then driving near home is actually *safer* per kilometre than driving far away.",
       markScheme: [
         {
-          point: "Most driving (or most journeys) happens near home, so most accidents would happen there anyway",
-          keywords: ["most driving", "most journeys", "near home", "more driving", "most of the time", "start", "drive near home"],
+          point: "A lot of driving happens near home (most journeys start or end there), so a lot of accidents would happen there anyway",
+          keywords: ["a lot of driving","most driving","most journeys","near home","more driving","most of the time","start","drive near home"],
         },
         {
           point: "Need a rate: accidents compared with the amount of driving (per km, per journey or per hour)",

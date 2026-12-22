@@ -547,7 +547,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Both sides are the same after expanding, so it is true for every value of x (8 = 8 is always true)", keywords: ["same", "every value", "any value", "all values", "always true", "8 = 8"] },
             { point: "Names it as an identity, not an equation", keywords: ["identity"] },
-            { point: "Says it can be written with the identity sign, ≡ (describing the sign in words, e.g. 'equals sign with three lines', is fine)", keywords: ["≡", "identically equal", "three lines"] },
+            { point: "Says it can be written with the identity sign, ≡ (describing the sign in words, e.g. 'equals sign with three lines', is fine)", keywords: ["≡", "identically equal", "three lines", "identity sign", "three bars", "triple bar"] },
           ],
           commonError: "Thinking every statement with an equals sign is an equation with one answer.",
           difficulty: "core",

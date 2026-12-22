@@ -56,7 +56,7 @@ export const morePapers: Paper[] = [
         id: "standard-form-p3-q03",
         question:
           "Scientists use prefixes to stand for powers of 10.\n\n| Prefix | Symbol | Means |\n|---|---|---|\n| kilo | k | {{10^3}} |\n| mega | M | {{10^6}} |\n| giga | G | {{10^9}} |\n\nA floating solar farm on a Singapore reservoir can produce up to 60 MW (60 megawatts). How many watts is that? Give your answer as an ordinary number.",
-        answer: { type: "number", value: 60000000, display: "60 000 000 W" },
+        answer: {"type":"number","value":60000000,"standardForm":false,"display":"60 000 000 W"},
         traps: [
           { spec: { type: "number", value: 60000 }, feedback: "That would be 60 kilowatts. Mega means {{10^6}} — a million — so 60 MW = 60 × 1 000 000 W." },
           { spec: { type: "number", value: 360 }, feedback: "{{10^6}} does not mean 6. It means 1 followed by six zeros: 1 000 000." },
@@ -158,7 +158,7 @@ export const morePapers: Paper[] = [
         id: "standard-form-p3-q07",
         question:
           "The table shows the approximate masses of some animals.\n\n| Animal | Mass (kg) |\n|---|---|\n| Blue whale | {{1.5 * 10^5}} |\n| Honeybee | {{1 * 10^(-4)}} |\n| Elephant | {{6 * 10^3}} |\n| House mouse | {{2 * 10^(-2)}} |\n| Hummingbird | {{3 * 10^(-3)}} |\n| Ostrich | {{1.2 * 10^2}} |\n\nWhich animal is the **second lightest**? Write its mass in kilograms as an ordinary number.",
-        answer: { type: "number", value: 0.003, display: "0.003 kg (the hummingbird)" },
+        answer: {"type":"number","value":0.003,"standardForm":false,"display":"0.003 kg (the hummingbird)"},
         traps: [
           {
             spec: { type: "number", value: 0.02 },
@@ -186,7 +186,7 @@ export const morePapers: Paper[] = [
         id: "standard-form-p3-q08",
         question:
           "Ethan uses his calculator to work out how long light takes to cross the 1.8 km Benjamin Sheares Bridge. The display shows:\n\n`6E-06`\n\nThe answer is in seconds. His friend Jun says the display means 6 to the power −6. Write the time correctly as an ordinary number of seconds.",
-        answer: { type: "number", value: 0.000006, allowFraction: false, display: "0.000006 seconds" },
+        answer: {"type":"number","value":0.000006,"standardForm":false,"allowFraction":false,"display":"0.000006 seconds"},
         traps: [
           { spec: { type: "number", value: 0.00006 }, feedback: "One place short. In {{6 * 10^(-6)}} the 6 is in the millionths column — the 6th place after the point: 0.000 006." },
           {
@@ -239,7 +239,7 @@ export const morePapers: Paper[] = [
         id: "standard-form-p3-q10",
         question:
           "A grain of sand is about {{10^(-3)}} m across. A virus particle is about {{10^(-7)}} m across. How many times wider is the grain of sand than the virus particle? Give your answer as an ordinary number.",
-        answer: { type: "number", value: 10000, display: "10 000 times" },
+        answer: {"type":"number","value":10000,"standardForm":false,"display":"10 000 times"},
         traps: [
           { spec: { type: "number", value: 4 }, feedback: "4 is the difference between the powers. The sand grain is {{10^4}} times wider — write {{10^4}} as an ordinary number." },
           { spec: { type: "number", value: 0.0001 }, feedback: "That's upside down. The sand grain is the bigger one, so the answer must be more than 1." },
@@ -264,19 +264,19 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "standard-form-p3-q11",
         question:
-          "Singapore has a land area of about {{7.4 * 10^2}} km². Russia has a land area of about {{1.7 * 10^7}} km².\n\nMarcus says: \"The powers are 2 and 7, and 7 − 2 = 5, so Russia is about 5 times bigger than Singapore.\"\n\nExplain what is wrong with Marcus's reasoning, and estimate how many times bigger Russia is.",
+          "Singapore has an area of about {{7.5 * 10^2}} km². Russia has an area of about {{1.7 * 10^7}} km².\n\nMarcus says: \"The powers are 2 and 7, and 7 − 2 = 5, so Russia is about 5 times bigger than Singapore.\"\n\nExplain what is wrong with Marcus's reasoning, and estimate how many times bigger Russia is.",
         marks: 3,
         modelAnswer:
-          "Each extra power of 10 is another × 10, so a difference of 5 in the powers means a factor of {{10^5}} = 100 000, not 5. Marcus has also ignored the A parts: Russia's A (1.7) is smaller than Singapore's (7.4), so the factor is less than 100 000. Estimate: (1.7 ÷ 7.4) × 100 000 ≈ 0.23 × 100 000 ≈ 23 000. So Russia is roughly 23 000 times bigger than Singapore, not 5 times.",
+          "Each extra power of 10 is another × 10, so a difference of 5 in the powers means a factor of {{10^5}} = 100 000, not 5. Marcus has also ignored the A parts: Russia's A (1.7) is smaller than Singapore's (7.5), so the factor is less than 100 000. Estimate: (1.7 ÷ 7.5) × 100 000 ≈ 0.23 × 100 000 ≈ 23 000. So Russia is roughly 23 000 times bigger than Singapore, not 5 times.",
         markScheme: [
           {
             point: "A difference of 5 in the powers means × 10^5 (100 000), not × 5",
             keywords: ["100 000", "100000", "10^5", "times 10", "× 10", "x 10"],
           },
-          { point: "Uses the A values 1.7 and 7.4 as well, e.g. 1.7 ÷ 7.4 ≈ 0.23, or divides the full areas: 17 000 000 ÷ 740", keywords: ["1.7","7.4","0.23","0.2","740","17 000 000","17000000"] },
+          { point: "Uses the A values 1.7 and 7.5 as well, e.g. 1.7 ÷ 7.5 ≈ 0.23, or divides the full areas: 17 000 000 ÷ 750", keywords: ["1.7","7.5","0.23","0.2","750","17 000 000","17000000"] },
           {
-            point: "Sensible estimate, from about 20 000 to 30 000 times (e.g. 23 000, or 20 000 000 ÷ 700 ≈ 29 000)",
-            keywords: ["23 000","23000","20 000","20000","2.3 x 10^4","2 x 10^4","22 973","22973","28 571","28571","29 000","29000","30 000","30000"],
+            point: "Sensible estimate, from about 20 000 to 30 000 times (e.g. 23 000, or 20 000 000 ÷ 800 = 25 000)",
+            keywords: ["23 000","23000","22 667","22667","20 000","20000","2.3 x 10^4","2 x 10^4","25 000","25000","27 000","27000","30 000","30000"],
           },
         ],
         commonError: "Treating the difference between the powers as the number of times bigger.",
@@ -285,7 +285,7 @@ export const morePapers: Paper[] = [
         hints: [
           "What does each extra power of 10 do to the size of a number?",
           "Write both areas as ordinary numbers and compare them.",
-          "Estimate 17 000 000 ÷ 740 — or work out (1.7 ÷ 7.4) × {{10^5}}.",
+          "Estimate 17 000 000 ÷ 750 — or work out (1.7 ÷ 7.5) × {{10^5}}.",
         ],
         strategy: "Estimate first",
       },
@@ -620,7 +620,7 @@ export const morePapers: Paper[] = [
         kind: "short",
         id: "standard-form-p4-q03",
         question: "The National Stadium in Singapore can seat {{5.5 * 10^4}} people. Write this number as an ordinary number.",
-        answer: { type: "number", value: 55000, display: "55 000" },
+        answer: {"type":"number","value":55000,"standardForm":false,"display":"55 000"},
         traps: [
           { spec: { type: "number", value: 550000 }, feedback: "Writing 55 and then four zeros gives 550 000 — ten times too big. {{10^4}} moves the decimal point 4 places: 5.5 → 55 000." },
           { spec: { type: "number", value: 5500 }, feedback: "That's only 3 places. {{10^4}} = 10 000, and 5.5 × 10 000 = 55 000." },
@@ -705,7 +705,7 @@ export const morePapers: Paper[] = [
         id: "standard-form-p4-q07",
         question:
           "Hana is asked to write {{4.07 * 10^(-4)}} as an ordinary number. She writes 0.000 047, but that is wrong.\n\nWrite {{4.07 * 10^(-4)}} correctly as an ordinary number.",
-        answer: { type: "number", value: 0.000407, allowFraction: false, display: "0.000407" },
+        answer: {"type":"number","value":0.000407,"standardForm":false,"allowFraction":false,"display":"0.000407"},
         traps: [
           { spec: { type: "number", value: 0.000047 }, feedback: "That's Hana's answer, {{4.7 * 10^(-5)}} — she lost the 0 in the middle of 4.07 and also went one place too far. A zero between other digits is a real digit and must stay." },
           { spec: { type: "number", value: 0.0000407 }, feedback: "One place too far. In {{4.07 * 10^(-4)}} the 4 lands in the ten-thousandths column (4th place after the point): 0.000 407." },
@@ -884,7 +884,7 @@ export const morePapers: Paper[] = [
         id: "standard-form-p4-q13",
         question:
           "Mei uses her calculator to work out the number of seconds in two years (of 365 days each). The display shows:\n\n`6.3072E07`\n\nWrite this number as an ordinary number, correct to 2 significant figures.",
-        answer: { type: "number", value: 63000000, display: "63 000 000" },
+        answer: {"type":"number","value":63000000,"standardForm":false,"display":"63 000 000"},
         traps: [
           { spec: { type: "number", value: 6300000 }, feedback: "`E07` means × {{10^7}}, so the point moves 7 places: 63 072 000. Then round to 2 significant figures." },
           { spec: { type: "number", value: 63072000 }, feedback: "That's the exact value. Now round it to 2 significant figures: keep the 6 and the 3, and replace the other digits with zeros." },

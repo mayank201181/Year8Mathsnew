@@ -49,7 +49,7 @@ export const morePapers: Paper[] = [
         id: "linear-graphs-p3-q02",
         question:
           "On a plan of the school garden, a rectangular vegetable plot has corners at (−3, 5), (6, 5), (6, −2) and (−3, −2). Write down the equation of the straight line along the plot's right-hand edge.",
-        answer: { type: "text", accept: ["x=6", "6=x", "x=6.0"], display: "x = 6" },
+        answer: { type: "text", accept: ["x=6","6=x","x=6.0","x-6=0","0=x-6","the line x=6","line x=6","the line is x=6","the equation is x=6"], display: "x = 6" },
         traps: [
           {
             spec: { type: "text", accept: ["y=6", "6=y"] },

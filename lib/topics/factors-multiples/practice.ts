@@ -718,7 +718,7 @@ const paper1: Paper = {
         { point: "Powers of 6 are {{2^n * 3^n}}: their only prime factors are 2 and 3", keywords: ["2 and 3", "only 2", "2^n", "3^n", "only primes"] },
         {
           point: "Concludes that 5 can never be a factor of a power of 6 (its one and only prime factorisation has just 2s and 3s), so no power of 6 ends in 0",
-          keywords: ["unique", "only one", "one way", "never", "no 5"],
+          keywords: ["unique", "only one", "one way", "never", "no 5", "exactly one prime factorisation", "one prime factorisation", "can't contain a 5", "cannot contain a 5", "can't have a 5", "doesn't have a 5", "isn't a factor", "not a multiple of 10", "not a multiple of 5"],
         },
       ],
       solutions: [

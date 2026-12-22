@@ -139,9 +139,20 @@ function timeAccept(t: number): string[] {
   const m = wrapDay(t);
   const h = Math.floor(m / 60), mm = m % 60;
   const H = pad2(h), M = pad2(mm);
-  const out = [`${H}:${M}`, `${H}${M}`, `${H}.${M}`, `${H}:${M}h`, `${H}${M}h`, `${H}${M}hrs`, `${H}:${M}hrs`, `${H}${M}hours`];
+  const out = [`${H}:${M}`, `${H}${M}`, `${H}.${M}`, `${H}h${M}`, `${H}:${M}hours`, `${H}:${M}h`, `${H}${M}h`, `${H}${M}hrs`, `${H}:${M}hrs`, `${H}${M}hours`];
   if (h < 10) out.push(`${h}:${M}`, `${h}.${M}`);
   return Array.from(new Set(out));
+}
+
+/** The right time with am or pm, or on the 12-hour clock ("4:56 pm", "16:56 pm", "4:56"). */
+function wrongClockTrap(t: number): Trap {
+  const m = wrapDay(t);
+  const h = Math.floor(m / 60), M = pad2(m % 60), h12 = h % 12 || 12, half = h < 12 ? "a" : "p";
+  const times = [`${pad2(h)}:${M}`, `${pad2(h)}.${M}`, `${pad2(h)}${M}`, `${h12}:${M}`, `${h12}.${M}`, `${h12}${M}`, `${pad2(h12)}:${M}`, `${pad2(h12)}.${M}`];
+  if (m % 60 === 0) times.push(String(h12));
+  const accept = times.flatMap((x) => [`${x}${half}m`, `${x}${half}.m`]);
+  if (h12 !== h) accept.push(`${h12}:${M}`, `${h12}.${M}`, `${pad2(h12)}:${M}`, `${pad2(h12)}.${M}`);
+  return { spec: { type: "text", accept: Array.from(new Set(accept)) }, feedback: "Right time! Now write it on the 24-hour clock, without am or pm." };
 }
 
 /** An "hours and minutes" answer typed like "2 h 35 min". */
@@ -785,6 +796,7 @@ function durationItem(rng: Rng, tier: 1 | 2 | 3): DrillItem {
         feedback: "A clock can't show 60 minutes or more. Every 60 minutes makes another hour.",
       });
     }
+    traps.push(wrongClockTrap(e));
     return {
       prompt: `${rng.pick(ctxs)(clock(o.s), dur)} Give your answer in 24-hour time, e.g. 09:05.`,
       answer: { type: "text", accept: timeAccept(e), display: clock(e) },

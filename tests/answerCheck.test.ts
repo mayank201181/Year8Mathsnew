@@ -11,7 +11,8 @@ test("numbers: formats", () => {
   assert.equal(st(s, "11"), "incorrect");
   assert.equal(checkAnswer(s, "11").feedback, "Check the sign (+ or −).");
   assert.equal(st(s, ""), "invalid");
-  assert.equal(st(s, "eleven"), "invalid");
+  assert.equal(st(s, "eleven"), "incorrect"); // 11 is not −11
+  assert.equal(st(s, "elephants"), "invalid");
 });
 
 test("numbers: money, units, thousands", () => {
@@ -350,4 +351,53 @@ test("expressions: harmless brackets in a simplified answer", () => {
   assert.equal(st(sim("4x+3y"), "2(2x)+3y"), "close");
   assert.equal(st(sim("10x+8"), "2(5x+4)"), "close");
   assert.equal(st(sim("3y^2-2y"), "y(3y-2)"), "close");
+});
+
+test("the right value in the wrong form, or the question typed back, is not marked right", () => {
+  const sf: AnswerSpec = { type: "number", value: 59000000, standardForm: true };
+  for (const i of ["59 million", "0.059 billion", "59 million passengers"]) assert.equal(st(sf, i), "close", i);
+  for (const i of ["5.9 × 10^7", "5.9 x 10^7."]) assert.equal(st(sf, i), "correct", i);
+  const ordinary: AnswerSpec = { type: "number", value: 53000, standardForm: false };
+  for (const i of ["5.3 × 10^4", "5.3e4"]) assert.equal(st(ordinary, i), "close", i);
+  for (const i of ["53000", "53 000", "53 thousand"]) assert.equal(st(ordinary, i), "correct", i);
+  assert.equal(st({ type: "number", value: -7 }, "−56 ÷ 8"), "close");
+  assert.equal(st({ type: "number", value: 2.6 }, "260 ÷ 100"), "close");
+  assert.equal(st({ type: "number", value: 0.5, display: "0.5%" }, "50%"), "incorrect");
+  assert.equal(st({ type: "number", value: 1.035 }, "103.5%"), "close");
+  for (const i of ["8", "08"]) assert.equal(st({ type: "number", value: 8, display: "008°" }, i), "close", i);
+  assert.equal(st({ type: "number", value: 8, display: "008°" }, "008°"), "correct");
+});
+
+test("words after a number that change it are not units", () => {
+  assert.equal(st({ type: "number", value: 68000 }, "68 thousand"), "correct");
+  assert.equal(st({ type: "list", values: [585, 505], ordered: true }, "585k, 505k"), "correct");
+  for (const i of ["5 thousand", "5 squared", "5x", "5 millionths", "5 dozen"]) assert.notEqual(st({ type: "number", value: 5 }, i), "correct", i);
+  for (const i of ["-5x", "-5 x"]) assert.equal(st({ type: "number", value: -5 }, i), "close", i);
+  assert.equal(st({ type: "fraction", n: 1, d: 4 }, "1/4x"), "close");
+  for (const i of ["5 m", "5 N", "5 cm.", "5 litres of water", "5 pairs of socks", "5 cm squared", "5 metres cubed"]) assert.equal(st({ type: "number", value: 5 }, i), "correct", i);
+});
+
+test("labels, part numbers and full stops around a right answer", () => {
+  const frac: AnswerSpec = { type: "fraction", n: 2, d: 5 };
+  for (const i of ["P(blue) = 2/5", "P(6) = 2/5", "2/5.", "2/5 of them"]) assert.equal(st(frac, i), "correct", i);
+  const pair: AnswerSpec = { type: "list", values: [603, 302], ordered: true };
+  for (const i of ["1) 603 2) 302", "1. 603, 2. 302", "Aisha: 603, Jun: 302", "603 & 302", "(603, 302)."]) assert.equal(st(pair, i), "correct", i);
+  assert.equal(st(pair, "1) 302 2) 603"), "incorrect");
+  assert.equal(st({ type: "list", values: [1.07, 0.93], ordered: true }, "× 1.07, × 0.93"), "correct");
+  assert.equal(st({ type: "ratio", parts: [3, 4] }, "red : blue = 3 : 4"), "correct");
+  assert.equal(st({ type: "number", value: 253 }, "A$253.00"), "correct");
+  for (const i of ["nth term = 4n + 2", "Tn = 4n + 2", "T(n) = 4n+2", "4n + 2."]) assert.equal(st({ type: "expression", expr: "4n+2" }, i), "correct", i);
+  assert.equal(st({ type: "expression", expr: "6a^2", form: "simplified" }, "6a squared"), "correct");
+});
+
+test("text answers: sentences, equations of lines, spelling", () => {
+  const t = (...accept: string[]): AnswerSpec => ({ type: "text", accept });
+  for (const i of ["it is discrete", "It's discrete."]) assert.equal(st(t("discrete"), i), "correct", i);
+  for (const i of ["the line y = −3", "y+3=0", "y=-3.0"]) assert.equal(st(t("y=-3"), i), "correct", i);
+  for (const i of ["2y = −2x", "y = −x + 0", "The mirror line is y = -x"]) assert.equal(st(t("y=-x"), i), "correct", i);
+  for (const i of ["y=x", "x=-3", "y=-x+1"]) assert.equal(st(t("y=-x"), i), "incorrect", i);
+  assert.equal(st(t("y=2 1/2"), "y = 21/2"), "incorrect");
+  assert.equal(st(t("y=2 1/2"), "y = 2½"), "correct");
+  assert.equal(st(t("no correlation"), "correlation"), "incorrect");
+  assert.equal(st(t("isosceles"), "isoceles"), "close");
 });

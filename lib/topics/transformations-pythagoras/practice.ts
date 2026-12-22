@@ -764,7 +764,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Uses Pythagoras with two equal shorter sides: s² + s² = 10² — or cuts the square along its diagonals into right-angled triangles with 5 cm sides", keywords: ["s^2 + s^2", "s² + s²", "2s^2", "2s²", "pythagoras", "100"] },
             { point: "Deduces s² = 50 — or finds the area of each piece, e.g. 4 triangles of {{1/2}} × 5 × 5 = 12.5 cm²", keywords: ["s^2 = 50", "s² = 50", "= 50"] },
-            { point: "Links the area of the square to s², so the area is 50 cm² — or adds the pieces: 4 × 12.5 = 50 cm²", keywords: ["area = s", "area is s", "s squared", "area = 50", "area is 50", "50 cm"] },
+            { point: "Links the area of the square to s², so the area is 50 cm² — or adds the pieces: 4 × 12.5 = 50 cm²", keywords: ["area = s", "area is s", "s squared", "area = 50", "area is 50", "50 cm", "s^2", "2s", "s × s", "s x s", "4 × 12.5", "12.5"] },
           ],
           solutions: [
             {
@@ -1116,7 +1116,7 @@ export const practice: TopicPractice = {
           hints: [
             "Same size and not a mirror image — which transformation is it, and which three details does it need?",
             "Compare the side from (2, 1) to (4, 1) with its image. Which way has it turned?",
-            "The centre is equally far from each point and its image, but it doesn't have to lie between the triangles. Test grid points around the gap, including to the left of both triangles: turn the step to (2, 1) clockwise and see whether you land on (3, −2).",
+            "The centre is equally far from each point and its image, but it doesn't have to lie between the triangles. Test grid points around the gap, including to the left of both triangles: turn the step from your test point to (2, 1) by 90° clockwise and see whether it now takes you to (3, −2).",
           ],
           strategy: "Check by substituting",
         },

@@ -636,7 +636,7 @@ export const guide: TopicGuide = {
     realWorld: [
       {
         title: "Weather forecasts",
-        detail: "A 70% chance of thunderstorms means that, out of lots of days given that forecast, about 7 in every 10 should have a storm. Forecasters run a computer model of the weather many times and see what fraction of the runs give a storm — a relative frequency.",
+        detail: "A 70% chance of thunderstorms means that a storm should come on about 7 out of every 10 days that get this forecast. Forecasters run a computer model many times, starting each run from slightly different weather, and see what fraction of the runs give a storm. That fraction is a relative frequency.",
         emoji: "🌦️",
       },
       {

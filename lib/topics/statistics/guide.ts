@@ -39,7 +39,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "Your turn: is *the mass of a durian, in kilograms* categorical, discrete or continuous? Type one word.",
-            answer: { type: "text", accept: ["continuous","continuous data","continuous numerical","numerical continuous","continuous numerical data","quantitative continuous","continuous quantitative","continous","continous data"], display: "continuous" },
+            answer: { type: "text", accept: ["continuous","continuous data","continuous numerical","numerical continuous","continuous numerical data","quantitative continuous","continuous quantitative"], display: "continuous" },
             solution:
               "Mass is *measured*, so it can take any value in a range (2.37 kg, 2.371 kg, …). It is **continuous**.",
           },

@@ -198,7 +198,7 @@ export const practice: TopicPractice = {
         "No, he is wrong. A 1 cm × 1 cm × 12 cm cuboid has volume 12 cm³ and surface area 2 × (1 + 12 + 12) = 50 cm². A 2 cm × 2 cm × 3 cm cuboid also has volume 12 cm³, but its surface area is 2 × (4 + 6 + 6) = 32 cm². Same volume, different surface areas. Volume counts the cubes; surface area counts the faces on the outside, and a compact shape hides more faces inside it.",
       markScheme: [
         { point: "States that Arjun is wrong (the statement is not always true)", keywords: ["no", "wrong", "false", "not always", "different"] },
-        { point: "Gives two different cuboids with volume 12 cm³, e.g. 1 × 1 × 12 and 2 × 2 × 3", keywords: ["1 × 1 × 12", "2 × 2 × 3", "1x1x12", "2x2x3", "1 by 1 by 12", "2 by 2 by 3", "1 × 2 × 6", "1 × 3 × 4"] },
+        { point: "Gives two different cuboids with volume 12 cm³, e.g. 1 × 1 × 12 and 2 × 2 × 3", keywords: ["1 × 1 × 12", "2 × 2 × 3", "1x1x12", "2x2x3", "1 by 1 by 12", "2 by 2 by 3", "1 × 2 × 6", "1 × 3 × 4", "1 cm × 1 cm × 12 cm", "2 cm × 2 cm × 3 cm", "1 cm x 1 cm x 12 cm", "2 cm x 2 cm x 3 cm", "1 cm × 2 cm × 6 cm", "1 cm × 3 cm × 4 cm", "1 by 2 by 6", "1 by 3 by 4"] },
         { point: "Works out both surface areas correctly and shows they differ (e.g. 50 cm² and 32 cm²)", keywords: ["50", "32", "40", "38", "surface area"] },
       ],
       commonError: "Showing two cuboids with the same volume but never actually working out their surface areas.",
@@ -1258,7 +1258,7 @@ export const practice: TopicPractice = {
         { point: "Forms the equation ab = 2a + 2b (or ab = 2(a + b))", keywords: ["ab = 2a + 2b", "ab = 2(a + b)", "2a + 2b", "2(a + b)", "ab"] },
         { point: "Rearranges it into a form that shows every solution, e.g. (a − 2)(b − 2) = 4, {{b = (2a)/(a - 2)}} or {{b = 2 + 4/(a - 2)}} — or shows that the shorter side can't be more than 4", keywords: ["(a - 2)(b - 2)", "(a-2)(b-2)", "(a − 2)(b − 2)", "= 4", "4/(a-2)", "4/(a - 2)", "factorise"] },
         { point: "Explains why no rectangle is missed: a and b must be more than 2, so only the positive factor pairs of 4 count — or tests every possible shorter side (1, 2, 3 and 4)", keywords: ["a = 1", "a = 2", "impossible", "positive", "factor pairs", "1 × 4", "2 × 2", "1 and 4"] },
-        { point: "Concludes that the only rectangles are 3 cm by 6 cm and 4 cm by 4 cm", keywords: ["3 by 6", "4 by 4", "3 and 6", "4 and 4", "18", "16"] },
+        { point: "Concludes from this working that 3 cm by 6 cm and 4 cm by 4 cm are the only rectangles (checking that these two work, or just repeating the question, doesn't earn this)", keywords: ["3 by 6", "4 by 4", "3 and 6", "4 and 4", "18", "16"] },
       ],
       solutions: [
         {

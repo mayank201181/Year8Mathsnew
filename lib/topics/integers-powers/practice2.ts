@@ -843,7 +843,7 @@ export const morePapers: Paper[] = [
           "Ravi is wrong. The rule 'add the indices' only works when the bases are the same, for example {{3^4 * 3^3 = 3^7}}. Here the bases, 3 and 2, are different. Working it out: {{3^4 * 2^3 = 81 * 8 = 648}}, but {{6^7}} = 279 936, which is far bigger. (In factors: the left side is four 3s and three 2s multiplied together, but {{6^7}} would need seven 3s and seven 2s.)",
         markScheme: [
           { point: "States that Ravi is wrong", keywords: ["wrong", "no", "not right", "incorrect"] },
-          { point: "Explains that the index law only applies when the bases are the same", keywords: ["same base", "different bases", "different base", "same number"] },
+          { point: "Explains that the index law only applies when the bases are the same", keywords: ["same base", "different bases", "different base", "same number", "bases are the same", "base is the same", "bases are different", "the bases, 3 and 2", "bases aren't the same", "bases are not the same", "base must be the same", "bases must be the same", "not the same base"] },
           { point: "Shows it numerically: {{3^4 * 2^3}} = 648 but {{6^7}} = 279 936 (or another valid check)", keywords: ["648", "81", "279936", "279 936"] },
         ],
         commonError: "Saying he should have multiplied the indices instead. You can't combine powers directly when the bases **and** the indices are both different.",

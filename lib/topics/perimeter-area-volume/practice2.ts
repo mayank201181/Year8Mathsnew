@@ -827,19 +827,7 @@ export const morePapers: Paper[] = [
           accept: ["triangular prism","a triangular prism","the triangular prism","triangular-prism","triangle prism","a triangle prism","triangle-prism","triangular-based prism","triangular based prism","triangle-based prism","triangle based prism","a triangular-based prism","a triangle-based prism","isosceles triangular prism","an isosceles triangular prism"],
           display: "triangular prism",
         },
-        traps: [
-          {
-            spec: {
-              type: "text",
-              accept: ["square-based pyramid", "square based pyramid", "pyramid", "a pyramid", "rectangular pyramid", "rectangle-based pyramid"],
-            },
-            feedback: "A pyramid's front *and* side elevations would both be triangles. Here the front view is a rectangle.",
-          },
-          {
-            spec: { type: "text", accept: ["cuboid", "a cuboid"] },
-            feedback: "A cuboid's plan and elevations are all rectangles. The triangle in the side view rules it out.",
-          },
-        ],
+        traps: [{"spec":{"type":"text","accept":["square-based pyramid","square based pyramid","pyramid","a pyramid","rectangular pyramid","rectangle-based pyramid"]},"feedback":"A pyramid's front *and* side elevations would both be triangles. Here the front view is a rectangle."},{"spec":{"type":"text","accept":["cuboid","a cuboid"]},"feedback":"A cuboid's plan and elevations are all rectangles. The triangle in the side view rules it out."},{"spec":{"type":"text","accept":["prism","a prism","the prism"]},"feedback":"Yes, it's a prism. Which kind? Look at the shape of its ends."}],
         solution: [
           "The side view is a triangle, so the solid has a triangular end.",
           "The front view is a rectangle, so that triangle runs the whole length unchanged — it is a prism.",

@@ -1534,7 +1534,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "A valid example with 9 of the 10 scores above the mean, with the mean worked out", keywords: ["example", "mean", "nine", "9", "above the mean"] },
         { point: "Uses a correct fact about the mean: the total of the scores is exactly 10 × the mean, or the amounts above the mean exactly balance the amounts below it", keywords: ["total","10 × mean","10m","mean × 10","sum","balance","cancel"] },
-        { point: "Concludes correctly: if all were above the mean, the total would be more than 10 × the mean (or there would be nothing below the mean to balance the amounts above it), which is impossible", keywords: ["contradiction","impossible","more than","cannot","can't","nothing below"] },
+        { point: "Concludes correctly: if all were above the mean, the total would be more than 10 × the mean (or there would be nothing below the mean to balance the amounts above it), which is impossible", keywords: ["contradiction", "impossible", "more than", "cannot", "can't", "nothing below", "contradict", "can't be bigger", "bigger than 10", "larger than 10", "greater than 10"] },
       ],
       solutions: [
         {

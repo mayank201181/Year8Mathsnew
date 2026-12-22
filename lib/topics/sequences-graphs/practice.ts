@@ -778,7 +778,7 @@ const paper1: Paper = {
           keywords: ["0, 1, 4, 5, 6", "1, 4, 9, 6, 5", "squares end", "never end in 2", "never end in 7"],
         },
         {
-          point: "Concludes that no term can be a square number, so Hana is wrong",
+          point: "Concludes from these endings (or remainders) that no term can be a square number, so Hana is wrong (checking a few terms, or just repeating the question, doesn't earn this)",
           keywords: ["never", "no term", "cannot", "can't", "not a square"],
         },
       ],

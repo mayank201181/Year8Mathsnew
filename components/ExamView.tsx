@@ -6,7 +6,7 @@ import { useId, useState } from "react";
 import type { ExamPaper } from "@/lib/types";
 import type { AttemptState } from "@/lib/profileTypes";
 import { useStore } from "@/lib/store";
-import { PaperRunner } from "./PaperRunner";
+import { PaperRunner, weightOf } from "./PaperRunner";
 
 export interface ExamViewProps {
   papers: ExamPaper[];
@@ -32,13 +32,15 @@ const attemptKey = (p: ExamPaper) => `exam:${p.id}`;
 
 function paperStatus(paper: ExamPaper, a: AttemptState | undefined): PaperStatus {
   if (!a) return { kind: "new" };
-  const total = paper.questions.length;
   if (a.completed) {
+    let total = 0;
     let score = 0;
     let toMark = 0;
     for (const q of paper.questions) {
       const r = a.results[q.id];
-      if (r) score += r.r;
+      const w = weightOf(q, true);
+      total += w;
+      if (r) score += r.r * w;
       else if (q.kind === "written") toMark++;
     }
     return { kind: "done", pct: total ? Math.round((100 * score) / total) : 0, toMark };

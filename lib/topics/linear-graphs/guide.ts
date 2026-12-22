@@ -101,7 +101,7 @@ export const guide: TopicGuide = {
           answer: "x = −2",
           yourTurn: {
             question: "Your turn: write down the equation of the straight line through (5, −3) and (5, 8).",
-            answer: { type: "text", accept: ["x=5", "5=x"], display: "x = 5" },
+            answer: { type: "text", accept: ["x=5","5=x","x=5.0","x-5=0","0=x-5","the line x=5","line x=5","the line is x=5","the equation is x=5"], display: "x = 5" },
             solution: "Both points have x-coordinate 5 and different y-coordinates, so the line is vertical: x = 5.",
           },
         },

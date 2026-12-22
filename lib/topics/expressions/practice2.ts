@@ -593,7 +593,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Concludes that the total is 9 times the middle date for any box (from the first date: {{9n + 72 = 9(n + 8)}}, and n + 8 is the middle date)",
-            keywords: ["any","every","always","9 times","nine times","9(n + 8)","9(n+8)"],
+            keywords: ["any", "every", "always", "9 times", "nine times", "9(n + 8)", "9(n+8)", "9n", "9 × the middle", "9 lots", "nine lots", "whichever", "no matter"],
           },
         ],
         commonError: "Checking two or three boxes. Examples suggest it is true, but only algebra proves it for every box.",

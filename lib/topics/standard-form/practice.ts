@@ -112,7 +112,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "standard-form-quiz-q06",
       question: "A dust mite is about {{2.5 * 10^(-4)}} m long. Write this length as an ordinary number in metres.",
-      answer: { type: "number", value: 0.00025, allowFraction: false, display: "0.000 25 m" },
+      answer: {"type":"number","value":0.00025,"standardForm":false,"allowFraction":false,"display":"0.000 25 m"},
       traps: [
         {
           spec: { type: "number", value: 0.0025 },
@@ -160,7 +160,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "standard-form-quiz-q08",
       question: "Write {{7.05 * 10^6}} as an ordinary number.",
-      answer: { type: "number", value: 7050000, display: "7 050 000" },
+      answer: {"type":"number","value":7050000,"standardForm":false,"display":"7 050 000"},
       traps: [
         {
           spec: { type: "number", value: 705000000 },
@@ -561,7 +561,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "standard-form-p1-q12",
           question: "Write {{9.02 * 10^(-4)}} as an ordinary number.",
-          answer: { type: "number", value: 0.000902, allowFraction: false, display: "0.000 902" },
+          answer: {"type":"number","value":0.000902,"standardForm":false,"allowFraction":false,"display":"0.000 902"},
           traps: [
             {
               spec: { type: "number", value: 0.00092 },
@@ -923,7 +923,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "standard-form-p2-q04",
           question: "Write {{5.3 * 10^4}} as an ordinary number.",
-          answer: { type: "number", value: 53000, display: "53 000" },
+          answer: {"type":"number","value":53000,"standardForm":false,"display":"53 000"},
           traps: [
             {
               spec: { type: "number", value: 530000 },
@@ -948,7 +948,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "standard-form-p2-q05",
           question: "Write {{1.9 * 10^(-3)}} as an ordinary number.",
-          answer: { type: "number", value: 0.0019, allowFraction: false, display: "0.0019" },
+          answer: {"type":"number","value":0.0019,"standardForm":false,"allowFraction":false,"display":"0.0019"},
           traps: [
             {
               spec: { type: "number", value: 1900 },

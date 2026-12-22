@@ -48,8 +48,8 @@ export function normalizeInput(raw: string): string {
     .replace(/π/g, "pi")
     .replace(/[∠∡]\s*/g, "") // "∠ABC = 72°" is read as "ABC = 72°"
     .replace(/[     ​]/g, " ")
-    .replace(/≤/g, "<=")
-    .replace(/≥/g, ">=")
+    .replace(/[≤⩽]/g, "<=")
+    .replace(/[≥⩾]/g, ">=")
     .replace(/\s+/g, " ")
     .trim();
   return s;
@@ -84,7 +84,7 @@ const POWER_UNIT = String.raw`(?:mm|cm|dm|m|km|units?)\s*\^?\s*[23]`;
  * read as 9 followed by a unit.
  */
 const UNIT_TAIL = new RegExp(
-  String.raw`^\s*(?:%|°\s*[a-z]?|(?:${POWER_UNIT}|[a-z]{1,12})(?:\s*\/\s*(?:${POWER_UNIT}|[a-z]{1,5}))?)?\s*$`,
+  String.raw`^\s*(?:%|°\s*[a-z]?|(?:${POWER_UNIT}|[a-z]{1,12})(?:\s*\/\s*(?:${POWER_UNIT}|[a-z]{1,8}))?)?\s*$`,
   "i",
 );
 
@@ -92,7 +92,7 @@ const UNIT_TAIL = new RegExp(
 const NUMBER_WORDS = new Set(
   ("or and to x by times plus minus point half halves third thirds quarter quarters fourths fifth fifths sixth sixths " +
     "seventh sevenths eighth eighths ninth ninths tenth tenths hundredths thousandths hundred hundreds thousand thousands million millions billion " +
-    "billions trillion trillions dozen remainder rem r over out of less more than not no between least most").split(" "),
+    "billions trillion trillions dozen bn one two three four five six seven eight nine ten hundredth thousandth millionth millionths billionth billionths remainder rem r over out less more than not no between least most").split(" "),
 );
 
 /** A unit in several plain words: "6 square units", "408 square cm", "24 km per hour", "12 red counters". */
@@ -106,15 +106,25 @@ function wordyTail(tail: string): boolean {
 }
 
 /** One unit in a compound unit: m, s, kg, N, Ω, kΩ, °C, mol… with a power that is written ^-2, -2 or (after m, cm, s…) just 2. */
-const SI_UNIT = String.raw`(?:(?:[cdmk]?m|s)[234](?!\d)|(?:°\s*[cfk]?|%|[pnμmcdkg]?(?:m|g|s|n|j|w|v|a|c|f|t|k|l|pa|hz|wb|bq|ev|mol|Ω)|k?wh|ohms?|min|hr?s?|days?|yrs?|years?|rad|atm|bar|mmhg)(?![a-z])(?:\s*\^\s*\(?\s*[-+]?\s*[1-6]\s*\)?|-[1-6](?!\d))?)`;
+const SI_UNIT = String.raw`(?:(?:[cdmk]?m|s)[234](?!\d)|(?:°\s*[cfk]?|%|[pnμmcdkg]?(?:m|g|s|n|j|w|v|a|c|f|t|k|l|pa|hz|wb|bq|ev|mol|Ω)|k?wh|ohms?|min|hr?s?|days?|yrs?|years?|rads?|atm|bar|mmhg)(?![a-z])(?:\s*\^\s*\(?\s*[-+]?\s*[1-6]\s*\)?|-[1-6](?!\d))?)`;
 /** "m/s^2", "ms-2", "m s^-2", "m/s/s", "kg m/s", "J/(kg °C)", "kJ mol^-1", "W/m^2", "Ω m". */
 const COMPOUND_UNIT = new RegExp(String.raw`^\s*\(?\s*${SI_UNIT}(?:(?:\s*(?:[*/.]|per)\s*|\s+|(?=°))\(?\s*${SI_UNIT}\s*\)?)*\s*\)?\.?\s*$`, "i");
 
+/** "18/min", "130/mm²": so many per something. */
+const PER_UNIT = new RegExp(String.raw`^\s*\/\s*(?:${POWER_UNIT}|min(?:ute)?s?|s(?:ec(?:ond)?s?)?|h(?:(?:ou)?rs?)?|days?|weeks?|months?|years?|kg|g|m?l|litres?|dm|[ckm]?m|mol|person|hectare)\.?\s*$`, "i");
+/** Units run together: "Wm-2", "Jkg-1K-1", "rads-1". */
+const RUN_UNIT = /^\s*(?:(?:[pnμmcdk]?(?:mol|rads?|pa|hz|wb|bq|ev|[mgsnjwvacftkl])|Ω){1,4}\^?\(?-[1-4]\)?(?!\d)\s*)+\.?\s*$/i;
+/** "7 e⁻" (electrons) and "0.94 × c" (the speed of light). */
+const OTHER_TAIL = /^\s*(?:e\s*\^\s*[-+]|\*\s*c)\s*$/i;
+
 /** Is what follows the number only a unit? */
-function isUnitTail(tail: string): boolean {
+function isUnitTail(typed: string): boolean {
+  // "m/s squared" → m/s^2, "newton-metres" → newton metres.
+  const tail = typed.replace(/(?<=[a-z]\s*\/\s*(?:[a-z]{1,8})|\b[ck]?m|\bmm)\s+squared\b/i, "^2").replace(/(?<=\b[ck]?m|\bmm)\s+cubed\b/i, "^3").replace(/(?<=[a-z]{2})-(?=[a-z]{2})/gi, " ");
   const word = tail.trim().toLowerCase();
-  if (NUMBER_WORDS.has(word) && /^(?:hal|third|quarter|fourth|fifth|sixth|seventh|eighth|ninth|tenth|hundredths|thousandths)/.test(word)) return false;
-  return UNIT_TAIL.test(tail) || COMPOUND_UNIT.test(tail) || wordyTail(tail);
+  if (NUMBER_WORDS.has(word) && /^(?:hal|third|quarter|fourth|fifth|sixth|seventh|eighth|ninth|tenth|hundred|thousand|million|billion|bn|trillion|dozen)/.test(word)) return false;
+  if (/^(?:squared|cubed)$/.test(word)) return false; // "5 squared" isn't 5
+  return UNIT_TAIL.test(tail) || COMPOUND_UNIT.test(tail) || PER_UNIT.test(tail) || RUN_UNIT.test(tail) || OTHER_TAIL.test(tail) || wordyTail(tail);
 }
 
 const MAGNITUDES: Record<string, number> = { hundred: 100, thousand: 1e3, million: 1e6, billion: 1e9, bn: 1e9, trillion: 1e12 };
@@ -148,17 +158,44 @@ const VALUE_LABEL = new RegExp(
   "i",
 );
 
+/**
+ * What follows the last "=" or "≈" outside brackets: "Δθ = 48", "f′(3) = 22", "x̄ = 10", "R_B/R_A = 4", "P(X ≥ 6) = 0.283",
+ * "v = u + at = 14", "260 ÷ 100 = 2.6". Null for an equation still to be solved ("2x = 10", "x − 3 = 0"), an inequality or a list.
+ */
+function afterLastEquals(s: string): string | null {
+  let depth = 0, cut = -1;
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if ("([{".includes(c)) depth++;
+    else if (")]}".includes(c)) depth--;
+    else if (depth > 0) continue;
+    else if (",;<>".includes(c)) return null;
+    else if (c === "=" || c === "≈") cut = i;
+  }
+  if (cut < 0 || depth !== 0) return null;
+  const right = s.slice(cut + 1).trim();
+  let left = s.slice(0, cut).replace(/~$/, "");
+  if (/^[a-zα-ωθ]$/i.test(right) && !/[=≈]/.test(left)) return left.trim(); // "35 = x"
+  while (/\([^()]*\)/.test(left)) left = left.replace(/\([^()]*\)/g, "");
+  left = left.replace(/(?:sin|cos|tan|ln|log(?:_?\d+)?)\s*-?\d+(?:\.\d+)?°?/gi, "f");
+  if (/\p{L}/u.test(left) && /(?<![\p{L}_^\d.])\d/u.test(left)) return null;
+  return right;
+}
+
 /** The text after a leading label; unchanged when there isn't one. "x >= 5" is not a label. */
 export function stripValueLabel(s: string): string {
-  return s.replace(VALUE_LABEL, "");
+  const t = s.replace(VALUE_LABEL, "");
+  return /[=≈]/.test(t) ? (afterLastEquals(t) ?? t) : t;
 }
+
+const COUNT_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
 
 /**
  * Parse a single number answer such as "-2.5", "3/4", "1 3/4", "1,200",
  * "£46", "12 cm", "x = 5", "3.2 × 10^4". Returns null if it is not one number.
  */
 export function parseNumberAnswer(raw: string): ParsedNumber | null {
-  let s = normalizeInput(raw);
+  let s = normalizeInput(raw).replace(/\.+$/, ""); // "12 apples.", "2.39..."
   if (!s) return null;
   // Strip a leading label like "x =", "a=", "angle x =", "answer:".
   s = stripValueLabel(s).replace(ACCURACY_NOTE, "");
@@ -167,12 +204,16 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
   s = s.replace(/^\(\s*(-?\d+)\s*\)\s*(?=\/)/, "$1").replace(/^-\s*\(\s*(\d+\s*\/\s*\d+)\s*\)$/, "-$1");
   // "= 11", "≈ 400", "about 400", "after 7 years", "year 7", "the 10th bounce" → the number itself.
   s = s.replace(/^=\s*/, "").replace(/^(?:≈|~|about|approx(?:imately)?\.?)\s*/i, "");
-  s = s.replace(/^(?:the|after|in|on|at|day|week|month|year|hour|minute|term|question|(?:a\s+)?bearing(?:\s+of)?)\s+(?=(?:s\$|[£$€¥₹])?[-+]?[\d.])/i, "");
+  s = s.replace(/^\(\s*([^(),;]+?)\s*\)$/, "$1"); // "(1/3)"
+  const count = s.match(/^([a-z]+)\b(.*)$/i);
+  const said = count ? COUNT_WORDS.indexOf(count[1].toLowerCase()) : -1;
+  if (count && said >= 0 && (!count[2].trim() || isUnitTail(count[2]))) s = said + count[2]; // "four", "seven electrons"
+  s = s.replace(/^(?:the|after|in|on|at|day|week|month|year|hour|minute|term|question|period|group|stage|shell|level|(?:a\s+)?bearing(?:\s+of)?)\s+(?=(?:s\$|[£$€¥₹])?[-+]?[\d.])/i, "");
   s = s.replace(/^(\d+)(?:st|nd|rd|th)\b/i, "$1");
   // A multiplier written with its leading "×" ("× 1.07", "x 0.85") is still that number.
   s = s.replace(/^(?:\*|x(?=\s*[\d.]))\s*/i, "");
   // Strip currency symbols / codes at either end.
-  s = s.replace(/^(?:s\$|sgd|us\$|rm|[£$€¥₹])\s*/i, "").replace(/\s*(?:sgd|dollars?|pounds?|[£$€¥₹])$/i, "");
+  s = s.replace(/^(?:(?:s|us|a|au|nz|hk|c|ca)?\$|sgd|rm|[£€¥₹])\s*/i, "").replace(/\s*(?:sgd|dollars?|pounds?|[£$€¥₹])$/i, "");
   s = s.trim();
   let negative = false;
   s = s.replace(/^\+\s*/, "");
@@ -236,24 +277,26 @@ export function parseNumberAnswer(raw: string): ParsedNumber | null {
  */
 export function extractNumbers(raw: string, thousands = false): number[] | null {
   let s = normalizeInput(raw)
+    .replace(/\.$/, "")
+    .replace(/(^|[,;]|\band\b|\bor\b)\s*(?:\*|x(?!\s*\d+\s*=))\s*(?=[\d.])/gi, "$1 ") // "× 1.07, × 0.93", but not "x1 = 4"
     .replace(/^\s*[a-z]?\s*\(\s*[a-z]\s*,\s*[a-z]\s*\)\s*=\s*/i, "") // "(x, y) = (3, 2)"
     .replace(/\(\s*(?:to\s+)?\d+\s*(?:d\.?\s?p|s\.?\s?f)\.?\s*\)/gi, " ") // "2.91 (2dp)"
-    .replace(/\b[a-z]+_?\d*\s*\(\s*-?[\w.]+\s*\)\s*=/gi, " ") // "v(0) =" labels
-    .replace(/(?<![a-z])[a-zθ]+_?\d*\s*=/gi, " ") // "x =", "x₁ =", "HCF =" labels
+    .replace(/\b[a-z]+_?\d*['′’]*\s*\(\s*-?[\w.]+\s*\)\s*=/gi, " ") // "v(0) =", "f′(2) =" labels
+    .replace(/(?<![a-zα-ω])[a-zα-ω]+(?:-[a-zα-ω]+)*_?\d*\s*[=:]/gi, " ") // "x =", "x₁ =", "α =", "HCF =" labels
     .replace(/(?<=[\d ])m\s*s\s*\^?\s*\(?\s*-\s*[12]\s*\)?/gi, " ") // "8 ms^-1"
     .replace(/\b[a-z]['′’]*\s*(?=\()/gi, " ") // "P(8, 3)", "P′(8, 3)" → (8, 3)
     .replace(/(?:±|\+\s*\/?\s*-)\s*(\d+(?:\.\d+)?(?:\/\d+)?)/g, "$1, -$1") // "±12" → 12, -12
     .replace(/\b(?:or|and)\b|&/gi, ",")
     .replace(/(^|[,;(\[{])\s*-\s+(?=\d)/g, "$1 -") // "(-½, 3)" became "(- 1/2, 3)"
     .replace(/[()\[\]{}]/g, " ")
-    .replace(/(?:s\$|[£$€¥₹])/gi, "")
+    .replace(/(?:\b(?:s|us|a|au|nz|hk|c|ca))?\$|[£€¥₹]/gi, "")
     .replace(/(\d)\s*(h|hrs?|hours?|mins?|minutes?)\s*(?=\d)/gi, "$1 $2 "); // "8h15min" → 8 h 15min
   if (thousands) s = s.replace(/(?<![\d.])\d{1,3}(?:(?:,\d{3})+|(?: \d{3})+)(?![\d/])/g, (m) => m.replace(/[, ]/g, ""));
   // Split on commas, semicolons and spaces, keeping a mixed number such as "6 1/2" whole.
   const pieces = s.split(/[,;]/).flatMap((chunk) => chunk.match(/-?\d+ \d+\s*\/\s*\d+|\S+/g) ?? []);
   const out: number[] = [];
   for (const p of pieces) {
-    if (/^[a-z°%]+$/i.test(p) || UNIT_TAIL.test(p)) continue; // stray unit words: cm, cm^2, km/h
+    if (/^[a-z°%]+(?:-[a-z]+)*$/i.test(p) || UNIT_TAIL.test(p)) continue; // stray unit words: cm, cm^2, km/h
     const n = parseNumberAnswer(p);
     if (!n) return null;
     out.push(n.value);
@@ -287,7 +330,7 @@ type Tok =
   | { k: "rp" };
 
 function tokenizeExpr(input: string): Tok[] | null {
-  const s = normalizeInput(input).toLowerCase().replace(/\[/g, "(").replace(/\]/g, ")");
+  const s = normalizeInput(input).toLowerCase().replace(/\[/g, "(").replace(/\]/g, ")").replace(/\.$/, "");
   const toks: Tok[] = [];
   let i = 0;
   while (i < s.length) {
@@ -446,6 +489,66 @@ export function exprVars(e: Expr, acc: Set<string> = new Set()): Set<string> {
   return acc;
 }
 
+/** The coefficients of a polynomial written out ("2x − 10" → 2, −10); null if it isn't one. */
+function polyTerms(e: Expr): Map<string, number> | null {
+  const one = (k: string, v: number) => new Map([[k, v]]);
+  switch (e.t) {
+    case "num": return e.v === Math.PI ? one("π", 1) : one("", e.v);
+    case "var": return one(e.name, 1);
+    case "group": return polyTerms(e.a);
+    case "neg": { const a = polyTerms(e.a); return a && new Map([...a].map(([k, v]) => [k, -v])); }
+    case "add": case "sub": {
+      const a = polyTerms(e.a), b = polyTerms(e.b);
+      if (!a || !b) return null;
+      const out = new Map(a);
+      for (const [k, v] of b) out.set(k, (out.get(k) ?? 0) + (e.t === "add" ? v : -v));
+      return out;
+    }
+    case "mul": {
+      const a = polyTerms(e.a);
+      return a && multiply(a, polyTerms(e.b));
+    }
+    case "pow": {
+      if (e.b.t !== "num" || !Number.isInteger(e.b.v) || e.b.v < 0 || e.b.v > 6) return null;
+      let out: Map<string, number> | null = one("", 1);
+      const base = polyTerms(e.a);
+      for (let i = 0; i < e.b.v && out; i++) out = multiply(out, base);
+      return out;
+    }
+    default: return null;
+  }
+}
+
+function multiply(a: Map<string, number>, b: Map<string, number> | null): Map<string, number> | null {
+  if (!b) return null;
+  const out = new Map<string, number>();
+  for (const [k, v] of a) for (const [l, w] of b) { const key = [...k, ...l].sort().join(""); out.set(key, (out.get(key) ?? 0) + v * w); }
+  return out.size > 40 ? null : out;
+}
+
+/** The number that still divides the whole top and the whole bottom of an algebraic fraction: (2x − 10)/6 → 2. */
+export function sharedNumberFactor(e: Expr): number {
+  let x = e;
+  while (x.t === "neg" || x.t === "group") x = x.a;
+  if (x.t !== "div") return 1;
+  const parts = [polyTerms(x.a), polyTerms(x.b)];
+  if (parts.some((p) => !p)) return 1;
+  const values = parts.flatMap((p) => [...(p as Map<string, number>).values()]).filter((v) => v !== 0);
+  return values.length && values.every(Number.isInteger) ? values.reduce((g, v) => gcd(g, v), 0) : 1;
+}
+
+/** "12 + 0i" → 12, "0 − 8i" → −8i: a zero term adds nothing. */
+export function dropZeroTerms(e: Expr): Expr {
+  const zero = (x: Expr) => { const p = polyTerms(x); return !!p && [...p.values()].every((v) => v === 0); };
+  if (e.t === "add" || e.t === "sub") {
+    const a = dropZeroTerms(e.a), b = dropZeroTerms(e.b);
+    if (zero(b) && !zero(a)) return a;
+    if (zero(a) && !zero(b)) return e.t === "add" ? b : { t: "neg", a: b };
+    return { ...e, a, b };
+  }
+  return e;
+}
+
 /** Top-level additive terms (flattening + and −). */
 export function countTerms(e: Expr): number {
   if (e.t === "add" || e.t === "sub") return countTerms(e.a) + countTerms(e.b);
@@ -454,7 +557,7 @@ export function countTerms(e: Expr): number {
 
 export function hasGroup(e: Expr): boolean {
   switch (e.t) {
-    case "group": return true;
+    case "group": return !(e.a.t === "num" || isNumberFraction(e.a)); // (1/2)x^2
     case "num": case "var": return false;
     case "neg": return hasGroup(e.a);
     case "fn": return hasGroup(e.a.t === "group" ? e.a.a : e.a); // √(3)'s own bracket isn't a bracket to remove

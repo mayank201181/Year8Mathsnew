@@ -1267,7 +1267,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Verdict: sometimes true", keywords: ["sometimes"] },
         { point: "True for isosceles triangles with AB = AC (by symmetry)", keywords: ["isosceles", "ab = ac", "symmetry", "symmetrical", "equilateral"] },
-        { point: "A counterexample where it fails (e.g. AB much shorter than AC), justified by a drawing or reasoning", keywords: ["counterexample", "scalene", "not", "measure", "closer to b"] },
+        { point: "A counterexample where it fails (e.g. AB much shorter than AC), justified by a drawing or reasoning", keywords: ["counterexample", "scalene", "not", "measure", "closer to b", "extreme case", "false", "shorter than", "longer than", "nowhere near", "not the midpoint", "isn't the midpoint"] },
         { point: "Proof that it forces AB = AC (e.g. extend AM to A′ with congruent triangles, giving an isosceles triangle ABA′)", keywords: ["extend", "congruent", "only if", "only when", "parallelogram"] },
       ],
       commonError: "Checking an isosceles or equilateral example only and concluding \"always\".",

@@ -41,13 +41,18 @@ const UNITS = new Set([
 /** Units that are printed upright, with a gap, when they follow a number and a space: {{9.8 m s^(-2)}}, {{250 mA}}, {{1 J/C}}. */
 const SI = new Set(
   ("m s g kg mg μg mA μA nA kA mV μV kV MV mW kW MW GW kJ MJ GJ kN MN Hz kHz MHz GHz kΩ MΩ mΩ Pa kPa MPa mol mmol dm cm mm μm nm pm fm km " +
-    "min ms μs ns eV keV MeV GeV kWh Wb mWb Bq kBq MBq rad mT μT nT μC nC pC mC μF pF mF nF mN mJ ppm atm bar dB").split(" "),
+    "min ms μs ns rev ly yr eV keV MeV GeV kWh Wb mWb Bq kBq MBq rad mT μT nT μC nC pC mC μF pF mF nF mN mJ ppm atm bar dB").split(" "),
 );
+/** Two single-letter units that really are written side by side. */
+const UNIT_PAIRS = new Set(["N m", "N s", "A s", "V s", "A h", "J s", "W h", "W s", "C m", "T m", "V m", "N m s"]);
 /** Short words that would otherwise be set as products of letters: x = p or x = q. */
 const SMALL_WORDS = new Set(["or", "and", "if", "for", "so", "not", "when", "then", "per", "to", "is", "at", "of", "by", "from", "with"]);
 
+/** Set as a word, not as a product of letters. */
+const REAL_WORD = /^[A-Za-z]{4,}$/;
+
 const OPS2: Record<string, string> = {
-  "<=": "≤", ">=": "≥", "!=": "≠", "+-": "±", "->": "→", "~=": "≈", "=>": "⇒", "<-": "←",
+  "<=": "≤", ">=": "≥", "!=": "≠", "+-": "±", "-+": "∓", "<<": "≪", ">>": "≫", "->": "→", "~=": "≈", "=>": "⇒", "<-": "←",
 };
 const OPS1: Record<string, string> = {
   "+": "+", "-": "−", "*": "×", "=": "=", "<": "&lt;", ">": "&gt;", ",": ",", ":": "∶",
@@ -101,6 +106,8 @@ function lex(src: string): T[] | null {
     if (src.startsWith("<=>", i)) { out.push({ k: "op", v: "⇔" }); i += 3; continue; }
     if (src.startsWith("<->", i)) { out.push({ k: "op", v: "↔" }); i += 3; continue; }
     const two = src.slice(i, i + 2);
+    // AB || CD is parallel; |u||v| is two pairs of bars.
+    if (two === "||" && /\s/.test(src[i - 1] ?? "") && /\s/.test(src[i + 2] ?? "")) { out.push({ k: "op", v: "∥" }); i += 2; continue; }
     if (OPS2[two]) { out.push({ k: "op", v: two }); i += 2; continue; }
     if (c === "/" || c === "^" || c === "_") { out.push({ k: "op", v: c }); i++; continue; }
     if (c in OPS1) { out.push({ k: "op", v: c }); i++; continue; }
@@ -157,13 +164,17 @@ function markUnits(t: T[]): void {
   const op = (i: number, v: string) => { const x = at(i); return x?.k === "op" && x.v === v; };
   /** Does a number, or a power of ten, end at i? */
   const numberAt = (i: number): boolean => {
-    // A power counts only on a number: 10^8 m is metres, r^2 h is not hours.
-    if (at(i)?.k === "num") return !op(i - 1, "^") || at(i - 2)?.k === "num";
+    // A power counts only on a number: 10^8 m is metres, r^2 h is not hours. The 1 in m_1 g is part of a name.
+    if (at(i)?.k === "num") return !op(i - 1, "_") && (!op(i - 1, "^") || at(i - 2)?.k === "num");
+    if (word(i) === "π" || word(i) === "pi") return at(i - 1)?.k !== "op" || !(op(i - 1, "^") || op(i - 1, "_")); // 16π rad
     if (at(i)?.k !== "rp") return false;
     let j = i, depth = 0;
     for (; j >= 0; j--) { if (at(j).k === "rp") depth++; else if (at(j).k === "lp" && --depth === 0) break; }
+    if (isRoot(i)) return true; // 5 sqrt(3) cm
     return op(j - 1, "^") && at(j - 2)?.k === "num";
   };
+  /** Does the root of a plain number, sqrt(3), end at i? */
+  const isRoot = (i: number): boolean => at(i)?.k === "rp" && at(i - 1)?.k === "num" && at(i - 2)?.k === "lp" && (word(i - 3) === "sqrt" || word(i - 3) === "cbrt");
   /** Index after an optional power at i. */
   const afterPower = (i: number): number => {
     if (!op(i, "^")) return i;
@@ -174,6 +185,14 @@ function markUnits(t: T[]): void {
     for (; j < t.length; j++) { if (at(j).k === "lp") depth++; else if (at(j).k === "rp" && --depth === 0) return j + 1; }
     return j;
   };
+  // {{dm^3 min^(-1)}}: a formula that is only a unit.
+  const words = t.flatMap((x, i) => (x.k === "word" ? [i] : []));
+  if (words.length > 1 && words.every((i) => SI.has(word(i) as string) && !op(i - 1, "^") && !op(i - 1, "_")) &&
+    t.every((x, i) => x.k === "word" || x.k === "sp" || x.k === "lp" || x.k === "rp" || (x.k === "num" && (op(i - 1, "^") || op(i - 1, "-"))) || (x.k === "op" && "^-·".includes(x.v))) &&
+    t.some((x, i) => x.k === "op" && x.v === "-" && (op(i - 1, "^") || at(i - 1)?.k === "lp"))) {
+    for (const i of words) t[i] = { k: "unit", v: word(i) as string };
+    return;
+  }
   const chains: number[][] = [];
   const inChain = new Set<number>();
   for (let i = 2; i < t.length; i++) {
@@ -196,9 +215,23 @@ function markUnits(t: T[]): void {
     const names = members.map((k) => word(k));
     let f = e;
     while (at(f)?.k === "sp") f++;
-    const over = op(f, "/") || op(f, "^");
+    // 48 000 J / 16 s and 20 ms / 12 are amounts divided; 4 m / (2e) is four masses divided.
+    let g = f + 1;
+    while (at(g)?.k === "sp") g++;
+    const over = op(f, "^") || (op(f, "/") && !(at(g)?.k === "num" && (names.some((n) => (n as string).length > 1) || (at(g + 1)?.k === "sp" && SI.has(word(g + 2) ?? "")))));
+    // 2 T cos θ is a tension, 5 N sin 30° is newtons.
+    const beforeFunction = next?.k === "word" && APPLY.has(next.v) && names.length === 1 && (names[0] as string).length === 1 && !"NJ".includes(names[0] as string) &&
+      at(at(e)?.k === "sp" ? e + 3 : e + 2)?.k !== "num";
+    // 2 g h and 3 V A are products of letters; N m, A s and kg m are units.
+    const bare = members.length > 1 && names.every((n) => (n as string).length === 1) && t.slice(i, e).every((x) => x.k === "word" || x.k === "sp") && !UNIT_PAIRS.has(names.join(" "));
+    // 10π m and 72 × π m^3 are amounts; π L^2, 4π L^2 and sqrt(2) T hold letters.
+    const single = (names[0] as string).length === 1;
+    let b = i - 3;
+    while (at(b)?.k === "sp" || op(b, "*")) b--;
+    const afterPi = (word(i - 2) === "π" || word(i - 2) === "pi") && single && !((names.length > 1 || "ms".includes(names[0] as string)) && (at(b)?.k === "num" || at(b)?.k === "rp"));
+    const afterRoot = isRoot(i - 2) && names.length === 1 && single && names[0] !== "m";
     const highPower = members.some((k) => op(k + 1, "^") && at(k + 2)?.k === "num" && Number((at(k + 2) as { v: string }).v) > 4);
-    if (variableNext || over || highPower || at(e)?.k === "lp" || (names[0] === "m" && names[1] === "g") || op(e, "_")) continue;
+    if (variableNext || over || beforeFunction || bare || afterPi || afterRoot || highPower || at(e)?.k === "lp" || (names[0] === "m" && names[1] === "g") || op(e, "_")) continue;
     chains.push(members);
     members.forEach((k) => inChain.add(k));
     i = e - 1;
@@ -264,9 +297,9 @@ class P {
     return parts.join("");
   }
 
-  /** 136° and 2! are one quantity each, so 136° / 2, n!/(r!(n - r)!) and x^2/2! are single fractions. */
+  /** 136°, 32% and 2! are one quantity each, so 136° / 2, 32% / 2, n!/(r!(n - r)!) and x^2/2! are single fractions. */
   suffixed(n: Node): Node {
-    for (let t = this.peek(); t?.k === "op" && (t.v === "°" || (t.v === "!" && !this.nextIs("="))); t = this.peek()) {
+    for (let t = this.peek(); t?.k === "op" && (t.v === "°" || t.v === "%" || (t.v === "!" && !this.nextIs("="))); t = this.peek()) {
       this.i++;
       n = { ml: `<mrow>${n.ml}<mo>${t.v}</mo></mrow>` };
     }
@@ -277,9 +310,61 @@ class P {
     return n?.k === "op" && n.v === v;
   }
 
+  /**
+   * Several factors with a spaced slash after them: G M m / r^2, 48 000 J / 16 s, total energy / time.
+   * Returns how many factors go on top (0 when there is only one, or when a fraction or a sum comes in between).
+   */
+  factorsOnTop(): number {
+    let n = 0, depth = 0, start = this.i, numbers = 0;
+    // A limit or a sum acts on the whole fraction, unless it is one sum over another: Σ f x / Σ f.
+    const sign = this.peek();
+    const whole = sign?.k === "word" && /^(?:lim|int|sum|Σ)$/.test(sign.v) ? sign.v : "";
+    for (let j = this.i; j < this.t.length; j++) {
+      const x = this.t[j];
+      if (x.k === "lp") { if (depth++ === 0 && j === start) n++; continue; }
+      if (x.k === "rp") { if (--depth < 0) return 0; continue; }
+      if (depth > 0) { if (n === 1 && x.k === "op" && x.v === "/") return 0; continue; }
+      if (x.k === "sp") { start = j + 1; continue; }
+      if (x.k === "op") {
+        if (x.v === "/") {
+          const below = this.t[j + 1]?.k === "sp" ? this.t[j + 2] : this.t[j + 1];
+          if (whole && !(below?.k === "word" && below.v === whole)) return 0;
+          return this.t[j - 1]?.k === "sp" && n > 1 && numbers === 0 ? n : 0;
+        }
+        if (x.v === "^" || x.v === "_") {
+          // Step over the power: x^2, x^-1, 0^+, x^(n + 1).
+          if (this.t[j + 1]?.k === "op") j++;
+          if (this.t[j + 1]?.k === "num" || this.t[j + 1]?.k === "word") j++;
+          continue;
+        }
+        if (x.v === "'" || x.v === "°" || x.v === "!") continue;
+        return 0;
+      }
+      if (x.k === "text" || (x.k === "word" && SMALL_WORDS.has(x.v))) return 0;
+      if (j === start) { n++; if (x.k === "num" && n > 1) numbers++; }
+    }
+    return 0;
+  }
+
   frac(): Node {
     const first = this.peek();
-    let left = this.suffixed(this.powered());
+    let left: Node;
+    const together = first && first.k !== "op" ? this.factorsOnTop() : 0;
+    let amount = first?.k === "unit";
+    if (together) {
+      const from = this.i;
+      let ml = "";
+      while (this.peek() && this.peek()?.k !== "rp" && !(this.peek()?.k === "sp" && this.t[this.i + 1]?.k === "op" && (this.t[this.i + 1] as { v: string }).v === "/")) {
+        const gap = this.peek()?.k === "sp";
+        if (gap) this.skipSp();
+        const next = this.peek();
+        const part = this.suffixed(this.powered()).ml;
+        const isWord = /^(?:<mrow>)*<mtext>/.test(part), isFunction = next?.k === "word" && APPLY.has(next.v);
+        ml += (gap && ml ? (next?.k === "unit" ? '<mspace width="0.2em"/>' : isWord ? '<mspace width="0.3em"/>' : isFunction ? '<mspace width="0.17em"/>' : "") : "") + part;
+      }
+      amount = this.t.slice(from, this.i).some((x) => x.k === "unit");
+      left = { ml: `<mrow>${ml}</mrow>` };
+    } else left = this.suffixed(this.powered());
     // 14(3 + sqrt(2))/7, n(n + 1)(n + 2)/3: every bracket typed straight before the slash is on top.
     while (first && first.k !== "op" && this.peek()?.k === "lp" && this.bracketsThenSlash()) left = this.suffixed({ ml: `<mrow>${left.ml}${this.powered().ml}</mrow>` });
     for (;;) {
@@ -295,7 +380,31 @@ class P {
         }
         const u = this.t[this.i + 1];
         const subscripted = this.peek()?.k === "word" && u?.k === "op" && u.v === "_";
+        const under = this.peek();
+        // 5 / -2: the sign goes under the line with its number.
+        const signed = under?.k === "op" && (under.v === "-" || under.v === "−") && this.t[this.i + 1]?.k !== "sp";
+        if (signed) this.i++;
         let right = this.suffixed(this.powered());
+        if (signed) right = { ml: `<mrow><mo>−</mo>${right.ml}</mrow>` };
+        // Σ takes the term after it: N^2 / Σ n^2, N(N − 1) / Σ n(n − 1).
+        if (under?.k === "word" && (under.v === "Σ" || under.v === "sum")) {
+          this.skipSp();
+          right = { ml: `<mrow>${right.ml}${this.suffixed(this.powered()).ml}` };
+          while (this.peek()?.k === "lp") right.ml += this.powered().ml;
+          right.ml += "</mrow>";
+        }
+        // 48 000 J / 16 s, 6 V / 2 Ω: both amounts keep their units.
+        if (amount && under?.k === "num") {
+          while (this.peek()?.k === "sp" && this.t[this.i + 1]?.k === "unit") {
+            this.skipSp();
+            right = { ml: `<mrow>${right.ml}<mspace width="0.2em"/>${this.powered().ml}</mrow>` };
+          }
+        }
+        // total distance / total time: words under the line stay together.
+        while (under?.k === "word" && REAL_WORD.test(under.v) && this.peek()?.k === "sp" && REAL_WORD.test((this.t[this.i + 1] as { v?: string })?.v ?? "") && this.t[this.i + 1]?.k === "word") {
+          this.skipSp();
+          right = { ml: `<mrow>${right.ml}<mspace width="0.3em"/>${this.powered().ml}</mrow>` };
+        }
         // E_k(X)/E_k(Y), λ_max(N)/λ_max(M): a name with a subscript keeps its bracket.
         if (subscripted && this.peek()?.k === "lp") right = { ml: `<mrow>${right.ml}${this.powered().ml}</mrow>` };
         left = { ml: `<mfrac><mrow>${left.inner ?? left.ml}</mrow><mrow>${right.inner ?? right.ml}</mrow></mfrac>` };
@@ -335,9 +444,26 @@ class P {
       const sign = `<mo>${t.v === "-" ? "−" : "+"}</mo>`;
       // A bare sign: H^+, e^-, x → 0^+.
       const next = this.peek();
-      if (next?.k !== "num" && next?.k !== "word" && next?.k !== "lp") return `<mrow>${sign}</mrow>`;
+      const inside = this.t[this.i + 1];
+      const state = next?.k === "lp" && inside?.k === "word" && /^(?:aq|g|l|s)$/.test(inside.v) && this.t[this.i + 2]?.k === "rp"; // Cl^-(aq)
+      if (state || (next?.k !== "num" && next?.k !== "word" && next?.k !== "lp")) return `<mrow>${sign}</mrow>`;
       const n = this.base();
       return `<mrow>${sign}${n.inner ?? n.ml}</mrow>`;
+    }
+    // C_nH_(2n+2): the small letters are the subscript, the capital starts the next element.
+    if (t?.k === "word") {
+      const cut = t.v.match(/^([a-z]{1,2})([A-Z].*)$/);
+      if (cut && this.t[this.i - 1]?.k === "op" && (this.t[this.i - 1] as { v: string }).v === "_") {
+        this.t.splice(this.i, 1, { k: "word", v: cut[1] }, { k: "word", v: cut[2] });
+      }
+    }
+    // F_s,max and λ_X-ray: the comma or hyphen belongs to the name.
+    const mark = this.t[this.i + 1], tail = this.t[this.i + 2];
+    const named = t?.k === "word" && (this.t[this.i - 1] as { v?: string })?.v === "_" && mark?.k === "op" && tail?.k === "word" &&
+      ((mark.v === "," && /^(?:max|min|avg|net|total|rms)$/.test(tail.v)) || (mark.v === "-" && /^(?:ray|rays|axis)$/.test(tail.v)));
+    if (named) {
+      this.i += 3;
+      return `<mrow>${wordML(t.v)}<mtext>${mark.v}${tail.v}</mtext></mrow>`;
     }
     const n = this.base(true);
     return `<mrow>${n.inner ?? n.ml}</mrow>`;
@@ -345,6 +471,16 @@ class P {
 
   powered(): Node {
     const first = this.peek();
+    // ^4_2 He, ^(12)C: a nucleus, with its numbers in front of the symbol.
+    if (first?.k === "op" && first.v === "^" && this.i === 0) {
+      this.i++;
+      const sup = this.script();
+      let sub = "<mrow></mrow>";
+      const under = this.peek();
+      if (under?.k === "op" && under.v === "_") { this.i++; sub = this.script(); }
+      this.skipSp();
+      return { ml: `<mrow><msubsup><mrow></mrow>${sub}${sup}</msubsup>${this.peek()?.k === "word" ? this.powered().ml : ""}</mrow>` };
+    }
     // Δt, δs: the sign belongs to the quantity after it, so Δd / Δt is one fraction.
     if (first?.k === "word" && /^(?:[Dd]elta|[Δδ])$/.test(first.v)) {
       const save = this.i;
@@ -368,7 +504,9 @@ class P {
       const t = this.peek();
       if (t && t.k === "op" && (t.v === "^" || t.v === "_")) {
         this.i++;
-        const s = this.script();
+        // f^(n)(0) is the nth derivative, and keeps its bracket; f^(-1)(x) is the inverse.
+        const nth = t.v === "^" && first?.k === "word" && /^[fghy]$/.test(first.v) && this.peek()?.k === "lp" && this.t[this.i + 1]?.k !== "op" && this.t[this.i + 1]?.k !== "lp" && this.nthDerivative();
+        const s = nth ? `<mrow>${this.base().ml}</mrow>` : this.script();
         // Superscript on a bracket group keeps the brackets: (x+1)^2.
         const baseMl = b.ml;
         b = { ml: t.v === "^" ? `<msup><mrow>${baseMl}</mrow>${s}</msup>` : `<msub><mrow>${baseMl}</mrow>${s}</msub>` };
@@ -388,6 +526,16 @@ class P {
       } else this.i = save;
     }
     return b;
+  }
+
+  /** Is the bracketed power here followed straight away by another bracket, as in f^(4)(x)? */
+  nthDerivative(): boolean {
+    let j = this.i, depth = 0;
+    for (; j < this.t.length; j++) {
+      if (this.t[j].k === "lp") depth++;
+      else if (this.t[j].k === "rp" && --depth === 0) return this.t[j + 1]?.k === "lp";
+    }
+    return false;
   }
 
   base(single = false): Node {
@@ -463,7 +611,7 @@ class P {
   /** |x − 3| as one unit, so |u|/|v| is a single fraction. A bar with a space after it, as in P(A | B), stays a separator. */
   bars(): string | null {
     const prev = this.t[this.i - 1], next = this.t[this.i + 1];
-    if (!next || next.k === "sp" || next.k === "rp" || (prev && ["word", "num", "rp", "text"].includes(prev.k))) return null;
+    if (!next || next.k === "sp" || next.k === "rp" || (prev && ["word", "rp", "text"].includes(prev.k) && !(prev.k === "word" && APPLY.has(prev.v)))) return null;
     let depth = 0, end = -1;
     for (let j = this.i + 1; j < this.t.length && end < 0; j++) {
       const x = this.t[j];
@@ -507,7 +655,7 @@ export function typedToMathML(normalized: string, algebra = true): string {
 export function toMathML(src: string): string {
   try {
     // d^2y/dx^2 is one fraction, and 6*sqrt(2) is written 6√2.
-    const toks = lex(src.trim().replace(/d\^2\s?([a-z])\s*\/\s*d([a-z])\^2/g, "(d^2 $1)/(d$2^2)").replace(/([0-9A-Za-zπ])\*(?=(?:sqrt|cbrt)\()/g, "$1 "));
+    const toks = lex(src.trim().replace(/d\^2\s?([A-Za-zθ])\s*\/\s*d([A-Za-zθ])\^2/g, "(d^2 $1)/(d$2^2)").replace(/([0-9A-Za-zπ])\*(?=(?:sqrt|cbrt)\()/g, "$1 "));
     if (!toks) throw new Error("lex");
     markUnits(toks);
     const p = new P(toks);

@@ -611,7 +611,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Gives a correct example: a triangle with CA ≠ CB where it fails, or one with CA = CB where it works",
-            keywords: ["scalene", "3, 4, 5", "not equal", "unequal", "counterexample", "different lengths"],
+            keywords: ["scalene", "3, 4, 5", "not equal", "unequal", "counterexample", "different lengths", "example", "isosceles", "equilateral", "3 cm", "doesn't pass", "does not pass"],
           },
         ],
         commonError: "Answering 'always' after testing only an equilateral or isosceles triangle.",

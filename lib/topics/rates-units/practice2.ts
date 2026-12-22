@@ -45,7 +45,7 @@ export const morePapers: Paper[] = [
           accept: ["18:05","1805","18.05","18h05","18:05h","1805h","18:05hrs","1805hrs","18:05hours","1805hours"],
           display: "18:05",
         },
-        traps: [{"spec":{"type":"text","accept":["18:15","1815","18.15","6:15pm","6.15pm"]},"feedback":"1.25 hours is not 1 h 25 min. The 0.25 is a quarter of an hour: 0.25 × 60 = 15 minutes."},{"spec":{"type":"text","accept":["6:05pm","6.05pm","605pm","6:05p.m","6.05p.m","06:05pm","06.05pm","0605pm","06:05p.m","06.05p.m","6:05","06:05","6.05","0605","605"]},"feedback":"Right time, wrong clock: use the 24-hour clock. 6:05 pm is 18:05."}],
+        traps: [{"spec":{"type":"text","accept":["18:15","1815","18.15","6:15pm","6.15pm","6:15","06:15","18:15pm"]},"feedback":"1.25 hours is not 1 h 25 min. The 0.25 is a quarter of an hour: 0.25 × 60 = 15 minutes."},{"spec":{"type":"text","accept":["6:05pm","6.05pm","605pm","6:05p.m","6.05p.m","06:05pm","06.05pm","0605pm","06:05p.m","06.05p.m","6:05","06:05","6.05","0605","605"]},"feedback":"Right time, wrong clock: use the 24-hour clock. 6:05 pm is 18:05."},{"spec":{"type":"text","accept":["18:05pm","18:05p.m","18.05pm","18.05p.m","1805pm","1805p.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 18:05."}],
         solution: [
           "Change the decimal part into minutes: 0.25 h = 0.25 × 60 = 15 min, so 1.25 h = 1 h 15 min.",
           "16:50 + 1 h = 17:50.",

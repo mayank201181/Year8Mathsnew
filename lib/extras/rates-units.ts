@@ -9,7 +9,7 @@ export const extras: TopicExtras = {
     "In 1795 France defined the gram as the mass of 1 cm³ of water (at the temperature of melting ice). That is why, even today, 1 litre of water has a mass of almost exactly 1 kg, and 1 ml of water is about 1 g.",
     "A mile is exactly 1609.344 metres. The word comes from the Latin *mille passus*, \"a thousand paces\". A Roman pace was two steps, about 1.5 m, so a Roman mile was roughly 1.5 km.",
     "Fibonacci numbers convert miles to kilometres: 5 miles ≈ 8 km, 8 miles ≈ 13 km, 13 miles ≈ 21 km, 21 miles ≈ 34 km. It works because the ratio of neighbouring Fibonacci numbers gets closer and closer to 1.618…, which is very near 1.609, the number of kilometres in a mile.",
-    "Singapore's land area has grown from about 580 km² in the 1960s to over 730 km² today, mostly through land reclamation. Careful with the units: 730 km² is **730 000 000 m²**, because 1 km² = 1000 m × 1000 m = 1 000 000 m².",
+    "Singapore's land area has grown from about 580 km² in the 1960s to about 745 km² today, mostly through land reclamation. Careful with the units: 745 km² is **745 000 000 m²**, because 1 km² = 1000 m × 1000 m = 1 000 000 m².",
     "A person balancing on one stiletto heel can put more **pressure** on a floor than an elephant's foot does. Pressure = force ÷ area: the person's weight is squeezed onto a heel tip of about 1 cm², while the elephant's much bigger weight is spread over four huge, flat feet.",
   ],
 

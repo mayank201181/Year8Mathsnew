@@ -475,7 +475,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "18 is the intercept (the fixed charge); 2 is the gradient (the cost per GB)", keywords: ["fixed", "intercept", "per gb", "gradient", "each gb", "starting"] },
             { point: "Crossing point: both plans cost the same, $30, for 6 GB", keywords: ["same", "equal", "30", "6 gb", "break-even", "break even"] },
-            { point: "Shows how she knows: for 9 GB, Plan A costs $36 and Plan B costs $45, or 9 GB is beyond the crossing point, where Plan A's line is lower", keywords: ["36","45","beyond","past 6","after 6","more than 6","lower","below"] },
+            { point: "Shows why: for 9 GB, Plan A costs $36 and Plan B costs $45, or 9 GB is beyond the crossing point, where Plan A's line is lower", keywords: ["36","45","beyond","past 6","after 6","more than 6","lower","below"] },
             { point: "Chooses Plan A because it is cheaper for 9 GB", keywords: ["plan a", "cheaper", "lower", "less"] },
           ],
           commonError: "Choosing Plan B because it is cheaper for small amounts of data, without checking 9 GB.",
@@ -628,7 +628,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "linear-graphs-p2-q02",
           question: "Write down the equation of the straight line that passes through (5, −3) and (−1, −3).",
-          answer: { type: "text", accept: ["y=-3","-3=y","y=0x-3","y+3=0"], display: "y = −3" },
+          answer: { type: "text", accept: ["y=-3","-3=y","y=0x-3","y+3=0","y=-3.0","0=y+3","the line y=-3","line y=-3","the line is y=-3","the equation is y=-3"], display: "y = −3" },
           solution: ["Both points have y-coordinate −3.", "So the line is horizontal, and every point on it has y = −3.", "Equation: y = −3."],
           traps: [{ spec: { type: "text", accept: ["x=-3"] }, feedback: "x = −3 is a *vertical* line. Here the y-coordinate is fixed at −3, so the line is horizontal: y = −3." }],
           difficulty: "warmup",
@@ -1211,7 +1211,7 @@ export const practice: TopicPractice = {
         { point: "Gradient of AB is 2 (or the line is y = 2x − 1)", keywords: ["2", "y = 2x - 1", "2x - 1", "6/3"] },
         { point: "Says what must be true for C to be on line AB, e.g. 2k = 2k − 1 or {{(2k - 3)/(k - 2) = 2}}, or says that C is always on the line y = 2x", keywords: ["2k = 2k - 1","2k = 2k − 1","2k - 1","2k − 1","2k - 3","2k − 3","substitute","y = 2x"] },
         { point: "Shows this can't happen: the equation gives a false statement such as 0 = −1, or y = 2x and y = 2x − 1 are parallel, so they never meet", keywords: ["impossible","0 = -1","0 = −1","-3 = -4","−3 = −4","contradiction","no solution","never","parallel"] },
-        { point: "Concludes that this is true whatever k is, so no value of k puts A, B and C on one line", keywords: ["no value","any value","every value","all values","whatever","any k","every k","no k"] },
+        { point: "Concludes from this that no value of k can put A, B and C on one line (testing a few values of k, or just repeating the question, doesn't earn this)", keywords: ["no value", "any value", "every value", "all values", "whatever", "any k", "every k", "no k", "never", "impossible", "can't", "cannot", "parallel"] },
       ],
       solutions: [
         {
@@ -1316,7 +1316,7 @@ export const practice: TopicPractice = {
         { point: "Moving from one quadrant to another requires crossing an axis (or, for a proof by direction, splits lines into horizontal or vertical, uphill and downhill)", keywords: ["cross","axis","axes","uphill","horizontal"] },
         { point: "A straight line crosses each axis at most once, unless it is that axis (or: an uphill line can't visit both the second and the fourth quadrant)", keywords: ["at most once","only once","once","one point","second","fourth"] },
         { point: "So there are at most two crossings (or: a downhill line can't visit both the first and the third quadrant)", keywords: ["two crossings","twice","two times","at most two","two axes","2 crossings","2 times","downhill"] },
-        { point: "Concludes that any straight line visits at most three quadrants, so it can't pass through all four", keywords: ["three","3","at most","can't","cannot","not all four","at least one"] },
+        { point: "Concludes from this that any straight line visits at most three quadrants, so none can pass through all four (drawing a few lines, or just repeating the question, doesn't earn this)", keywords: ["three","3","at most","can't","cannot","not all four","at least one"] },
       ],
       solutions: [
         {

@@ -2,6 +2,7 @@
 // See the format notes at the top of lib/types.ts.
 import { Fragment, type ReactNode } from "react";
 import { toMathML } from "@/lib/mathml";
+import { splitScripts, svgScripts, type Piece } from "@/lib/scripts";
 
 /**
  * Recurring decimals are typed with a combining dot (0.27 with U+0307 after the 7). The app's font has no such mark, so
@@ -32,6 +33,29 @@ function dotted(text: string): ReactNode {
 // Keys are positions within one render call, so re-rendering the same text keeps
 // the same DOM (no remounts: text selection and aria-live regions survive).
 
+/** Ordinary words, with E_k and 10^(−3) set as small lowered and raised letters (lib/scripts.ts). */
+function words(text: string, code = false, joined = false): ReactNode {
+  const pieces = splitScripts(text, code, joined);
+  return pieces.length === 1 ? dotted(text) : pieces.map(piece);
+}
+
+function piece(p: Piece, i: number): ReactNode {
+  if (typeof p === "string") return <Fragment key={i}>{dotted(p)}</Fragment>;
+  return p.kind === "sub" ? <sub key={i}>{p.body.map(piece)}</sub> : <sup key={i}>{p.body.map(piece)}</sup>;
+}
+
+/** What stands between two backticks. Maths in it is typeset; the rest keeps its asterisks. */
+function codeText(text: string): ReactNode {
+  if (!text.includes("{{")) return words(text, true);
+  return text.split(/(\{\{[\s\S]+?\}\}(?!\}))/g).map((part, i) =>
+    part.startsWith("{{") && part.endsWith("}}") ? (
+      <span key={i} className="math" dangerouslySetInnerHTML={{ __html: toMathML(part.slice(2, -2)) }} />
+    ) : (
+      <Fragment key={i}>{words(part, true)}</Fragment>
+    ),
+  );
+}
+
 /** Inline: {{maths}}, **bold**, *italic*, `code`. Newlines become <br/>. */
 export function renderInline(text: string): ReactNode[] {
   // Each piece of maths becomes one private-use character, so bold and italic can wrap round it: **{{3/4}} of the class**.
@@ -45,7 +69,7 @@ export function renderInline(text: string): ReactNode[] {
 
 /** Code keeps its asterisks: `10*hits` is not italic. */
 function plainCode(text: string, maths: string[]): string {
-  return text.replace(/[\uE000-\uF8FF]/g, (c) => maths[c.charCodeAt(0) - 0xe000] ?? c);
+  return text.replace(/[\uE000-\uF8FF]/g, (c) => c.charCodeAt(0) - 0xe000 < maths.length ? `{{${maths[c.charCodeAt(0) - 0xe000]}}}` : c);
 }
 
 function renderStyled(text: string, maths: string[]): ReactNode[] {
@@ -55,6 +79,7 @@ function renderStyled(text: string, maths: string[]): ReactNode[] {
   const tokens = text.split(
     /(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*(?![*\s])(?:\{\{[\s\S]+?\}\}(?!\})|[^*{]|\{(?!\{))+\*)+?\*\*|`[^`]+`|\*(?!\*)(?:[^*\s]|\*\*[^*]+\*\*)(?:[^*]|\*\*[^*]+\*\*)*\*|\n|[\uE000-\uF8FF])/g,
   );
+  let styled = false; // the token before was bold or italic, with nothing in between
   for (const t of tokens) {
     if (!t) continue;
     const m = t.length === 1 ? maths[t.charCodeAt(0) - 0xe000] : undefined;
@@ -62,17 +87,18 @@ function renderStyled(text: string, maths: string[]): ReactNode[] {
     else if (t === "\n") out.push(<br key={k()} />);
     else if (/^\*\*\*[^*]+\*\*\*$/.test(t)) out.push(<strong key={k()}><em>{renderStyled(t.slice(3, -3), maths)}</em></strong>);
     else if (t.startsWith("**") && t.endsWith("**") && t.length > 4) out.push(<strong key={k()}>{renderStyled(t.slice(2, -2), maths)}</strong>);
-    else if (t.startsWith("`") && t.endsWith("`") && t.length > 2) out.push(<code key={k()}>{plainCode(t.slice(1, -1), maths)}</code>);
+    else if (t.startsWith("`") && t.endsWith("`") && t.length > 2) out.push(<code key={k()}>{codeText(plainCode(t.slice(1, -1), maths))}</code>);
     else if (t.startsWith("*") && t.endsWith("*") && t.length > 2) out.push(<em key={k()}>{renderStyled(t.slice(1, -1), maths)}</em>);
-    else out.push(<Fragment key={k()}>{dotted(t)}</Fragment>);
+    else out.push(<Fragment key={k()}>{words(t, false, styled)}</Fragment>);
+    styled = /^\*/.test(t) && t.endsWith("*") && t.length > 2;
   }
   return out;
 }
 
-/** Cells of one table row. A | inside {{maths}}, as in {{|v|}} or {{P(A | B)}}, is not a cell wall. (splitRowKeepMaths) */
+/** Cells of one table row. A | inside {{maths}}, as in {{|v|}} or {{P(A | B)}}, is not a cell wall, and neither is one inside `code`. (splitRowKeepMaths) */
 function splitRow(l: string): string[] {
   const bars: string[] = [];
-  const kept = l.replace(/\{\{[\s\S]*?\}\}(?!\})/g, (m) => (bars.push(m), `\u0001${bars.length - 1}\u0001`));
+  const kept = l.replace(/\{\{[\s\S]*?\}\}(?!\})|`[^`\n]*`/g, (m) => (bars.push(m), `\u0001${bars.length - 1}\u0001`));
   return kept
     .trim()
     .replace(/^\||\|$/g, "")
@@ -167,7 +193,7 @@ export function RichInline({ text, className }: { text: string; className?: stri
 export function Diagram({ svg, caption }: { svg: string; caption?: string }) {
   return (
     <figure className="diagram">
-      <div className="diagram-svg" dangerouslySetInnerHTML={{ __html: svg }} />
+      <div className="diagram-svg" dangerouslySetInnerHTML={{ __html: svgScripts(svg) }} />
       {caption ? <figcaption>{renderInline(caption)}</figcaption> : null}
     </figure>
   );

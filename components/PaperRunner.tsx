@@ -39,11 +39,19 @@ const CHIP: Record<string, string> = {
   answered: "bg-brand-soft text-brand border-brand",
 };
 
-function scorePctOf(qs: Question[], res: Record<string, QResult>): number {
-  if (!qs.length) return 0;
+/** Exam papers count marks, as a real paper does: a 4-mark written answer is worth four 1-mark questions. */
+export function weightOf(q: Question, exam: boolean): number {
+  return exam && q.kind === "written" ? q.marks : 1;
+}
+
+function scorePctOf(qs: Question[], res: Record<string, QResult>, exam: boolean): number {
   let score = 0;
-  for (const x of qs) score += res[x.id]?.r ?? 0;
-  return Math.round((score / qs.length) * 100);
+  let of = 0;
+  for (const x of qs) {
+    score += (res[x.id]?.r ?? 0) * weightOf(x, exam);
+    of += weightOf(x, exam);
+  }
+  return of ? Math.round((score / of) * 100) : 0;
 }
 
 export function PaperRunner(props: PaperRunnerProps) {
@@ -109,7 +117,7 @@ function PaperRunnerInner(props: PaperRunnerProps) {
     // An exam only finishes through finishExam; self-marking a written answer afterwards must not reopen it.
     const completed = exam ? cur.completed : questions.every((x) => results[x.id]);
     persist({ ...cur, results, answers, completed });
-    store.setBest(attemptKey, scorePctOf(questions, results));
+    store.setBest(attemptKey, scorePctOf(questions, results, exam));
     store.recordAnswer({
       qid: question.id,
       topicId: question.topicId ?? topicId,
@@ -149,7 +157,7 @@ function PaperRunnerInner(props: PaperRunnerProps) {
       // Written answers are self-marked on the results page.
     }
     persist({ ...cur, results, completed: true });
-    store.setBest(attemptKey, scorePctOf(questions, results));
+    store.setBest(attemptKey, scorePctOf(questions, results, exam));
     setViewResults(true);
     if (typeof window !== "undefined") window.scrollTo({ top: 0 });
   }
@@ -161,20 +169,23 @@ function PaperRunnerInner(props: PaperRunnerProps) {
 
   const summary = useMemo(() => {
     let score = 0;
+    let of = 0;
     let marked = 0;
     const byTopic: Record<string, { got: number; of: number }> = {};
     for (const x of questions) {
+      const w = weightOf(x, exam);
+      of += w;
       const r = state.results[x.id];
       if (!r) continue;
       marked++;
-      score += r.r;
+      score += r.r * w;
       const t = x.topicId ?? topicId ?? "";
       byTopic[t] = byTopic[t] ?? { got: 0, of: 0 };
-      byTopic[t].got += r.r;
-      byTopic[t].of += 1;
+      byTopic[t].got += r.r * w;
+      byTopic[t].of += w;
     }
-    return { score, marked, pct: marked ? Math.round((score / total) * 100) : 0, byTopic };
-  }, [questions, state.results, total, topicId]);
+    return { score, of, marked, pct: marked ? Math.round((score / of) * 100) : 0, byTopic };
+  }, [questions, state.results, exam, topicId]);
 
   const bestPct = store.data.bests[attemptKey];
   const hasAnyProgress =
@@ -227,7 +238,7 @@ function PaperRunnerInner(props: PaperRunnerProps) {
           <div className="text-sm font-bold text-ink-2">{title}</div>
           <div className="mt-1 text-5xl font-black text-brand">{summary.pct}%</div>
           <div className="mt-1 text-ink-2">
-            {Math.round(summary.score * 10) / 10} out of {total}
+            {Math.round(summary.score * 10) / 10} out of {summary.of}{exam ? " marks" : ""}
             {bestPct !== undefined ? ` · Best: ${bestPct}%` : ""}
             {pendingWritten.length ? ` · ${pendingWritten.length} written answer${pendingWritten.length === 1 ? "" : "s"} still to mark` : ""}
           </div>

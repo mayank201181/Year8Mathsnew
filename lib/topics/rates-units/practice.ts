@@ -44,7 +44,7 @@ export const practice: TopicPractice = {
         "The 24-hour clock starts a new day at 00:00 (midnight).",
         "25 minutes after midnight is 00:25. The hour is 00, not 12 and not 24.",
       ],
-      traps: [{"spec":{"type":"text","accept":["12:25","1225","12.25"]},"feedback":"12:25 on the 24-hour clock is 25 minutes after *midday*. Between midnight and 1 am, the hour is 00."},{"spec":{"type":"text","accept":["24:25","2425","24.25"]},"feedback":"The 24-hour clock runs from 00:00 to 23:59, so there is no 24:25. Just after midnight, the hour is 00."},{"spec":{"type":"text","accept":["0:25am","0.25am","025am","0:25a.m","0.25a.m","00:25am","00.25am","0025am","00:25a.m","00.25a.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 00:25."}],
+      traps: [{"spec":{"type":"text","accept":["12:25","1225","12.25","12:25am","12.25am","1225am","12:25a.m","12.25a.m"]},"feedback":"12:25 on the 24-hour clock is 25 minutes after *midday*. Between midnight and 1 am, the hour is 00."},{"spec":{"type":"text","accept":["24:25","2425","24.25"]},"feedback":"The 24-hour clock runs from 00:00 to 23:59, so there is no 24:25. Just after midnight, the hour is 00."},{"spec":{"type":"text","accept":["0:25am","0.25am","025am","0:25a.m","0.25a.m","00:25am","00.25am","0025am","00:25a.m","00.25a.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 00:25."}],
       commonError: "Writing the hour after midnight as 12 or 24 instead of 00.",
       difficulty: "warmup",
       guideRef: "time",
@@ -184,16 +184,7 @@ export const practice: TopicPractice = {
         "Add the 25 minutes in two jumps: 15:50 + 10 min = 16:00, then + 15 min = 16:15.",
       ],
       commonError: "Adding the times like decimals and writing 15:75. Minutes stop at 59.",
-      traps: [
-        {
-          spec: { type: "text", accept: ["15:75", "1575", "15.75"] },
-          feedback: "Minutes only go up to 59. 50 + 25 = 75 minutes is 1 h 15 min, so carry an hour.",
-        },
-        {
-          spec: { type: "text", accept: ["4:15","04:15","4.15","0415","415","4:15pm","4.15pm","415pm","4:15p.m","4.15p.m","04:15pm","04.15pm","0415pm","04:15p.m","04.15p.m"] },
-          feedback: "Right time, wrong clock: use the 24-hour clock. 4:15 pm is 16:15.",
-        },
-      ],
+      traps: [{"spec":{"type":"text","accept":["15:75","1575","15.75"]},"feedback":"Minutes only go up to 59. 50 + 25 = 75 minutes is 1 h 15 min, so carry an hour."},{"spec":{"type":"text","accept":["4:15","04:15","4.15","0415","415","4:15pm","4.15pm","415pm","4:15p.m","4.15p.m","04:15pm","04.15pm","0415pm","04:15p.m","04.15p.m"]},"feedback":"Right time, wrong clock: use the 24-hour clock. 4:15 pm is 16:15."},{"spec":{"type":"text","accept":["16:15pm","16:15p.m","16.15pm","16.15p.m","1615pm","1615p.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 16:15."}],
       difficulty: "core",
       guideRef: "time",
       hints: [
@@ -391,7 +382,7 @@ export const practice: TopicPractice = {
               point: "5 cm is {{5/100}} = 0.05 m, because 100 cm = 1 m",
               keywords: ["0.05", "5/100", "hundredth", "100 cm"],
             },
-            { point: "Correct answer: 3.05 m", keywords: ["3.05"] },
+            { point: "Correct answer: 3.05 m", keywords: ["3.05", "305 cm", "3.05m"] },
             {
               point: "Says what went wrong: he wrote 5 cm as 0.5 m (tenths of a metre instead of hundredths), or his 3.5 m is really 3 m 50 cm",
               keywords: ["50 cm", "3 m 50", "350", "45 cm", "0.5 m"],
@@ -1603,16 +1594,7 @@ export const practice: TopicPractice = {
           ],
         },
       ],
-      traps: [
-        {
-          spec: { type: "text", accept: ["17:57", "1757", "17.57", "17:58", "1758", "17.58", "17:57:30"] },
-          feedback: "Adding 5 minutes for each hour shown on the watch undercounts: the watch loses 5 minutes per *real* hour, and more than 5.5 real hours have passed. How many real minutes match 330 watch-minutes?",
-        },
-        {
-          spec: { type: "text", accept: ["6pm","06pm","6p.m","6:00pm","6.00pm","600pm","6:00p.m","6.00p.m","06:00pm","06.00pm","0600pm","06:00p.m","06.00p.m","6:00","06:00","6.00","0600","600"] },
-          feedback: "Right time! Now write it using the 24-hour clock.",
-        },
-      ],
+      traps: [{"spec":{"type":"text","accept":["17:57","1757","17.57","17:58","1758","17.58","17:57:30"]},"feedback":"Adding 5 minutes for each hour shown on the watch undercounts: the watch loses 5 minutes per *real* hour, and more than 5.5 real hours have passed. How many real minutes match 330 watch-minutes?"},{"spec":{"type":"text","accept":["6pm","06pm","6p.m","6:00pm","6.00pm","600pm","6:00p.m","6.00p.m","06:00pm","06.00pm","0600pm","06:00p.m","06.00p.m","6:00","06:00","6.00","0600","600","6 o'clock"]},"feedback":"Yes, it's 6 in the evening. Now write that on the 24-hour clock (06:00 means 6 in the morning)."},{"spec":{"type":"text","accept":["18:00pm","18:00p.m","18.00pm","18.00p.m","1800pm","1800p.m","18pm","18p.m"]},"feedback":"Right time! But the 24-hour clock never uses am or pm: just write 18:00."}],
       difficulty: "challenge",
       guideRef: "time",
       hints: [
