@@ -289,7 +289,7 @@ class P {
       else if (spaced && prev && !/<\/mo>(?:<\/mrow>)*$/.test(prev) && !/^(?:<mrow>)*<mo>/.test(ml)) {
         // "angle PQR", "2nd difference", "R_A then R_B" keep a word gap; "2bc cos A", "ab sin C" keep a thin one.
         if (/<\/mtext>(?:<\/mrow>)*$/.test(prev) || /^(?:<mrow>)*<mtext>/.test(ml)) parts.push('<mspace width="0.3em"/>');
-        else if (/^(?:<mrow>|<msup>)*<mi mathvariant="normal">(?:sin|cos|tan|log|ln)</.test(ml)) parts.push('<mspace width="0.17em"/>');
+        else if (/^(?:<mrow>|<msup>)*<mi mathvariant="normal">(?:sin|cos|tan|sec|cosec|cot|arcsin|arccos|arctan|log|ln)</.test(ml)) parts.push('<mspace width="0.17em"/>');
       }
       parts.push(ml);
       spaced = false;
