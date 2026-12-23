@@ -4,6 +4,7 @@ import { useId, useRef } from "react";
 import type { AnswerSpec } from "@/lib/types";
 import { typedToMathML } from "@/lib/mathml";
 import { normalizeInput } from "@/lib/mathParse";
+import { PhotoAnswerButton } from "./PhotoAnswerButton";
 
 // No π for number answers: they want the decimal value (exact "in terms of π" answers are expressions).
 const KEYS_BY_TYPE: Record<AnswerSpec["type"], string[]> = {
@@ -37,6 +38,7 @@ export function AnswerInput({
   disabled,
   autoFocus,
   label = "Your answer",
+  question,
 }: {
   value: string;
   onChange: (v: string) => void;
@@ -45,6 +47,8 @@ export function AnswerInput({
   disabled?: boolean;
   autoFocus?: boolean;
   label?: string;
+  /** The question, when a photo of the answer on paper may be used instead of typing. */
+  question?: string;
 }) {
   const id = useId();
   const ref = useRef<HTMLInputElement>(null);
@@ -105,6 +109,9 @@ export function AnswerInput({
         <div className="text-sm text-ink-2" aria-live="polite">
           We read this as: <span className="math align-middle text-ink" dangerouslySetInnerHTML={{ __html: previewMarkup(value, type) }} />
         </div>
+      ) : null}
+      {question && !disabled ? (
+        <PhotoAnswerButton value={value} onText={onChange} question={question} mode="final" answerType={type} resetKey={question} />
       ) : null}
     </div>
   );

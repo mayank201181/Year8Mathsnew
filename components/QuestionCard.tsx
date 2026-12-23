@@ -14,6 +14,7 @@ import { useStore } from "@/lib/store";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { VoiceAnswerButton } from "./VoiceAnswerButton";
+import { PhotoAnswerButton } from "./PhotoAnswerButton";
 
 function FlagButton({ qid }: { qid: string }) {
   const { data, flagQuestion } = useStore();
@@ -385,6 +386,7 @@ function ShortBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nextL
         }}
         onSubmit={exam ? undefined : check}
         type={q.answer.type}
+        question={q.question}
         disabled={!!done && !exam}
       />
       {unreadable ? (
@@ -496,15 +498,25 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
             onAnswer?.(e.target.value);
           }}
         />
-        <VoiceAnswerButton
+        <PhotoAnswerButton
           value={value}
           onText={(next) => {
             setValue(next);
             onAnswer?.(next);
           }}
-          hidden={shouldHideVoiceAnswer(q, "maths")}
+          question={q.question}
           resetKey={q.id}
-        />
+        >
+          <VoiceAnswerButton
+            value={value}
+            onText={(next) => {
+              setValue(next);
+              onAnswer?.(next);
+            }}
+            hidden={shouldHideVoiceAnswer(q, "maths")}
+            resetKey={q.id}
+          />
+        </PhotoAnswerButton>
         {charCounter}
       </div>
     );
@@ -605,13 +617,21 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
         aria-label="Your written answer"
       />
       {phase === "answer" ? (
-        <VoiceAnswerButton
+        <PhotoAnswerButton
           value={value}
           onText={setValue}
+          question={q.question}
           disabled={marking}
-          hidden={shouldHideVoiceAnswer(q, "maths")}
           resetKey={q.id}
-        />
+        >
+          <VoiceAnswerButton
+            value={value}
+            onText={setValue}
+            disabled={marking}
+            hidden={shouldHideVoiceAnswer(q, "maths")}
+            resetKey={q.id}
+          />
+        </PhotoAnswerButton>
       ) : null}
       {phase === "answer" ? charCounter : null}
       {phase === "answer" ? (

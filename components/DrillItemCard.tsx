@@ -82,7 +82,7 @@ export function DrillItemCard({
       <Rich text={item.prompt} className="text-[1.08rem]" />
       {item.diagram ? <Diagram svg={item.diagram} /> : null}
       <div className="mt-4">
-        <AnswerInput value={value} onChange={(v) => { setValue(v); setMsg(null); }} onSubmit={check} type={item.answer.type} disabled={!!done} autoFocus />
+        <AnswerInput question={item.prompt} value={value} onChange={(v) => { setValue(v); setMsg(null); }} onSubmit={check} type={item.answer.type} disabled={!!done} autoFocus />
       </div>
       {!done ? (
         <>

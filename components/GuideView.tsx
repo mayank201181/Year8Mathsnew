@@ -290,6 +290,7 @@ function YourTurn({ yt, awardKey }: { yt: NonNullable<WorkedExample["yourTurn"]>
           }}
           onSubmit={check}
           type={yt.answer.type}
+          question={yt.question}
           disabled={!!result}
         />
       </div>
