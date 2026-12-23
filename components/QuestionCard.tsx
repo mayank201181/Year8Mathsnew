@@ -2,7 +2,7 @@
 // One question of any kind (MCQ / short auto-marked / written self-marked),
 // AoPS style: try first, laddered hints, worked solutions after an attempt.
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { MCQ, Question, ShortQ, WrittenQ } from "@/lib/types";
 import { checkAnswer, checkWithTraps, displayAnswer, type CheckStatus } from "@/lib/answerCheck";
 import { suggestMarks } from "@/lib/writtenCheck";
@@ -90,6 +90,16 @@ const DIFF_LABEL: Record<string, string> = { warmup: "Warm-up", core: "Core", ch
 export function guideHref(topicId: string | undefined, guideRef: string | undefined): string | null {
   if (!topicId || !guideRef) return null;
   return `/topic/${topicId}?tab=learn#sec-${guideRef}`;
+}
+
+/** Shows its children once she has stopped typing: half an answer, such as "3.", is always unreadable. */
+function AfterPause({ children }: { children: ReactNode }) {
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setOn(true), 1200);
+    return () => clearTimeout(t);
+  }, []);
+  return on ? children : null;
 }
 
 export function QuestionCard(props: QuestionCardProps) {
@@ -378,10 +388,12 @@ function ShortBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nextL
         disabled={!!done && !exam}
       />
       {unreadable ? (
-        <p className="mt-3 rounded-xl bg-info-soft px-3 py-2 text-sm" role="status" aria-live="polite">
-          <strong>I can’t read this yet, so it would score 0. </strong>
-          {unreadable}
-        </p>
+        <AfterPause key={value}>
+          <p className="mt-3 rounded-xl bg-info-soft px-3 py-2 text-sm" role="status" aria-live="polite">
+            <strong>I can’t read this yet, so it would score 0. </strong>
+            {unreadable}
+          </p>
+        </AfterPause>
       ) : null}
       {!exam && !done ? (
         <>
