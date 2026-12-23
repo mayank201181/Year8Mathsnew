@@ -27,7 +27,7 @@ scene('parts', S => {
   /* Layers inside wheel for each beat */
   const gDot = G(wheelG);
   const radLine = E('line', { x1: cx, y1: cy, x2: cx + R * Math.cos(-0.6), y2: cy + R * Math.sin(-0.6), stroke: '#56D69B', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDot);
-  T(gDot, cx + 58, cy - 48, 'r = 3 cm', { size: 25, weight: 800, fill: '#56D69B' });
+  T(gDot, cx + 30, cy + 16, 'r = 3 cm', { size: 25, weight: 800, fill: '#56D69B' });
   T(gDot, 55, -90, '**Centre O**', { size: 28, weight: 800, fill: '#FFE45C', boldFill: '#FFE45C' });
   T(gDot, 55, -52, 'fixed middle point', { size: 24, weight: 600, fill: '#CBD5E1', font: FB });
   T(gDot, 55, 16, '**Radius r**', { size: 28, weight: 800, fill: '#56D69B', boldFill: '#56D69B' });

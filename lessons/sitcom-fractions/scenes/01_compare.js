@@ -97,18 +97,18 @@ scene('compare', S => {
     T(mirG, x, 62, lbl, { size: 28, weight: 800, anchor: 'middle', fill: x === 0 ? '#FFE45C' : '#E2F1FF' });
   });
   // positive & negative points spaced cleanly for crisp readability
-  const ptsP = [[138, '2/3', '#FBBF24'], [238, '3/4', '#38BDF8']];
-  const ptsN = [[-138, '−2/3', '#FBBF24'], [-238, '−3/4', '#38BDF8']];
-  ptsP.forEach(([x, lbl, col]) => {
+  const ptsP = [[173, '2/3', '#FBBF24', 157], [195, '3/4', '#38BDF8', 213]];
+  const ptsN = [[-173, '−2/3', '#FBBF24', -151], [-195, '−3/4', '#38BDF8', -219]];
+  ptsP.forEach(([x, lbl, col, lx]) => {
     E('circle', { cx: x, cy: 14, r: 9, fill: col, stroke: '#FFFFFF', 'stroke-width': 2.5 }, mirG);
-    T(mirG, x, -18, lbl, { size: 26, weight: 800, anchor: 'middle', fill: col });
+    T(mirG, lx, -18, lbl, { size: 26, weight: 800, anchor: 'middle', fill: col });
   });
   const negMarks = G(mirG);
-  ptsN.forEach(([x, lbl, col]) => {
+  ptsN.forEach(([x, lbl, col, lx]) => {
     E('circle', { cx: x, cy: 14, r: 9, fill: col, stroke: '#FFFFFF', 'stroke-width': 2.5 }, negMarks);
-    T(negMarks, x, -18, lbl, { size: 26, weight: 800, anchor: 'middle', fill: col });
+    T(negMarks, lx, -18, lbl, { size: 26, weight: 800, anchor: 'middle', fill: col });
   });
-  const mirArc = E('path', { d: 'M238,-48 Q0,-128 -238,-48', fill: 'none', stroke: '#F06A8A', 'stroke-width': 4, 'stroke-dasharray': '8 6' }, negMarks);
+  const mirArc = E('path', { d: 'M215,-48 Q0,-128 -215,-48', fill: 'none', stroke: '#F06A8A', 'stroke-width': 4, 'stroke-dasharray': '8 6' }, negMarks);
   T(mirG, 0, 114, '3/4 > 2/3   ⇒   −3/4 < −2/3', { size: 33, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(mirG, 0, 156, 'Same for −8/9 < −7/8   (further left = smaller)', { size: 25, weight: 700, anchor: 'middle', fill: '#FDA4AF', font: FB });
 

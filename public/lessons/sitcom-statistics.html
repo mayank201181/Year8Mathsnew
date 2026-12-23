@@ -2416,7 +2416,7 @@ scene('charts', S => {
     T(tsG, -292, yy + 7, String(v), { size: 20, weight: 700, anchor: 'end', fill: '#94A3B8' });
   });
   E('line', { x1: -280, y1: 115, x2: 305, y2: 115, stroke: '#E2F1FF', 'stroke-width': 3 }, tsG);
-  E('line', { x1: -280, y1: -125, x2: -280, y2: 115, stroke: '#E2F1FF', 'stroke-width': 3 }, tsG);
+  E('path', { d: 'M-280,-125 L-280,92 L-271,96 L-289,103 L-280,107 L-280,115', fill: 'none', stroke: '#E2F1FF', 'stroke-width': 3, 'stroke-linejoin': 'round' }, tsG);
   // Divider between Year 1 and Year 2
   E('line', { x1: (tx(3) + tx(4)) / 2, y1: -120, x2: (tx(3) + tx(4)) / 2, y2: 115, stroke: '#475569', 'stroke-width': 2, 'stroke-dasharray': '5 5' }, tsG);
   T(tsG, -148, -110, 'Year 1', { size: 21, weight: 800, anchor: 'middle', fill: '#94A3B8' });
@@ -2563,7 +2563,7 @@ scene('stemvenn', S => {
   T(vcG, 0, -172, 'VENN DIAGRAM  &  CARROLL DIAGRAM  (1 to 20)', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Left: Venn box
   E('rect', { x: -340, y: -140, width: 350, height: 292, rx: 14, fill: '#0A192A', stroke: '#94A3B8', 'stroke-width': 2.5 }, vcG);
-  T(vcG, -328, -114, 'ξ = 1..20', { size: 19, weight: 800, fill: '#94A3B8' });
+  T(vcG, -328, -114, 'ξ = 1 to 20', { size: 19, weight: 800, fill: '#94A3B8' });
   E('circle', { cx: -212, cy: -8, r: 86, fill: 'rgba(90,180,224,0.28)', stroke: '#5AB4E0', 'stroke-width': 3.5 }, vcG);
   E('circle', { cx: -116, cy: -8, r: 86, fill: 'rgba(245,183,49,0.26)', stroke: '#F5B731', 'stroke-width': 3.5 }, vcG);
   T(vcG, -214, -104, '×3', { size: 22, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
@@ -2594,7 +2594,7 @@ scene('stemvenn', S => {
   E('rect', { x: -360, y: -215, width: 720, height: 430, rx: 24, fill: 'rgba(12,24,42,0.96)', stroke: '#EF4444', 'stroke-width': 4 }, ovG);
   T(ovG, 0, -170, 'MIDDLE FIRST, THEN OUTWARDS  (30 PUPILS)', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -320, y: -135, width: 640, height: 265, rx: 16, fill: '#0A192A', stroke: '#94A3B8', 'stroke-width': 3 }, ovG);
-  T(ovG, -296, 108, 'ξ = 30', { size: 23, weight: 800, fill: '#94A3B8' });
+  T(ovG, -296, 108, 'ξ: 30 pupils', { size: 23, weight: 800, fill: '#94A3B8' });
   E('circle', { cx: -82, cy: 2, r: 104, fill: 'rgba(90,180,224,0.28)', stroke: '#5AB4E0', 'stroke-width': 4 }, ovG);
   E('circle', { cx: 82, cy: 2, r: 104, fill: 'rgba(245,183,49,0.26)', stroke: '#F5B731', 'stroke-width': 4 }, ovG);
   T(ovG, -192, -106, 'Badminton (18)', { size: 22, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
@@ -2986,10 +2986,10 @@ scene('quiz', S => {
   E('line', { x1: -210, y1: -96, x2: -210, y2: 62, stroke: '#E2F1FF', 'stroke-width': 3 }, panel);
   T(panel, -222, 68, '98%', { size: 22, weight: 800, anchor: 'end', fill: '#FF6070' });
   T(panel, -222, -84, '100%', { size: 22, weight: 800, anchor: 'end', fill: '#A8D0EC' });
-  E('rect', { x: -135, y: -62, width: 115, height: 124, rx: 8, fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 3 }, panel);
-  T(panel, -78, -72, '99%', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  E('rect', { x: -135, y: -14, width: 115, height: 76, rx: 8, fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 3 }, panel);
+  T(panel, -78, -24, '99%', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
   T(panel, -78, 92, 'Cal', { size: 24, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  E('rect', { x: 45, y: 42, width: 115, height: 20, rx: 4, fill: '#5AB4E0', stroke: '#FFFFFF', 'stroke-width': 2 }, panel);
+  E('rect', { x: 45, y: 59, width: 115, height: 3, rx: 1, fill: '#5AB4E0', stroke: '#FFFFFF', 'stroke-width': 2 }, panel);
   T(panel, 102, 92, 'Others', { size: 24, weight: 800, anchor: 'middle', fill: '#94A3B8' });
   const finePrint = T(panel, 0, 134, 'Small print: Sample size n = 1 (Cal)  ·  Axis starts at 98%!', { size: 21, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
   const stamp = mthStamp(panel, 'BUSTED, CAL!', '#EF4444');
@@ -3004,7 +3004,7 @@ scene('quiz', S => {
       mthPop(panel, t, at('sting1'), 765, 395);
       op(finePrint, P(t, at('sting2'), 0.3, linear));
       const stP = P(t, mid('sting2', 0.35), 0.35, linear);
-      if (stP > 0) { tr(stamp, 85, -18, 0.72); stamp.set(stP); }
+      if (stP > 0) { tr(stamp, 118, -44, 0.72); stamp.set(stP); }
       else op(stamp, 0);
     },
   });
@@ -3417,7 +3417,7 @@ scene('quiz', S => {
   /* ---------- lock screen controls, screen wake ---------- */
   function mediaMeta(i) {
     if (!('mediaSession' in navigator)) return;
-    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 English Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
+    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 Maths Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
   }
   if ('mediaSession' in navigator) {
     const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { /* unsupported */ } };

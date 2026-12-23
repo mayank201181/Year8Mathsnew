@@ -38,7 +38,7 @@ scene('multdiv', S => {
   const aFoot = T(areaG, 0, 174, 'Tenths × tenths = hundredths  ⇒  0.3 × 0.2 = 0.06  (NOT 0.6)', { size: 24, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   const cZeros = mthCard(d.fg, '**Place the point BEFORE dropping end zeros!**\n1.25 × 0.8  →  125 × 8 = 1000  →  3 d.p.  →  **1.000 = 1**\n0.7 × 0.08  →  7 × 8 = 56  →  3 d.p.  →  **0.056**', { w: 720, size: 28, stroke: MTH.amber, tab: 'INTEGER METHOD', tabCol: '#B45309', boldFill: '#FFE45C' });
-  const cSmall = mthCard(d.fg, '**Multiplying by 0 to 1 makes it SMALLER:**\n8 × 0.4 = **3.2**  (less than 8!)\n**Geylang durian:** 2.4 kg × $13.50 → 3240 → **$32.40** (2 d.p.)', { w: 720, size: 28, stroke: '#56D69B', tab: 'SIZE CHECK & MONEY', tabCol: '#15803D', boldFill: '#56D69B' });
+  const cSmall = mthCard(d.fg, '**Multiplying by 0 to 1 makes it SMALLER:**\n8 × 0.4 = **3.2**  (less than 8!)\n**Geylang durian:** 2.4 kg × $13.50 = 2.4 × 13.5\n24 × 135 = 3240  →  2 d.p.  →  **$32.40**', { w: 720, size: 28, stroke: '#56D69B', tab: 'SIZE CHECK & MONEY', tabCol: '#15803D', boldFill: '#56D69B' });
 
   /* Showpiece 2: Animated 6 m Ribbon cut into 15 pieces of 0.4 m */
   const ribG = G(d.fg);

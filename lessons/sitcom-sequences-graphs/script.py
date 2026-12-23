@@ -158,7 +158,7 @@ CHAPTERS = [
         "short": "Sequence families",
         "lines": [
             {"id": "job", "who": "mrs_tan",
-             "cap": "**Mrs Tan:** Indi, about your job! Plan A pays **$100** on day 30. Plan B doubles from 1 cent: **2²⁹ cents** — about **$5.4 million** on day 30 alone! Multiplying bigger than 1 always crushes adding!",
+             "cap": "**Mrs Tan:** Indi, about your job! Plan A pays **$100** on day 30. Plan B doubles from 1 cent: **2²⁹ cents** — about **$5.4 million** on day 30 alone! Multiplying by more than 1 always wins in the end!",
              "say": "So, Indy, let's check your job! Plan eh pays one hundred dollars on day thirty. Plan B pays two to the twenty nine cents, about five point four million dollars on day thirty alone! Multiplying crushes adding!"},
             {"id": "fam", "who": "nadia",
              "cap": "**Nadia:** **Arithmetic** adds a **common difference** (5, 15, 25, 35: +10). **Geometric** multiplies by a **common ratio** — term ÷ previous (5, 15, 45, 135: ×3 → **405**). **Arithmetic Adds, Geometric Gets multiplied**!",

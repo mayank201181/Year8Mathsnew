@@ -40,7 +40,7 @@ scene('coords', S => {
   const bEnd = lgDot(bG, 7, -6, { col: '#56D69B', r: 9, halo: true, label: 'B(7, −6)', dx: -12, dy: 22, anchor: 'end', size: 21 });
 
   // 4. Special lines (vert + diag)
-  const sG = lgGrid(d.fg, { w: 600, h: 480, xmin: -5, xmax: 5, ymin: -5, ymax: 5, xTick: 2, yTick: 2, title: 'SPECIAL LINES: x = a, y = b, y = ±x', stroke: MTH.violet });
+  const sG = lgGrid(d.fg, { w: 624, h: 480, xmin: -7, xmax: 7, ymin: -5, ymax: 5, xTick: 2, yTick: 2, title: 'SPECIAL LINES: x = a, y = b, y = ±x', stroke: MTH.violet });
   const lX3 = lgLine(sG, { vertical: 3 }, { col: '#38BDF8', sw: 5 });
   const lYm2 = lgLine(sG, { horizontal: -2 }, { col: '#FFB547', sw: 5 });
   const lYX = lgLine(sG, { m: 1, c: 0 }, { col: '#56D69B', sw: 4.5 });
@@ -50,9 +50,9 @@ scene('coords', S => {
   const pCross2 = lgDot(sG, -3, -3, { col: '#56D69B', r: 8, label: '(−3, −3)', dx: 10, dy: 22, size: 20 });
   const pCross3 = lgDot(sG, -4, 4, { col: '#C084FC', r: 8, label: '(−4, 4)', dx: 12, dy: 6, size: 20 });
   const labX3 = T(sG.over, sG.px(3) + 10, sG.py(1.4), 'x = 3', { size: 22, weight: 800, fill: '#38BDF8' }); mthOutline(labX3, '#0A1626', 6);
-  const labYm2 = T(sG.over, sG.px(-4.7), sG.py(-2) - 10, 'y = −2', { size: 22, weight: 800, fill: '#FFB547' }); mthOutline(labYm2, '#0A1626', 6);
-  const labYX = T(sG.over, sG.px(4.7), sG.py(3.8), 'y = x', { size: 22, weight: 800, anchor: 'end', fill: '#56D69B' }); mthOutline(labYX, '#0A1626', 6);
-  const labYmX = T(sG.over, sG.px(4.7), sG.py(-4.1), 'y = −x', { size: 22, weight: 800, anchor: 'end', fill: '#C084FC' }); mthOutline(labYmX, '#0A1626', 6);
+  const labYm2 = T(sG.over, sG.px(-6.7), sG.py(-2) - 10, 'y = −2', { size: 22, weight: 800, fill: '#FFB547' }); mthOutline(labYm2, '#0A1626', 6);
+  const labYX = T(sG.over, sG.px(5.1), sG.py(4.4), 'y = x', { size: 22, weight: 800, anchor: 'start', fill: '#56D69B' }); mthOutline(labYX, '#0A1626', 6);
+  const labYmX = T(sG.over, sG.px(5.1), sG.py(-4.7), 'y = −x', { size: 22, weight: 800, anchor: 'start', fill: '#C084FC' }); mthOutline(labYmX, '#0A1626', 6);
 
   d.shot(0, { set: 'room', cast: { mrs_tan: { x: 205, y: 495, s: 0.94, mood: 'happy', ruler: 1 } } })
     .shot(at('quads') - 0.05, { set: 'lab', cast: { nadia: { x: 210, y: 495, s: 0.95, mood: 'happy' } } })

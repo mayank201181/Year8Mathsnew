@@ -146,7 +146,7 @@ scene('charts', S => {
     T(tsG, -292, yy + 7, String(v), { size: 20, weight: 700, anchor: 'end', fill: '#94A3B8' });
   });
   E('line', { x1: -280, y1: 115, x2: 305, y2: 115, stroke: '#E2F1FF', 'stroke-width': 3 }, tsG);
-  E('line', { x1: -280, y1: -125, x2: -280, y2: 115, stroke: '#E2F1FF', 'stroke-width': 3 }, tsG);
+  E('path', { d: 'M-280,-125 L-280,92 L-271,96 L-289,103 L-280,107 L-280,115', fill: 'none', stroke: '#E2F1FF', 'stroke-width': 3, 'stroke-linejoin': 'round' }, tsG);
   // Divider between Year 1 and Year 2
   E('line', { x1: (tx(3) + tx(4)) / 2, y1: -120, x2: (tx(3) + tx(4)) / 2, y2: 115, stroke: '#475569', 'stroke-width': 2, 'stroke-dasharray': '5 5' }, tsG);
   T(tsG, -148, -110, 'Year 1', { size: 21, weight: 800, anchor: 'middle', fill: '#94A3B8' });

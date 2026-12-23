@@ -8,7 +8,7 @@
    "short": "Cold open",
    "card": false,
    "start": 0.0,
-   "end": 44.883,
+   "end": 44.819,
    "lines": [
     {
      "id": "intro",
@@ -41,21 +41,21 @@
     {
      "id": "minus1",
      "start": 25.651,
-     "end": 32.563,
-     "cap": "**Minus:** And somebody called **10⁻²** negative! I am NOT minus 100! Do I look like **0.01**?!",
+     "end": 32.499,
+     "cap": "**Minus:** And somebody called **10⁻²** negative! I am NOT minus 100! Can't you see I'm **0.01**?!",
      "who": "minus"
     },
     {
      "id": "tan1",
-     "start": 32.863,
-     "end": 39.327,
+     "start": 32.799,
+     "end": 39.263,
      "cap": "**Mrs Tan:** Deep breath. Today we tame huge and tiny numbers — from atoms to Neptune — with **powers of 10** and **standard form**.",
      "who": "mrs_tan"
     },
     {
      "id": "title",
-     "start": 39.627,
-     "end": 43.083,
+     "start": 39.563,
+     "end": 43.019,
      "cap": "**ZERO TO HERO** — Episode 3: The Great Zero Panic.",
      "who": "narr"
     }
@@ -66,55 +66,55 @@
    "title": "× and ÷ by 10, 100, 0.1 and 0.01",
    "short": "Shift the digits",
    "card": true,
-   "start": 44.883,
-   "end": 132.668,
+   "start": 44.819,
+   "end": 132.604,
    "lines": [
     {
      "id": "marcus",
-     "start": 46.683,
-     "end": 57.712,
+     "start": 46.619,
+     "end": 57.648,
      "cap": "**Nadia:** Marcus says, \"multiplying always makes a number bigger, and dividing always makes it smaller.\" Test him on **40 × 0.1** and **40 ÷ 0.1**!",
      "who": "nadia"
     },
     {
      "id": "why",
-     "start": 58.012,
-     "end": 67.783,
+     "start": 57.948,
+     "end": 67.719,
      "cap": "**Mrs Tan:** **0.1** is one tenth. One tenth of 40 is **4** — smaller! Ten tenths fit in each whole, so **40 ÷ 0.1 = 400** — bigger!",
      "who": "mrs_tan"
     },
     {
      "id": "pv",
-     "start": 68.083,
-     "end": 81.395,
+     "start": 68.019,
+     "end": 81.331,
      "cap": "**Mrs Tan:** In **place value**, each column is worth 10 times the one on its right. The **decimal point stays put; digits move**: **3.47 × 10 = 34.7**, **3.47 ÷ 10 = 0.347**.",
      "who": "mrs_tan"
     },
     {
      "id": "zero",
-     "start": 81.695,
-     "end": 96.244,
+     "start": 81.631,
+     "end": 96.18,
      "cap": "**Indi:** Never 'add a zero' — **2.5 × 10 = 25**, not 2.50! Use **place-holder zeros** only for empty columns: **6.2 × 100 = 620** and **6.2 ÷ 100 = 0.062**.",
      "who": "indi"
     },
     {
      "id": "swaps",
-     "start": 96.544,
-     "end": 109.877,
+     "start": 96.48,
+     "end": 109.813,
      "cap": "**Nadia:** Remember four swaps: **× 0.1** is **÷ 10**; **× 0.01** is **÷ 100**; **÷ 0.1** is **× 10**; **÷ 0.01** is **× 100**!",
      "who": "nadia"
     },
     {
      "id": "ex1",
-     "start": 110.177,
-     "end": 122.465,
+     "start": 110.113,
+     "end": 122.401,
      "cap": "**Cal:** **Estimate first.** **0.56 × 100** is about 50 — two places left gives **56**. And **45 × 0.01 = 45 ÷ 100 = 0.45**.",
      "who": "cal"
     },
     {
      "id": "ribbon",
-     "start": 122.765,
-     "end": 131.768,
+     "start": 122.701,
+     "end": 131.704,
      "cap": "**Nadia:** Cutting a **3.6 m** ribbon into **0.01 m** (1 cm) pieces: **3.6 ÷ 0.01 = 3.6 × 100 = 360 pieces** — matching 360 cm!",
      "who": "nadia"
     }
@@ -125,55 +125,55 @@
    "title": "Positive & negative powers of 10",
    "short": "Powers of 10",
    "card": true,
-   "start": 132.668,
-   "end": 209.317,
+   "start": 132.604,
+   "end": 209.253,
    "lines": [
     {
      "id": "vocab",
-     "start": 134.468,
-     "end": 143.172,
+     "start": 134.404,
+     "end": 143.108,
      "cap": "**Indi:** In **10⁴**, 10 is the **base** and I am the **index** — or **power** or **exponent**. **10⁴ = 10 000**, and **10⁶ = 1 000 000** — a 1 with 6 zeros!",
      "who": "indi"
     },
     {
      "id": "ladder",
-     "start": 143.472,
-     "end": 157.488,
+     "start": 143.408,
+     "end": 157.424,
      "cap": "**Nadia:** Divide by 10 each step down: **10³ = 1000**, **10² = 100**, **10¹ = 10**, **10⁰ = 1**, **10⁻¹ = 0.1**, **10⁻² = 0.01**, **10⁻³ = 0.001** — down to **10⁻⁶ = 0.000 001**!",
      "who": "nadia"
     },
     {
      "id": "zero",
-     "start": 157.788,
-     "end": 166.961,
+     "start": 157.724,
+     "end": 166.897,
      "cap": "**Mrs Tan:** **10⁰ = 1**, NOT zero! Even the division law agrees: **10³ ÷ 10³ = 1**, and subtracting indices gives **10³⁻³ = 10⁰**.",
      "who": "mrs_tan"
     },
     {
      "id": "notneg",
-     "start": 167.261,
-     "end": 177.096,
+     "start": 167.197,
+     "end": 177.032,
      "cap": "**Minus:** Remember **10⁻ⁿ = 1/10ⁿ**! A negative index is NEVER a negative number — **10⁻² = 1/100 = 0.01**, tiny and **positive**!",
      "who": "minus"
     },
     {
      "id": "cols",
-     "start": 177.396,
-     "end": 187.209,
+     "start": 177.332,
+     "end": 187.145,
      "cap": "**Nadia:** Every place-value column IS a power of 10 — thousands (**10³**) through ones (**10⁰**) to thousandths (**10⁻³**)! So **7.3 × 10⁻² = 0.073**!",
      "who": "nadia"
     },
     {
      "id": "laws",
-     "start": 187.509,
-     "end": 195.573,
+     "start": 187.445,
+     "end": 195.509,
      "cap": "**Indi:** Index laws work for negatives too: **10ᵃ × 10ᵇ = 10ᵃ⁺ᵇ** (add indices) and **10ᵃ ÷ 10ᵇ = 10ᵃ⁻ᵇ** (subtract indices).",
      "who": "indi"
     },
     {
      "id": "work",
-     "start": 195.873,
-     "end": 208.417,
+     "start": 195.809,
+     "end": 208.353,
      "cap": "**Cal:** Watch **10⁵ × 10⁻² ÷ 10⁴**: **5 + (−2) = 3** gives **10³**; **3 − 4 = −1** gives **10⁻¹ = 0.1**.",
      "who": "cal"
     }
@@ -184,55 +184,55 @@
    "title": "Standard form for large numbers",
    "short": "Large numbers",
    "card": true,
-   "start": 209.317,
-   "end": 298.276,
+   "start": 209.253,
+   "end": 298.212,
    "lines": [
     {
      "id": "space",
-     "start": 211.117,
-     "end": 224.195,
+     "start": 211.053,
+     "end": 224.131,
      "cap": "**Nadia:** Earth is **150 000 000 km** from the Sun; Neptune is **4 500 000 000 km** away! Write **1.5 × 10⁸** and **4.5 × 10⁹** — instantly **10 × 3 = 30 times** further!",
      "who": "nadia"
     },
     {
      "id": "def",
-     "start": 224.495,
-     "end": 236.612,
+     "start": 224.431,
+     "end": 236.548,
      "cap": "**Mrs Tan:** That shorthand is **standard form** (or **scientific notation**): **A × 10ⁿ**, where **1 ≤ A < 10** and **n** is an **integer** (a whole number). **A** holds digits; **10ⁿ** holds size.",
      "who": "mrs_tan"
     },
     {
      "id": "hops",
-     "start": 236.912,
-     "end": 250.245,
+     "start": 236.848,
+     "end": 250.181,
      "cap": "**Mrs Tan:** For **4 500 000**, put the point after the first digit: **A = 4.5**. Count **6 places** after the 4: **4.5 × 10⁶**. Same for **72 000 000 = 7.2 × 10⁷**!",
      "who": "mrs_tan"
     },
     {
      "id": "trap0",
-     "start": 250.545,
-     "end": 263.196,
+     "start": 250.481,
+     "end": 263.132,
      "cap": "**Indi:** Never just count zeros! **45 000** has 3 zeros, yet **4** digits follow the 4, so **4.5 × 10⁴**, NOT **10³**! Earth's **8.2 × 10⁹** people and a **1 × 10¹²**-byte terabyte stay tidy!",
      "who": "indi"
     },
     {
      "id": "back",
-     "start": 263.496,
-     "end": 272.776,
+     "start": 263.432,
+     "end": 272.712,
      "cap": "**Nadia:** Going back reverses it: **3.06 × 10⁵ = 306 000**, and the Moon at **3.84 × 10⁵ km** slides 5 places left to **384 000 km**!",
      "who": "nadia"
     },
     {
      "id": "repair",
-     "start": 273.076,
-     "end": 285.364,
+     "start": 273.012,
+     "end": 285.3,
      "cap": "**Mrs Tan:** Repair impostors! **34 × 10²**: divide A by 10, add 1 to power → **3.4 × 10³**. **0.34 × 10⁴**: multiply A by 10, subtract 1 → **3.4 × 10³**!",
      "who": "mrs_tan"
     },
     {
      "id": "phone",
-     "start": 285.664,
-     "end": 297.376,
+     "start": 285.6,
+     "end": 297.312,
      "cap": "**Cal:** A **256 GB** phone holds **256 × 10⁹ bytes**. Convert 256 to **2.56 × 10²**, add indices: **2.56 × 10¹¹ bytes**.",
      "who": "cal"
     }
@@ -243,48 +243,48 @@
    "title": "Standard form for small numbers",
    "short": "Small numbers",
    "card": true,
-   "start": 298.276,
-   "end": 380.151,
+   "start": 298.212,
+   "end": 380.087,
    "lines": [
     {
      "id": "rbc",
-     "start": 300.076,
-     "end": 311.831,
+     "start": 300.012,
+     "end": 311.767,
      "cap": "**Nadia:** Now shrink down! A red blood cell is **0.000 008 m** wide — that's **8 ÷ 10⁶ = 8 × 10⁻⁶ m**! Numbers between 0 and 1 use **negative** powers!",
      "who": "nadia"
     },
     {
      "id": "conv",
-     "start": 312.131,
-     "end": 324.589,
+     "start": 312.067,
+     "end": 324.525,
      "cap": "**Mrs Tan:** For **0.000 52**, put the point after the first non-zero digit: **A = 5.2**. It moves **4 places right** — matching the 4 leading zeros — giving **5.2 × 10⁻⁴**!",
      "who": "mrs_tan"
     },
     {
      "id": "zoom",
-     "start": 324.889,
-     "end": 338.479,
+     "start": 324.825,
+     "end": 338.415,
      "cap": "**Nadia:** Each step right is 10× smaller: ladybird **5 × 10⁻³ m**, hair **8 × 10⁻⁵**, blood cell **8 × 10⁻⁶**, virus **1 × 10⁻⁷**, atom **1 × 10⁻¹⁰ m** — plus **milliseconds** (**10⁻³ s**) and **nanoseconds** (**10⁻⁹ s**)!",
      "who": "nadia"
     },
     {
      "id": "pollen",
-     "start": 338.779,
-     "end": 352.88,
+     "start": 338.715,
+     "end": 352.816,
      "cap": "**Mrs Tan:** Converting back: **2.6 × 10⁻³ = 0.0026**. A pollen grain is **3.08 × 10⁻⁵ m** → **0.000 030 8 m**. Keep that place-holder zero after the 3!",
      "who": "mrs_tan"
     },
     {
      "id": "fixsmall",
-     "start": 353.18,
-     "end": 365.895,
+     "start": 353.116,
+     "end": 365.831,
      "cap": "**Indi:** Repair **0.45 × 10⁻³**: rewrite **0.45 = 4.5 × 10⁻¹**, then add indices (**−1 + (−3) = −4**): **4.5 × 10⁻⁴**!",
      "who": "indi"
     },
     {
      "id": "signs",
-     "start": 366.195,
-     "end": 379.251,
+     "start": 366.131,
+     "end": 379.187,
      "cap": "**Minus:** Two jobs! The **power's sign** means big or tiny; **A's sign** means positive or negative: **3 × 10⁻² = 0.03**, while **−3 × 10⁻² = −0.03**!",
      "who": "minus"
     }
@@ -295,48 +295,48 @@
    "title": "Comparing, ordering & calculators",
    "short": "Compare & E-08",
    "card": true,
-   "start": 380.151,
-   "end": 451.465,
+   "start": 380.087,
+   "end": 451.401,
    "lines": [
     {
      "id": "jun",
-     "start": 381.951,
-     "end": 392.297,
+     "start": 381.887,
+     "end": 392.233,
      "cap": "**Nadia:** Jun claims **9.9 × 10⁴ > 1.1 × 10⁵** because 9.9 > 1.1! Nope: **99 000 < 110 000**! Every **A × 10⁴** stays under 100 000, where **10⁵** begins!",
      "who": "nadia"
     },
     {
      "id": "hdb",
-     "start": 392.597,
-     "end": 404.672,
+     "start": 392.533,
+     "end": 404.608,
      "cap": "**Mrs Tan:** Remember the Singapore **HDB rule**: **floor first, then the flat**! In **#12-05**, floor 12 comes first; unit 05 only breaks ties. Compare **powers** first, then **A** — and repair **25 × 10³ = 2.5 × 10⁴** first!",
      "who": "mrs_tan"
     },
     {
      "id": "ordbig",
-     "start": 404.972,
-     "end": 412.652,
+     "start": 404.908,
+     "end": 412.588,
      "cap": "**Nadia:** Ordering **4.2 × 10⁵**, **3.9 × 10⁶**, **8.1 × 10⁵**, **2.7 × 10⁴**: smallest power **10⁴** first, then the two **10⁵** numbers (**4.2 < 8.1**), then **10⁶**!",
      "who": "nadia"
     },
     {
      "id": "ordsmall",
-     "start": 412.952,
-     "end": 425.368,
+     "start": 412.888,
+     "end": 425.304,
      "cap": "**Minus:** Careful with negatives — closer to zero is BIGGER! **−3 > −5**, so **2 × 10⁻³ > 9 × 10⁻⁵**. Microscope readings order from **6 × 10⁻⁵** up to **2 × 10⁻³**!",
      "who": "minus"
     },
     {
      "id": "calc1",
-     "start": 425.668,
-     "end": 439.727,
+     "start": 425.604,
+     "end": 439.663,
      "cap": "**Cal:** Decode my screen! **3.2E4** means **3.2 × 10⁴ = 32 000**. And Priya's **0.0006 × 0.000 04** flashed **2.4E-08**: that's **2.4 × 10⁻⁸**, seven zeros after the point!",
      "who": "cal"
     },
     {
      "id": "calc2",
-     "start": 440.027,
-     "end": 450.565,
+     "start": 439.963,
+     "end": 450.501,
      "cap": "**Mrs Tan:** **E** means **exponent** (× 10ⁿ) — NEVER **2.4⁻⁸**! On exams, always write **2.4 × 10⁻⁸**, never **2.4E-08**.",
      "who": "mrs_tan"
     }
@@ -347,48 +347,48 @@
    "title": "Stretch: Calculating in standard form",
    "short": "Stretch: Calculate",
    "card": true,
-   "start": 451.465,
-   "end": 529.457,
+   "start": 451.401,
+   "end": 529.393,
    "lines": [
     {
      "id": "light",
-     "start": 453.265,
-     "end": 468.903,
+     "start": 453.201,
+     "end": 468.839,
      "cap": "**Nadia:** Year 9 stretch! Light at **3 × 10⁸ m/s** takes **5 × 10² s** from the Sun to Earth: **(3 × 5) × (10⁸ × 10²) = 15 × 10¹⁰**. **Re-normalise** — bring A back between 1 and 10: **1.5 × 10¹¹ m** (150 million km)!",
      "who": "nadia"
     },
     {
      "id": "mul",
-     "start": 469.203,
-     "end": 482.216,
+     "start": 469.139,
+     "end": 482.152,
      "cap": "**Indi:** Multiplying: multiply **A**, **add** powers, re-normalise! **(4 × 10³) × (6 × 10⁵) = 24 × 10⁸** → **2.4 × 10⁹**!",
      "who": "indi"
     },
     {
      "id": "div",
-     "start": 482.516,
-     "end": 496.404,
+     "start": 482.452,
+     "end": 496.34,
      "cap": "**Nadia:** Dividing: divide **A**, **subtract** powers, re-normalise! **(1.2 × 10³) ÷ (4 × 10⁻²)**: **0.3 × 10⁵** → **3 × 10⁴** (NOT **3 × 10⁶**!).",
      "who": "nadia"
     },
     {
      "id": "addwarn",
-     "start": 496.704,
-     "end": 506.347,
+     "start": 496.64,
+     "end": 506.283,
      "cap": "**Mrs Tan:** When **adding or subtracting**, NEVER add powers! **2 × 10³ + 3 × 10³ = 2000 + 3000 = 5 × 10³**, NOT **5 × 10⁶**!",
      "who": "mrs_tan"
     },
     {
      "id": "city",
-     "start": 506.647,
-     "end": 519.169,
+     "start": 506.583,
+     "end": 519.105,
      "cap": "**Nadia:** A city of **6.2 × 10⁵** gains **4.5 × 10⁴** people. Convert first: **620 000 + 45 000 = 665 000 = 6.65 × 10⁵** — or match powers!",
      "who": "nadia"
     },
     {
      "id": "key",
-     "start": 519.469,
-     "end": 528.557,
+     "start": 519.405,
+     "end": 528.493,
      "cap": "**Cal:** On a calculator, type standard form with my **×10ˣ** key — also called **EXP** or **EE** — then copy the display properly.",
      "who": "cal"
     }
@@ -399,62 +399,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 529.457,
-   "end": 606.172,
+   "start": 529.393,
+   "end": 606.108,
    "lines": [
     {
      "id": "intro",
-     "start": 531.257,
-     "end": 534.927,
+     "start": 531.193,
+     "end": 534.863,
      "cap": "**Mrs Tan:** Before the bell — four memory hooks and six classic exam traps.",
      "who": "mrs_tan"
     },
     {
      "id": "hooks",
-     "start": 535.227,
-     "end": 542.8,
+     "start": 535.163,
+     "end": 542.736,
      "cap": "**Nadia:** **Big → plus, tiny → minus**! **One digit, then the point** (**1 ≤ A < 10**)! **Floor first, then the flat**! And **MADS** — Multiply Add, Divide Subtract!",
      "who": "nadia"
     },
     {
      "id": "t1",
-     "start": 543.1,
-     "end": 551.185,
+     "start": 543.036,
+     "end": 551.121,
      "cap": "**Indi:** Trap 1: 'adding a zero'! **3.5 × 10 = 35**, NOT **3.50**. Digits move; the point stays put!",
      "who": "indi"
     },
     {
      "id": "t2",
-     "start": 551.485,
-     "end": 561.384,
+     "start": 551.421,
+     "end": 561.32,
      "cap": "**Minus:** Trap 2: **10⁻² = −100** or **10⁰ = 0**! No — **10⁰ = 1**, and **10⁻² = 0.01**, small and positive!",
      "who": "minus"
     },
     {
      "id": "t3",
-     "start": 561.684,
-     "end": 571.732,
+     "start": 561.62,
+     "end": 571.668,
      "cap": "**Nadia:** Trap 3: counting zeros instead of places! **45 000 = 4.5 × 10⁴** (not **10³**), and **0.003 = 3 × 10⁻³** (not **10³**)!",
      "who": "nadia"
     },
     {
      "id": "t4",
-     "start": 572.032,
-     "end": 584.939,
+     "start": 571.968,
+     "end": 584.875,
      "cap": "**Indi:** Trap 4: forgetting to re-normalise, or going backwards! **24 × 10⁸ = 2.4 × 10⁹**, and **0.3 × 10⁵ = 3 × 10⁴**, NOT **3 × 10⁶**!",
      "who": "indi"
     },
     {
      "id": "t5",
-     "start": 585.239,
-     "end": 595.799,
+     "start": 585.175,
+     "end": 595.735,
      "cap": "**Cal:** Trap 5: writing **2.4E-08** or **2.4⁻⁸** — write **2.4 × 10⁻⁸**! And keep place-holder zeros in **3.08 × 10⁻⁵ = 0.000 030 8**.",
      "who": "cal"
     },
     {
      "id": "t6",
-     "start": 596.099,
-     "end": 605.272,
+     "start": 596.035,
+     "end": 605.208,
      "cap": "**Mrs Tan:** Trap 6: comparing **A** before powers (**1 × 10⁵ > 9 × 10⁴**), or adding powers when adding (**2 × 10³ + 3 × 10³ = 5 × 10³**)!",
      "who": "mrs_tan"
     }
@@ -465,109 +465,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 606.172,
-   "end": 718.811,
+   "start": 606.108,
+   "end": 718.747,
    "lines": [
     {
      "id": "intro",
-     "start": 607.972,
-     "end": 612.58,
+     "start": 607.908,
+     "end": 612.516,
      "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
      "who": "nadia"
     },
     {
      "id": "q1",
-     "start": 612.88,
-     "end": 620.432,
+     "start": 612.816,
+     "end": 620.368,
      "cap": "**Mrs Tan:** Question 1: Work out **45 × 0.01** and **3.6 ÷ 0.01**.",
      "who": "mrs_tan"
     },
     {
      "id": "a1",
-     "start": 624.732,
-     "end": 627.313,
+     "start": 624.668,
+     "end": 627.249,
      "cap": "**Nadia:** **0.45** (÷ 100) and **360** (× 100)!",
      "who": "nadia"
     },
     {
      "id": "q2",
-     "start": 627.613,
-     "end": 632.989,
+     "start": 627.549,
+     "end": 632.925,
      "cap": "**Minus:** Question 2: What is **10⁰**, and what is **10⁻³** as a fraction and decimal?",
      "who": "minus"
     },
     {
      "id": "a2",
-     "start": 637.289,
-     "end": 641.961,
+     "start": 637.225,
+     "end": 641.897,
      "cap": "**Minus:** **10⁰ = 1**, and **10⁻³ = 1/1000 = 0.001** — positive!",
      "who": "minus"
     },
     {
      "id": "q3",
-     "start": 642.261,
-     "end": 649.024,
+     "start": 642.197,
+     "end": 648.96,
      "cap": "**Mrs Tan:** Question 3: Write **4 500 000** and **0.000 72** in standard form.",
      "who": "mrs_tan"
     },
     {
      "id": "a3",
-     "start": 653.324,
-     "end": 658.081,
+     "start": 653.26,
+     "end": 658.017,
      "cap": "**Nadia:** **4.5 × 10⁶** and **7.2 × 10⁻⁴**!",
      "who": "nadia"
     },
     {
      "id": "q4",
-     "start": 658.381,
-     "end": 667.448,
+     "start": 658.317,
+     "end": 667.384,
      "cap": "**Cal:** Question 4: Which is bigger — **2 × 10⁻³** or **9 × 10⁻⁴**? And what does **6.2E5** mean?",
      "who": "cal"
     },
     {
      "id": "a4",
-     "start": 671.748,
-     "end": 681.305,
+     "start": 671.684,
+     "end": 681.241,
      "cap": "**Cal:** **2 × 10⁻³** (**−3 > −4**). And **6.2E5 = 6.2 × 10⁵ = 620 000**.",
      "who": "cal"
     },
     {
      "id": "q5",
-     "start": 681.605,
-     "end": 690.096,
+     "start": 681.541,
+     "end": 690.032,
      "cap": "**Indi:** Question 5 (stretch!): Work out **(4 × 10³) × (6 × 10⁵)** — and fix **0.3 × 10⁵**!",
      "who": "indi"
     },
     {
      "id": "a5",
-     "start": 694.396,
-     "end": 698.279,
+     "start": 694.332,
+     "end": 698.215,
      "cap": "**Mrs Tan:** **24 × 10⁸ = 2.4 × 10⁹**, and **0.3 × 10⁵ = 3 × 10⁴**!",
      "who": "mrs_tan"
     },
     {
      "id": "outro",
-     "start": 698.579,
-     "end": 702.355,
+     "start": 698.515,
+     "end": 702.291,
      "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
      "who": "nadia"
     },
     {
      "id": "sting1",
-     "start": 702.655,
-     "end": 712.148,
+     "start": 702.591,
+     "end": 712.084,
      "cap": "**Cal:** Hold on, Nadia. I upgraded my display so you never panic at E-08 again. Today's score: **1 × 10²** per cent.",
      "who": "cal"
     },
     {
      "id": "sting2",
-     "start": 712.448,
-     "end": 717.611,
+     "start": 712.384,
+     "end": 717.547,
      "cap": "**Indi:** One hundred per cent in standard form?! Move over, Cal — I'm basically the headteacher now!",
      "who": "indi"
     }
    ]
   }
  ],
- "total": 718.811
+ "total": 718.747
 }

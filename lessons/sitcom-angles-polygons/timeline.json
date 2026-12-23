@@ -251,7 +251,7 @@
    "short": "Quadrilaterals",
    "card": true,
    "start": 292.581,
-   "end": 378.596,
+   "end": 378.916,
    "lines": [
     {
      "id": "sum",
@@ -277,28 +277,28 @@
     {
      "id": "kitetrap",
      "start": 337.329,
-     "end": 351.985,
-     "cap": "**Indi:** **Kite**: two equal adjacent pairs, one equal opposite angle pair, diagonals at **90°** (one bisects the other). **Trapezium**: one parallel pair, side pairs sum to **180°**; equal diagonals if **isosceles**.",
+     "end": 352.305,
+     "cap": "**Indi:** **Kite**: two equal adjacent pairs, one equal opposite angle pair, diagonals at **90°** (one bisects the other). **Trapezium**: one parallel pair, co-interior pairs sum to **180°**; equal diagonals if **isosceles**.",
      "who": "indi"
     },
     {
      "id": "tree",
-     "start": 352.285,
-     "end": 357.939,
+     "start": 352.605,
+     "end": 358.259,
      "cap": "**Minus:** Wait — every square is a rectangle?! Don't rectangles need two long sides and two short sides?!",
      "who": "minus"
     },
     {
      "id": "hier",
-     "start": 358.239,
-     "end": 370.036,
+     "start": 358.559,
+     "end": 370.356,
      "cap": "**Mrs Tan:** **True!** A rectangle only guarantees four right angles with opposite sides equal and parallel. On the **family tree**, every **square** is a rectangle AND rhombus, and every **rhombus** is a parallelogram AND kite!",
      "who": "mrs_tan"
     },
     {
      "id": "name",
-     "start": 370.336,
-     "end": 377.696,
+     "start": 370.656,
+     "end": 378.016,
      "cap": "**Nadia:** Name it! Diagonals bisect → **parallelogram family**. At **90°** → **rhombus or square**. Unequal → rules out square. Answer: **rhombus**!",
      "who": "nadia"
     }
@@ -309,55 +309,55 @@
    "title": "Angles in polygons",
    "short": "Polygons",
    "card": true,
-   "start": 378.596,
-   "end": 476.856,
+   "start": 378.916,
+   "end": 477.176,
    "lines": [
     {
      "id": "robot",
-     "start": 380.396,
-     "end": 391.98,
+     "start": 380.716,
+     "end": 392.3,
      "cap": "**Mrs Tan:** A **polygon** is a closed straight-sided shape; **regular** means all sides AND angles equal. Picture a robot driving round a regular **pentagon** (5 sides), turning left at each corner.",
      "who": "mrs_tan"
     },
     {
      "id": "ext",
-     "start": 392.28,
-     "end": 406.296,
+     "start": 392.6,
+     "end": 406.616,
      "cap": "**Nadia:** One full turn is **360°**! Each turn is an **exterior angle**, so exterior angles ALWAYS sum to **360°**! Regular pentagon: **360° ÷ 5 = 72°**, and **interior + exterior = 180°**, so interior = **108°**!",
      "who": "nadia"
     },
     {
      "id": "intsum",
-     "start": 406.596,
-     "end": 421.444,
+     "start": 406.916,
+     "end": 421.764,
      "cap": "**Indi:** Diagonals from one corner split an **n-sided** polygon into **n − 2 triangles**! **Minus two, times one-eighty**: **(n − 2) × 180°**! Hexagon: **4 × 180° = 720°**. Decagon (10): **8 × 180° = 1440°**!",
      "who": "indi"
     },
     {
      "id": "regshort",
-     "start": 421.744,
-     "end": 439.536,
+     "start": 422.064,
+     "end": 439.856,
      "cap": "**Cal:** Regular shortcut: **EXterior EXits first**! **Exterior = 360° ÷ n**, **interior = 180° − exterior**. Hexagon **60° / 120°**, octagon **45° / 135°**, nonagon **40° / 140°**, dodecagon **30° / 150°**.",
      "who": "cal"
     },
     {
      "id": "findn",
-     "start": 439.836,
-     "end": 452.636,
+     "start": 440.156,
+     "end": 452.956,
      "cap": "**Mrs Tan:** Find **n** backwards! Regular interior **160°** → exterior **20°** → **n = 360 ÷ 20 = 18 sides**! If **360 ÷ exterior** isn't whole, no regular polygon exists.",
      "who": "mrs_tan"
     },
     {
      "id": "irreg",
-     "start": 452.936,
-     "end": 467.635,
+     "start": 453.256,
+     "end": 467.955,
      "cap": "**Nadia:** **Irregular polygons** still sum to **(n − 2) × 180°**, but NEVER divide by **n**! Hexagon **x, x, 2x, 2x, 130°, 110°**: **6x + 240 = 720** → **x = 80°**!",
      "who": "nadia"
     },
     {
      "id": "trap",
-     "start": 467.935,
-     "end": 475.956,
+     "start": 468.255,
+     "end": 476.276,
      "cap": "**Minus:** Got it! **360 ÷ n** is **exterior**, never interior — and more sides shrink each exterior while the total stays **360°**!",
      "who": "minus"
     }
@@ -368,62 +368,62 @@
    "title": "Symmetry, tessellation & proofs",
    "short": "Symmetry & proofs",
    "card": true,
-   "start": 476.856,
-   "end": 599.224,
+   "start": 477.176,
+   "end": 599.544,
    "lines": [
     {
      "id": "symdef",
-     "start": 478.656,
-     "end": 490.432,
+     "start": 478.976,
+     "end": 490.752,
      "cap": "**Mrs Tan:** **Line symmetry**: a mirror fold matches both halves. **Rotational symmetry**: fits its outline more than once in a full turn — **order** counts fits (order 1 = none), smallest turn **360° ÷ order**.",
      "who": "mrs_tan"
     },
     {
      "id": "regsym",
-     "start": 490.732,
-     "end": 505.388,
+     "start": 491.052,
+     "end": 505.708,
      "cap": "**Nadia:** Regular rule: **n sides, n lines, n turns**! Smallest turn **360° ÷ n** equals the exterior angle. Octagon: **8, 8, 45°**. Reverse: turn **24°** → **n = 15 sides**, interior **156°**!",
      "who": "nadia"
     },
     {
      "id": "nonreg",
-     "start": 505.688,
-     "end": 519.512,
+     "start": 506.008,
+     "end": 519.832,
      "cap": "**Cal:** Non-regular differs: **rectangle** has **2** lines, order **2**; **parallelogram** has **0** lines, order **2**. For regular shapes, odd **n** joins corners to midpoints; even **n** splits both.",
      "who": "cal"
     },
     {
      "id": "tess",
-     "start": 519.812,
-     "end": 534.895,
+     "start": 520.132,
+     "end": 535.215,
      "cap": "**Indi:** Shapes **tessellate** (no gaps or overlaps) when angles at each point sum to **360°**! Only **three** regular polygons tessellate alone: triangles (**6 × 60°**), squares (**4 × 90°**), hexagons (**3 × 120°**, honeycomb)!",
      "who": "indi"
     },
     {
      "id": "tiles",
-     "start": 535.195,
-     "end": 549.808,
+     "start": 535.515,
+     "end": 550.128,
      "cap": "**Nadia:** Pentagons leave a gap (**3 × 108° = 324°**, **36°** short), but two **octagons** + a **square** give **135° + 135° + 90° = 360°** — Singapore shophouse tiles! Every triangle and quadrilateral tessellates.",
      "who": "nadia"
     },
     {
      "id": "proofdef",
-     "start": 550.108,
-     "end": 562.567,
+     "start": 550.428,
+     "end": 562.887,
      "cap": "**Mrs Tan:** Stretch: **geometric proof**! Mei measures 20 triangles — examples aren't a proof! A **proof** uses **letters** and statement-then-reason steps (no measuring, no circular reasoning); **one counterexample** disproves a claim.",
      "who": "mrs_tan"
     },
     {
      "id": "proof1",
-     "start": 562.867,
-     "end": 580.019,
+     "start": 563.187,
+     "end": 580.339,
      "cap": "**Cal:** Proof of **d = a + b**: **c + d = 180°** (straight line) and **a + b + c = 180°** (triangle), so both equal **180° − c** → **d = a + b**! Or a parallel line splits **d** into corresponding **a** + alternate **b**.",
      "who": "cal"
     },
     {
      "id": "proof2",
-     "start": 580.319,
-     "end": 598.324,
+     "start": 580.639,
+     "end": 598.644,
      "cap": "**Mrs Tan:** Parallelogram **PQRS**: **∠P = x** → co-interior **∠Q = 180° − x** → co-interior **∠R = 180° − (180° − x) = x**, so **∠P = ∠R**! And bisecting co-interior **2p, 2q** gives **p + q = 90°**, meeting at **90°**!",
      "who": "mrs_tan"
     }
@@ -434,62 +434,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 599.224,
-   "end": 662.819,
+   "start": 599.544,
+   "end": 663.139,
    "lines": [
     {
      "id": "intro",
-     "start": 601.024,
-     "end": 604.352,
+     "start": 601.344,
+     "end": 604.672,
      "cap": "**Mrs Tan:** Before the bell — four memory hooks and six exam traps!",
      "who": "mrs_tan"
     },
     {
      "id": "hooks",
-     "start": 604.652,
-     "end": 612.375,
+     "start": 604.972,
+     "end": 612.695,
      "cap": "**Nadia:** **F and Z are equal; C Completes 180.** **Minus two, times one-eighty.** **EXterior EXits first.** **n sides, n lines, n turns!**",
      "who": "nadia"
     },
     {
      "id": "t1",
-     "start": 612.675,
-     "end": 621.485,
+     "start": 612.995,
+     "end": 621.805,
      "cap": "**Cal:** Trap 1: writing 'Z angles' or 'F angles', or skipping reasons! Write **alternate angles are equal** or **corresponding angles are equal**.",
      "who": "cal"
     },
     {
      "id": "t2",
-     "start": 621.785,
-     "end": 629.273,
+     "start": 622.105,
+     "end": 629.593,
      "cap": "**Minus:** Trap 2: measuring **not drawn to scale** sketches, or assuming parallels or isosceles sides! Trust only arrows and ticks!",
      "who": "minus"
     },
     {
      "id": "t3",
-     "start": 629.573,
-     "end": 634.651,
+     "start": 629.893,
+     "end": 634.971,
      "cap": "**Nadia:** Trap 3: saying **co-interior angles** are equal! Co-interior (**C**) angles **add to 180°**!",
      "who": "nadia"
     },
     {
      "id": "t4",
-     "start": 634.951,
-     "end": 644.807,
+     "start": 635.271,
+     "end": 645.127,
      "cap": "**Indi:** Trap 4: calling **360° ÷ n** interior! It is **exterior**; interior is **180° − exterior** — and exterior angles ALWAYS sum to **360°**!",
      "who": "indi"
     },
     {
      "id": "t5",
-     "start": 645.107,
-     "end": 653.896,
+     "start": 645.427,
+     "end": 654.216,
      "cap": "**Cal:** Trap 5: using **n × 180°** instead of **(n − 2) × 180°**, or dividing by **n** for an **irregular** polygon!",
      "who": "cal"
     },
     {
      "id": "t6",
-     "start": 654.196,
-     "end": 661.919,
+     "start": 654.516,
+     "end": 662.239,
      "cap": "**Mrs Tan:** Trap 6: stopping at **x** instead of the angle asked (**3x + 10**), or missing **both cases** in an isosceles triangle!",
      "who": "mrs_tan"
     }
@@ -500,109 +500,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 662.819,
-   "end": 782.561,
+   "start": 663.139,
+   "end": 782.881,
    "lines": [
     {
      "id": "intro",
-     "start": 664.619,
-     "end": 669.227,
+     "start": 664.939,
+     "end": 669.547,
      "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
      "who": "nadia"
     },
     {
      "id": "q1",
-     "start": 669.527,
-     "end": 676.268,
+     "start": 669.847,
+     "end": 676.588,
      "cap": "**Mrs Tan:** Question 1: Between parallel lines, **128°** and **p** are co-interior. Find **p** and give the proper reason.",
      "who": "mrs_tan"
     },
     {
      "id": "a1",
-     "start": 680.568,
-     "end": 688.333,
+     "start": 680.888,
+     "end": 688.653,
      "cap": "**Nadia:** **p = 52°** — **co-interior angles add to 180°** (**180° − 128° = 52°**)! Never write 'C angles'!",
      "who": "nadia"
     },
     {
      "id": "q2",
-     "start": 688.633,
-     "end": 695.652,
+     "start": 688.953,
+     "end": 695.972,
      "cap": "**Cal:** Question 2: Triangle exterior angle **115°**; one interior opposite is **48°**. Find the other.",
      "who": "cal"
     },
     {
      "id": "a2",
-     "start": 699.952,
-     "end": 708.976,
+     "start": 700.272,
+     "end": 709.296,
      "cap": "**Cal:** **67°**! Exterior angle equals the sum of the two interior opposites: **115° − 48° = 67°**!",
      "who": "cal"
     },
     {
      "id": "q3",
-     "start": 709.276,
-     "end": 715.249,
+     "start": 709.596,
+     "end": 715.569,
      "cap": "**Mrs Tan:** Question 3: Diagonals bisect at **90°**, but are **not** equal. Most specific quadrilateral name?",
      "who": "mrs_tan"
     },
     {
      "id": "a3",
-     "start": 719.549,
-     "end": 725.629,
+     "start": 719.869,
+     "end": 725.949,
      "cap": "**Nadia:** A **rhombus**! Bisecting gives parallelogram family, **90°** leaves rhombus or square, unequal rules out square!",
      "who": "nadia"
     },
     {
      "id": "q4",
-     "start": 725.929,
-     "end": 731.369,
+     "start": 726.249,
+     "end": 731.689,
      "cap": "**Indi:** Question 4: Each interior angle of a regular polygon is **150°**. How many sides?",
      "who": "indi"
     },
     {
      "id": "a4",
-     "start": 735.669,
-     "end": 744.907,
+     "start": 735.989,
+     "end": 745.227,
      "cap": "**Indi:** **12 sides** (dodecagon)! Exterior exits first: **180° − 150° = 30°**, then **360 ÷ 30 = 12**!",
      "who": "indi"
     },
     {
      "id": "q5",
-     "start": 745.207,
-     "end": 752.503,
+     "start": 745.527,
+     "end": 752.823,
      "cap": "**Minus:** Question 5: Regular **octagon**: rotational order, smallest turn, and why two octagons + a square tessellate!",
      "who": "minus"
     },
     {
      "id": "a5",
-     "start": 756.803,
-     "end": 764.312,
+     "start": 757.123,
+     "end": 764.632,
      "cap": "**Mrs Tan:** **Order 8**, turn **45°** (**360° ÷ 8**). At each point: **135° + 135° + 90° = 360°**!",
      "who": "mrs_tan"
     },
     {
      "id": "outro",
-     "start": 764.612,
-     "end": 768.388,
+     "start": 764.932,
+     "end": 768.708,
      "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
      "who": "nadia"
     },
     {
      "id": "sting1",
-     "start": 768.688,
-     "end": 774.171,
+     "start": 769.008,
+     "end": 774.491,
      "cap": "**Minus:** Peace offering, Mrs Tan! No more measuring sketches — I brought a **chocolate protractor** instead!",
      "who": "minus"
     },
     {
      "id": "sting2",
-     "start": 774.471,
-     "end": 781.361,
+     "start": 774.791,
+     "end": 781.681,
      "cap": "**Cal:** One bite clean through **72°**. Exterior angle of a regular pentagon — logically delicious.",
      "who": "cal"
     }
    ]
   }
  ],
- "total": 782.561
+ "total": 782.881
 }

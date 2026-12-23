@@ -40,7 +40,7 @@ scene('speed', S => {
 
   const cMs = mthCard(d.fg,
     '**km/h  →  m/s:**  ÷ 3.6    ·    **m/s  →  km/h:**  × 3.6\n72 km/h ÷ 3.6 = **20 m/s**   ·   10 m/s × 3.6 = **36 km/h**\nCar at **54 km/h** (= **15 m/s**):  15 × 8 s = **120 m**',
-    { w: 730, size: 28, stroke: MTH.sky, tab: '1000 ÷ 3600 = ÷ 3.6', tabCol: '#0284C7', boldFill: '#56D69B' });
+    { w: 730, size: 28, stroke: MTH.sky, tab: '× 1000 ÷ 3600 = ÷ 3.6', tabCol: '#0284C7', boldFill: '#56D69B' });
 
   const cAvg = mthCard(d.fg,
     '✗  Mean of 60 km/h and 40 km/h = 50 km/h?\n✓  **Average speed = total distance ÷ total time**\n120 km @ 60 (2 h) + 120 km @ 40 (3 h) = **240 ÷ 5 = 48 km/h**',

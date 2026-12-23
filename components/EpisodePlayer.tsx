@@ -3,6 +3,7 @@
 // in the same localStorage object the Watch tab already uses (y8m2:watch-v1).
 import { useRef, useSyncExternalStore } from "react";
 import type { SitcomEpisode } from "@/lib/sitcom";
+import { VideoNotes } from "@/components/VideoNotes";
 
 const KEY = "y8m2:watch-v1";
 const EVENT = "y8m2-episode-watched";
@@ -76,26 +77,29 @@ export function EpisodePlayer({
 }) {
   const ref = useRef<HTMLVideoElement>(null);
   return (
-    <video
-      ref={ref}
-      key={episode.src}
-      src={episode.src}
-      poster={episode.poster}
-      controls
-      playsInline
-      preload="metadata"
-      autoPlay={autoPlay}
-      className="aspect-video w-full rounded-xl bg-black"
-      onTimeUpdate={() => {
-        const v = ref.current;
-        if (v && v.duration && v.currentTime / v.duration > 0.9) markEpisodeWatched(episode.topicId);
-      }}
-      onEnded={() => {
-        markEpisodeWatched(episode.topicId);
-        onEnded?.();
-      }}
-    >
-      Your browser can&apos;t play this video.
-    </video>
+    <>
+      <video
+        ref={ref}
+        key={episode.src}
+        src={episode.src}
+        poster={episode.poster}
+        controls
+        playsInline
+        preload="metadata"
+        autoPlay={autoPlay}
+        className="aspect-video w-full rounded-xl bg-black"
+        onTimeUpdate={() => {
+          const v = ref.current;
+          if (v && v.duration && v.currentTime / v.duration > 0.9) markEpisodeWatched(episode.topicId);
+        }}
+        onEnded={() => {
+          markEpisodeWatched(episode.topicId);
+          onEnded?.();
+        }}
+      >
+        Your browser can&apos;t play this video.
+      </video>
+      <VideoNotes topicId={episode.topicId} className="mx-2 mt-2" />
+    </>
   );
 }

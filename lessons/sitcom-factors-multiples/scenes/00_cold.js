@@ -51,7 +51,7 @@ scene('cold', S => {
   /* Prime suspect mugshot card */
   const suspCard = mthCard(d.fg, '**NOT PRIME SUSPECTS:**\n✗  **1** — only 1 factor (neither prime nor composite!)\n✗  **91** — sneaky composite (**7 × 13**)!', { w: 660, size: 30, stroke: '#EF4444', tab: 'PRIME SUSPECTS', tabCol: '#DC2626', boldFill: '#FFE45C' });
 
-  const dnaEq = mthEq(d.fg, '120  =  2³ × 3 × 5', { w: 560, size: 50, sub: 'Every whole number has unique PRIME DNA!', stroke: MTH.violet, tab: 'INDEX FORM', tabCol: '#6D28D9' });
+  const dnaEq = mthEq(d.fg, '120  =  2³ × 3 × 5', { w: 560, size: 50, sub: 'Every whole number above 1 has unique PRIME DNA!', stroke: MTH.violet, tab: 'INDEX FORM', tabCol: '#6D28D9' });
   const plan = mthCard(d.fg, '**Today in Room 8M:**\nCrack any number into **primes** → Factors, Multiples, **HCF, LCM, Squares & Roots**!', { w: 620, size: 30, stroke: '#56D69B', boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 650, 320] })

@@ -64,7 +64,8 @@ scene('estimate', S => {
   T(twG, -175, 48, 'Round DOWN  →  UNDER', { size: 27, weight: 800, anchor: 'middle', fill: '#93C5FD' });
   T(twG, 165, -14, 'Divisor b UP  →  UNDER!', { size: 27, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   T(twG, 165, 48, 'Divisor b DOWN  →  OVER!', { size: 27, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(twG, 0, 126, 'Bigger divisor = smaller share!  (One up + one down = can’t tell)', { size: 22, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(twG, 0, 118, 'Bigger divisor = smaller share!', { size: 22, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(twG, 0, 150, 'Can’t tell:  × one up, one down  ·  ÷ both up or both down', { size: 20, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 
   const cSlip = mthCard(d.fg, '**Catch a calculator slip:**  0.38 × 61.5\nZara got **233.7**  ·  Estimate: 0.4 × 60 = **24**  (10× slip!)\nTrue answer: **23.37**   ·   Friendly: 58.3 ÷ 7.2 ≈ **56 ÷ 7 = 8**', { w: 720, size: 27, stroke: MTH.gold, tab: 'SLIP ALARM', tabCol: '#B45309', boldFill: '#FFE45C' });
 

@@ -244,7 +244,7 @@
    "short": "% change",
    "card": true,
    "start": 318.265,
-   "end": 391.971,
+   "end": 392.099,
    "lines": [
     {
      "id": "toast",
@@ -270,28 +270,28 @@
     {
      "id": "work",
      "start": 348.848,
-     "end": 358.853,
-     "cap": "**Nadia:** Coding club **40 → 52**: **12/40 = +30%**. Phone **$750 → $630**: **120/750 = −16%** (check: **630/750 = 0.84**).",
+     "end": 358.981,
+     "cap": "**Nadia:** Coding club **40 → 52**: **12/40 = +30%**. Phone **$750 → $630**: **120/750 = 16% decrease** (check: **630/750 = 0.84**).",
      "who": "nadia"
     },
     {
      "id": "asym",
-     "start": 359.153,
-     "end": 371.057,
+     "start": 359.281,
+     "end": 371.185,
      "cap": "**Cal:** Shortcut: **new ÷ original**! **64 → 80** gives **1.25** (+25%), while **80 → 64** gives **0.8** (−20%). Different starts, different percentages!",
      "who": "cal"
     },
     {
      "id": "news",
-     "start": 371.357,
-     "end": 382.579,
+     "start": 371.485,
+     "end": 382.707,
      "cap": "**Minus:** Headline: 'Otter sightings up **300%**!' From 5 last year, up 300% means **400% (× 4) = 20** — just 15 more! 'Up 200%' means **triple**, not double!",
      "who": "minus"
     },
     {
      "id": "pts",
-     "start": 382.879,
-     "end": 391.071,
+     "start": 383.007,
+     "end": 391.199,
      "cap": "**Mrs Tan:** Stretch tip: a rate rising **2% → 3%** rises **1 percentage point** (gap between percentages), yet that's a **50% relative increase**!",
      "who": "mrs_tan"
     }
@@ -302,55 +302,55 @@
    "title": "Reverse percentages",
    "short": "Reverse %",
    "card": true,
-   "start": 391.971,
-   "end": 471.457,
+   "start": 392.099,
+   "end": 471.585,
    "lines": [
     {
      "id": "trap",
-     "start": 393.771,
-     "end": 406.848,
+     "start": 393.899,
+     "end": 406.976,
      "cap": "**Nadia:** A jacket costs **$48 after 20% off**. Zara adds 20% to $48 → **$57.60**. Check: **57.60 × 0.8 = $46.08** — NOT $48!",
      "who": "nadia"
     },
     {
      "id": "why",
-     "start": 407.148,
-     "end": 413.292,
+     "start": 407.276,
+     "end": 413.42,
      "cap": "**Minus:** The 20% came off the **ORIGINAL** price, not the sale price! Working back to the original is a **reverse percentage**.",
      "who": "minus"
     },
     {
      "id": "bar",
-     "start": 413.592,
-     "end": 422.829,
+     "start": 413.72,
+     "end": 422.957,
      "cap": "**Mrs Tan:** Bar model: **$48** fills **8 of 10 blocks** (80%). So **10% = $6**, and **100% = $60**! That's the **unitary method**.",
      "who": "mrs_tan"
     },
     {
      "id": "div",
-     "start": 423.129,
-     "end": 434.201,
+     "start": 423.257,
+     "end": 434.329,
      "cap": "**Cal:** Faster: **original = new ÷ multiplier**! Here, **48 ÷ 0.8 = $60**. Going back? **Divide, don't subtract or add!**",
      "who": "cal"
     },
     {
      "id": "clues",
-     "start": 434.501,
-     "end": 446.256,
+     "start": 434.629,
+     "end": 446.384,
      "cap": "**Nadia:** Spot clues: 'after', 'reduced to', 'including GST'. Trainers **$72** after **25% off** (75%): **72 ÷ 0.75 = $96**!",
      "who": "nadia"
     },
     {
      "id": "grow",
-     "start": 446.556,
-     "end": 455.985,
+     "start": 446.684,
+     "end": 456.113,
      "cap": "**Mrs Tan:** After a rise: Year 8 grew **12%** to **336** students (112%): **336 ÷ 1.12 = 300**.",
      "who": "mrs_tan"
     },
     {
      "id": "gst",
-     "start": 456.285,
-     "end": 470.557,
+     "start": 456.413,
+     "end": 470.685,
      "cap": "**Cal:** Removing **9% GST**: a **$43.60** bill is **109%**, so **43.60 ÷ 1.09 = $40.00**! Subtracting 9% wrongly gives **$39.68**.",
      "who": "cal"
     }
@@ -361,62 +361,62 @@
    "title": "GST, profit & compound interest",
    "short": "Money & compound",
    "card": true,
-   "start": 471.457,
-   "end": 595.127,
+   "start": 471.585,
+   "end": 595.255,
    "lines": [
     {
      "id": "vocab",
-     "start": 473.257,
-     "end": 485.204,
+     "start": 473.385,
+     "end": 485.332,
      "cap": "**Mrs Tan:** Always ask: **what is the original?** Singapore's **9% GST** adds to pre-tax price (**× 1.09**); a **30% discount** comes off marked price (**× 0.7**).",
      "who": "mrs_tan"
     },
     {
      "id": "profit",
-     "start": 485.504,
-     "end": 495.381,
+     "start": 485.632,
+     "end": 495.509,
      "cap": "**Nadia:** **Profit or loss %** always divides by **cost price**! Ethan buys a bike for **$150**, sells for **$186**: profit $36, **36/150 = 24% profit**.",
      "who": "nadia"
     },
     {
      "id": "simple",
-     "start": 495.681,
-     "end": 514.476,
+     "start": 495.809,
+     "end": 514.604,
      "cap": "**Cal:** **Simple interest** pays the same yearly on principal **P**: **I = PRT ÷ 100**. **$500** at **3%** for **4 yrs** earns **$60** → **$560**! Priya's **$800** at **4%** ($32/yr) needs **5 yrs** for **$160**.",
      "who": "cal"
     },
     {
      "id": "chain",
-     "start": 514.776,
-     "end": 529.795,
+     "start": 514.904,
+     "end": 529.923,
      "cap": "**Nadia:** Back to those **$80** headphones: **25% off** then **9% GST** chains multipliers — **80 × 0.75 × 1.09 = $65.40** (**× 0.8175**, **18.25% off**, never 16%)!",
      "who": "nadia"
     },
     {
      "id": "banks",
-     "start": 530.095,
-     "end": 546.073,
+     "start": 530.223,
+     "end": 546.201,
      "cap": "**Mrs Tan:** Stretch — **compound interest**! **$1000** at **10%**: Bank S (simple) hits **$1200** in 2 yrs, **$1500** in 5. Bank C (compound) earns interest on interest: **$1210** in 2, **$1610.51** in 5!",
      "who": "mrs_tan"
     },
     {
      "id": "indi",
-     "start": 546.373,
-     "end": 561.904,
+     "start": 546.501,
+     "end": 562.032,
      "cap": "**Indi:** MY TURN! Multiplying by **m** for **n** changes gives **final = original × mⁿ**! **$5000** at **3%** for **2 yrs**: **5000 × 1.03² = $5304.50**!",
      "who": "indi"
     },
     {
      "id": "depr",
-     "start": 562.204,
-     "end": 577.841,
+     "start": 562.332,
+     "end": 577.969,
      "cap": "**Indi:** **Depreciation** shrinks too: a **$90 000** car losing **15%/yr** for **3 yrs** is **90 000 × 0.85³ = $55 271.25**. Reverse: **$540.80 ÷ 1.04² = $500**!",
      "who": "indi"
     },
     {
      "id": "payoff",
-     "start": 578.141,
-     "end": 594.227,
+     "start": 578.269,
+     "end": 594.355,
      "cap": "**Cal:** That cracks the Ten Per Cent Trap! **+10% then −10%** is **× 1.1 × 0.9 = × 0.99** (−1%), since **(1 + x)(1 − x) = 1 − x² < 1**.",
      "who": "cal"
     }
@@ -427,62 +427,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 595.127,
-   "end": 672.204,
+   "start": 595.255,
+   "end": 672.332,
    "lines": [
     {
      "id": "intro",
-     "start": 596.927,
-     "end": 600.617,
+     "start": 597.055,
+     "end": 600.745,
      "cap": "**Mrs Tan:** Before the bell — four memory hooks and six exam traps to dodge.",
      "who": "mrs_tan"
     },
     {
      "id": "hooks",
-     "start": 600.917,
-     "end": 609.003,
+     "start": 601.045,
+     "end": 609.131,
      "cap": "**Nadia:** **10 – 5 – 1** for mental chunks · **Start at 100%** for multipliers · **New minus Old, over Old** · **Going back? Divide, don't subtract!**",
      "who": "nadia"
     },
     {
      "id": "t1",
-     "start": 609.303,
-     "end": 616.364,
+     "start": 609.431,
+     "end": 616.492,
      "cap": "**Mrs Tan:** Trap 1: dividing by the **new** value! **40 → 50** is **10/40 = 25%**, NEVER 10/50 = 20%.",
      "who": "mrs_tan"
     },
     {
      "id": "t2",
-     "start": 616.664,
-     "end": 626.584,
+     "start": 616.792,
+     "end": 626.712,
      "cap": "**Minus:** Trap 2: adding the % back on! **$48** after 20% off is **48 ÷ 0.8 = $60**, NOT $57.60!",
      "who": "minus"
     },
     {
      "id": "t3",
-     "start": 626.884,
-     "end": 642.052,
+     "start": 627.012,
+     "end": 642.18,
      "cap": "**Cal:** Trap 3: misplaced zeros! **7% = 0.07**, **0.5% = 0.005**, and **+5%** is **× 1.05** — NOT × 1.5!",
      "who": "cal"
     },
     {
      "id": "t4",
-     "start": 642.352,
-     "end": 650.907,
+     "start": 642.48,
+     "end": 651.035,
      "cap": "**Nadia:** Trap 4: forgetting **same units** (**45¢ of $2 = 22.5%**) — and writing **$9.6** instead of **$9.60**!",
      "who": "nadia"
     },
     {
      "id": "t5",
-     "start": 651.207,
-     "end": 662.919,
+     "start": 651.335,
+     "end": 663.047,
      "cap": "**Minus:** Trap 5: adding successive percentages! **+10% then −10%** is **× 0.99** (−1%), and **25% off + 9% GST** is **× 0.8175**, NOT 16% off!",
      "who": "minus"
     },
     {
      "id": "t6",
-     "start": 663.219,
-     "end": 671.304,
+     "start": 663.347,
+     "end": 671.432,
      "cap": "**Indi:** Trap 6: giving only interest instead of the **total** — or mixing up **simple** vs **compound**, and **percentage points** vs relative %!",
      "who": "indi"
     }
@@ -493,109 +493,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 672.204,
-   "end": 787.552,
+   "start": 672.332,
+   "end": 787.68,
    "lines": [
     {
      "id": "intro",
-     "start": 674.004,
-     "end": 678.612,
+     "start": 674.132,
+     "end": 678.74,
      "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
      "who": "nadia"
     },
     {
      "id": "q1",
-     "start": 678.912,
-     "end": 685.397,
+     "start": 679.04,
+     "end": 685.525,
      "cap": "**Mrs Tan:** Question 1: Write **7/25** as a percentage, and find **15% of $48** mentally.",
      "who": "mrs_tan"
     },
     {
      "id": "a1",
-     "start": 689.697,
-     "end": 696.076,
+     "start": 689.825,
+     "end": 696.204,
      "cap": "**Nadia:** **28%** (28/100), and **$7.20**! ($4.80 + $2.40 = **$7.20** — two decimal places!)",
      "who": "nadia"
     },
     {
      "id": "q2",
-     "start": 696.376,
-     "end": 705.208,
+     "start": 696.504,
+     "end": 705.336,
      "cap": "**Cal:** Question 2: Express **45 cm** as a % of **1.5 m**, and give the multiplier for **+5%**.",
      "who": "cal"
     },
     {
      "id": "a2",
-     "start": 709.508,
-     "end": 716.996,
+     "start": 709.636,
+     "end": 717.124,
      "cap": "**Cal:** **30%** (45/150 × 100), and **× 1.05** (never × 1.5!).",
      "who": "cal"
     },
     {
      "id": "q3",
-     "start": 717.296,
-     "end": 724.165,
+     "start": 717.424,
+     "end": 724.293,
      "cap": "**Mrs Tan:** Question 3: A plant grows from **25 cm** to **32 cm**. Find the percentage increase.",
      "who": "mrs_tan"
     },
     {
      "id": "a3",
-     "start": 728.465,
-     "end": 732.881,
+     "start": 728.593,
+     "end": 733.009,
      "cap": "**Nadia:** **28%**! Change is 7 cm over the **original** 25: **7/25 × 100 = 28%**.",
      "who": "nadia"
     },
     {
      "id": "q4",
-     "start": 733.181,
-     "end": 739.432,
+     "start": 733.309,
+     "end": 739.56,
      "cap": "**Minus:** Question 4: After **30% off**, a bag costs **$56**. Find its original price.",
      "who": "minus"
     },
     {
      "id": "a4",
-     "start": 743.732,
-     "end": 749.663,
+     "start": 743.86,
+     "end": 749.791,
      "cap": "**Mrs Tan:** **$80**! You pay 70%, so divide: **56 ÷ 0.7 = $80**.",
      "who": "mrs_tan"
     },
     {
      "id": "q5",
-     "start": 749.963,
-     "end": 757.877,
+     "start": 750.091,
+     "end": 758.005,
      "cap": "**Indi:** Question 5: **$2000** at **5% compound** for **2 yrs** — total? And **+10% then −10%** overall?",
      "who": "indi"
     },
     {
      "id": "a5",
-     "start": 762.177,
-     "end": 767.745,
+     "start": 762.305,
+     "end": 767.873,
      "cap": "**Indi:** **$2205** (2000 × 1.05²), and a **1% decrease** (× 0.99)!",
      "who": "indi"
     },
     {
      "id": "outro",
-     "start": 768.045,
-     "end": 771.821,
+     "start": 768.173,
+     "end": 771.949,
      "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
      "who": "nadia"
     },
     {
      "id": "sting1",
-     "start": 772.121,
-     "end": 778.948,
+     "start": 772.249,
+     "end": 779.076,
      "cap": "**Minus:** Hey Cal — I raised this $100 case by **10%**, then gave you **10% off**. Same price, right?",
      "who": "minus"
     },
     {
      "id": "sting2",
-     "start": 779.248,
-     "end": 786.352,
+     "start": 779.376,
+     "end": 786.48,
      "cap": "**Cal:** **$99.00**. Thank you for the 1% discount, Minus — receipt printed to two decimal places.",
      "who": "cal"
     }
    ]
   }
  ],
- "total": 787.552
+ "total": 787.68
 }

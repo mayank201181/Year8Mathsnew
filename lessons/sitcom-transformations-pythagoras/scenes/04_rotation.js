@@ -43,7 +43,7 @@ scene('rotation', S => {
   const nA2 = tpDot(nG, 3, -2, { col: '#56D69B', r: 8.5, halo: true, label: 'A′(3, −2)', dx: 12, dy: 8 });
 
   // 6. 180-deg half-turn centre via midpoint (half)
-  const hG = tpGrid(d.fg, { w: 590, h: 465, xmin: 0, xmax: 6, ymin: 1, ymax: 5, xTick: 1, yTick: 1, title: '180° HALF-TURN: CENTRE = MIDPOINT', stroke: MTH.rose });
+  const hG = tpGrid(d.fg, { w: 590, h: 465, xmin: 0, xmax: 6, ymin: 0, ymax: 5, xTick: 1, yTick: 1, title: '180° HALF-TURN: CENTRE = MIDPOINT', stroke: MTH.rose });
   tpPoly(hG, [[1, 2], [3, 2], [1, 3]], { fill: 'rgba(90,180,224,0.4)', stroke: '#5AB4E0', label: 'P', dots: true });
   tpPoly(hG, [[5, 4], [3, 4], [5, 3]], { fill: 'rgba(255,228,92,0.4)', stroke: '#FFE45C', label: 'Q', dots: true });
   const hJ1 = E('line', { x1: hG.px(1), y1: hG.py(2), x2: hG.px(5), y2: hG.py(4), stroke: '#56D69B', 'stroke-width': 3.5, 'stroke-dasharray': '7 5' }, hG.over);

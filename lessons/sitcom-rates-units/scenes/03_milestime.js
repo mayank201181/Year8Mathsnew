@@ -89,7 +89,7 @@ scene('milestime', S => {
     { w: 730, size: 27, stroke: MTH.amber, tab: 'DECIMAL HOURS', tabCol: '#B45309', boldFill: '#FFE45C' });
 
   const cFlight = mthCard(d.fg,
-    '**Singapore → London flight:**\nLeaves **23:35**  +  **13 h 50 min**  →  **13:25 Singapore** (next day)\nLondon is **7 h behind:**  13:25 − 7 h  =  **06:25 London time**',
+    '**Singapore → London flight:**\nLeaves **23:35**  +  **13 h 50 min**  →  **13:25 Singapore** (next day)\nIn summer, London is **7 h behind:**  13:25 − 7 h  =  **06:25**',
     { w: 730, size: 28, stroke: MTH.sky, tab: 'TIME ZONES', tabCol: '#0284C7', boldFill: '#56D69B' });
 
   /* shots */

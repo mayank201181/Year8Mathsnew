@@ -12,7 +12,7 @@ scene('cold', S => {
   d.who('nadia'); d.who('mrs_tan'); d.who('minus'); d.who('indi'); d.who('cal');
 
   const loc = pill('Bukit Timah · School Carnival · Room 8M Stall', { stroke: MTH.gold });
-  const recCard = mthCard(d.fg, '**MANGO LASSI (Serves 4):**\n2 mangoes · 500 ml yoghurt · 200 ml milk · 40 g sugar\nQueue outside: **6 customers!**', { w: 690, size: 29, stroke: MTH.amber, tab: 'RECIPE (×4)', tabCol: '#D97706', boldFill: '#FFE45C' });
+  const recCard = mthCard(d.fg, '**MANGO LASSI (Serves 4):**\n2 mangoes · 500 ml yoghurt · 200 ml milk · 40 g sugar\nQueue outside: **6 customers!**', { w: 690, size: 29, stroke: MTH.amber, tab: 'RECIPE (SERVES 4)', tabCol: '#D97706', boldFill: '#FFE45C' });
   const badCard = mthCard(d.fg, '**Minus added +2 to every amount:**\n**4** mangoes · **502 ml** yoghurt · **202 ml** milk · **42 g** sugar', { w: 690, size: 29, stroke: '#EF4444', tab: 'PLUS 2?!', tabCol: '#DC2626', boldFill: '#FCA5A5' });
   const stampBad = mthStamp(d.fg, 'MIX BROKEN!', '#EF4444');
   const glueCard = mthCard(d.fg, '**Verdict: thick yellow glue.**\nMangoes **doubled** (2 → 4), yoghurt barely moved (**500 → 502 ml**)!', { w: 660, size: 30, stroke: MTH.sky, tab: 'CAL VERDICT', tabCol: '#0284C7', boldFill: '#FFE45C' });

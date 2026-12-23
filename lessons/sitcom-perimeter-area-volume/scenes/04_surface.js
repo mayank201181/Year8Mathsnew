@@ -13,7 +13,7 @@ scene('surface', S => {
   /* 1. Same volume (8 cm^3), different surface area (samevol) */
   const svG = pavPanel(d.fg, 710, 430, 'SAME VOLUME (8 cm³), DIFFERENT SURFACE AREA!', MTH.amber);
   // Left: 2x2x2 cube
-  const s1 = 22, dx1 = s1 * 0.866, dy1 = s1 * 0.5;
+  const s1 = 16, dx1 = s1 * 0.866, dy1 = s1 * 0.5;
   const ox1 = -185, oy1 = 15;
   for (let z = 0; z < 2; z++) {
     pavIsoCube(svG, ox1, oy1 - z * s1, s1);

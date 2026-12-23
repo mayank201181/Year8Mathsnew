@@ -90,7 +90,7 @@ scene('stemvenn', S => {
   T(vcG, 0, -172, 'VENN DIAGRAM  &  CARROLL DIAGRAM  (1 to 20)', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Left: Venn box
   E('rect', { x: -340, y: -140, width: 350, height: 292, rx: 14, fill: '#0A192A', stroke: '#94A3B8', 'stroke-width': 2.5 }, vcG);
-  T(vcG, -328, -114, 'ξ = 1..20', { size: 19, weight: 800, fill: '#94A3B8' });
+  T(vcG, -328, -114, 'ξ = 1 to 20', { size: 19, weight: 800, fill: '#94A3B8' });
   E('circle', { cx: -212, cy: -8, r: 86, fill: 'rgba(90,180,224,0.28)', stroke: '#5AB4E0', 'stroke-width': 3.5 }, vcG);
   E('circle', { cx: -116, cy: -8, r: 86, fill: 'rgba(245,183,49,0.26)', stroke: '#F5B731', 'stroke-width': 3.5 }, vcG);
   T(vcG, -214, -104, '×3', { size: 22, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
@@ -121,7 +121,7 @@ scene('stemvenn', S => {
   E('rect', { x: -360, y: -215, width: 720, height: 430, rx: 24, fill: 'rgba(12,24,42,0.96)', stroke: '#EF4444', 'stroke-width': 4 }, ovG);
   T(ovG, 0, -170, 'MIDDLE FIRST, THEN OUTWARDS  (30 PUPILS)', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -320, y: -135, width: 640, height: 265, rx: 16, fill: '#0A192A', stroke: '#94A3B8', 'stroke-width': 3 }, ovG);
-  T(ovG, -296, 108, 'ξ = 30', { size: 23, weight: 800, fill: '#94A3B8' });
+  T(ovG, -296, 108, 'ξ: 30 pupils', { size: 23, weight: 800, fill: '#94A3B8' });
   E('circle', { cx: -82, cy: 2, r: 104, fill: 'rgba(90,180,224,0.28)', stroke: '#5AB4E0', 'stroke-width': 4 }, ovG);
   E('circle', { cx: 82, cy: 2, r: 104, fill: 'rgba(245,183,49,0.26)', stroke: '#F5B731', 'stroke-width': 4 }, ovG);
   T(ovG, -192, -106, 'Badminton (18)', { size: 22, weight: 800, anchor: 'middle', fill: '#7DD3FC' });

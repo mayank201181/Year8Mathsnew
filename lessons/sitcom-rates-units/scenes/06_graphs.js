@@ -65,7 +65,7 @@ scene('graphs', S => {
   T(tri, 0, -34, 'F', { size: 54, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(tri, -48, 70, 'P', { size: 50, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(tri, 48, 70, 'A', { size: 50, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(tri, 0, 146, '1 N/m² = 1 Pa  ·  1 kg ≈ 10 N', { size: 20, weight: 700, anchor: 'middle', fill: '#A8D0EC', font: FB });
+  T(tri, 0, 146, '1 N/m² = 1 Pa  ·  1 kg weighs ≈ 10 N', { size: 20, weight: 700, anchor: 'middle', fill: '#A8D0EC', font: FB });
   // Two 30 N bricks on right: flat (top) and standing (bottom)
   const brFlat = G(fpaG); tr(brFlat, 130, -56);
   E('rect', { x: -120, y: -22, width: 150, height: 44, rx: 6, fill: '#F87171', stroke: '#FFFFFF', 'stroke-width': 2.5 }, brFlat);

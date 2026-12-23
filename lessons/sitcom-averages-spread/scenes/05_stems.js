@@ -17,7 +17,7 @@ scene('stems', S => {
   T(sl, 0, -184, 'TRAVEL TIMES (15 PUPILS) · Key: 1 | 5 = 15 min', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(sl, -280, -138, 'Stem', { size: 23, weight: 800, anchor: 'middle', fill: '#93C5FD' });
   T(sl, -222, -138, 'Leaves', { size: 23, weight: 800, fill: '#93C5FD' });
-  T(sl, -6, -138, 'Total', { size: 21, weight: 800, anchor: 'middle', fill: '#94A3B8', font: FB });
+  T(sl, -18, -138, 'Running', { size: 19, weight: 800, anchor: 'middle', fill: '#94A3B8', font: FB });
   E('line', { x1: -242, y1: -124, x2: -242, y2: 126, stroke: '#94A3B8', 'stroke-width': 3 }, sl);
 
   // Mode highlight box (three 5s on stem 1)

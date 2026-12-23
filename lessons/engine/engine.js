@@ -403,7 +403,7 @@
   /* ---------- lock screen controls, screen wake ---------- */
   function mediaMeta(i) {
     if (!('mediaSession' in navigator)) return;
-    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 English Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
+    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 Maths Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
   }
   if ('mediaSession' in navigator) {
     const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { /* unsupported */ } };

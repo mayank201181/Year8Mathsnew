@@ -123,7 +123,7 @@ scene('loci', S => {
   // Showpiece 2: Compass-only 60° construction (ang60)
   const a60G = G(d.fg);
   E('rect', { x: -355, y: -220, width: 710, height: 440, rx: 22, fill: 'rgba(12,24,42,0.96)', stroke: MTH.gold, 'stroke-width': 4 }, a60G);
-  T(a60G, 0, -176, 'CONSTRUCTING 60° — COMPASSES ONLY!', { size: 25, weight: 800, anchor: 'middle', fill: MTH.gold });
+  T(a60G, 0, -176, 'CONSTRUCTING 60° — NO PROTRACTOR!', { size: 25, weight: 800, anchor: 'middle', fill: MTH.gold });
   const cAx = -130, cAy = 110, cBx = 100, cBy = 110; // r = 230
   const cCx = -15, cCy = 110 - 230 * Math.sqrt(3) / 2; // (-15, -89.2)
   const a60Fill = E('polygon', { points: `${cAx},${cAy} ${cBx},${cBy} ${cCx.toFixed(1)},${cCy.toFixed(1)}`, fill: 'rgba(167,139,250,0.22)', stroke: 'none' }, a60G);

@@ -22,7 +22,7 @@ scene('cold', S => {
     w: 580, size: 46, sub: 'An hour has 60 minutes, not 100!', stroke: MTH.sky, tab: 'CAL CHECK', tabCol: '#0284C7',
   });
   const eqMiles = mthEq(d.fg, '50 miles  ≈  80 km', {
-    w: 580, size: 46, sub: '5 miles ≈ 8 km — the exact same distance!', stroke: '#56D69B', tab: 'SAME DISTANCE', tabCol: '#15803D',
+    w: 580, size: 46, sub: '5 miles ≈ 8 km — about the same distance!', stroke: '#56D69B', tab: 'SAME DISTANCE', tabCol: '#15803D',
   });
   const roadmap = mthCard(d.fg,
     '**Every measurement = Number + Unit**\nMetric · Area & Volume · Miles & Time · Speed · Density · Graphs · Pressure',

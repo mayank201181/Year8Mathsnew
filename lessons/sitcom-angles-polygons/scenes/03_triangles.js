@@ -43,7 +43,7 @@ scene('triangles', S => {
     { x: -172, y: -62, title: 'Equilateral', desc: '3 equal sides · all 60°', col: '#56D69B', pts: [[-54, 24], [54, 24], [0, -60]], ticks: [0, 1, 2], right: false },
     { x: 172, y: -62, title: 'Isosceles', desc: '2 equal · equal base angles', col: '#FFE45C', pts: [[-48, 24], [48, 24], [0, -64]], ticks: [1, 2], right: false },
     { x: -172, y: 112, title: 'Scalene', desc: 'All sides & angles different', col: '#F06A8A', pts: [[-64, 24], [58, 24], [-18, -56]], ticks: [], right: false },
-    { x: 172, y: 112, title: 'Right-angled', desc: 'One 90° · other two = 90°', col: '#38BDF8', pts: [[-52, 24], [58, 24], [-52, -56]], ticks: [], right: true },
+    { x: 172, y: 112, title: 'Right-angled', desc: 'One 90° · other two add to 90°', col: '#38BDF8', pts: [[-52, 24], [58, 24], [-52, -56]], ticks: [], right: true },
   ].map(cfg => {
     const cg = G(spG); tr(cg, cfg.x, cfg.y);
     E('rect', { x: -162, y: -82, width: 324, height: 160, rx: 16, fill: 'rgba(18,36,64,0.92)', stroke: cfg.col, 'stroke-width': 3 }, cg);

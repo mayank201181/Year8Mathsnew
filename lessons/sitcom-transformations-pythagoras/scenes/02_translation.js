@@ -27,7 +27,7 @@ scene('translation', S => {
   E('circle', { cx: 0, cy: -24, r: 3.5, fill: '#F06A8A' }, bot);
 
   // 2. Translation definition card (def)
-  const cDef = mthCard(d.fg, '**Translation** = slide every point the **same distance** in the **same direction**.\n\nNo turning, no flipping, no resizing →\nthe **image** is **congruent** to the **object** (same size, shape & way round).', { w: 700, size: 30, stroke: MTH.sky, tab: 'TRANSLATION', tabCol: '#0284C7', boldFill: '#FFE45C' });
+  const cDef = mthCard(d.fg, '**Translation** = slide every point the **same distance** in the **same direction**.\n\nNo turning, no flipping, no resizing →\nthe **image** is **congruent** to the **object** (same size & shape) and the same way round.', { w: 700, size: 30, stroke: MTH.sky, tab: 'TRANSLATION', tabCol: '#0284C7', boldFill: '#FFE45C' });
 
   // 3. Column vector anatomy (vec)
   const vAnat = tpVec(d.fg, 5, -2, { w: 590, size: 54, stroke: MTH.rose, tab: 'COLUMN VECTOR', tabCol: '#BE123C', notes: ['top: across  (+ right, − left)', 'bottom: up/down  (+ up, − down)'] });

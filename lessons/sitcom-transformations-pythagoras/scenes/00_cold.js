@@ -29,20 +29,20 @@ scene('cold', S => {
   tpPoly(calGrid, [[1, 1], [3, 1], [1, 3]], { fill: 'rgba(90,180,224,0.45)', stroke: '#5AB4E0', label: 'A' });
   const g1 = tpPoly(calGrid, [[-1, 1], [-1, 3], [-3, 1]], { fill: 'rgba(240,106,138,0.22)', stroke: '#F06A8A', dash: '6 4', label: '?', labelCol: '#F06A8A' });
   const g2 = tpPoly(calGrid, [[1, -1], [1, -3], [3, -1]], { fill: 'rgba(255,181,71,0.22)', stroke: '#FFB547', dash: '6 4', label: '?', labelCol: '#FFB547' });
-  const g3 = tpPoly(calGrid, [[3, 1], [3, 3], [5, 1]], { fill: 'rgba(167,139,250,0.22)', stroke: '#A78BFA', dash: '6 4', label: '?', labelCol: '#A78BFA' });
+  const g3 = tpPoly(calGrid, [[5, 1], [5, 3], [3, 1]], { fill: 'rgba(167,139,250,0.22)', stroke: '#A78BFA', dash: '6 4', label: '?', labelCol: '#A78BFA' });
 
   // Minus's failed rectangle diagonal fold
   const rectPanel = G(d.fg);
   E('rect', { x: -290, y: -160, width: 580, height: 320, rx: 22, fill: 'rgba(10,22,38,0.96)', stroke: MTH.rose, 'stroke-width': 4 }, rectPanel);
   T(rectPanel, 0, -114, 'FOLDING A RECTANGLE ON A DIAGONAL', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Base rectangle (-130..130, -60..60) + reflected top-right corner sticking out!
-  E('rect', { x: -130, y: -55, width: 260, height: 110, fill: 'rgba(90,180,224,0.25)', stroke: '#5AB4E0', 'stroke-width': 4 }, rectPanel);
+  E('rect', { x: -130, y: -75, width: 260, height: 110, fill: 'rgba(90,180,224,0.25)', stroke: '#5AB4E0', 'stroke-width': 4 }, rectPanel);
   // Diagonal line
-  E('line', { x1: -150, y1: 63, x2: 150, y2: -63, stroke: '#F06A8A', 'stroke-width': 4, 'stroke-dasharray': '9 6' }, rectPanel);
+  E('line', { x1: -150, y1: 43, x2: 150, y2: -83, stroke: '#F06A8A', 'stroke-width': 4, 'stroke-dasharray': '9 6' }, rectPanel);
   // Folded triangle sticking out past the rectangle edge
-  E('polygon', { points: '-130,55 130,-55 62,118', fill: 'rgba(240,106,138,0.34)', stroke: '#F06A8A', 'stroke-width': 3.5, 'stroke-dasharray': '7 4' }, rectPanel);
-  tr(cross(rectPanel, 18, '#EF4444'), 160, 82);
-  T(rectPanel, 0, 134, 'Corners MISS! Only 2 mirror lines, not 4.', { size: 24, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
+  E('polygon', { points: '-130,35 130,-75 -51,112', fill: 'rgba(240,106,138,0.34)', stroke: '#F06A8A', 'stroke-width': 3.5, 'stroke-dasharray': '7 4' }, rectPanel);
+  tr(cross(rectPanel, 18, '#EF4444'), 72, 80);
+  T(rectPanel, 0, 142, 'Corners MISS! Only 2 mirror lines, not 4.', { size: 24, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
 
   // Indi's scale-factor-2 area trap visual
   const areaPanel = G(d.fg);
@@ -64,7 +64,7 @@ scene('cold', S => {
   }
   T(areaPanel, 86, 118, '2 × 2 = 4 squares!', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
-  const plan = mthCard(d.fg, '**Today in Room 8M:**\n**Symmetry** · **Slide** (Translation) · **Flip** (Reflection)\n**Turn** (Rotation) · **Stretch** (Enlargement) · **Pythagoras**', { w: 660, size: 29, stroke: '#56D69B', boldFill: '#FFE45C' });
+  const plan = mthCard(d.fg, '**Today in Room 8M:**\n**Symmetry** · **Slide** (Translation) · **Flip** (Reflection)\n**Turn** (Rotation) · **Resize** (Enlargement) · **Pythagoras**', { w: 660, size: 29, stroke: '#56D69B', boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 620, 330] })
     .shot(at('nadia1') - 0.05, { set: 'room', cast: { nadia: { x: 225, y: 495, s: 0.98, mood: 'happy' } } })

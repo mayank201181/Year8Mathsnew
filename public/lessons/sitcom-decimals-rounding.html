@@ -1941,7 +1941,7 @@ scene('multdiv', S => {
   const aFoot = T(areaG, 0, 174, 'Tenths × tenths = hundredths  ⇒  0.3 × 0.2 = 0.06  (NOT 0.6)', { size: 24, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   const cZeros = mthCard(d.fg, '**Place the point BEFORE dropping end zeros!**\n1.25 × 0.8  →  125 × 8 = 1000  →  3 d.p.  →  **1.000 = 1**\n0.7 × 0.08  →  7 × 8 = 56  →  3 d.p.  →  **0.056**', { w: 720, size: 28, stroke: MTH.amber, tab: 'INTEGER METHOD', tabCol: '#B45309', boldFill: '#FFE45C' });
-  const cSmall = mthCard(d.fg, '**Multiplying by 0 to 1 makes it SMALLER:**\n8 × 0.4 = **3.2**  (less than 8!)\n**Geylang durian:** 2.4 kg × $13.50 → 3240 → **$32.40** (2 d.p.)', { w: 720, size: 28, stroke: '#56D69B', tab: 'SIZE CHECK & MONEY', tabCol: '#15803D', boldFill: '#56D69B' });
+  const cSmall = mthCard(d.fg, '**Multiplying by 0 to 1 makes it SMALLER:**\n8 × 0.4 = **3.2**  (less than 8!)\n**Geylang durian:** 2.4 kg × $13.50 = 2.4 × 13.5\n24 × 135 = 3240  →  2 d.p.  →  **$32.40**', { w: 720, size: 28, stroke: '#56D69B', tab: 'SIZE CHECK & MONEY', tabCol: '#15803D', boldFill: '#56D69B' });
 
   /* Showpiece 2: Animated 6 m Ribbon cut into 15 pieces of 0.4 m */
   const ribG = G(d.fg);
@@ -2205,7 +2205,8 @@ scene('estimate', S => {
   T(twG, -175, 48, 'Round DOWN  →  UNDER', { size: 27, weight: 800, anchor: 'middle', fill: '#93C5FD' });
   T(twG, 165, -14, 'Divisor b UP  →  UNDER!', { size: 27, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   T(twG, 165, 48, 'Divisor b DOWN  →  OVER!', { size: 27, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(twG, 0, 126, 'Bigger divisor = smaller share!  (One up + one down = can’t tell)', { size: 22, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(twG, 0, 118, 'Bigger divisor = smaller share!', { size: 22, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(twG, 0, 150, 'Can’t tell:  × one up, one down  ·  ÷ both up or both down', { size: 20, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 
   const cSlip = mthCard(d.fg, '**Catch a calculator slip:**  0.38 × 61.5\nZara got **233.7**  ·  Estimate: 0.4 × 60 = **24**  (10× slip!)\nTrue answer: **23.37**   ·   Friendly: 58.3 ÷ 7.2 ≈ **56 ÷ 7 = 8**', { w: 720, size: 27, stroke: MTH.gold, tab: 'SLIP ALARM', tabCol: '#B45309', boldFill: '#FFE45C' });
 
@@ -3042,7 +3043,7 @@ scene('quiz', S => {
   /* ---------- lock screen controls, screen wake ---------- */
   function mediaMeta(i) {
     if (!('mediaSession' in navigator)) return;
-    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 English Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
+    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 Maths Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
   }
   if ('mediaSession' in navigator) {
     const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { /* unsupported */ } };

@@ -5,7 +5,7 @@
   var CP = {
     cold: {
       title: "Cold open",
-      words: [["Sequence rule", "A formula letting you jump straight to any term without counting every step."], ["Function machine", "A chain of steps that turns an input number into an output."], ["Reversing a machine", "Undo the last step first, like taking shoes off before socks."]],
+      words: [["Position-to-term rule", "A formula letting you jump straight to any term without counting every step."], ["Function machine", "A chain of steps that turns an input number into an output."], ["Reversing a machine", "Undo the last step first, like taking shoes off before socks."]],
       qs: [
         { q: "When running a function machine backwards to find the input, which step must you undo first?", o: ["The first step of the machine", "The step with the biggest number", "The last step of the machine", "Both steps at the same time"], a: 2, e: "Think shoes off before socks: always undo the last step first (for example, undo − 3 before × 4)." },
         { q: "A function machine does × 4, then − 3, and gives an output of 29. What was the input?", o: ["6.5", "8", "10.25", "113"], a: 1, e: "Undo the last step first: 29 + 3 = 32, then undo × 4: 32 ÷ 4 = 8 (check: 8 × 4 − 3 = 29)." }
@@ -37,7 +37,7 @@
     },
     families: {
       title: "Arithmetic, geometric & special",
-      words: [["Arithmetic sequence", "Adds or subtracts the same common difference at every step."], ["Geometric sequence", "Multiplies by the same common ratio, found by term divided by previous term."], ["Fibonacci-type sequence", "Makes each new term by adding the two terms directly before it."], ["Square and cube numbers", "Squares are n squared and cubes are n cubed for positive whole n."], ["Triangular numbers", "Dot staircases with nth term n times n plus 1, all divided by 2."], ["Powers of 2", "Doubling sequence with nth term 2 to the power of n."]],
+      words: [["Arithmetic sequence", "Adds or subtracts the same common difference at every step."], ["Geometric sequence", "Multiplies by the same common ratio, found by term divided by previous term."], ["Fibonacci-type sequence", "Makes each new term by adding the two terms directly before it."], ["Square and cube numbers", "Squares are n squared and cubes are n cubed for positive whole n."], ["Triangular numbers", "Dot staircases 1, 3, 6, 10, 15: multiply n by the next number, (n + 1), then halve."], ["Powers of 2", "Doubling sequence with nth term 2 to the power of n."]],
       qs: [
         { q: "How do you find the common ratio of a geometric sequence?", o: ["Subtract the previous term from a term", "Add the two previous terms together", "Multiply a term by its position n", "Divide a term by the previous term"], a: 3, e: "A geometric sequence multiplies by the same common ratio each time, found by dividing any term by the previous term." },
         { q: "How many tins are in a 12-row triangular stack (1 tin on row 1, 2 on row 2, up to 12 on row 12)?", o: ["66", "78", "144", "156"], a: 1, e: "The 12th triangular number is 12 × 13 ÷ 2 = 78 tins (half of a 12 × 13 rectangle)." }
@@ -45,7 +45,7 @@
     },
     machines: {
       title: "Functions & function machines",
-      words: [["Function", "A rule that turns each input into exactly one output."], ["Order of operations", "Swapping machine steps changes the rule, because operations act in strict order."], ["Shoes off before socks", "Reverse a function machine by undoing the last step first using its inverse."], ["Undoing a fraction multiplier", "Undo multiplying by a over b by multiplying by b over a."], ["Function notation", "f of x names the output when x is put into function f."], ["Inverse function", "f inverse of x runs function f backwards to recover the input."]],
+      words: [["Function", "A rule that turns each input into exactly one output."], ["Order matters", "Swapping machine steps usually changes the rule, so do them in the order given."], ["Shoes off before socks", "Reverse a function machine by undoing the last step first using its inverse."], ["Undoing a fraction multiplier", "Undo multiplying by a over b by multiplying by b over a."], ["Function notation", "f of x names the output when x is put into function f."], ["Inverse function", "f inverse of x runs function f backwards to recover the input."]],
       qs: [
         { q: "Why is 'square the input' a function, while its reverse ('give a number whose square is the input') is NOT a function?", o: ["Squaring gives every input one output, while reversing splits 9 into 3 and −3", "A function is not allowed to produce the same output from two different inputs", "A function cannot accept negative numbers like −3 as inputs", "Squaring only works for whole-number inputs and outputs"], a: 0, e: "A function allows two inputs (3 and −3) to share one output (9), but one input (9) cannot split into two outputs." },
         { q: "A function machine does × 2/3, then − 4. If the output is 8, what was the input?", o: ["6", "8", "16", "18"], a: 3, e: "Undo − 4 first (8 + 4 = 12), then undo × 2/3 by multiplying by 3/2: 12 × 3/2 = 18." }

@@ -261,7 +261,7 @@
    "short": "Stem-and-leaf",
    "card": true,
    "start": 354.032,
-   "end": 404.373,
+   "end": 404.394,
    "lines": [
     {
      "id": "intro",
@@ -273,21 +273,21 @@
     {
      "id": "travel",
      "start": 364.985,
-     "end": 375.14,
-     "cap": "**Nadia:** Here are **15** travel times, key **1 | 5 = 15 min**. Count leaves by row totals: **2**, then **7**. The **8th** leaf is the first on stem 2: **median = 20 minutes**!",
+     "end": 375.161,
+     "cap": "**Nadia:** Here are **15** travel times, key **1 | 5 = 15 min**. Count leaves with running totals: **2**, then **7**. The **8th** leaf is the first on stem 2: **median = 20 minutes**!",
      "who": "nadia"
     },
     {
      "id": "samestem",
-     "start": 375.44,
-     "end": 386.939,
+     "start": 375.461,
+     "end": 386.96,
      "cap": "**Indi:** **Mode** means most repeated leaf on the **same stem** — three 5s on stem 1 give **15 min**, not 25! And **range** uses whole values: **45 − 8 = 37 minutes**.",
      "who": "indi"
     },
     {
      "id": "durians",
-     "start": 387.239,
-     "end": 403.473,
+     "start": 387.26,
+     "end": 403.494,
      "cap": "**Cal:** Watch decimal keys! For 12 durians, key **2 | 5 = 2.5 kg**. Halfway between the 6th (**2.2**) and 7th (**2.5**) gives median **2.35 kg**, mode **1.6 kg**, range **3.8 − 1.4 = 2.4 kg**.",
      "who": "cal"
     }
@@ -298,34 +298,34 @@
    "title": "Comparing distributions",
    "short": "Comparing data",
    "card": true,
-   "start": 404.373,
-   "end": 458.0,
+   "start": 404.394,
+   "end": 458.021,
    "lines": [
     {
      "id": "bball",
-     "start": 406.173,
-     "end": 419.037,
+     "start": 406.194,
+     "end": 419.058,
      "cap": "**Nadia:** A **distribution** is a data set's whole pattern. Arjun scored **5, 6, 6, 6, 7** and Mei scored **2, 3, 6, 9, 10**. Both have **mean 6**, yet Arjun's range is **2** (consistent) while Mei's is **8** (variable)!",
      "who": "nadia"
     },
     {
      "id": "frame",
-     "start": 419.337,
-     "end": 426.612,
+     "start": 419.358,
+     "end": 426.633,
      "cap": "**Mrs Tan:** Always use **Centre, Spread, Story**: write **two** full sentences in context — one comparing an **average**, one comparing the **range**.",
      "who": "mrs_tan"
     },
     {
      "id": "stalls",
-     "start": 426.912,
-     "end": 441.589,
+     "start": 426.933,
+     "end": 441.61,
      "cap": "**Nadia:** Stall B has outlier waits (10, 12 min), so compare **medians**: Stall B is quicker (**3 vs 6 min**), Stall A more consistent (**range 5 vs 11 min**), like Hana’s steady MRT times vs Jun’s.",
      "who": "nadia"
     },
     {
      "id": "sample",
-     "start": 441.889,
-     "end": 457.1,
+     "start": 441.91,
+     "end": 457.121,
      "cap": "**Cal:** Check sample size! Ravi claimed 8R beat 8Z (mean **18 vs 16**), yet **30** sat it in 8R and only **4** in 8Z with range **15**. Small samples mislead, so say data **suggest**, never **prove**!",
      "who": "cal"
     }
@@ -336,34 +336,34 @@
    "title": "Estimated mean from grouped data",
    "short": "Grouped data",
    "card": true,
-   "start": 458.0,
-   "end": 516.597,
+   "start": 458.021,
+   "end": 516.618,
    "lines": [
     {
      "id": "intro",
-     "start": 459.8,
-     "end": 468.269,
+     "start": 459.821,
+     "end": 468.29,
      "cap": "**Mrs Tan:** Stretch skill! Large data sets are **grouped** into **classes** like **20 ≤ t < 30** — **class width 10**. It is tidy, but exact values are lost.",
      "who": "mrs_tan"
     },
     {
      "id": "run",
-     "start": 468.569,
-     "end": 487.215,
+     "start": 468.59,
+     "end": 487.236,
      "cap": "**Cal:** For 40 East Coast Park runners, use each **midpoint** — **(lower + upper) ÷ 2** — as **x**: **25, 35, 45, 55**. Times frequencies **6, 15, 11, 8** gives **1,610**, so estimated mean = **1,610 ÷ 40 = 40.25 min**.",
      "who": "cal"
     },
     {
      "id": "whyest",
-     "start": 487.515,
-     "end": 499.184,
+     "start": 487.536,
+     "end": 499.205,
      "cap": "**Nadia:** It is an **estimate** because we pretend every runner finished at the midpoint. The **modal class** (highest frequency 15) is **30 ≤ t < 40**, which also holds the 20.5th **median**!",
      "who": "nadia"
     },
     {
      "id": "siti",
-     "start": 499.484,
-     "end": 515.697,
+     "start": 499.505,
+     "end": 515.718,
      "cap": "**Indi:** Don't pull a Siti! Averaging the four apple midpoints **(110+130+150+170) ÷ 4 = 140 g** ignores frequencies! Weight by **f**: **3,550 ÷ 25 = 142 g**, modal class **140 ≤ m < 160**!",
      "who": "indi"
     }
@@ -374,62 +374,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 516.597,
-   "end": 588.875,
+   "start": 516.618,
+   "end": 588.896,
    "lines": [
     {
      "id": "intro",
-     "start": 518.397,
-     "end": 524.115,
+     "start": 518.418,
+     "end": 524.136,
      "cap": "**Mrs Tan:** Before the bell — three memory hooks and six exam traps that save Year 8 students easy marks!",
      "who": "mrs_tan"
     },
     {
      "id": "hooks",
-     "start": 524.415,
-     "end": 532.308,
+     "start": 524.436,
+     "end": 532.329,
      "cap": "**Nadia:** **MEDian = MEDium**, **MOde = MOst**. **Means can't be added; totals can.** And **Centre, Spread, Story** — average, range, in context!",
      "who": "nadia"
     },
     {
      "id": "t1",
-     "start": 532.608,
-     "end": 538.88,
+     "start": 532.629,
+     "end": 538.901,
      "cap": "**Nadia:** Trap 1: forgetting to **order** values before the median — or writing the position **5.5th** instead of the value!",
      "who": "nadia"
     },
     {
      "id": "t2",
-     "start": 539.18,
-     "end": 549.633,
+     "start": 539.201,
+     "end": 549.654,
      "cap": "**Minus:** Trap 2: writing range as **2 to 10** instead of **8**, or dropping my sign: range of **−5, 0, 4** is **4 − (−5) = 9**, NEVER −1!",
      "who": "minus"
     },
     {
      "id": "t3",
-     "start": 549.933,
-     "end": 560.92,
+     "start": 549.954,
+     "end": 560.941,
      "cap": "**Cal:** Trap 3: in a frequency table, giving the **frequency** as mode instead of the **value**, or dividing **Σfx** by rows instead of **Σf**.",
      "who": "cal"
     },
     {
      "id": "t4",
-     "start": 561.22,
-     "end": 571.78,
+     "start": 561.241,
+     "end": 571.801,
      "cap": "**Indi:** Trap 4: averaging class means directly! **62** and **72** don't make **67** if class sizes differ — use **combined total ÷ combined size**!",
      "who": "indi"
     },
     {
      "id": "t5",
-     "start": 572.08,
-     "end": 579.333,
+     "start": 572.101,
+     "end": 579.354,
      "cap": "**Nadia:** Trap 5: ignoring the **key** on a stem-and-leaf diagram — **3 | 2** means **3.2** when the key says tenths!",
      "who": "nadia"
     },
     {
      "id": "t6",
-     "start": 579.633,
-     "end": 587.975,
+     "start": 579.654,
+     "end": 587.996,
      "cap": "**Mrs Tan:** Trap 6: comparing without **context** or **spread** — and in grouped tables, always multiply **f** by the **midpoint**, never the bounds or class width!",
      "who": "mrs_tan"
     }
@@ -440,109 +440,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 588.875,
-   "end": 708.639,
+   "start": 588.896,
+   "end": 708.66,
    "lines": [
     {
      "id": "intro",
-     "start": 590.675,
-     "end": 595.219,
+     "start": 590.696,
+     "end": 595.24,
      "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
      "who": "nadia"
     },
     {
      "id": "q1",
-     "start": 595.519,
-     "end": 601.3,
+     "start": 595.54,
+     "end": 601.321,
      "cap": "**Minus:** Question 1: Find the **median** and **range** of **9, −3, 5, 1, −3, 7**.",
      "who": "minus"
     },
     {
      "id": "a1",
-     "start": 605.6,
-     "end": 613.429,
+     "start": 605.621,
+     "end": 613.45,
      "cap": "**Nadia:** Ordered: **−3, −3, 1, 5, 7, 9**. Median = **(1 + 5) ÷ 2 = 3**. Range = **9 − (−3) = 12**!",
      "who": "nadia"
     },
     {
      "id": "q2",
-     "start": 613.729,
-     "end": 623.564,
+     "start": 613.75,
+     "end": 623.585,
      "cap": "**Mrs Tan:** Question 2: Six workers earn **$2,400–$3,000** and the boss earns **$12,200**. Which average best describes typical pay — and why?",
      "who": "mrs_tan"
     },
     {
      "id": "a2",
-     "start": 627.864,
-     "end": 634.584,
+     "start": 627.885,
+     "end": 634.605,
      "cap": "**Mrs Tan:** The **median** ($2,600), because the boss's pay is an **outlier** dragging the mean up to $4,000.",
      "who": "mrs_tan"
     },
     {
      "id": "q3",
-     "start": 634.884,
-     "end": 641.071,
+     "start": 634.905,
+     "end": 641.092,
      "cap": "**Nadia:** Question 3: Four numbers have mean **12**. A 5th joins and the mean becomes **14**. What is the 5th number?",
      "who": "nadia"
     },
     {
      "id": "a3",
-     "start": 645.371,
-     "end": 652.347,
+     "start": 645.392,
+     "end": 652.368,
      "cap": "**Cal:** **22**! Old total **4 × 12 = 48**, new total **5 × 14 = 70**, difference **70 − 48 = 22**.",
      "who": "cal"
     },
     {
      "id": "q4",
-     "start": 652.647,
-     "end": 663.441,
+     "start": 652.668,
+     "end": 663.462,
      "cap": "**Cal:** Question 4: Across **30** pupils, shoe size **6** has highest frequency **9**, and **Σfx = 165**. Find the **mode** and **mean**.",
      "who": "cal"
     },
     {
      "id": "a4",
-     "start": 667.741,
-     "end": 674.867,
+     "start": 667.762,
+     "end": 674.888,
      "cap": "**Indi:** Mode = **size 6** (the value, NOT 9!). Mean = **165 ÷ 30 = 5.5**!",
      "who": "indi"
     },
     {
      "id": "q5",
-     "start": 675.167,
-     "end": 682.676,
+     "start": 675.188,
+     "end": 682.697,
      "cap": "**Mrs Tan:** Question 5: What **midpoint** represents **40 ≤ t < 60** — and when two teams share the same mean, what else must you compare?",
      "who": "mrs_tan"
     },
     {
      "id": "a5",
-     "start": 686.976,
-     "end": 691.477,
+     "start": 686.997,
+     "end": 691.498,
      "cap": "**Nadia:** Midpoint = **(40 + 60) ÷ 2 = 50**! And always compare the **range** (spread) in context!",
      "who": "nadia"
     },
     {
      "id": "outro",
-     "start": 691.777,
-     "end": 695.105,
+     "start": 691.798,
+     "end": 695.126,
      "cap": "**Nadia:** Brilliant work! Now head to **Practise** for the Quick check and skill drills!",
      "who": "nadia"
     },
     {
      "id": "sting1",
-     "start": 695.405,
-     "end": 700.824,
+     "start": 695.426,
+     "end": 700.845,
      "cap": "**Minus:** Good news! I turned down that job and opened my OWN bubble-tea stall — **mean price $2**!",
      "who": "minus"
     },
     {
      "id": "sting2",
-     "start": 701.124,
-     "end": 707.439,
+     "start": 701.145,
+     "end": 707.46,
      "cap": "**Cal:** Five cups at **$1** and ONE gold-plated cup at **$7**? Minus, that is an **outlier**!",
      "who": "cal"
     }
    ]
   }
  ],
- "total": 708.639
+ "total": 708.66
 }

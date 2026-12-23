@@ -68,7 +68,7 @@ scene('problems', S => {
   const ribFoot = T(ribG, 0, 138, 'HCF(84, 120) = 12 cm   →   7 + 10 = 17 pieces!', { size: 29, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   /* 4. Lights & Cicadas */
-  const cLights = mthCard(d.fg, '**Flashing float lights:** red every **8 s**, green every **12 s**\n→ Next together: **LCM(8, 12) = 24 seconds**\n**Periodical cicadas:** emerge every **13** or **17 years** (primes!)\n→ Huge LCM keeps them out of sync with predators!', { w: 720, size: 27, stroke: MTH.amber, tab: 'REPEATING CYCLES (LCM)', tabCol: '#B45309', boldFill: '#FFE45C' });
+  const cLights = mthCard(d.fg, '**Flashing float lights:** red every **8 s**, green every **12 s**\n→ Next together: **LCM(8, 12) = 24 seconds**\n**Periodical cicadas:** emerge every **13** or **17 years** (primes!)\n→ One idea: a huge LCM helps them dodge predators!', { w: 720, size: 27, stroke: MTH.amber, tab: 'REPEATING CYCLES (LCM)', tabCol: '#B45309', boldFill: '#FFE45C' });
 
   /* Showpiece 2: Kitchen floor 270 cm x 210 cm tiled with 9x7 = 63 square 30 cm tiles */
   const floorG = G(d.fg);

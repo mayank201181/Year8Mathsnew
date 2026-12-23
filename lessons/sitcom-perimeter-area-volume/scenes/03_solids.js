@@ -106,10 +106,14 @@ scene('solids', S => {
   const stG = pavPanel(d.fg, 710, 430, 'STACK-HEIGHT PLAN  &  ELEVATIONS', MTH.emerald);
   // Isometric 4-cube L-stack on left (back-left=1, front-left=2, front-right=1)
   const cs = 26, cdx = cs * 0.866, cdy = cs * 0.5;
-  pavIsoCube(stG, -230, -18, cs);                      // back-left
-  pavIsoCube(stG, -230 + cdx, -18 + cdy, cs);          // front-right
-  pavIsoCube(stG, -230 - cdx, -18 + cdy, cs);          // front-left bottom
-  pavIsoCube(stG, -230 - cdx, -18 + cdy - cs, cs);     // front-left top
+  pavIsoCube(stG, -230 + cdx, -18, cs);                // front-right
+  pavIsoCube(stG, -230 - cdx, -18, cs);                // back-left
+  pavIsoCube(stG, -230, -18 + cdy, cs);                // front-left (the corner) bottom
+  pavIsoCube(stG, -230, -18 + cdy - cs, cs);           // front-left (the corner) top
+  T(stG, -171, 45, 'F', { size: 20, weight: 800, anchor: 'middle', fill: '#A5B4FC' });
+  arrow(stG, -182, 38, -203, 26, { color: '#A5B4FC', width: 3, head: 11 });
+  T(stG, -289, 45, 'S', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  arrow(stG, -278, 38, -257, 26, { color: '#56D69B', width: 3, head: 11 });
   T(stG, -230, 68, 'Isometric (4 cubes)', { size: 21, weight: 800, anchor: 'middle', fill: '#A8D0EC' });
   // Plan with numbers: L-shape (2, 1 bottom; 1 top-left)
   E('rect', { x: -95, y: -70, width: 48, height: 48, fill: '#FDE68A', stroke: '#0F1E34', 'stroke-width': 3 }, stG);
@@ -121,10 +125,10 @@ scene('solids', S => {
   T(stG, -47, 68, 'Plan (sum = 4)', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Front elevation (columns height 2, 1)
   E('polygon', { points: '55,26 151,26 151,-22 103,-22 103,-70 55,-70', fill: '#818CF8', stroke: '#FFFFFF', 'stroke-width': 3 }, stG);
-  T(stG, 103, 68, 'Front view', { size: 20, weight: 800, anchor: 'middle', fill: '#A5B4FC' });
+  T(stG, 103, 68, 'Front (F)', { size: 20, weight: 800, anchor: 'middle', fill: '#A5B4FC' });
   // Side elevation (rows height 1, 2)
   E('polygon', { points: '205,26 301,26 301,-70 253,-70 253,-22 205,-22', fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 3 }, stG);
-  T(stG, 253, 68, 'Side', { size: 21, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(stG, 253, 68, 'Side (S)', { size: 21, weight: 800, anchor: 'middle', fill: '#56D69B' });
   // Cuboid summary bar at bottom
   E('rect', { x: -320, y: 105, width: 640, height: 82, rx: 14, fill: 'rgba(18,36,64,0.92)', stroke: '#38BDF8', 'stroke-width': 2.5 }, stG);
   T(stG, 0, 140, 'Cuboid 4 × 2 × 3 cm (long side facing you):', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });

@@ -104,7 +104,7 @@ scene('bisectors', S => {
   T(abBox, 0, -50, '△ODF ≅ △OEF', { size: 23, weight: 800, anchor: 'middle', fill: '#56D69B' });
   T(abBox, 0, -8, '136° ÷ 2 = 68°', { size: 21, weight: 700, anchor: 'middle', fill: '#E2F1FF' });
   T(abBox, 0, 24, '68° ÷ 2 = 34°', { size: 21, weight: 700, anchor: 'middle', fill: '#7DD3FC' });
-  T(abBox, 0, 66, '△ABC: ∠A=70°, ∠B=50°', { size: 19, weight: 700, anchor: 'middle', fill: '#E2F1FF' });
+  T(abBox, 0, 66, '∠A=70°, ∠B=50°, D on BC', { size: 19, weight: 700, anchor: 'middle', fill: '#E2F1FF' });
   T(abBox, 0, 96, '∠ADB = 180−35−50 = 95°', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(abG, 0, 178, 'Keep the exact same compass width from D and E!', { size: 22, weight: 700, anchor: 'middle', fill: '#A8D0EC', font: FB });
 

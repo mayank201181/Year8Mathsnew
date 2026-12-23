@@ -18,7 +18,7 @@ scene('quiz', S => {
   const neon = G(panel); tr(neon, 125, 10);
   E('rect', { x: -185, y: -96, width: 370, height: 192, rx: 18, fill: '#1A1408', stroke: '#FFE45C', 'stroke-width': 4.5 }, neon);
   T(neon, 0, -58, 'm = −2  (DOWNHILL!)', { size: 21, weight: 800, anchor: 'middle', fill: '#F06A8A' });
-  E('line', { x1: -115, y1: -34, x2: 115, y2: 20, stroke: '#F06A8A', 'stroke-width': 7, 'stroke-linecap': 'round' }, neon);
+  E('line', { x1: -15, y1: -42, x2: 15, y2: 18, stroke: '#F06A8A', 'stroke-width': 7, 'stroke-linecap': 'round' }, neon);
   T(neon, 0, 54, 'RESPECT THE\nNEGATIVE GRADIENT', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C', lh: 27 });
 
   const sub = T(panel, 0, 152, '“Cal, that is peak slope!” — Minus', { size: 27, weight: 700, anchor: 'middle', fill: '#56D69B', font: FB });

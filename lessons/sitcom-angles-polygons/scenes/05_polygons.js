@@ -38,7 +38,7 @@ scene('polygons', S => {
   const vInt = pPts[3], vPrev = pPts[2], vNext = pPts[4];
   const dA = Math.atan2(vPrev[1] - vInt[1], vPrev[0] - vInt[0]) * 180 / Math.PI;
   const dB = Math.atan2(vNext[1] - vInt[1], vNext[0] - vInt[0]) * 180 / Math.PI;
-  const intW = angWedge(robG, vInt[0], vInt[1], 30, dB, dA, 'rgba(86,214,155,0.52)', '#56D69B');
+  const intW = angWedge(robG, vInt[0], vInt[1], 30, dA, dB, 'rgba(86,214,155,0.52)', '#56D69B');
   // Animated robot dot
   const robot = G(robG);
   E('circle', { r: 12, fill: '#38BDF8', stroke: '#FFFFFF', 'stroke-width': 3 }, robot);

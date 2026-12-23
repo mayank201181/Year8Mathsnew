@@ -38,7 +38,7 @@ scene('calc', S => {
 
   const cDiv = mthCard(d.fg, '**Divide: divide A, subtract powers, re-normalise!**\nWork out  **(1.2 × 10³) ÷ (4 × 10⁻²)**:\n• 1.2 ÷ 4 = **0.3**   ·   3 − (−2) = **5**   ⇒   **0.3 × 10⁵**\n• Write 0.3 = 3 × 10⁻¹  ⇒  **3 × 10⁴**   (✗ NOT 3 × 10⁶!)', { w: 710, size: 28, stroke: MTH.sky, tab: 'DIVIDING (STRETCH)', tabCol: '#0284C7', boldFill: '#56D69B' });
 
-  const cAddW = mthCard(d.fg, '**ADDING & SUBTRACTING: NEVER ADD POWERS!**\n✗  2 × 10³ + 3 × 10³  ≠  5 × 10⁶\n✓  **2000 + 3000  =  5000  =  5 × 10³**\nConvert to ordinary numbers (or match powers) first!', { w: 710, size: 29, stroke: '#EF4444', tab: 'BIG WARNING', tabCol: '#DC2626', boldFill: '#56D69B' });
+  const cAddW = mthCard(d.fg, '**ADDING & SUBTRACTING: NEVER ADD POWERS!**\n✗  2 × 10³ + 3 × 10³  =  5 × 10⁶\n✓  **2000 + 3000  =  5000  =  5 × 10³**\nConvert to ordinary numbers (or match powers) first!', { w: 710, size: 29, stroke: '#EF4444', tab: 'BIG WARNING', tabCol: '#DC2626', boldFill: '#56D69B' });
 
   const cCity = mthCard(d.fg, '**City population:**  **6.2 × 10⁵  +  4.5 × 10⁴**\n1) Convert:  **620 000 + 45 000  =  665 000**\n2) Back to standard form:  **6.65 × 10⁵** ✓\nOr match powers:  6.2 × 10⁵ + 0.45 × 10⁵ = **6.65 × 10⁵**', { w: 710, size: 28, stroke: '#56D69B', tab: 'ADDING EXAMPLE', tabCol: '#15803D', boldFill: '#FFE45C' });
 

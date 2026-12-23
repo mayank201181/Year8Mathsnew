@@ -121,7 +121,7 @@ scene('symproof', S => {
     T(rg, 172, 6, rs, { size: 16, weight: 700, anchor: 'end', fill: '#FFE45C', font: FB });
     return rg;
   });
-  T(p1G, 0, 174, 'Or draw parallel through B: corresponding a + alternate b = d!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(p1G, 0, 174, 'Or draw a parallel at corner c: corresponding a + alternate b = d!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const cPrf2 = mthCard(d.fg, '**Parallelogram PQRS (prove ∠P = ∠R):**\nLet ∠P = x  →  co-interior **∠Q = 180° − x**\nCo-interior **∠R = 180° − (180° − x) = x**  ⇒  **∠P = ∠R** ✓\n**Bisected co-interior angles (2p and 2q):**\n2p + 2q = 180°  →  **p + q = 90°**  →  bisectors meet at **90°** ✓', { w: 710, size: 25, stroke: '#56D69B', tab: 'TWO MORE PROOFS', tabCol: '#15803D', boldFill: '#FFE45C' });
 

@@ -96,7 +96,7 @@ scene('volume', S => {
 
   /* 6. Scaling stretch k / k^2 / k^3 (scale) */
   const scG = pavPanel(d.fg, 710, 420, 'STRETCH: SCALE EVERY LENGTH BY k', MTH.gold);
-  pavIsoCube(scG, -240, 12, 34, ['#FDE68A', '#60A5FA', '#2563EB', '#0F1E34']);
+  pavIsoCube(scG, -240, 31, 23, ['#FDE68A', '#60A5FA', '#2563EB', '#0F1E34']);
   T(scG, -240, 106, 'Original (×1)', { size: 22, weight: 800, anchor: 'middle', fill: '#E2F1FF' });
   T(scG, -120, 10, '× 2 →', { size: 28, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // 2x2x2 cube scaled double

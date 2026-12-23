@@ -35,7 +35,7 @@ scene('change', S => {
 
   const cRule = mthEq(d.fg, '% change  =  change ÷ original × 100', { w: 710, size: 36, sub: '“New minus Old, over Old”  —  NEVER divide by the new value!', stroke: '#56D69B', tab: 'GOLDEN FORMULA', tabCol: '#15803D' });
 
-  const cWork = mthCard(d.fg, '**Coding club (40 → 52):**\nChange = 12  →  12/40 × 100  =  **+30% increase**\n**Phone ($750 → $630):**\nChange = $120  →  120/750 × 100  =  **−16% decrease**  (630/750 = 0.84)', { w: 720, size: 27, stroke: MTH.sky, tab: 'WORKED EXAMPLES', tabCol: '#0284C7', boldFill: '#FFE45C' });
+  const cWork = mthCard(d.fg, '**Coding club (40 → 52):**\nChange = 12  →  12/40 × 100  =  **+30% increase**\n**Phone ($750 → $630):**\nChange = $120  →  120/750 × 100  =  **16% decrease**  (630/750 = 0.84)', { w: 720, size: 27, stroke: MTH.sky, tab: 'WORKED EXAMPLES', tabCol: '#0284C7', boldFill: '#FFE45C' });
 
   const cAsym = mthCard(d.fg, '**Shortcut:  new ÷ original  gives the multiplier!**\n64 → 80:   80 ÷ 64 = **1.25**  ⇒  **+25%**\n80 → 64:   64 ÷ 80 = **0.80**  ⇒  **−20%**\nUp & back down are DIFFERENT % — starting values differ!', { w: 710, size: 27, stroke: MTH.amber, tab: 'ASYMMETRY', tabCol: '#B45309', boldFill: '#56D69B' });
 

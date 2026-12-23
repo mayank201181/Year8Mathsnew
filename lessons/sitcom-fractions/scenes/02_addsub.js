@@ -74,21 +74,21 @@ scene('addsub', S => {
   E('rect', { x: -350, y: -190, width: 700, height: 380, rx: 22, fill: 'rgba(12,24,42,0.96)', stroke: '#56D69B', 'stroke-width': 4 }, cntG);
   T(cntG, 0, -142, 'METHOD 2: COUNT UP THE DISTANCE', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
   E('line', { x1: -280, y1: 18, x2: 280, y2: 18, stroke: '#E2F1FF', 'stroke-width': 4 }, cntG);
-  // x mapping spaced cleanly: 1 -> -265, 1 2/3 -> -148, 2 -> -50, 3 -> 115, 3 1/4 -> 215
-  [[-265, '1'], [-50, '2'], [115, '3']].forEach(([x, lbl]) => {
+  // to scale, 216 px per 1: 1 -> -265, 1 2/3 -> -121, 2 -> -49, 3 -> 167, 3 1/4 -> 221
+  [[-265, '1'], [-49, '2'], [167, '3']].forEach(([x, lbl]) => {
     E('line', { x1: x, y1: 4, x2: x, y2: 32, stroke: '#FFE45C', 'stroke-width': 3.5 }, cntG);
     T(cntG, x, 64, lbl, { size: 26, weight: 800, anchor: 'middle', fill: '#E2F1FF' });
   });
-  E('circle', { cx: -148, cy: 18, r: 8, fill: '#F59E0B' }, cntG);
-  T(cntG, -148, 64, '1 2/3', { size: 25, weight: 800, anchor: 'middle', fill: '#FBBF24' });
-  E('circle', { cx: 215, cy: 18, r: 8, fill: '#38BDF8' }, cntG);
-  T(cntG, 215, 64, '3 1/4', { size: 25, weight: 800, anchor: 'middle', fill: '#38BDF8' });
-  const h1 = arrow(cntG, -148, 4, -50, 4, { color: '#56D69B', width: 5, bend: -42 });
-  const h2 = arrow(cntG, -50, 4, 115, 4, { color: '#FFE45C', width: 5, bend: -58 });
-  const h3 = arrow(cntG, 115, 4, 215, 4, { color: '#38BDF8', width: 5, bend: -42 });
-  const hl1 = T(cntG, -100, -56, '+1/3', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  const hl2 = T(cntG, 32, -76, '+1', { size: 28, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  const hl3 = T(cntG, 168, -56, '+1/4', { size: 26, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  E('circle', { cx: -121, cy: 18, r: 8, fill: '#F59E0B' }, cntG);
+  T(cntG, -121, 64, '1 2/3', { size: 25, weight: 800, anchor: 'middle', fill: '#FBBF24' });
+  E('circle', { cx: 221, cy: 18, r: 8, fill: '#38BDF8' }, cntG);
+  T(cntG, 226, 64, '3 1/4', { size: 25, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  const h1 = arrow(cntG, -121, 4, -49, 4, { color: '#56D69B', width: 5, bend: -42 });
+  const h2 = arrow(cntG, -49, 4, 167, 4, { color: '#FFE45C', width: 5, bend: -58 });
+  const h3 = arrow(cntG, 167, 4, 221, 4, { color: '#38BDF8', width: 5, bend: -42 });
+  const hl1 = T(cntG, -85, -44, '+1/3', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  const hl2 = T(cntG, 59, -52, '+1', { size: 28, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const hl3 = T(cntG, 196, -44, '+1/4', { size: 26, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(cntG, 0, 114, '1/3 + 1 + 1/4  =  1 7/12', { size: 32, weight: 800, anchor: 'middle', fill: '#56D69B' });
   T(cntG, 0, 158, 'Improper method:  5 1/6 − 2 3/4 = 62/12 − 33/12 = 2 5/12', { size: 24, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 

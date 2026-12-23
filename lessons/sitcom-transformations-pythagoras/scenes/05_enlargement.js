@@ -103,9 +103,9 @@ scene('enlargement', S => {
   cBox(-220, 'Outside', 'Pushes image away', g => {
     E('rect', { x: -24, y: -62, width: 32, height: 32, fill: 'rgba(90,180,224,0.45)', stroke: '#5AB4E0', 'stroke-width': 2.5 }, g);
     E('rect', { x: 18, y: -90, width: 64, height: 64, fill: 'rgba(255,228,92,0.3)', stroke: '#FFE45C', 'stroke-width': 2.5 }, g);
-    E('line', { x1: -70, y1: -20, x2: 82, y2: -90, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
-    E('line', { x1: -70, y1: -20, x2: 82, y2: -26, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
-    E('circle', { cx: -70, cy: -20, r: 5.5, fill: '#F06A8A' }, g);
+    E('line', { x1: -66, y1: -34, x2: 82, y2: -90, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
+    E('line', { x1: -66, y1: -34, x2: 82, y2: -26, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
+    E('circle', { cx: -66, cy: -34, r: 5.5, fill: '#F06A8A' }, g);
   });
   cBox(0, 'On a vertex', 'That corner stays put', g => {
     E('rect', { x: -50, y: -92, width: 100, height: 100, fill: 'rgba(255,228,92,0.28)', stroke: '#FFE45C', 'stroke-width': 2.5 }, g);

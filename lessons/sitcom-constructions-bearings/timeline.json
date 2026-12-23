@@ -174,7 +174,7 @@
      "id": "abwhy",
      "start": 192.652,
      "end": 209.527,
-     "cap": "**Nadia:** **OD = OE**, **DF = EF**, **OF** shared — **congruent** (identical) triangles by **SSS**! Halve **136° → 68° → 34°**. In **△ABC** (**∠A = 70°, ∠B = 50°**), bisecting **∠A** (**35°**) gives **∠ADB = 95°**!",
+     "cap": "**Nadia:** **OD = OE**, **DF = EF**, **OF** shared — **congruent** (identical) triangles by **SSS**! Halve **136° → 68° → 34°**. In **△ABC** (**∠A = 70°, ∠B = 50°**), bisecting **∠A** (**35°**) gives **∠ADB = 95°** (D on BC)!",
      "who": "nadia"
     },
     {
@@ -323,7 +323,7 @@
      "id": "bothways",
      "start": 402.008,
      "end": 418.904,
-     "cap": "**Cal:** **Map → real: multiply; real → map: divide.** On **1 : 25 000**: **9 cm = 225 000 cm = 2.25 km**; backwards, **1.5 km = 150 000 cm ÷ 25 000 = 6 cm**!",
+     "cap": "**Cal:** **Map → real: multiply; real → map: divide.** On **1 : 25 000**: **9 cm = 225 000 cm = 2.25 km**; backwards, **1.5 km = 150 000 cm → ÷ 25 000 = 6 cm**!",
      "who": "cal"
     },
     {
@@ -362,7 +362,7 @@
    "short": "Loci & 60°",
    "card": true,
    "start": 469.943,
-   "end": 549.92,
+   "end": 549.792,
    "lines": [
     {
      "id": "goat",
@@ -395,21 +395,21 @@
     {
      "id": "ang60",
      "start": 518.639,
-     "end": 531.46,
-     "cap": "**Indi:** **60°** with **compasses only**! Arc from **A** cuts a line at **B**; **same radius** from **B** crosses at **C**; rule **AC**. **AB = AC = BC** is **equilateral**, so **∠CAB = 60°**!",
+     "end": 531.332,
+     "cap": "**Indi:** **60°** with **no protractor**! Arc from **A** cuts a line at **B**; **same radius** from **B** crosses at **C**; rule **AC**. **AB = AC = BC** is **equilateral**, so **∠CAB = 60°**!",
      "who": "indi"
     },
     {
      "id": "ang3045",
-     "start": 531.76,
-     "end": 540.272,
+     "start": 531.632,
+     "end": 540.144,
      "cap": "**Mrs Tan:** Bisecting builds the rest! Bisect **60° → 30°**; construct **90°**, bisect **90° → 45°**, bisect again → **22.5°**!",
      "who": "mrs_tan"
     },
     {
      "id": "hex",
-     "start": 540.572,
-     "end": 549.02,
+     "start": 540.444,
+     "end": 548.892,
      "cap": "**Indi:** Step a circle's **radius** around its edge — it fits **6 times** for a **regular hexagon**! Join every other mark for an **equilateral triangle**!",
      "who": "indi"
     }
@@ -420,62 +420,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 549.92,
-   "end": 614.816,
+   "start": 549.792,
+   "end": 614.688,
    "lines": [
     {
      "id": "intro",
-     "start": 551.72,
-     "end": 555.048,
+     "start": 551.592,
+     "end": 554.92,
      "cap": "**Mrs Tan:** Before the bell — four memory hooks and six exam traps!",
      "who": "mrs_tan"
     },
     {
      "id": "hooks",
-     "start": 555.348,
-     "end": 567.209,
+     "start": 555.22,
+     "end": 567.081,
      "cap": "**Nadia:** **N-C-3** (North, Clockwise, Three). **Never Eat Soggy Waffles** (**000°, 090°, 180°, 270°**). **FROM = FEET**. **Under 180, add it on; 180 or more, take it off!**",
      "who": "nadia"
     },
     {
      "id": "t1",
-     "start": 567.509,
-     "end": 574.336,
+     "start": 567.381,
+     "end": 574.208,
      "cap": "**Minus:** Trap 1: wrong **protractor scale** — **130°** for an acute **50°**! **Estimate first**, count from **0** on your first arm!",
      "who": "minus"
     },
     {
      "id": "t2",
-     "start": 574.636,
-     "end": 583.532,
+     "start": 574.508,
+     "end": 583.404,
      "cap": "**Cal:** Trap 2: writing **45°** instead of **045°**, measuring **anticlockwise**, or wrong point! **N-C-3** and **FROM = FEET**.",
      "who": "cal"
     },
     {
      "id": "t3",
-     "start": 583.832,
-     "end": 591.448,
+     "start": 583.704,
+     "end": 591.32,
      "cap": "**Nadia:** Trap 3: using **360° − bearing** for a back bearing! Return of **065°** is **245°**, NEVER **295°**!",
      "who": "nadia"
     },
     {
      "id": "t4",
-     "start": 591.748,
-     "end": 597.06,
+     "start": 591.62,
+     "end": 596.932,
      "cap": "**Indi:** Trap 4: **rubbing out arcs** or changing compass width mid-bisector! Leave every arc showing!",
      "who": "indi"
     },
     {
      "id": "t5",
-     "start": 597.36,
-     "end": 606.448,
+     "start": 597.232,
+     "end": 606.32,
      "cap": "**Cal:** Trap 5: forgetting scale units! On **1 : 50 000**, **4 cm = 200 000 cm = 2 km**, NOT **200 000 km**! (**1 km = 100 000 cm**.)",
      "who": "cal"
     },
     {
      "id": "t6",
-     "start": 606.748,
-     "end": 613.916,
+     "start": 606.62,
+     "end": 613.788,
      "cap": "**Mrs Tan:** Trap 6: skipping a **new parallel North line** at each turn, or wrong **SAS / ASA** angle end — **sketch first**!",
      "who": "mrs_tan"
     }
@@ -486,109 +486,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 614.816,
-   "end": 729.503,
+   "start": 614.688,
+   "end": 729.375,
    "lines": [
     {
      "id": "intro",
-     "start": 616.616,
-     "end": 621.224,
+     "start": 616.488,
+     "end": 621.096,
      "cap": "**Nadia:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
      "who": "nadia"
     },
     {
      "id": "q1",
-     "start": 621.524,
-     "end": 629.375,
+     "start": 621.396,
+     "end": 629.247,
      "cap": "**Mrs Tan:** Question 1: Inside angle **128°** — find the **reflex** angle. And can **4, 4, and 9 cm** form a triangle?",
      "who": "mrs_tan"
     },
     {
      "id": "a1",
-     "start": 633.675,
-     "end": 639.221,
+     "start": 633.547,
+     "end": 639.093,
      "cap": "**Nadia:** **232°** (**360° − 128°**)! And **NO** — **4 + 4 = 8 < 9**!",
      "who": "nadia"
     },
     {
      "id": "q2",
-     "start": 639.521,
-     "end": 647.692,
+     "start": 639.393,
+     "end": 647.564,
      "cap": "**Cal:** Question 2: Locus equidistant from **A and B** — and smallest whole-cm compass width for a **7 cm** line?",
      "who": "cal"
     },
     {
      "id": "a2",
-     "start": 651.992,
-     "end": 658.2,
+     "start": 651.864,
+     "end": 658.072,
      "cap": "**Cal:** **Perpendicular bisector** of **AB**! Must beat half (**3.5 cm**), so **4 cm**!",
      "who": "cal"
     },
     {
      "id": "q3",
-     "start": 658.5,
-     "end": 662.98,
+     "start": 658.372,
+     "end": 662.852,
      "cap": "**Mrs Tan:** Question 3: Bearing of **north-west** — and the **back bearing** of **052°**!",
      "who": "mrs_tan"
     },
     {
      "id": "a3",
-     "start": 667.28,
-     "end": 672.955,
+     "start": 667.152,
+     "end": 672.827,
      "cap": "**Nadia:** **315°** (**270° + 45°**)! And **052° + 180° = 232°**!",
      "who": "nadia"
     },
     {
      "id": "q4",
-     "start": 673.255,
-     "end": 681.937,
+     "start": 673.127,
+     "end": 681.809,
      "cap": "**Indi:** Question 4: On a **1 : 20 000** map, a hawker centre and park are **7.5 cm** apart. Real distance in **km**?",
      "who": "indi"
     },
     {
      "id": "a4",
-     "start": 686.237,
-     "end": 694.173,
-     "cap": "**Indi:** **1.5 km**! **7.5 × 20 000 = 150 000 cm ÷ 100 000 = 1.5 km**!",
+     "start": 686.109,
+     "end": 694.045,
+     "cap": "**Indi:** **1.5 km**! **7.5 × 20 000 = 150 000 cm → ÷ 100 000 = 1.5 km**!",
      "who": "indi"
     },
     {
      "id": "q5",
-     "start": 694.473,
-     "end": 702.58,
+     "start": 694.345,
+     "end": 702.452,
      "cap": "**Minus:** Question 5: When you bisect a compass-built **60°**, what angle do you get? And is **'less than 3 cm'** dashed or solid?",
      "who": "minus"
     },
     {
      "id": "a5",
-     "start": 706.88,
-     "end": 711.467,
+     "start": 706.752,
+     "end": 711.339,
      "cap": "**Mrs Tan:** **30°** (**60° ÷ 2**)! And **'less than 3 cm'** is **dashed** — boundary excluded!",
      "who": "mrs_tan"
     },
     {
      "id": "outro",
-     "start": 711.767,
-     "end": 715.543,
+     "start": 711.639,
+     "end": 715.415,
      "cap": "**Nadia:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
      "who": "nadia"
     },
     {
      "id": "sting1",
-     "start": 715.843,
-     "end": 723.288,
+     "start": 715.715,
+     "end": 723.16,
      "cap": "**Minus:** Victory! I followed **045°** from Room 8M to the canteen using a real compass and a **1 : 100** map!",
      "who": "minus"
     },
     {
      "id": "sting2",
-     "start": 723.588,
-     "end": 728.303,
+     "start": 723.46,
+     "end": 728.175,
      "cap": "**Indi:** Minus… you walked on the back bearing **225°** — straight into the **teachers' car park**!",
      "who": "indi"
     }
    ]
   }
  ],
- "total": 729.503
+ "total": 729.375
 }

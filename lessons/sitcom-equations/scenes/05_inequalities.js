@@ -12,7 +12,7 @@ scene('inequalities', S => {
   d.who('nadia'); d.who('mrs_tan'); d.who('minus');
 
   const cLim = mthCard(d.fg, '**Lift sign:** “Maximum 8 people”  ⇒  **p ≤ 8**  (8 allowed ✓)\n**Sentosa ride:** “Taller than 120 cm”  ⇒  **h > 120**  (120 NOT ✗)\nAn **inequality** describes a whole **range** of answers!', { w: 700, size: 28, stroke: MTH.amber, tab: 'REAL-LIFE LIMITS', tabCol: '#B45309', boldFill: '#FFE45C' });
-  const cSym = mthCard(d.fg, '**<**  less than     ·     **>**  greater than\n**≤**  less than or equal     ·     **≥**  greater than or equal\n**Small end, small number:**  **x < 4**  ≡  **4 > x**', { w: 700, size: 30, stroke: MTH.sky, tab: 'FOUR SYMBOLS', tabCol: '#0284C7', boldFill: '#FFE45C' });
+  const cSym = mthCard(d.fg, '**<**  less than     ·     **>**  greater than\n**≤**  less than or equal     ·     **≥**  greater than or equal\n**Small end, small number:**  **x < 4**  means  **4 > x**', { w: 700, size: 30, stroke: MTH.sky, tab: 'FOUR SYMBOLS', tabCol: '#0284C7', boldFill: '#FFE45C' });
 
   const cCirc = mthCard(d.fg, '**“A line underneath fills the circle in!”**\n**≤  or  ≥**   →   **closed circle ●**  (endpoint included)\n**<  or  >**   →   **open circle ○**  (fence — excluded!)', { w: 700, size: 29, stroke: '#56D69B', tab: 'CIRCLES RULE', tabCol: '#15803D', boldFill: '#FFE45C' });
   const ineqL = eqIneqLine(d.fg, { min: -4, max: 5, title: '−2  <  x  ≤  3' });

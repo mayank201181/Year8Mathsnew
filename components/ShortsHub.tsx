@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type TouchEvent } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { VideoNotes } from "@/components/VideoNotes";
 import { SHORTS, type ShortClip } from "@/lib/shorts";
 
 const STORAGE_KEY = "y8shorts:watched:v1";
@@ -556,6 +557,8 @@ export function ShortsHub({
             </div>
           </div>
         </div>
+
+        <VideoNotes topicId={current.topicId} />
 
         {/* Playlist Grid of Concept Shorts */}
         <div className="space-y-2.5">

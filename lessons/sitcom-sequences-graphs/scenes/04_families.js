@@ -14,7 +14,7 @@ scene('families', S => {
   E('rect', { x: -365, y: -185, width: 730, height: 370, rx: 22, fill: 'rgba(12,24,42,0.96)', stroke: MTH.gold, 'stroke-width': 4 }, jobG);
   T(jobG, 0, -140, 'DAY 30 PAY — ADDING vs DOUBLING', { size: 26, weight: 800, anchor: 'middle', fill: MTH.gold });
   E('rect', { x: -330, y: -102, width: 660, height: 96, rx: 16, fill: '#1E293B', stroke: '#94A3B8', 'stroke-width': 3 }, jobG);
-  T(jobG, -304, -62, 'Plan A (Arithmetic · +$100/day)', { size: 22, weight: 700, fill: '#CBD5E1' });
+  T(jobG, -304, -62, 'Plan A (same $100 every day)', { size: 22, weight: 700, fill: '#CBD5E1' });
   T(jobG, 304, -36, '$100', { size: 42, weight: 800, anchor: 'end', fill: '#E2F1FF' });
   const planB = G(jobG);
   E('rect', { x: -330, y: 18, width: 660, height: 138, rx: 16, fill: '#14532D', stroke: '#56D69B', 'stroke-width': 4 }, planB);

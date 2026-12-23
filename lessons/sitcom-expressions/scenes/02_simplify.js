@@ -22,7 +22,7 @@ scene('simplify', S => {
   // 4. SHOWPIECE: Geometry diagram x+x=2x, x*x=x^2, 3x*2x=6x^2
   const geoG = G(d.fg);
   E('rect', { x: -355, y: -195, width: 710, height: 390, rx: 22, fill: 'rgba(12,24,42,0.96)', stroke: MTH.gold, 'stroke-width': 4 }, geoG);
-  T(geoG, 0, -152, 'ADDING LENGTHS  vs  MULTIPLYING AREAS', { size: 25, weight: 800, anchor: 'middle', fill: MTH.gold });
+  T(geoG, 0, -152, 'ADDING LENGTHS  vs  MULTIPLYING LENGTHS', { size: 25, weight: 800, anchor: 'middle', fill: MTH.gold });
 
   // Left top: x + x = 2x line
   T(geoG, -195, -96, 'x + x = 2x', { size: 28, weight: 800, anchor: 'middle', fill: '#38BDF8' });

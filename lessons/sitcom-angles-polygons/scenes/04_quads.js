@@ -70,7 +70,8 @@ scene('quads', S => {
   E('polygon', { points: angPolyStr(trPts), fill: 'rgba(86,214,155,0.2)', stroke: '#FFFFFF', 'stroke-width': 3.5 }, tBox);
   angParMark(tBox, 0, -68, 0, '#FFE45C', 1);
   angParMark(tBox, 0, 42, 0, '#FFE45C', 1);
-  T(tBox, 0, 92, '1 pair parallel · sides sum 180°', { size: 19, weight: 700, anchor: 'middle', fill: '#E2F1FF', font: FB });
+  T(tBox, 0, 70, '1 pair of parallel sides', { size: 19, weight: 700, anchor: 'middle', fill: '#E2F1FF', font: FB });
+  T(tBox, 0, 95, 'Co-interior angles add to 180°', { size: 19, weight: 700, anchor: 'middle', fill: '#E2F1FF', font: FB });
   T(tBox, 0, 120, 'Equal diagonals if isosceles', { size: 19, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   const cTreeQ = mthCard(d.fg, '**TRUE OR FALSE?**\n“Every **square** is a **rectangle**.”\nMinus: ✗ “Rectangles need 2 long sides and 2 short sides!”', { w: 660, size: 28, stroke: '#EF4444', tab: 'MYTH CHECK', tabCol: '#DC2626', boldFill: '#FFE45C' });

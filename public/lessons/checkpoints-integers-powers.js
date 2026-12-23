@@ -5,7 +5,7 @@
   var CP = {
     cold: {
       title: "Cold open",
-      words: [["Gap across zero", "The distance between positive and negative values combines both distances from zero."], ["Calculator BIDMAS", "Calculators follow BIDMAS on what you type, not what you mean."], ["Brackets with negatives", "Without brackets, squaring acts only on the number, leaving the minus sign outside."], ["Deriving from patterns", "Finding rules for integers, powers, and roots from patterns instead of memorising."]],
+      words: [["Gap across zero", "The distance between positive and negative values combines both distances from zero."], ["Calculator BIDMAS", "Scientific calculators follow BIDMAS on what you type, not what you mean."], ["Brackets with negatives", "Without brackets, squaring acts only on the number, leaving the minus sign outside."], ["Deriving from patterns", "Finding rules for integers, powers, and roots from patterns instead of memorising."]],
       qs: [
         { q: "Why did Cal's calculator return −9 when −3² was typed without brackets?", o: ["It rounded the negative answer down to the nearest whole number", "It followed BIDMAS and squared only the 3 before applying the minus sign", "Scientific calculators always give a negative answer when squaring odd numbers", "It multiplied 3 by 2 first and then subtracted 3"], a: 1, e: "Without brackets, BIDMAS squares only the 3 to get 9, then applies the minus sign to give −9." },
         { q: "Outside it is 28 °C and inside a freezer it is −14 °C. What is the temperature gap between them?", o: ["14 °C", "32 °C", "42 °C", "−42 °C"], a: 2, e: "From −14 °C up to 0 °C is 14 degrees, plus 28 degrees up to 28 °C gives a 42 °C gap." }
@@ -45,7 +45,7 @@
     },
     indices: {
       title: "Powers & index laws",
-      words: [["Base and index", "The base is the repeated factor; the index counts how many times it multiplies."], ["Multiplying powers", "With the same base, keep the base unchanged and add the indices."], ["Dividing powers", "With the same base, keep the base unchanged and subtract the indices."], ["Power of a power", "Keep the base unchanged and multiply the two indices together."], ["Zero index", "Any non-zero base to the power zero equals one."], ["Coefficients with powers", "Handle the front numbers separately, and apply index laws to the matching letters."]],
+      words: [["Base and index", "The base is the repeated factor; the index counts how many of those factors are multiplied together."], ["Multiplying powers", "With the same base, keep the base unchanged and add the indices."], ["Dividing powers", "With the same base, keep the base unchanged and subtract the indices."], ["Power of a power", "Keep the base unchanged and multiply the two indices together."], ["Zero index", "Any non-zero base to the power zero equals one."], ["Coefficients with powers", "Handle the front numbers separately, and apply index laws to the matching letters."]],
       qs: [
         { q: "Why does 5⁰ equal 1 rather than 0?", o: ["Because multiplying 5 by 0 gives 1", "Because 5⁰ is shorthand for 5 × 1", "Because any base to the power 0 is defined as the base divided by 5", "Because 5³ ÷ 5³ equals both 1 and 5³⁻³ = 5⁰"], a: 3, e: "Anything divided by itself is 1, and the division law gives 5³ ÷ 5³ = 5³⁻³ = 5⁰, so 5⁰ = 1." },
         { q: "Simplify (3x²)³ ÷ 9x⁴.", o: ["3x²", "x²", "3x", "3x¹⁰"], a: 0, e: "Raise both parts inside the bracket: 3³ = 27 and (x²)³ = x⁶, then 27x⁶ ÷ 9x⁴ = 3x²." }

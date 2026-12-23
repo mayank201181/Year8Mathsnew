@@ -42,7 +42,7 @@ scene('venn', S => {
   const tblNote1 = T(tblG, 0, 126, 'From all 80:  P(child & cold) = 34/80 = 17/40', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const tblNote2 = T(tblG, 0, 174, 'Pick a CHILD (only 40!):  P(cold) = 34/40 = 17/20', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
-  const cFill = mthCard(d.fg, '**Travel to school (60 students):**\nYear 7 (30 total): 12 MRT + 9 Bus + **? Walk**\nMissing walkers = 30 − 12 − 9 = **9**  (Year 8 MRT = 16)\n**P(Year 7 and walks) = 9/60 = 3/20**', { w: 710, size: 28, tab: 'COMPLETE TABLE', tabCol: '#0284C7', stroke: MTH.sky, boldFill: '#56D69B' });
+  const cFill = mthCard(d.fg, '**Travel to school (60 students):**\nYear 7 (30 total): 12 MRT + 9 Bus + **? Walk**\nMissing walkers = 30 − 12 − 9 = **9**\n**P(Year 7 and walks) = 9/60 = 3/20**', { w: 710, size: 28, tab: 'COMPLETE TABLE', tabCol: '#0284C7', stroke: MTH.sky, boldFill: '#56D69B' });
 
   /* Showpiece 2: Animated Venn Diagram (venndisc .. readv) */
   const vennG = G(d.fg);

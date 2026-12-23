@@ -9,7 +9,7 @@ scene('quiz', S => {
   T(panel, 0, -142, "MINUS'S DOUBLE-SIZE SNACK BOX", { size: 27, weight: 800, anchor: 'middle', fill: MTH.gold, ls: 1 });
 
   // Original box (left) vs 2x2x2 giant box (right)
-  pavIsoCube(panel, -215, 4, 34, ['#FDE68A', '#60A5FA', '#2563EB', '#0F1E34']);
+  pavIsoCube(panel, -215, 24, 24, ['#FDE68A', '#60A5FA', '#2563EB', '#0F1E34']);
   T(panel, -215, 72, '1× box', { size: 22, weight: 800, anchor: 'middle', fill: '#A8D0EC' });
 
   T(panel, -92, 0, 'edges × 2 →', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });

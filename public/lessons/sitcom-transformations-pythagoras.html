@@ -2184,20 +2184,20 @@ scene('cold', S => {
   tpPoly(calGrid, [[1, 1], [3, 1], [1, 3]], { fill: 'rgba(90,180,224,0.45)', stroke: '#5AB4E0', label: 'A' });
   const g1 = tpPoly(calGrid, [[-1, 1], [-1, 3], [-3, 1]], { fill: 'rgba(240,106,138,0.22)', stroke: '#F06A8A', dash: '6 4', label: '?', labelCol: '#F06A8A' });
   const g2 = tpPoly(calGrid, [[1, -1], [1, -3], [3, -1]], { fill: 'rgba(255,181,71,0.22)', stroke: '#FFB547', dash: '6 4', label: '?', labelCol: '#FFB547' });
-  const g3 = tpPoly(calGrid, [[3, 1], [3, 3], [5, 1]], { fill: 'rgba(167,139,250,0.22)', stroke: '#A78BFA', dash: '6 4', label: '?', labelCol: '#A78BFA' });
+  const g3 = tpPoly(calGrid, [[5, 1], [5, 3], [3, 1]], { fill: 'rgba(167,139,250,0.22)', stroke: '#A78BFA', dash: '6 4', label: '?', labelCol: '#A78BFA' });
 
   // Minus's failed rectangle diagonal fold
   const rectPanel = G(d.fg);
   E('rect', { x: -290, y: -160, width: 580, height: 320, rx: 22, fill: 'rgba(10,22,38,0.96)', stroke: MTH.rose, 'stroke-width': 4 }, rectPanel);
   T(rectPanel, 0, -114, 'FOLDING A RECTANGLE ON A DIAGONAL', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Base rectangle (-130..130, -60..60) + reflected top-right corner sticking out!
-  E('rect', { x: -130, y: -55, width: 260, height: 110, fill: 'rgba(90,180,224,0.25)', stroke: '#5AB4E0', 'stroke-width': 4 }, rectPanel);
+  E('rect', { x: -130, y: -75, width: 260, height: 110, fill: 'rgba(90,180,224,0.25)', stroke: '#5AB4E0', 'stroke-width': 4 }, rectPanel);
   // Diagonal line
-  E('line', { x1: -150, y1: 63, x2: 150, y2: -63, stroke: '#F06A8A', 'stroke-width': 4, 'stroke-dasharray': '9 6' }, rectPanel);
+  E('line', { x1: -150, y1: 43, x2: 150, y2: -83, stroke: '#F06A8A', 'stroke-width': 4, 'stroke-dasharray': '9 6' }, rectPanel);
   // Folded triangle sticking out past the rectangle edge
-  E('polygon', { points: '-130,55 130,-55 62,118', fill: 'rgba(240,106,138,0.34)', stroke: '#F06A8A', 'stroke-width': 3.5, 'stroke-dasharray': '7 4' }, rectPanel);
-  tr(cross(rectPanel, 18, '#EF4444'), 160, 82);
-  T(rectPanel, 0, 134, 'Corners MISS! Only 2 mirror lines, not 4.', { size: 24, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
+  E('polygon', { points: '-130,35 130,-75 -51,112', fill: 'rgba(240,106,138,0.34)', stroke: '#F06A8A', 'stroke-width': 3.5, 'stroke-dasharray': '7 4' }, rectPanel);
+  tr(cross(rectPanel, 18, '#EF4444'), 72, 80);
+  T(rectPanel, 0, 142, 'Corners MISS! Only 2 mirror lines, not 4.', { size: 24, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
 
   // Indi's scale-factor-2 area trap visual
   const areaPanel = G(d.fg);
@@ -2219,7 +2219,7 @@ scene('cold', S => {
   }
   T(areaPanel, 86, 118, '2 × 2 = 4 squares!', { size: 26, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
-  const plan = mthCard(d.fg, '**Today in Room 8M:**\n**Symmetry** · **Slide** (Translation) · **Flip** (Reflection)\n**Turn** (Rotation) · **Stretch** (Enlargement) · **Pythagoras**', { w: 660, size: 29, stroke: '#56D69B', boldFill: '#FFE45C' });
+  const plan = mthCard(d.fg, '**Today in Room 8M:**\n**Symmetry** · **Slide** (Translation) · **Flip** (Reflection)\n**Turn** (Rotation) · **Resize** (Enlargement) · **Pythagoras**', { w: 660, size: 29, stroke: '#56D69B', boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 620, 330] })
     .shot(at('nadia1') - 0.05, { set: 'room', cast: { nadia: { x: 225, y: 495, s: 0.98, mood: 'happy' } } })
@@ -2490,7 +2490,7 @@ scene('translation', S => {
   E('circle', { cx: 0, cy: -24, r: 3.5, fill: '#F06A8A' }, bot);
 
   // 2. Translation definition card (def)
-  const cDef = mthCard(d.fg, '**Translation** = slide every point the **same distance** in the **same direction**.\n\nNo turning, no flipping, no resizing →\nthe **image** is **congruent** to the **object** (same size, shape & way round).', { w: 700, size: 30, stroke: MTH.sky, tab: 'TRANSLATION', tabCol: '#0284C7', boldFill: '#FFE45C' });
+  const cDef = mthCard(d.fg, '**Translation** = slide every point the **same distance** in the **same direction**.\n\nNo turning, no flipping, no resizing →\nthe **image** is **congruent** to the **object** (same size & shape) and the same way round.', { w: 700, size: 30, stroke: MTH.sky, tab: 'TRANSLATION', tabCol: '#0284C7', boldFill: '#FFE45C' });
 
   // 3. Column vector anatomy (vec)
   const vAnat = tpVec(d.fg, 5, -2, { w: 590, size: 54, stroke: MTH.rose, tab: 'COLUMN VECTOR', tabCol: '#BE123C', notes: ['top: across  (+ right, − left)', 'bottom: up/down  (+ up, − down)'] });
@@ -2745,7 +2745,7 @@ scene('rotation', S => {
   const nA2 = tpDot(nG, 3, -2, { col: '#56D69B', r: 8.5, halo: true, label: 'A′(3, −2)', dx: 12, dy: 8 });
 
   // 6. 180-deg half-turn centre via midpoint (half)
-  const hG = tpGrid(d.fg, { w: 590, h: 465, xmin: 0, xmax: 6, ymin: 1, ymax: 5, xTick: 1, yTick: 1, title: '180° HALF-TURN: CENTRE = MIDPOINT', stroke: MTH.rose });
+  const hG = tpGrid(d.fg, { w: 590, h: 465, xmin: 0, xmax: 6, ymin: 0, ymax: 5, xTick: 1, yTick: 1, title: '180° HALF-TURN: CENTRE = MIDPOINT', stroke: MTH.rose });
   tpPoly(hG, [[1, 2], [3, 2], [1, 3]], { fill: 'rgba(90,180,224,0.4)', stroke: '#5AB4E0', label: 'P', dots: true });
   tpPoly(hG, [[5, 4], [3, 4], [5, 3]], { fill: 'rgba(255,228,92,0.4)', stroke: '#FFE45C', label: 'Q', dots: true });
   const hJ1 = E('line', { x1: hG.px(1), y1: hG.py(2), x2: hG.px(5), y2: hG.py(4), stroke: '#56D69B', 'stroke-width': 3.5, 'stroke-dasharray': '7 5' }, hG.over);
@@ -2903,9 +2903,9 @@ scene('enlargement', S => {
   cBox(-220, 'Outside', 'Pushes image away', g => {
     E('rect', { x: -24, y: -62, width: 32, height: 32, fill: 'rgba(90,180,224,0.45)', stroke: '#5AB4E0', 'stroke-width': 2.5 }, g);
     E('rect', { x: 18, y: -90, width: 64, height: 64, fill: 'rgba(255,228,92,0.3)', stroke: '#FFE45C', 'stroke-width': 2.5 }, g);
-    E('line', { x1: -70, y1: -20, x2: 82, y2: -90, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
-    E('line', { x1: -70, y1: -20, x2: 82, y2: -26, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
-    E('circle', { cx: -70, cy: -20, r: 5.5, fill: '#F06A8A' }, g);
+    E('line', { x1: -66, y1: -34, x2: 82, y2: -90, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
+    E('line', { x1: -66, y1: -34, x2: 82, y2: -26, stroke: '#F06A8A', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, g);
+    E('circle', { cx: -66, cy: -34, r: 5.5, fill: '#F06A8A' }, g);
   });
   cBox(0, 'On a vertex', 'That corner stays put', g => {
     E('rect', { x: -50, y: -92, width: 100, height: 100, fill: 'rgba(255,228,92,0.28)', stroke: '#FFE45C', 'stroke-width': 2.5 }, g);
@@ -3702,7 +3702,7 @@ scene('quiz', S => {
   /* ---------- lock screen controls, screen wake ---------- */
   function mediaMeta(i) {
     if (!('mediaSession' in navigator)) return;
-    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 English Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
+    try { navigator.mediaSession.metadata = new MediaMetadata({ title: CH[i].title, artist: 'Year 8 Maths Lab', album: NAME + ', animated' }); } catch (e) { /* unsupported */ }
   }
   if ('mediaSession' in navigator) {
     const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { /* unsupported */ } };

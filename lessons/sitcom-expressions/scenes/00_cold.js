@@ -26,8 +26,8 @@ scene('cold', S => {
   E('rect', { x: -340, y: -150, width: 680, height: 300, rx: 22, fill: 'rgba(12,24,42,0.96)', stroke: MTH.rose, 'stroke-width': 4 }, handG);
   T(handG, 0, -104, 'EVERYONE INSIDE GETS A HANDSHAKE!', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(handG, 0, -12, '−2 (  x   −   4  )', { size: 52, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  const arr1 = arrow(handG, -146, -54, -42, -54, { color: '#56D69B', width: 5, bend: -28 });
-  const arr2 = arrow(handG, -146, -54, 118, -54, { color: '#FFE45C', width: 5, bend: -46 });
+  const arr1 = arrow(handG, -146, -54, -8, -54, { color: '#56D69B', width: 5, bend: -28 });
+  const arr2 = arrow(handG, -146, -54, 74, -54, { color: '#FFE45C', width: 5, bend: -46 });
   T(handG, 0, 62, '✗  −2x − 8     (snubbed the −4!)', { size: 28, weight: 700, anchor: 'middle', fill: '#FF8FA0' });
   T(handG, 0, 112, '✓  −2x + 8     (−2 × −4 = +8!)', { size: 32, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
